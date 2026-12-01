@@ -1,0 +1,482 @@
+{
+  "date": "2026-12-01",
+  "date_human": "01 December 2026",
+  "generated_at": "2026-12-01T01:31:09.008249+00:00",
+  "stats": {
+    "feeds_collected": 289,
+    "news_total": 5025,
+    "news_analyzed": 636,
+    "clusters": 9
+  },
+  "mood": {
+    "description": "Türkiye'nin gündemi, bir yandan Süper Lig'in heyecanlı derbi beraberliği ve yayın ihalesi tartışmalarıyla ısınırken, diğer yandan ekonomi, diplomasi ve yerel felaket haberleriyle gergin ve yoğun bir atmosfer yaşıyor.",
+    "dominant_emotion": "Gergin",
+    "key_themes": [
+      "Süper Lig Yayın İhalesi ve Derbi Sonrası Yankılar",
+      "Ekonomi, Enflasyon ve Asgari Ücret Tartışmaları",
+      "Siyasetin Gündemi: Diploma Soruşturmaları ve İzleme Komisyonları",
+      "İleri Teknoloji ve Yapay Zeka Riskleri",
+      "Yerel Felaketler ve Güvenlik Olayları"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-01",
+        "code": 3,
+        "temp_max": 11.5,
+        "temp_min": 6.9
+      },
+      {
+        "date": "2026-12-02",
+        "code": 3,
+        "temp_max": 10.7,
+        "temp_min": 6.6
+      },
+      {
+        "date": "2026-12-03",
+        "code": 3,
+        "temp_max": 11.1,
+        "temp_min": 7.2
+      },
+      {
+        "date": "2026-12-04",
+        "code": 2,
+        "temp_max": 12.4,
+        "temp_min": 5.6
+      },
+      {
+        "date": "2026-12-05",
+        "code": 1,
+        "temp_max": 12.2,
+        "temp_min": 4.5
+      },
+      {
+        "date": "2026-12-06",
+        "code": 2,
+        "temp_max": 9.1,
+        "temp_min": 4.5
+      },
+      {
+        "date": "2026-12-07",
+        "code": 1,
+        "temp_max": 10.1,
+        "temp_min": 3.6
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Süper Lig Derbisi ve Yayın İhalesi",
+      "meta_category": "Spor",
+      "summary": "Beşiktaş-Galatasaray derbisi 1-1 beraberlikle sonuçlanırken, maç sonu hakem ve oyun tartışmaları sürdü. Öte yandan, Süper Lig'in yeni yayın ihalesi beIN Sports tarafından kazanıldı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Süper Lig yayın ihalesi sonuçlandı: beIN Sports 5 yıl daha devam edecek",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/super-lig-yayin-ihalesi-sonuclandi-bein-sports-kazandi--213581",
+          "also_in": [
+            "Teknolojioku"
+          ]
+        },
+        {
+          "title": "Derbide kazanan yok! Beşiktaş ile Galatasaray puanları paylaştı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/11/30/derbide-kazanan-yok-besiktas-ile-galatasaray-puanlari-paylasti",
+          "also_in": []
+        },
+        {
+          "title": "TFF Başkanı İbrahim Hacıosmanoğlu yayın ihalesi sonrası konuştu! \"Sayın Cumhurbaşkanımıza futbol ailesi adına şükranlarımı sunuyorum\"",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/11/30/tff-baskani-ibrahim-haciosmanoglu-konusuyor-canli",
+          "also_in": []
+        },
+        {
+          "title": "Trendyol Süper Lig'in yeni yayıncısı belli oldu!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/11/30/super-lig-yayin-ihalesi-canli-izle",
+          "also_in": []
+        },
+        {
+          "title": "Beşiktaş-Galatasaray derbisi 1-1 sona erdi",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6011899/besiktas-galatasaray-derbisi-1-1-sona-erdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "also_in": [
+            "Polemik Haber"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ekrem İmamoğlu Hakkında Diploma Tartışmaları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'nun diploması üzerine başlatılan soruşturmalar ve siyasi tartışmalar, iktidar ve muhalefet kanadında geniş yer buldu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Ceza ve Tevkifevleri Genel Müdürlüğü'nden Ekrem İmamoğlu açıklaması",
+          "source": "Aykırı",
+          "link": "https://www.aykiri.com.tr/siyaset/ceza-ve-tevkifevleri-genel-mudurlugunden-ekrem-imamoglu-aciklamasi/400195",
+          "also_in": [
+            "Doğru Haber",
+            "En Son Haber",
+            "Sputnik",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Özgür Özel'den diploma çıkışı: İmamoğlu ile Bakan Göktaş'ın diploması aynı",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/ozgur-ozelden-diploma-cikisi-imamoglu-ile-bakan-goktasin-diplomasi-ayni-2470590h.htm",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "İmamoğlu'ndan diploma paylaşımı: Üç sıfırdan büyüktür",
+          "source": "Dokuz8 Haber",
+          "link": "https://dokuz8haber.net/imamoglundan-diploma-paylasimi-uc-sifirdan-buyuktur",
+          "also_in": [
+            "soL Haber"
+          ]
+        },
+        {
+          "title": "Şaka değil gerçek: Avrupa’nın saygın üniversitesi İmamoğlu’na cezaevinde diploma verdi, Türkiye’de iktidar çok kızdı",
+          "source": "10Haber",
+          "link": "https://10haber.net/siyaset/saka-degil-gercek-avrupanin-saygin-universitesi-imamogluna-cezaevinde-diploma-verdi-turkiyede-iktidar-cok-kizdi-759764/",
+          "also_in": []
+        },
+        {
+          "title": "Bir diplomanın anatomisi! Ekrem İmamoğlu cezaevindeyken nasıl mezun oldu?",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/bir-diplomanin-anatomisi-ekrem-imamoglu-cezaevindeyken-nasil-mezun-oldu-878921",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Borsa ve Ekonomide Volatilite",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Teknoloji hisselerindeki düşüşler küresel borsaları etkilerken, Borsa İstanbul'da devre kesici uygulamaları ve altın/gümüş piyasasındaki yeni düzenlemeler öne çıktı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Borsalarda kasım kabusu: Teknoloji hisseleri piyasaları derinden sarstı",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/borsalarda-kasim-kabusu-teknoloji-hisseleri-piyasalari-derinden-sarsti/104521",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "Borsa İstanbul'da yukarı yönlü devre kesici eşiği yüzde 5 oldu",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/borsa-istanbulda-yukari-yonlu-devre-kesici-esigi-yuzde-5-oldu-601501",
+          "also_in": [
+            "Habertürk",
+            "Bloomberg HT"
+          ]
+        },
+        {
+          "title": "Borsa İstanbul'dan altın ve gümüş piyasasında yeni düzenlemeler",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/ekonomi/borsa-istanbuldan-altin-ve-gumus-piyasasinda-yeni-duzenlemeler-haberi-934436",
+          "also_in": [
+            "Foreks"
+          ]
+        },
+        {
+          "title": "Borsa İstanbul’dan Altın ve Gümüşte Yeni Dönem! Sabit Fiyat Limitleri Kaldırıldı!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/ekonomi/borsa-istanbuldan-altin-ve-gumuste-yeni-donem-sabit-fiyat-limitleri-kaldirildi-878945",
+          "also_in": []
+        },
+        {
+          "title": "Borsa İstanbul'dan yeni devre kesici kararı: Yukarı yönlü eşik yüzde 5 oldu",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/borsa/borsa-istanbuldan-yeni-devre-kesici-karari-yukari-yonlu-esik-yuzde-5-oldu-h42959",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Teknoloji Güvenliği",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Yapay zeka modellerinin güvenliği, OpenAI ve Anthropic gibi şirketlerin sınırlama önerileri ve KVKK'nın yasal düzenleme çağrıları teknoloji dünyasını şekillendiriyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "KVKK Başkanı Bilir'den kritik uyarı: Yapay zeka için özel yasa şart",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/kvkk-baskani-bilirden-kritik-uyari-yapay-zeka-icin-ozel-yasa-sart/104525",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "Yapay zeka RSA şifrelemesini kırmış olabilir mi? Dijital dünya sarsılabilir",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/ai-rsa-sifrelemesini-kirmis-olabilir-dijital-dunya-sarsilabilir--213555",
+          "also_in": []
+        },
+        {
+          "title": "OpenAI’dan süper zekâya sınır önerisi: Altman ve Brockman ortak eşik istiyor",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/openaidan-super-zekaya-sinir-onerisi-altman-ve-brockman-ortak-esik-istiyor/",
+          "also_in": []
+        },
+        {
+          "title": "Anthropic yeni modelini erteledi: Amodei öncü yapay zekâ için yasa istiyor",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/anthropic-yeni-modelini-erteledi-amodei-oncu-yapay-zeka-icin-yasa-istiyor/",
+          "also_in": []
+        },
+        {
+          "title": "ChatGPT sohbetlerinin yüzde 15’i hayat tavsiyesi: Yarısı ilişki sorunları",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/chatgpt-sohbetlerinin-yuzde-15i-hayat-tavsiyesi-yarisi-iliski-sorunlari/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Türkiye ve Uluslararası Savunma İşbirlikleri",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Türkiye'nin 100 milyar euroluk savunma bankasına kurucu ortak olması ve Milli Savunma Bakanı Güler'in Pentagon temasları diplomatik gündemin odağında.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Milli Savunma Bakanı Güler, ABD'li mevkidaşı Hegseth ile Pentagon'da görüştü",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/milli-savunma-bakani-guler-abdli-mevkidasi-hegseth-ile-pentagonda-gorustu/4143374",
+          "also_in": [
+            "Haberler"
+          ]
+        },
+        {
+          "title": "100 milyar euroluk savunma bankası kuruluyor: Türkiye de kurucu üye",
+          "source": "Haber",
+          "link": "https://www.haber.com/gundem/100-milyar-euroluk-savunma-bankasi-kuruluyor-turkiye-de-kurucu-uye-34695",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "9 ülkeden 100 milyar euroluk savunma hamlesi: Türkiye kurucu ortak oldu",
+          "source": "Haber 7",
+          "link": "https://ekonomi.haber7.com/ekonomi/haber/3681141-9-ulkeden-100-milyar-euroluk-savunma-hamlesi-turkiye-kurucu-ortak-oldu",
+          "also_in": [
+            "CNBC-e"
+          ]
+        },
+        {
+          "title": "NATO müttefiklerinin dev savunma bankası kuruldu! Türkiye tarihi anlaşmaya imza attı",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/nato-muttefiklerinin-dev-savunma-bankasi-kuruldu-turkiye-tarihi-anlasmaya-imza-atti/haber-1718742",
+          "also_in": []
+        },
+        {
+          "title": "Yaşar Güler Pentagon'da askeri törenle karşılandı! Hegseth ile kritik görüşme",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/yasar-guler-pentagonda-askeri-torenle-karsilandi-hegseth-ile-kritik-gorusme-878925",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yerel Fabrika Yangınları ve Felaketler",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Manisa ve diğer bölgelerdeki plastik fabrikalarında çıkan yangınlar ile Kırklareli'deki patlama, sanayi tesislerindeki güvenlik önlemlerini tekrar gündeme getirdi.",
+      "importance": 7,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Manisa'daki plastik palet fabrikasındaki yangın kontrol altına alındı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/manisadaki-plastik-palet-fabrikasindaki-yangin-kontrol-altina-alindi/4143263",
+          "also_in": [
+            "Bengütürk",
+            "İstiklal"
+          ]
+        },
+        {
+          "title": "Kırklareli'de fabrikasında şiddetli patlama: Çok sayıda yaralı var, çevre tesislerde hasar oluştu!",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/kirklarelide-fabrikasinda-siddetli-patlama-cok-sayida-yarali-var-cevre-tesislerde-hasar-olustu-video-6270162",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Manisa'da plastik palet fabrikasında yangın! Çok sayıda ekip bölgeye sevk edildi",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/manisa-da-plastik-palet-fabrikasinda-yangin-cok-sayida-ekip-bolgeye-sevk-edildi-p385698",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Manisa’nın Turgutlu ilçesinde fabrikada yangın çıktı",
+          "source": "Savunma Sanayi Gazetesi",
+          "link": "https://savunmasanayigazetesi.com.tr/manisanin-turgutlu-ilcesinde-fabrikada-yangin-cikti/352847/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İran ve Orta Doğu'daki Gerilimler",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "İran'daki patlama sesleri, Starlink cihazlarına el konulması ve bölgedeki askeri hareketlilik Orta Doğu'daki tansiyonun yüksek olduğunu gösteriyor.",
+      "importance": 6,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "İran'ın Çabahar ve Cask kentlerinde patlama sesleri duyuldu",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/iranin-cabahar-ve-cask-kentlerinde-patlama-sesleri-duyuldu",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "İran: ABD'nin uyguladığı kuşatma kesinlikle kırılacak!",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/iran-abdnin-uyguladigi-kusatma-kesinlikle-kirilacak",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "İran: ABD’nin gönderdiği Starlink cihazlarına el koyduk",
+          "source": "10Haber",
+          "link": "https://10haber.net/dunya/iran-abdnin-gonderdigi-starlink-cihazlarina-el-koyduk-759702/",
+          "also_in": []
+        },
+        {
+          "title": "İran'dan savaşın seyrine yönelik kritik açıklama: Saldırılar durmadan müzakere yok",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/irandan-savasin-seyrine-yonelik-kritik-aciklama-saldirilar-durmadan-muzakere-yok-h42956",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kültür ve Sanat Etkinlikleri",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Mehmet Akif Ersoy anmaları, uluslararası film festivalleri ve yeni edebiyat eserleri üzerine söyleşiler sanat camiasında yoğun ilgi gördü.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Vefatının 90. yılında Mehmet Akif Ersoy'u anma programı Konya paneli düzenlendi",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/vefatinin-90-yilinda-mehmet-akif-ersoyu-anma-programi-konya-paneli-duzenlendi",
+          "also_in": [
+            "Haber 7"
+          ]
+        },
+        {
+          "title": "Uluslararası Suç ve Ceza Festivali 16. kez başladı",
+          "source": "Bant Mag",
+          "link": "https://bantmag.com/16-uluslararasi-suc-ve-ceza-festivali/",
+          "also_in": []
+        },
+        {
+          "title": "37. Ankara Film Festivali notları",
+          "source": "Bant Mag",
+          "link": "https://bantmag.com/37-ankara-film-festivali-notlari/",
+          "also_in": []
+        },
+        {
+          "title": "Murathan Mungan Sözlüğü, İstanbul’da düzenlenecek söyleşide ele alınacak",
+          "source": "Edebiyat Haber",
+          "link": "https://www.edebiyathaber.net/murathan-mungan-sozlugu-istanbulda-duzenlenecek-soyleside-ele-alinacak/",
+          "also_in": []
+        },
+        {
+          "title": "BUEF 2026 – BURSA ULUSLARARASI EDEBİYAT FESTİVALİ “Paylaşmak – Hikayenin Bizi Birleştiren Gücü” Festivalin Ardından",
+          "source": "Edebiyat Burada",
+          "link": "https://edebiyatburada.com/buef-2026-bursa-uluslararasi-edebiyat-festivali-paylasmak-hikayenin-bizi-birlestiren-gucu-festivalin-ardindan/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Milli Eğitim Akademisi Personel Alımı",
+      "meta_category": "Eğitim",
+      "summary": "Milli Eğitim Akademisi bünyesine yapılacak 450 sözleşmeli personel alımı için süreç ve başvuru kılavuzları yayınlandı.",
+      "importance": 5,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Milli Eğitim Akademisine 450 sözleşmeli personeli alınacak!",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/milli-egitim-akademisine-450-sozlesmeli-personeli-alinacak",
+          "also_in": [
+            "Haber 7",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Milli Eğitim Akademisine 450 sözleşmeli eğitim personeli alımına ilişkin kılavuz yayımlandı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/milli-egitim-akademisine-450-sozlesmeli-egitim-personeli-alimina-iliskin-kilavuz-yayimlandi/4143231",
+          "also_in": [
+            "İstiklal"
+          ]
+        },
+        {
+          "title": "Milli Eğitim Akademisine 450 sözleşmeli eğitim personeli alınacak",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/milli-egitim-akademisine-450-sozlesmeli-egitim-personeli-alinacak-h1587106",
+          "also_in": [
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "MEB 450 sözleşmeli eğitim personeli alacak",
+          "source": "Son Mühür",
+          "link": "https://www.sonmuhur.com/meb-450-sozlesmeli-egitim-personeli-alacak",
+          "also_in": [
+            "Yeni Asır Gazetesi"
+          ]
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Garden of Earthly Delights",
+    "artist": "Hieronymus Bosch",
+    "year": "1490–1510",
+    "form": "resim",
+    "medium": "Oil on oak panels",
+    "location": "Museo del Prado",
+    "description": "Teknoloji, yapay zeka riskleri ve sanayi felaketleri arasında sıkışan modern dünyanın kaotik yapısını betimliyor. İnsanoğlunun yarattığı teknolojik düzenin nasıl bir felakete evrilebileceğini gösteren karmaşık ve tekinsiz bir görsel şölen.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "wikipedia_extract": "The Garden of Earthly Delights is the modern title given to a five-panel triptych painted by the Early Netherlandish master Hieronymus Bosch, painted between 1490 and 1510, when Bosch was between 40 and 60 years old. Because of Bosch's religious beliefs, interpretations of the work typically assume it is a warning against the perils of temptation. The outer panels place the work on the Third Day of Creation. The intricacy of its symbolism, particularly that of the central panel, has led to a wide range of scholarly interpretations over the centuries.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/The_Garden_of_earthly_delights.jpg/3840px-The_Garden_of_earthly_delights.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Hieronymus_Bosch"
+  },
+  "music": {
+    "title": "The Killing Moon",
+    "artists": "Echo & the Bunnymen",
+    "album": "Ocean Rain (Expanded; 2007 Remaster)",
+    "duration": "5:48",
+    "spotify_url": "https://open.spotify.com/track/35E2eKIEXXnP5q9L51iOAk",
+    "spotify_id": "35E2eKIEXXnP5q9L51iOAk",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273790200cd2e2a202c8834e3ab",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/35E2eKIEXXnP5q9L51iOAk\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Bugün Türkiye’nin üzerine çöken ağır sis, Hieronymus Bosch’un Dünyevi Zevkler Bahçesi triptiğinde tasvir ettiği o tekinsiz kalabalığı ve kaotik arzuları andıran bir gerilimle titreşiyor. Stadyumlardaki skor belirsizliğinden ekonomi koridorlarındaki fırtınalara kadar uzanan bu yoğun atmosfer, Echo & the Bunnymen’in The Killing Moon parçasıyla birleştiğinde, geleceğin belirsizliğine karşı duyulan derin kaygıyı sarsıcı bir ritimle dışa vuruyor. Siyasetin tozlu koridorlarından yükselen diplomatik fısıltılar ve yerel felaketlerin bıraktığı hüzün, Bosch’un detaylarındaki huzursuz edici figürler gibi her an patlamaya hazır bir çatışmanın habercisi gibi duruyor. Teknoloji ve yapay zekanın getirdiği varoluşsal riskler, insanlığın elindeki tüm kontrolü kaybetme korkusuyla birleşerek bizi hem büyüleyici hem de ürkütücü bir sonun kıyısına getiriyor. Bu karmaşa içinde, günün ruhu adeta karanlık bir ayın altında yankılanan o hüzünlü ve kararlı melodide kendine bir yer arıyor."
+}

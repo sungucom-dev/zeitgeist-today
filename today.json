@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-30",
-  "date_human": "30 November 2026",
-  "generated_at": "2026-11-30T01:30:53.275781+00:00",
+  "date": "2026-12-01",
+  "date_human": "01 December 2026",
+  "generated_at": "2026-12-01T01:31:09.008249+00:00",
   "stats": {
     "feeds_collected": 289,
-    "news_total": 4009,
-    "news_analyzed": 598,
-    "clusters": 10
+    "news_total": 5025,
+    "news_analyzed": 636,
+    "clusters": 9
   },
   "mood": {
-    "description": "30 Kasım 2026, sert hava koşulları ve jeopolitik gerilimlerin gölgesinde, dijital dönüşüm ve spor başarılarının getirdiği bir hareketlilikle geçiyor. Toplum, bir yandan ekonomik zorluklarla mücadele ederken diğer yandan kültürel ve sportif etkinliklerle nefes almaya çalışıyor.",
-    "dominant_emotion": "Tedirginlik",
+    "description": "Türkiye'nin gündemi, bir yandan Süper Lig'in heyecanlı derbi beraberliği ve yayın ihalesi tartışmalarıyla ısınırken, diğer yandan ekonomi, diplomasi ve yerel felaket haberleriyle gergin ve yoğun bir atmosfer yaşıyor.",
+    "dominant_emotion": "Gergin",
     "key_themes": [
-      "Dijitalleşme ve Yapay Zeka Devrimi",
-      "Jeopolitik Gerilimler ve Bölgesel Çatışmalar",
-      "Hava Muhalefeti ve Doğal Afetler",
-      "Ekonomik Belirsizlik ve Piyasa Hareketliliği",
-      "Sportif Başarılar ve Derbi Hazırlıkları"
+      "Süper Lig Yayın İhalesi ve Derbi Sonrası Yankılar",
+      "Ekonomi, Enflasyon ve Asgari Ücret Tartışmaları",
+      "Siyasetin Gündemi: Diploma Soruşturmaları ve İzleme Komisyonları",
+      "İleri Teknoloji ve Yapay Zeka Riskleri",
+      "Yerel Felaketler ve Güvenlik Olayları"
     ]
   },
   "weather": {
@@ -25,438 +25,346 @@
     "longitude": 27.1287,
     "days": [
       {
-        "date": "2026-11-30",
-        "code": 3,
-        "temp_max": 14.3,
-        "temp_min": 9.2
-      },
-      {
         "date": "2026-12-01",
         "code": 3,
-        "temp_max": 10.8,
-        "temp_min": 8.3
+        "temp_max": 11.5,
+        "temp_min": 6.9
       },
       {
         "date": "2026-12-02",
         "code": 3,
-        "temp_max": 11.2,
-        "temp_min": 8.3
+        "temp_max": 10.7,
+        "temp_min": 6.6
       },
       {
         "date": "2026-12-03",
         "code": 3,
-        "temp_max": 11.5,
-        "temp_min": 7.3
+        "temp_max": 11.1,
+        "temp_min": 7.2
       },
       {
         "date": "2026-12-04",
-        "code": 3,
-        "temp_max": 13.7,
-        "temp_min": 5.8
+        "code": 2,
+        "temp_max": 12.4,
+        "temp_min": 5.6
       },
       {
         "date": "2026-12-05",
-        "code": 3,
-        "temp_max": 10.0,
-        "temp_min": 4.9
+        "code": 1,
+        "temp_max": 12.2,
+        "temp_min": 4.5
       },
       {
         "date": "2026-12-06",
+        "code": 2,
+        "temp_max": 9.1,
+        "temp_min": 4.5
+      },
+      {
+        "date": "2026-12-07",
         "code": 1,
-        "temp_max": 8.4,
-        "temp_min": 3.4
+        "temp_max": 10.1,
+        "temp_min": 3.6
       }
     ]
   },
   "clusters": [
     {
-      "title": "Fenerbahçe-Erzurumspor FK ve Süper Lig Gündemi",
+      "title": "Süper Lig Derbisi ve Yayın İhalesi",
       "meta_category": "Spor",
-      "summary": "Fenerbahçe'nin Erzurumspor'u 3-0 mağlup ettiği maç ve Galatasaray-Beşiktaş derbisi öncesi hazırlıklar, Türk futbol gündeminin odağında yer alıyor.",
+      "summary": "Beşiktaş-Galatasaray derbisi 1-1 beraberlikle sonuçlanırken, maç sonu hakem ve oyun tartışmaları sürdü. Öte yandan, Süper Lig'in yeni yayın ihalesi beIN Sports tarafından kazanıldı.",
       "importance": 9,
       "story_count": 5,
       "stories": [
         {
-          "title": "Fenerbahçe, Erzurumspor'u ikinci yarıda çözdü: Mason Greenwood'un gecesi",
-          "source": "NTV Spor Anasayfa",
-          "link": "https://www.ntvspor.net/futbol/galeri-fenerbahce-erzurumsporu-ikinci-yarida-cozdu-mason-greenwoodun-gecesi-433870",
+          "title": "Süper Lig yayın ihalesi sonuçlandı: beIN Sports 5 yıl daha devam edecek",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/super-lig-yayin-ihalesi-sonuclandi-bein-sports-kazandi--213581",
           "also_in": [
-            "NTV Spor Futbol"
+            "Teknolojioku"
           ]
         },
         {
-          "title": "Fenerbahçe derbi öncesi evinde güldü! Sarı-lacivertliler, Erzurumspor’u mağlup etti",
+          "title": "Derbide kazanan yok! Beşiktaş ile Galatasaray puanları paylaştı",
           "source": "A Spor",
-          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/11/29/fenerbahce-derbi-oncesi-evinde-guldu-sari-lacivertliler-erzurumsporu-maglup-etti",
+          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/11/30/derbide-kazanan-yok-besiktas-ile-galatasaray-puanlari-paylasti",
           "also_in": []
         },
         {
-          "title": "Fenerbahçe, Erzurumspor FK'yi 3-0 mağlup etti",
-          "source": "Bengütürk",
-          "link": "https://www.benguturk.com/spor/fenerbahce-erzurumspor-fkyi-3-0-maglup-etti-290795h",
+          "title": "TFF Başkanı İbrahim Hacıosmanoğlu yayın ihalesi sonrası konuştu! \"Sayın Cumhurbaşkanımıza futbol ailesi adına şükranlarımı sunuyorum\"",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/11/30/tff-baskani-ibrahim-haciosmanoglu-konusuyor-canli",
+          "also_in": []
+        },
+        {
+          "title": "Trendyol Süper Lig'in yeni yayıncısı belli oldu!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/11/30/super-lig-yayin-ihalesi-canli-izle",
+          "also_in": []
+        },
+        {
+          "title": "Beşiktaş-Galatasaray derbisi 1-1 sona erdi",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6011899/besiktas-galatasaray-derbisi-1-1-sona-erdi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "also_in": [
-            "Dokuz8 Haber"
+            "Polemik Haber"
           ]
-        },
-        {
-          "title": "Fenerbahçe 3 puanı 3 golle aldı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/spor/fenerbahce-3-puani-3-golle-aldi/4142235",
-          "also_in": []
-        },
-        {
-          "title": "Fener'in dadaşı Greenwood",
-          "source": "Akşam",
-          "link": "https://www.aksam.com.tr/spor/fenerin-dadasi-greenwood/haber-1718471",
-          "also_in": []
         }
       ]
     },
     {
-      "title": "İran ve Orta Doğu'daki Gerilim",
+      "title": "Ekrem İmamoğlu Hakkında Diploma Tartışmaları",
       "meta_category": "Politika ve Diplomasi",
-      "summary": "Hürmüz Boğazı'ndaki tanker saldırıları ve Orta Doğu'daki askeri hareketlilik bölgedeki tansiyonu tırmandırıyor.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "İran Devrim Muhafızları: Hürmüz Boğazı'nda bugün 3. petrol tankeri mayına çarparak patladı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-bugun-3-petrol-tankeri-mayina-carparak-patladi/4142360",
-          "also_in": [
-            "Yeniçağ Gazetesi"
-          ]
-        },
-        {
-          "title": "Husiler: Suudi Arabistan'da gaz istasyonları da dahil 5 noktayı hedef aldık",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanda-gaz-istasyonlari-da-dahil-5-noktayi-hedef-aldik/4142311",
-          "also_in": [
-            "Bengütürk"
-          ]
-        },
-        {
-          "title": "İran: Hürmüz Boğazı'nda bugün 3. petrol tankeri mayına çarparak patladı",
-          "source": "Haber",
-          "link": "https://www.haber.com/dunya/iran-hurmuz-bogazi-nda-bugun-3-petrol-tankeri-mayina-carparak-patladi-34587",
-          "also_in": [
-            "Hürriyet"
-          ]
-        },
-        {
-          "title": "Arap Koalisyonu: Yemen’e askeri operasyon başlattık",
-          "source": "10Haber",
-          "link": "https://10haber.net/dunya/arap-koalisyonu-yemene-askeri-operasyon-baslattik-759402/",
-          "also_in": []
-        },
-        {
-          "title": "Suudi Arabistan duyurdu: Husilerin 3 seyir füzesi imha edildi",
-          "source": "Akşam",
-          "link": "https://www.aksam.com.tr/dunya/suudi-arabistan-duyurdu-husilerin-3-seyir-fuzesi-imha-edildi/haber-1718467",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "İstanbul ve Türkiye Genelinde Fırtına ve Kar Uyarısı",
-      "meta_category": "Doğa, Çevre ve İklim",
-      "summary": "Şiddetli fırtına ve kar yağışı Türkiye genelinde ulaşımı aksatırken, birçok bölgede eğitim ve deniz seferleri durduruldu.",
+      "summary": "İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu'nun diploması üzerine başlatılan soruşturmalar ve siyasi tartışmalar, iktidar ve muhalefet kanadında geniş yer buldu.",
       "importance": 8,
       "story_count": 5,
       "stories": [
         {
-          "title": "Kırklareli’nde eğitime bir günlük kar engeli",
-          "source": "Hürriyet",
-          "link": "https://www.hurriyet.com.tr/gundem/kirklarelinde-egitime-bir-gunluk-kar-engeli-43395579",
+          "title": "Ceza ve Tevkifevleri Genel Müdürlüğü'nden Ekrem İmamoğlu açıklaması",
+          "source": "Aykırı",
+          "link": "https://www.aykiri.com.tr/siyaset/ceza-ve-tevkifevleri-genel-mudurlugunden-ekrem-imamoglu-aciklamasi/400195",
           "also_in": [
-            "OdaTV",
+            "Doğru Haber",
+            "En Son Haber",
+            "Sputnik",
             "TRT Haber"
           ]
         },
         {
-          "title": "Balkanlar'dan beklenen kar yurda girdi! Kırklareli ve Edirne beyaza büründü!",
-          "source": "Haber 3",
-          "link": "https://www.haber3.com/video-galeri/haber/balkanlardan-beklenen-kar-yurda-girdi-kirklareli-ve-edirne-beyaza-burundu-video-6270110",
+          "title": "Özgür Özel'den diploma çıkışı: İmamoğlu ile Bakan Göktaş'ın diploması aynı",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/ozgur-ozelden-diploma-cikisi-imamoglu-ile-bakan-goktasin-diplomasi-ayni-2470590h.htm",
           "also_in": [
-            "Haber 3"
+            "İnternet Haber"
           ]
         },
         {
-          "title": "İstanbul'u sağanak vurdu! Dere taştı, araçlar sular altında kaldı!",
-          "source": "Habertürk",
-          "link": "https://www.haberturk.com/gundem/istanbul-u-saganak-vurdu-dere-tasti-araclar-sular-altinda-kaldi-3930969",
-          "also_in": [
-            "Haberet"
-          ]
-        },
-        {
-          "title": "BUDO'da fırtına engeli: 12 sefer iptal edildi",
-          "source": "Sözcü Gündem",
-          "link": "https://www.sozcu.com.tr/budo-sefer-iptal-oldu-mu-30-kasim-2026-p385411",
-          "also_in": [
-            "Sözcü"
-          ]
-        },
-        {
-          "title": "Meteoroloji'den peş peşe uyarılar: Kar, sağanak ve fırtına geliyor!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/gundem/meteorolojiden-pes-pese-uyarilar-kar-saganak-ve-firtina-geliyor-878808",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Ekonomide Yeni Dönem: Tapu ve Vergi Düzenlemeleri",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "1 Aralık itibarıyla başlayacak olan Tapuda Güvenli Ödeme Sistemi ve vergi borçlarına yönelik taksitlendirme kolaylıkları ekonomi gündemini oluşturuyor.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Gayrimenkul satışlarında yeni dönem 1 Aralık'ta başlıyor",
-          "source": "Haberet",
-          "link": "https://www.haberet.com/gundem/gayrimenkul-satislarinda-yeni-donem-1-aralikta-basliyor-111481",
-          "also_in": [
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "Maliye'den vergi alacaklarının taksitlendirilmesi için faiz indirimi",
-          "source": "Bloomberg HT",
-          "link": "https://www.bloomberght.com/maliye-den-vergi-alacaklarinin-taksitlendirilmesi-icin-faiz-indirimi-3796011",
-          "also_in": []
-        },
-        {
-          "title": "Tapuda Güvenli Ödeme Sistemi 1 Aralık'ta başlıyor",
-          "source": "Bloomberg HT",
-          "link": "https://www.bloomberght.com/tapuda-guvenli-odeme-sistemi-1-aralik-ta-basliyor-3796009",
-          "also_in": []
-        },
-        {
-          "title": "Vergi borcu olanlar dikkat! Faize 11 puan indirim geldi: İşte son başvuru tarihi",
-          "source": "CNBC-e",
-          "link": "https://www.cnbce.com/faiz/vergi-borcu-olanlar-dikkat-faize-11-puan-indirim-geldi-iste-son-basvuru-tarihi-h42868",
-          "also_in": []
-        },
-        {
-          "title": "Tapu işlemlerinde güvenli ödeme dönemi başlıyor: 1 Aralık'ta yeni sistem devrede",
-          "source": "CNBC-e",
-          "link": "https://www.cnbce.com/haberler/tapu-islemlerinde-guvenli-odeme-donemi-basliyor-1-aralikta-yeni-sistem-devrede-h42860",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Kriminal Olaylar ve Toplumsal Şiddet",
-      "meta_category": "Toplum ve Yaşam",
-      "summary": "Kadına yönelik şiddet, kurye saldırıları ve bıçaklı kavgalar gibi asayiş olayları günün toplumsal gündemini gölgeliyor.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Adresi bulamayan kurye sipariş veren kadını yumrukla bayılttı",
-          "source": "10Haber",
-          "link": "https://10haber.net/gundem/adresi-bulamayan-kurye-siparis-veren-kadini-yumrukla-bayiltti-759341/",
-          "also_in": [
-            "Sözcü Gündem"
-          ]
-        },
-        {
-          "title": "Antalya'da dehşet! Motokuryeden kadın müşteriye saldırı! Burnu kırıldı, hastanelik oldu!",
-          "source": "Haber 3",
-          "link": "https://www.haber3.com/video-galeri/haber/antalyada-dehset-motokuryeden-kadin-musteriye-saldiri-burnu-kirildi-hastanelik-oldu-video-6270106",
-          "also_in": [
-            "Haber 3"
-          ]
-        },
-        {
-          "title": "Bursa'da kan donduran olay: Boşanma aşamasındaki eşinin evini satırla bastı",
-          "source": "Haber Global",
-          "link": "https://haberglobal.com/gundem/bursada-kan-donduran-olay-bosanma-asamasindaki-esinin-evini-satirla-basti-555697",
-          "also_in": [
-            "Sözcü Gündem"
-          ]
-        },
-        {
-          "title": "Antalya'da bir kadını darbeden kurye tutuklandı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/gundem/antalyada-bir-kadini-darbeden-kurye-tutuklandi-/4142162",
-          "also_in": []
-        },
-        {
-          "title": "Kan donduran olay: Boşanmak isteyen eşinin evini satırla bastı",
-          "source": "10Haber",
-          "link": "https://10haber.net/gundem/kan-donduran-olay-bosanmak-isteyen-esinin-evini-satirla-basti-759459/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "İspanya Seçimlerinde Sağ Blok Zaferi",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "İspanya'da gerçekleşen genel seçimlerde sağ blok sandıktan zaferle çıkarak parlamentoda çoğunluğu sağladı.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "İspanyollar genel seçimlerde tercihlerini 8 yıl sonra sağ bloktan yana kullandı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/dunya/ispanyollar-genel-secimlerde-tercihlerini-8-yil-sonra-sag-bloktan-yana-kullandi/4142373",
-          "also_in": [
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "İspanya'da oy kullanma işlemi sona erdi!",
-          "source": "Doğru Haber",
-          "link": "https://dogruhaber.com.tr/ispanyada-oy-kullanma-islemi-sona-erdi",
-          "also_in": [
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "İspanya'da açılan sandıklarda sağ blok seçimleri önde götürüyor",
-          "source": "Ekonomim",
-          "link": "https://www.ekonomim.com/dunya/ispanyada-acilan-sandiklarda-sag-blok-secimleri-onde-goturuyor-haberi-934200",
+          "title": "İmamoğlu'ndan diploma paylaşımı: Üç sıfırdan büyüktür",
+          "source": "Dokuz8 Haber",
+          "link": "https://dokuz8haber.net/imamoglundan-diploma-paylasimi-uc-sifirdan-buyuktur",
           "also_in": [
             "soL Haber"
           ]
         },
         {
-          "title": "İspanya’da Erken Seçimde İlk Sonuçlar Açıklandı! Sağ Blok Parlamentoda Çoğunluğu Yakaladı!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/dunya/ispanyada-erken-secimde-ilk-sonuclar-aciklandi-sag-blok-parlamentoda-cogunlugu-yaka-878821",
+          "title": "Şaka değil gerçek: Avrupa’nın saygın üniversitesi İmamoğlu’na cezaevinde diploma verdi, Türkiye’de iktidar çok kızdı",
+          "source": "10Haber",
+          "link": "https://10haber.net/siyaset/saka-degil-gercek-avrupanin-saygin-universitesi-imamogluna-cezaevinde-diploma-verdi-turkiyede-iktidar-cok-kizdi-759764/",
           "also_in": []
         },
         {
-          "title": "İspanya'da ilk verilere göre sağ blok kazanıyor",
-          "source": "Bloomberg HT",
-          "link": "https://www.bloomberght.com/ispanya-da-secimlere-yuksek-katilim-3796015",
+          "title": "Bir diplomanın anatomisi! Ekrem İmamoğlu cezaevindeyken nasıl mezun oldu?",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/bir-diplomanin-anatomisi-ekrem-imamoglu-cezaevindeyken-nasil-mezun-oldu-878921",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Teknoloji Dünyasında Dev Kapışmalar ve İnsansı Robotlar",
+      "title": "Borsa ve Ekonomide Volatilite",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Teknoloji hisselerindeki düşüşler küresel borsaları etkilerken, Borsa İstanbul'da devre kesici uygulamaları ve altın/gümüş piyasasındaki yeni düzenlemeler öne çıktı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Borsalarda kasım kabusu: Teknoloji hisseleri piyasaları derinden sarstı",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/borsalarda-kasim-kabusu-teknoloji-hisseleri-piyasalari-derinden-sarsti/104521",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "Borsa İstanbul'da yukarı yönlü devre kesici eşiği yüzde 5 oldu",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/borsa-istanbulda-yukari-yonlu-devre-kesici-esigi-yuzde-5-oldu-601501",
+          "also_in": [
+            "Habertürk",
+            "Bloomberg HT"
+          ]
+        },
+        {
+          "title": "Borsa İstanbul'dan altın ve gümüş piyasasında yeni düzenlemeler",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/ekonomi/borsa-istanbuldan-altin-ve-gumus-piyasasinda-yeni-duzenlemeler-haberi-934436",
+          "also_in": [
+            "Foreks"
+          ]
+        },
+        {
+          "title": "Borsa İstanbul’dan Altın ve Gümüşte Yeni Dönem! Sabit Fiyat Limitleri Kaldırıldı!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/ekonomi/borsa-istanbuldan-altin-ve-gumuste-yeni-donem-sabit-fiyat-limitleri-kaldirildi-878945",
+          "also_in": []
+        },
+        {
+          "title": "Borsa İstanbul'dan yeni devre kesici kararı: Yukarı yönlü eşik yüzde 5 oldu",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/borsa/borsa-istanbuldan-yeni-devre-kesici-karari-yukari-yonlu-esik-yuzde-5-oldu-h42959",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Teknoloji Güvenliği",
       "meta_category": "Bilim ve Teknoloji",
-      "summary": "Teknoloji devleri arasındaki patent ve pazar rekabeti kızışırken, Samsung ve diğer firmaların insansı robot projeleri öne çıkıyor.",
+      "summary": "Yapay zeka modellerinin güvenliği, OpenAI ve Anthropic gibi şirketlerin sınırlama önerileri ve KVKK'nın yasal düzenleme çağrıları teknoloji dünyasını şekillendiriyor.",
       "importance": 7,
       "story_count": 5,
       "stories": [
         {
-          "title": "Samsung'un ilk insansı robotu CES'te çıkıyor",
-          "source": "ShiftDelete",
-          "link": "https://shiftdelete.net/samsung-insansi-robot-ces-2027-galaxy-fold-el",
+          "title": "KVKK Başkanı Bilir'den kritik uyarı: Yapay zeka için özel yasa şart",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/kvkk-baskani-bilirden-kritik-uyari-yapay-zeka-icin-ozel-yasa-sart/104525",
           "also_in": [
-            "Teknolojioku"
+            "Megabayt Teknoloji"
           ]
         },
         {
-          "title": "Xpeng'in uçan otomobili satışa hazırlanıyor: Hedef fiyat 300 bin dolar",
-          "source": "CHIP Online",
-          "link": "https://www.chip.com.tr/guncel/xpengin-ucan-otomobili-satisa-hazirlaniyor-hedef-fiyat-300-bin-dolar_185631.html",
-          "also_in": []
-        },
-        {
-          "title": "Samsung ilk insansı robotunu tanıtmak için hazırlık yapıyor",
+          "title": "Yapay zeka RSA şifrelemesini kırmış olabilir mi? Dijital dünya sarsılabilir",
           "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/samsung-ilk-insansi-robotunu-tanitmak-icin-hazirlik-yapiyor--213538",
+          "link": "https://www.donanimhaber.com/ai-rsa-sifrelemesini-kirmis-olabilir-dijital-dunya-sarsilabilir--213555",
           "also_in": []
         },
         {
-          "title": "Samsung, ilk insansı robotunu CES 2027’de tanıtabilir",
-          "source": "LOG",
-          "link": "https://www.log.com.tr/samsung-ilk-insansi-robotunu-ces-2027de-tanitabilir/",
+          "title": "OpenAI’dan süper zekâya sınır önerisi: Altman ve Brockman ortak eşik istiyor",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/openaidan-super-zekaya-sinir-onerisi-altman-ve-brockman-ortak-esik-istiyor/",
           "also_in": []
         },
         {
-          "title": "5 Milyon TL'lik, 65 KG Ağırlığında İnsansı Robot Kutudan Çıkıyor!",
-          "source": "ShiftDelete",
-          "link": "https://shiftdelete.net/insansi-robot-kutu-acilisi-jidoka",
+          "title": "Anthropic yeni modelini erteledi: Amodei öncü yapay zekâ için yasa istiyor",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/anthropic-yeni-modelini-erteledi-amodei-oncu-yapay-zeka-icin-yasa-istiyor/",
+          "also_in": []
+        },
+        {
+          "title": "ChatGPT sohbetlerinin yüzde 15’i hayat tavsiyesi: Yarısı ilişki sorunları",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/chatgpt-sohbetlerinin-yuzde-15i-hayat-tavsiyesi-yarisi-iliski-sorunlari/",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Dijital Güvenlik ve Veri İhlalleri",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Artan veri ihlalleri, Telegram güvenlik uyarıları ve siber saldırı haberleri dijital güvenlik endişelerini tetikliyor.",
-      "importance": 6,
+      "title": "Türkiye ve Uluslararası Savunma İşbirlikleri",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Türkiye'nin 100 milyar euroluk savunma bankasına kurucu ortak olması ve Milli Savunma Bakanı Güler'in Pentagon temasları diplomatik gündemin odağında.",
+      "importance": 7,
       "story_count": 5,
       "stories": [
         {
-          "title": "Telegram'dan iPhone kullanıcılarına uyarı",
-          "source": "ShiftDelete",
-          "link": "https://shiftdelete.net/telegram-iphone-uyarisi-eski-ios-guncelleme",
+          "title": "Milli Savunma Bakanı Güler, ABD'li mevkidaşı Hegseth ile Pentagon'da görüştü",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/milli-savunma-bakani-guler-abdli-mevkidasi-hegseth-ile-pentagonda-gorustu/4143374",
           "also_in": [
-            "Teknolojioku"
+            "Haberler"
           ]
         },
         {
-          "title": "ABD Hava Kuvvetleri’nin en kritik bilgi işlem platformu hacklendi",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/abd-hava-kuvvetleri-nin-en-kritik-bilgi-islem-platformu-hacklendi--213526",
-          "also_in": []
+          "title": "100 milyar euroluk savunma bankası kuruluyor: Türkiye de kurucu üye",
+          "source": "Haber",
+          "link": "https://www.haber.com/gundem/100-milyar-euroluk-savunma-bankasi-kuruluyor-turkiye-de-kurucu-uye-34695",
+          "also_in": [
+            "NTV"
+          ]
         },
         {
-          "title": "Telegram'dan iPhone kullanıcılarına kritik bir güvenlik uyarısı",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/telegram-dan-iphone-kullanicilarina-kritik-bir-guvenlik-uyarisi--213534",
-          "also_in": []
-        },
-        {
-          "title": "Veri İhlali Nedir? Veri İhlali Türleri Nelerdir?",
-          "source": "Geç Bunları",
-          "link": "https://gecbunlari.com/veri-ihlali-nedir-veri-ihlali-turleri-nelerdir/",
-          "also_in": []
-        },
-        {
-          "title": "New Balance'ta 3,7 milyon müşteri verisi sızdı",
-          "source": "ShiftDelete",
-          "link": "https://shiftdelete.net/new-balance-japonya-veri-ihlali-karte-plaid",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "App Store ve Yazılım Fiyatlarına Zam",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Türkiye'de App Store uygulama fiyatlarına yapılacak olan yüzde 33'e varan zamlar kullanıcıları etkiliyor.",
-      "importance": 6,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "App Store'da uygulama fiyatları artıyor",
-          "source": "ShiftDelete",
-          "link": "https://shiftdelete.net/app-store-zam-turkiye-3-aralik-fiyat-guncellemesi",
-          "also_in": []
-        },
-        {
-          "title": "App Store'da 3 Aralık zammı: Türkiye'de fiyatlar yüzde 33'e kadar artacak",
-          "source": "İşçi Haber",
-          "link": "https://www.iscihaber.net/teknoloji/app-storeda-3-aralik-zammi-turkiyede-fiyatlar-yuzde-33e-kadar-artacak/286345",
+          "title": "9 ülkeden 100 milyar euroluk savunma hamlesi: Türkiye kurucu ortak oldu",
+          "source": "Haber 7",
+          "link": "https://ekonomi.haber7.com/ekonomi/haber/3681141-9-ulkeden-100-milyar-euroluk-savunma-hamlesi-turkiye-kurucu-ortak-oldu",
           "also_in": [
             "CNBC-e"
           ]
         },
         {
-          "title": "App Store’da bazı fiyatlara yüzde 33 zam: Abonelikler kapsam dışında",
-          "source": "Sözcü",
-          "link": "https://www.sozcu.com.tr/app-storeda-bazi-fiyatlara-yuzde-33-zam-abonelikler-kapsam-disinda-p385416",
-          "also_in": [
-            "Sözcü Ekonomi"
-          ]
-        },
-        {
-          "title": "App Store'da zam kapıda: Hangi uygulamalar etkilenecek?",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/bilim-teknoloji/app-storeda-zam-kapida-hangi-uygulamalar-etkilenecek-878810",
+          "title": "NATO müttefiklerinin dev savunma bankası kuruldu! Türkiye tarihi anlaşmaya imza attı",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/nato-muttefiklerinin-dev-savunma-bankasi-kuruldu-turkiye-tarihi-anlasmaya-imza-atti/haber-1718742",
           "also_in": []
         },
         {
-          "title": "Windows kullanıcıları dikkat: Yıllardır kullanılan özellik kaldırılıyor",
+          "title": "Yaşar Güler Pentagon'da askeri törenle karşılandı! Hegseth ile kritik görüşme",
           "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/bilim-teknoloji/windows-kullanicilari-dikkat-yillardir-kullanilan-ozellik-kaldiriliyor-878797",
+          "link": "https://abcgazetesi.com.tr/gundem/yasar-guler-pentagonda-askeri-torenle-karsilandi-hegseth-ile-kritik-gorusme-878925",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yerel Fabrika Yangınları ve Felaketler",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Manisa ve diğer bölgelerdeki plastik fabrikalarında çıkan yangınlar ile Kırklareli'deki patlama, sanayi tesislerindeki güvenlik önlemlerini tekrar gündeme getirdi.",
+      "importance": 7,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Manisa'daki plastik palet fabrikasındaki yangın kontrol altına alındı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/manisadaki-plastik-palet-fabrikasindaki-yangin-kontrol-altina-alindi/4143263",
+          "also_in": [
+            "Bengütürk",
+            "İstiklal"
+          ]
+        },
+        {
+          "title": "Kırklareli'de fabrikasında şiddetli patlama: Çok sayıda yaralı var, çevre tesislerde hasar oluştu!",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/kirklarelide-fabrikasinda-siddetli-patlama-cok-sayida-yarali-var-cevre-tesislerde-hasar-olustu-video-6270162",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Manisa'da plastik palet fabrikasında yangın! Çok sayıda ekip bölgeye sevk edildi",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/manisa-da-plastik-palet-fabrikasinda-yangin-cok-sayida-ekip-bolgeye-sevk-edildi-p385698",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Manisa’nın Turgutlu ilçesinde fabrikada yangın çıktı",
+          "source": "Savunma Sanayi Gazetesi",
+          "link": "https://savunmasanayigazetesi.com.tr/manisanin-turgutlu-ilcesinde-fabrikada-yangin-cikti/352847/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İran ve Orta Doğu'daki Gerilimler",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "İran'daki patlama sesleri, Starlink cihazlarına el konulması ve bölgedeki askeri hareketlilik Orta Doğu'daki tansiyonun yüksek olduğunu gösteriyor.",
+      "importance": 6,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "İran'ın Çabahar ve Cask kentlerinde patlama sesleri duyuldu",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/iranin-cabahar-ve-cask-kentlerinde-patlama-sesleri-duyuldu",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "İran: ABD'nin uyguladığı kuşatma kesinlikle kırılacak!",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/iran-abdnin-uyguladigi-kusatma-kesinlikle-kirilacak",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "İran: ABD’nin gönderdiği Starlink cihazlarına el koyduk",
+          "source": "10Haber",
+          "link": "https://10haber.net/dunya/iran-abdnin-gonderdigi-starlink-cihazlarina-el-koyduk-759702/",
+          "also_in": []
+        },
+        {
+          "title": "İran'dan savaşın seyrine yönelik kritik açıklama: Saldırılar durmadan müzakere yok",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/irandan-savasin-seyrine-yonelik-kritik-aciklama-saldirilar-durmadan-muzakere-yok-h42956",
           "also_in": []
         }
       ]
@@ -464,22 +372,16 @@
     {
       "title": "Kültür ve Sanat Etkinlikleri",
       "meta_category": "Kültür, Sanat ve Düşünce",
-      "summary": "Uluslararası Suç ve Ceza Film Festivali ve çeşitli illerde düzenlenen yerel festivaller sanatseverleri buluşturuyor.",
+      "summary": "Mehmet Akif Ersoy anmaları, uluslararası film festivalleri ve yeni edebiyat eserleri üzerine söyleşiler sanat camiasında yoğun ilgi gördü.",
       "importance": 5,
       "story_count": 5,
       "stories": [
         {
-          "title": "16. Uluslararası Suç ve Ceza Film Festivali’nde İlk Gün Geride Kaldı: Mahamat-Saleh Haroun’dan Sinema ve Şefkat Üzerine Çarpıcı Mesajlar!",
-          "source": "Beyaz Perde",
-          "link": "https://www.beyazperde.com/haberler/filmler/haberler-1000234671/",
-          "also_in": []
-        },
-        {
-          "title": "İzmir'de ilk kez düzenlenen Zeytin Festivali'ne yoğun ilgi",
+          "title": "Vefatının 90. yılında Mehmet Akif Ersoy'u anma programı Konya paneli düzenlendi",
           "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/izmirde-ilk-kez-duzenlenen-zeytin-festivaline-yogun-ilgi",
+          "link": "https://www.isindetayi.com/vefatinin-90-yilinda-mehmet-akif-ersoyu-anma-programi-konya-paneli-duzenlendi",
           "also_in": [
-            "F5 Haber"
+            "Haber 7"
           ]
         },
         {
@@ -489,44 +391,92 @@
           "also_in": []
         },
         {
-          "title": "Eskişehir'de yetişkinlere masal gecesi düzenlendi",
-          "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/eskisehirde-yetiskinlere-masal-gecesi-duzenlendi",
+          "title": "37. Ankara Film Festivali notları",
+          "source": "Bant Mag",
+          "link": "https://bantmag.com/37-ankara-film-festivali-notlari/",
           "also_in": []
         },
         {
-          "title": "Cizreliler kitap fuarından memnun: 'Bu etkinlikler her yıl yapılmalı'",
-          "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/cizreliler-kitap-fuarindan-memnun-bu-etkinlikler-her-yil-yapilmali",
+          "title": "Murathan Mungan Sözlüğü, İstanbul’da düzenlenecek söyleşide ele alınacak",
+          "source": "Edebiyat Haber",
+          "link": "https://www.edebiyathaber.net/murathan-mungan-sozlugu-istanbulda-duzenlenecek-soyleside-ele-alinacak/",
           "also_in": []
+        },
+        {
+          "title": "BUEF 2026 – BURSA ULUSLARARASI EDEBİYAT FESTİVALİ “Paylaşmak – Hikayenin Bizi Birleştiren Gücü” Festivalin Ardından",
+          "source": "Edebiyat Burada",
+          "link": "https://edebiyatburada.com/buef-2026-bursa-uluslararasi-edebiyat-festivali-paylasmak-hikayenin-bizi-birlestiren-gucu-festivalin-ardindan/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Milli Eğitim Akademisi Personel Alımı",
+      "meta_category": "Eğitim",
+      "summary": "Milli Eğitim Akademisi bünyesine yapılacak 450 sözleşmeli personel alımı için süreç ve başvuru kılavuzları yayınlandı.",
+      "importance": 5,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Milli Eğitim Akademisine 450 sözleşmeli personeli alınacak!",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/milli-egitim-akademisine-450-sozlesmeli-personeli-alinacak",
+          "also_in": [
+            "Haber 7",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Milli Eğitim Akademisine 450 sözleşmeli eğitim personeli alımına ilişkin kılavuz yayımlandı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/milli-egitim-akademisine-450-sozlesmeli-egitim-personeli-alimina-iliskin-kilavuz-yayimlandi/4143231",
+          "also_in": [
+            "İstiklal"
+          ]
+        },
+        {
+          "title": "Milli Eğitim Akademisine 450 sözleşmeli eğitim personeli alınacak",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/milli-egitim-akademisine-450-sozlesmeli-egitim-personeli-alinacak-h1587106",
+          "also_in": [
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "MEB 450 sözleşmeli eğitim personeli alacak",
+          "source": "Son Mühür",
+          "link": "https://www.sonmuhur.com/meb-450-sozlesmeli-egitim-personeli-alacak",
+          "also_in": [
+            "Yeni Asır Gazetesi"
+          ]
         }
       ]
     }
   ],
   "artwork": {
-    "title": "The Age of Innocence (painting)",
-    "artist": "Joshua Reynolds",
-    "year": "1788",
+    "title": "The Garden of Earthly Delights",
+    "artist": "Hieronymus Bosch",
+    "year": "1490–1510",
     "form": "resim",
-    "medium": "Oil on canvas",
-    "location": "Tate Britain",
-    "description": "Sert hava koşulları ve toplumsal şiddet haberlerinin gölgesinde, masumiyetin korunması gerekliliğine dair melankolik bir atıf. Günün sertliğine karşı yumuşak bir tezat oluşturuyor.",
+    "medium": "Oil on oak panels",
+    "location": "Museo del Prado",
+    "description": "Teknoloji, yapay zeka riskleri ve sanayi felaketleri arasında sıkışan modern dünyanın kaotik yapısını betimliyor. İnsanoğlunun yarattığı teknolojik düzenin nasıl bir felakete evrilebileceğini gösteren karmaşık ve tekinsiz bir görsel şölen.",
     "verified": true,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Age_of_Innocence_(painting)",
-    "wikipedia_extract": "The Age of Innocence is an oil-on-canvas painting by Sir Joshua Reynolds, created in either 1785 or 1788 and measuring 765 x 638 mm. The sitter is unknown, but possibly, was Reynolds's great-niece, Theophila Gwatkin, or Lady Anne Spencer (1773–1865), the youngest daughter of the 4th Duke of Marlborough, who would have been twelve in 1785 and fifteen in 1788. The painting was presented to the National Gallery in 1847 by Robert Vernon and has hung in the Tate Britain since 1951.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/The_Age_of_Innocence_-_Reynolds.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Joshua_Reynolds"
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights",
+    "wikipedia_extract": "The Garden of Earthly Delights is the modern title given to a five-panel triptych painted by the Early Netherlandish master Hieronymus Bosch, painted between 1490 and 1510, when Bosch was between 40 and 60 years old. Because of Bosch's religious beliefs, interpretations of the work typically assume it is a warning against the perils of temptation. The outer panels place the work on the Third Day of Creation. The intricacy of its symbolism, particularly that of the central panel, has led to a wide range of scholarly interpretations over the centuries.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/The_Garden_of_earthly_delights.jpg/3840px-The_Garden_of_earthly_delights.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Hieronymus_Bosch"
   },
   "music": {
-    "title": "Teardrop",
-    "artists": "Massive Attack, Elizabeth Fraser",
-    "album": "Mezzanine",
-    "duration": "5:30",
-    "spotify_url": "https://open.spotify.com/track/67Hna13dNDkZvBpTXRIaOJ",
-    "spotify_id": "67Hna13dNDkZvBpTXRIaOJ",
-    "album_image": "https://i.scdn.co/image/ab67616d0000b2732fcb0a3c7a66e516b11cd26e",
-    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/67Hna13dNDkZvBpTXRIaOJ\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "title": "The Killing Moon",
+    "artists": "Echo & the Bunnymen",
+    "album": "Ocean Rain (Expanded; 2007 Remaster)",
+    "duration": "5:48",
+    "spotify_url": "https://open.spotify.com/track/35E2eKIEXXnP5q9L51iOAk",
+    "spotify_id": "35E2eKIEXXnP5q9L51iOAk",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273790200cd2e2a202c8834e3ab",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/35E2eKIEXXnP5q9L51iOAk\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
     "preview_url": null
   },
-  "curator_statement": "30 Kasım 2026’nın gri gökyüzü altında jeopolitik kırılmalar ve ekonomik belirsizliklerin yarattığı tekinsiz bir tedirginlik, toplumun üzerine sisli bir örtü gibi seriliyor. Joshua Reynolds’ın Masumiyet Çağı adlı eserindeki o zamansız ve dingin çocuk figürü, bu kaotik dijital çağın ortasında kaybedilmiş bir sükuneti temsil ederken, Massive Attack’ın Teardrop parçası bu masumiyetin üzerine usulca çöken melankolik bir gölge gibi işliyor. Sporun yarattığı anlık zafer coşkusu dahi, yapay zekanın soğuk ritmi ve dış dünyanın sert rüzgarları arasında, tıpkı bu tablodaki fırça darbeleri gibi silikleşip dağılıyor. Belirsizliğin pençesindeki bir dünyada, geçmişin dingin estetiği ile günümüzün elektronik karamsarlığı arasında salınan bu seçki, aslında hepimizin ortak arayışı olan huzuru koruma çabamızın bir yansımasıdır. İçinde bulunduğumuz bu gerilimli iklimde, sanatın o kırılgan güzelliği belki de bizi gerçekliğin sertliğinden koruyacak tek sığınaktır."
+  "curator_statement": "Bugün Türkiye’nin üzerine çöken ağır sis, Hieronymus Bosch’un Dünyevi Zevkler Bahçesi triptiğinde tasvir ettiği o tekinsiz kalabalığı ve kaotik arzuları andıran bir gerilimle titreşiyor. Stadyumlardaki skor belirsizliğinden ekonomi koridorlarındaki fırtınalara kadar uzanan bu yoğun atmosfer, Echo & the Bunnymen’in The Killing Moon parçasıyla birleştiğinde, geleceğin belirsizliğine karşı duyulan derin kaygıyı sarsıcı bir ritimle dışa vuruyor. Siyasetin tozlu koridorlarından yükselen diplomatik fısıltılar ve yerel felaketlerin bıraktığı hüzün, Bosch’un detaylarındaki huzursuz edici figürler gibi her an patlamaya hazır bir çatışmanın habercisi gibi duruyor. Teknoloji ve yapay zekanın getirdiği varoluşsal riskler, insanlığın elindeki tüm kontrolü kaybetme korkusuyla birleşerek bizi hem büyüleyici hem de ürkütücü bir sonun kıyısına getiriyor. Bu karmaşa içinde, günün ruhu adeta karanlık bir ayın altında yankılanan o hüzünlü ve kararlı melodide kendine bir yer arıyor."
 }
