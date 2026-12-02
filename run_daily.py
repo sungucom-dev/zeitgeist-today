@@ -8,10 +8,12 @@ Pipeline:
 5. Küratör metni (Gemini - gerçek Spotify parçasına göre)
 6. Hava durumu
 7. Final today.json
+8. Git commit + push (pull --rebase ile çakışmasız)
 
 Kullanım:
-  python run_daily.py              # bugün için
-  python run_daily.py --date 2026-05-10  # geçmiş tarih için
+  python run_daily.py                     # bugün için
+  python run_daily.py --date 2026-05-10   # geçmiş tarih için
+  python run_daily.py --skip-push         # git push'u atla
 """
 
 import argparse
@@ -41,7 +43,7 @@ TR_TZ = timezone(timedelta(hours=3))
 IZMIR_LAT = 38.4192
 IZMIR_LON = 27.1287
 
-CURATOR_MODEL = "gemini-2.5-flash"
+CURATOR_MODEL = "gemini-3.1-flash-lite"
 MAX_RETRIES = 4
 RETRY_DELAYS = [30, 60, 120, 240]
 
@@ -50,6 +52,8 @@ def parse_args():
     parser = argparse.ArgumentParser()
     parser.add_argument('--date', type=str, default=None,
                         help='Tarih (YYYY-MM-DD). Belirtilmezse bugün kullanılır.')
+    parser.add_argument('--skip-push', action='store_true',
+                        help='Git commit/push adımını atla')
     return parser.parse_args()
 
 
@@ -126,11 +130,26 @@ Küratör yorumu şunları yapmalı:
                 contents=prompt,
                 config=types.GenerateContentConfig(
                     temperature=0.8,
-                    max_output_tokens=2048,
+                    max_output_tokens=8192,
                 ),
             )
-            text = response.text.strip()
-            print(f"   ✓ Küratör metni üretildi")
+            text = (response.text or "").strip()
+
+            # Boş / çok kısa cevap → tekrar dene
+            if len(text) < 80:
+                print(f"   ⚠️  Metin boş veya çok kısa geldi (deneme {attempt+1})")
+                if attempt < MAX_RETRIES - 1:
+                    time.sleep(RETRY_DELAYS[attempt])
+                continue
+
+            # Kesik metin koruması: cümle ortasında bittiyse son tam cümlede kırp
+            if text[-1] not in ".!?…":
+                cut = max(text.rfind("."), text.rfind("!"), text.rfind("?"))
+                if cut > 80:
+                    text = text[:cut + 1]
+                    print(f"   ⚠️  Metin kesik geldi, son tam cümlede kırpıldı")
+
+            print(f"   ✓ Küratör metni üretildi ({len(text)} karakter)")
             print(f"\n📝 Küratör Metni:\n{text}\n")
             return text
         except Exception as e:
@@ -237,18 +256,20 @@ def build_today_json(today, weather, curator_statement):
             })
 
     if data["curation"]:
-        artwork_sug = data["curation"]["curation"].get("artwork", {})
+        artwork_sug = data["curation"]["curation"].get("artwork") or {}
         artwork_page = data["curation"].get("artwork_page")
         artist_page = data["curation"].get("artist_page")
+        # Doğrulanmış Wikipedia başlığını esas al (metin-görsel tutarlılığı)
+        verified = data["curation"].get("verified", False)
         today_json["artwork"] = {
-            "title": artwork_sug.get("title"),
+            "title": (artwork_page.get("title") if (verified and artwork_page) else artwork_sug.get("title")),
             "artist": artwork_sug.get("artist"),
             "year": artwork_sug.get("year"),
             "form": artwork_sug.get("form"),
             "medium": artwork_sug.get("medium"),
             "location": artwork_sug.get("location"),
             "description": artwork_sug.get("description"),
-            "verified": data["curation"].get("verified", False),
+            "verified": verified,
             "wikipedia_url": artwork_page.get("page_url") if artwork_page else None,
             "wikipedia_extract": artwork_page.get("extract") if artwork_page else None,
             "image_url": artwork_page.get("originalimage") if artwork_page else None,
@@ -280,6 +301,62 @@ def build_today_json(today, weather, curator_statement):
     print(f"   ✓ Arşive kopyalandı: {archive_path}")
 
     return today_json
+
+
+def git_push(today_iso):
+    """today.json + arşivi commit'le, pull --rebase ile çakışmasız push'la."""
+    print(f"\n{'='*70}")
+    print(f"▶  Git push")
+    print(f"{'='*70}")
+
+    files = ["today.json", f"archive/{today_iso}.json"]
+    existing = [f for f in files if Path(f).exists()]
+    if not existing:
+        print("   ⚠️  Commit edilecek dosya yok")
+        return
+
+    subprocess.run(["git", "add"] + existing)
+
+    staged = subprocess.run(["git", "diff", "--cached", "--quiet"])
+    if staged.returncode == 0:
+        print("   ℹ️  Değişiklik yok, push atlandı")
+        return
+
+    subprocess.run(["git", "commit", "-m", f"Daily: {today_iso}"])
+
+    # Uzak dallanmayı çöz: önce rebase'li pull (kirli çalışma ağacı için autostash)
+    pull = subprocess.run(
+        ["git", "-c", "rebase.autostash=true", "pull", "--rebase", "origin", "main"],
+        capture_output=True, text=True,
+    )
+    if pull.returncode != 0:
+        print(f"   ⚠️  pull --rebase sorunlu: {(pull.stderr or pull.stdout).strip()[:200]}")
+        # Rebase çakışmasında bizim günlük dosyalarımız kazansın.
+        # DİKKAT: rebase sırasında 'theirs' = bizim commit'imizdir.
+        for f in existing:
+            subprocess.run(["git", "checkout", "--theirs", f])
+            subprocess.run(["git", "add", f])
+        cont = subprocess.run(
+            ["git", "rebase", "--continue"],
+            env={**os.environ, "GIT_EDITOR": "true"},
+            capture_output=True, text=True,
+        )
+        if cont.returncode != 0:
+            subprocess.run(["git", "rebase", "--abort"], capture_output=True)
+            print("   ⚠️  Rebase tamamlanamadı, iptal edildi — force-with-lease denenecek")
+
+    push = subprocess.run(["git", "push", "origin", "main"], capture_output=True, text=True)
+    if push.returncode == 0:
+        print("   ✓ Push başarılı")
+        return
+
+    print(f"   ⚠️  Push reddedildi: {push.stderr.strip()[:200]}")
+    force = subprocess.run(["git", "push", "--force-with-lease", "origin", "main"],
+                           capture_output=True, text=True)
+    if force.returncode == 0:
+        print("   ✓ Push başarılı (force-with-lease — uzaktaki üzerine yazıldı)")
+    else:
+        print(f"   ❌ Push başarısız: {force.stderr.strip()[:200]}")
 
 
 def print_summary(today_json):
@@ -327,7 +404,7 @@ def main():
         Path(f).unlink(missing_ok=True)
 
     print(f"🚀 ZeitgeistToday günlük pipeline başlıyor")
-    print(f"   {today.strftime('%d %B %Y, %H:%M:%S')} TSİ")
+    print(f"   {today.strftime('%d %B %Y')}, {datetime.now(TR_TZ).strftime('%H:%M:%S')} TSİ")
 
     expected_outputs = {
         "collect_news.py":       "collected_news.json",
@@ -365,6 +442,12 @@ def main():
     weather = fetch_weather()
     today_json = build_today_json(today, weather, curator_statement)
     print_summary(today_json)
+
+    # Git push (çakışmasız)
+    if args.skip_push:
+        print("⏭  Git push atlandı (--skip-push)")
+    else:
+        git_push(today_json["date"])
 
     elapsed = datetime.now() - start_time
     print(f"⏱  Toplam süre: {elapsed.total_seconds():.1f} saniye")
