@@ -1,0 +1,476 @@
+{
+  "date": "2026-11-10",
+  "date_human": "10 November 2026",
+  "generated_at": "2026-12-02T19:52:07.183003+00:00",
+  "stats": {
+    "feeds_collected": 286,
+    "news_total": 4927,
+    "news_analyzed": 613,
+    "clusters": 8
+  },
+  "mood": {
+    "description": "2 Aralık 2026, hem teknolojik gelişmelerin ve diplomatik hareketliliğin yoğun olduğu, hem de kültürel tescillerin getirdiği bir gurur ve hareketlilik atmosferiyle geçiyor. Toplum, eğitimdeki tartışmalar ve ekonomik beklentiler arasında dinamik bir güne tanıklık ediyor.",
+    "dominant_emotion": "Dinamik",
+    "key_themes": [
+      "Yapay zeka ve dijitalleşme hamleleri",
+      "Kültürel mirasın UNESCO ile tescillenmesi",
+      "Siyasi diplomasi ve bölgesel hareketlilik",
+      "Ekonomik beklentiler ve asgari ücret tartışmaları",
+      "Otomotiv ve teknoloji sektöründeki pazar değişimleri"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-02",
+        "code": 2,
+        "temp_max": 10.7,
+        "temp_min": 6.2
+      },
+      {
+        "date": "2026-12-03",
+        "code": 80,
+        "temp_max": 11.8,
+        "temp_min": 6.4
+      },
+      {
+        "date": "2026-12-04",
+        "code": 3,
+        "temp_max": 12.9,
+        "temp_min": 6.0
+      },
+      {
+        "date": "2026-12-05",
+        "code": 3,
+        "temp_max": 12.1,
+        "temp_min": 5.2
+      },
+      {
+        "date": "2026-12-06",
+        "code": 3,
+        "temp_max": 9.6,
+        "temp_min": 5.2
+      },
+      {
+        "date": "2026-12-07",
+        "code": 2,
+        "temp_max": 7.7,
+        "temp_min": 2.4
+      },
+      {
+        "date": "2026-12-08",
+        "code": 3,
+        "temp_max": 8.5,
+        "temp_min": 1.8
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Siyasi Diplomasi ve Görüşmeler",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Cumhurbaşkanı Erdoğan'ın DEM Parti heyetini kabulü ve Suriye ile diplomatik kanalların 14 yıl aradan sonra yeniden açılması gündemin merkezinde yer aldı.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Cumhurbaşkanı Erdoğan, DEM Parti heyetini kabul etti",
+          "source": "Hürriyet",
+          "link": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-dem-heyetini-kulliyede-kabul-edecek-43398603",
+          "also_in": [
+            "Haber Global",
+            "Polemik Haber",
+            "Sputnik",
+            "TGRT Haber",
+            "Yeni Şafak"
+          ]
+        },
+        {
+          "title": "Suriye'nin Ankara Büyükelçiliği 14 yıl aradan sonra faaliyetlerine başladı",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/suriyenin-ankara-buyukelciligi-14-yil-aradan-sonra-faaliyetlerine-basladi",
+          "also_in": [
+            "Haberet",
+            "Haberler",
+            "TRT Haber",
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "Erdoğan DEM Parti heyetini kabul etti",
+          "source": "10Haber",
+          "link": "https://10haber.net/siyaset/erdogan-dem-parti-heyetini-kabul-etti-760410/",
+          "also_in": [
+            "Serbestiyet",
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "Suriye'nin Ankara Büyükelçiliği 14 yıl aradan sonra yeniden açıldı",
+          "source": "Dokuz8 Haber",
+          "link": "https://dokuz8haber.net/suriyenin-ankara-buyukelciligi-14-yil-aradan-sonra-yeniden-acildi",
+          "also_in": [
+            "Haber 7",
+            "Sputnik"
+          ]
+        },
+        {
+          "title": "Başkan Erdoğan ile DEM Parti heyeti arasındaki görüşme sona erdi",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/02/baskan-erdogan-dem-parti-heyeti-gorusmesi-sona-erdi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kültürel Miras Tescilleri",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "UNESCO, Türk mutfağının ve zanaatlarının önemli unsurları olan baklava, yoğurt ve geleneksel keçe yapımını İnsanlığın Somut Olmayan Kültürel Mirası Listesi'ne aldı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Baklava ve keçenin ardından yoğurt da UNESCO Somut Olmayan Kültürel Miras Listesi'ne girdi",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/baklava-ve-kecenin-ardindan-yogurt-da-unesco-somut-olmayan-kulturel-miras-listesine-girdi",
+          "also_in": []
+        },
+        {
+          "title": "Gaziantep baklavası 'UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsili Listesi'nde",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/gaziantep-baklavasi-unesco-insanligin-somut-olmayan-kulturel-mirasi-temsili-listesinde",
+          "also_in": []
+        },
+        {
+          "title": "UNESCO’dan Türkiye’ye kültürel miras müjdesi: Baklava, keçe ve yoğurt listede",
+          "source": "Bir Gazete",
+          "link": "https://www.birgazete.com/gundem/unescodan-turkiyeye-kulturel-miras-mujdesi-baklava-kece-ve-yogurt-listede/369151/",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "Baklava, UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Listesi'nde",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/baklava-unesco-insanligin-somut-olmayan-kulturel-mirasi-listesinde-video-galerisi-2470822.htm",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "Bakan Ersoy'dan UNESCO müjdesi: Baklava ve geleneksel keçe yapımı artık dünya kültürel miras listesinde",
+          "source": "İşin Detayı Gastronomi",
+          "link": "https://www.isindetayi.com/bakan-ersoydan-unesco-mujdesi-baklava-ve-geleneksel-kece-yapimi-artik-dunya-kulturel-miras-listesinde",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Ekonomik Gündem: Asgari Ücret ve Piyasalar",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Asgari ücret görüşmeleri için takvimin belirlenmesi ve ekonomik paket hazırlıkları iş dünyası ile toplumun öncelikli beklentisi haline geldi.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Bakan Işıkhan'dan asgari ücret açıklaması",
+          "source": "CNN Türk",
+          "link": "https://www.cnnturk.com/ekonomi/bakan-isikhandan-asgari-ucret-aciklamasi-3500841",
+          "also_in": [
+            "Ekonomim",
+            "Elips Haber",
+            "Haberler",
+            "Sözcü Gündem",
+            "Sözcü",
+            "TRT Haber",
+            "Ulusal Kanal",
+            "Döviz"
+          ]
+        },
+        {
+          "title": "Bakan Işıkhan'dan asgari ücret açıklaması: Ortak aklı esas alacağız",
+          "source": "Haber Global",
+          "link": "https://haberglobal.com/gundem/bakan-isikhandan-asgari-ucret-aciklamasi-ortak-akli-esas-alacagiz-556219",
+          "also_in": [
+            "Karar",
+            "NTV"
+          ]
+        },
+        {
+          "title": "Asgari ücrette ilk toplantı tarihi belli oldu",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/gundem/asgari-ucrette-ilk-toplanti-tarihi-belli-oldu-111554",
+          "also_in": [
+            "Bloomberg HT",
+            "Foreks"
+          ]
+        },
+        {
+          "title": "Asgari ücrette ilk toplantının tarihi belli oldu",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/asgari-ucrette-ilk-toplanti-tarihi-belli-oldu-1833031",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "Bakan Işıkhan'dan asgari ücret açıklaması... \"Çalışanlarımızın refahını gözeteceğiz, ortak aklı esas alacağız\"",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/ekonomi/bakan-isikhandan-asgari-ucret-aciklamasi-calisanlarin-refahini-gozetecegiz/haber-1719208",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Uluslararası İlişkiler ve ABD Kararları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Trump'ın Suriye ve F-35 kararları, bölgedeki dış politika dengelerini etkileyen kritik gelişmeler olarak öne çıktı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Trump'ın Suriye'ye silah satışının önünü açan kararı yürürlüğe girdi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/trumpin-suriyeye-silah-satisinin-onunu-acan-karari-yururluge-girdi/4145917",
+          "also_in": [
+            "Cumhuriyet",
+            "Haber 7",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "ABD Başkanı Trump’tan F35 açıklaması; “Türkiye’ye F-35’leri vereceğiz”",
+          "source": "Bir Gazete",
+          "link": "https://www.birgazete.com/dunya/abd-baskani-trumptan-f35-aciklamasi-turkiyeye-f-35leri-verecegiz/369139/",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "ABD cephaneliğinin kapıları Suriye'ye açıldı! Trump'ın imzaladığı karar yürürlükte",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/dunya/abd-cephaneliginin-kapilari-suriyeye-acildi-trumpin-imzaladigi-karar-yururlukte/287237",
+          "also_in": [
+            "Star"
+          ]
+        },
+        {
+          "title": "ABD'den Türkiye'ye F-35 satışı hazırlığı! Başkan Erdoğan: Hayırlı olsun",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/02/abdden-turkiyeye-f-35-satisi-hazirligi-baskan-erdogan-hayirli-olsun",
+          "also_in": []
+        },
+        {
+          "title": "Trump: “Türkiye’ye F-35’leri vereceğiz”",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/trump-turkiyeye-f-35leri-verecegiz",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Teknoloji Hamleleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin yerli yapay zeka hamlesi BİLGE ve küresel çapta yapay zekanın eğitim ve siber güvenlik alanlarındaki etkileri geniş yer buldu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "TÜRKSAT'tan yerli yapay zeka hamlesi: ATLAS ile veriler güvende",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/turksattan-yerli-yapay-zeka-hamlesi-atlas-ile-veriler-guvende/104567",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "Türkiye'nin yerli yapay zeka hamlesi BİLGE için tarih verildi: İşte tüm detaylar",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/turkiyenin-yerli-yapay-zeka-hamlesi-bilge-icin-tarih-verildi-iste-tum-detaylar/104564",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "OpenAI'ın yapay zekası İngiltere’nin en zor siber güvenlik testini 5 saatte geçti",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/ingiltere-nin-en-zor-siber-guvenlik-testi-openai-a-5-saat-dayandi--213675",
+          "also_in": []
+        },
+        {
+          "title": "TÜBİTAK'ın yerli yapay zeka modeli BİLGE için tarih açıklandı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi--213674",
+          "also_in": []
+        },
+        {
+          "title": "Cumhurbaşkanı Yardımcısı Yılmaz: 10 bin ileri düzey yapay zeka uzmanı ve 100 bin yapay zeka uygulama profesyoneli yetiştirmeyi hedefliyoruz",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/cumhurbaskani-yardimcisi-yilmaz-10-bin-ileri-duzey-yapay-zeka-uzmani-ve-100-bin-yapay-zeka-uygulama-profesyoneli-yetistirmeyi-hedefliyoruz-1042233.html",
+          "also_in": [
+            "Haberler"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Diplomada 'VUB' Tartışması",
+      "meta_category": "Eğitim",
+      "summary": "Ekrem İmamoğlu'nun aldığı diplomanın geçerliliğine dair yürütülen soruşturmalar ve üniversitelerin (ODTÜ, Boğaziçi) ilgili kurumla iş birliklerini askıya alması siyasi gerilimi artırdı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "İmamoğlu’nun diploma aldığı üniversitenin rektöründen yeni açıklama",
+          "source": "Açık Gazete",
+          "link": "https://acikgazete.com/turkiye/imamoglunun-diploma-aldigi-universitenin-rektorunden-yeni-aciklama/",
+          "also_in": [
+            "Tele2"
+          ]
+        },
+        {
+          "title": "Boğaziçi Üniversitesi, İmamoğlu’nun diploma aldığı üniversiteyle iş birliğini bitirdi",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/bogazici-universitesi-imamoglunun-diploma-aldigi-universiteyle-is-birligini-bitirdi",
+          "also_in": [
+            "Karar"
+          ]
+        },
+        {
+          "title": "ODTÜ, İmamoğlu'nun diploma aldığı VUB ile iş birliklerini askıya aldı",
+          "source": "Artı Gerçek",
+          "link": "https://artigercek.com/politika/odtu-imamoglunun-diploma-aldigi-vub-ile-is-birliklerini-askiya-aldi-353381h",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "Bakan Tekin’den İmamoğlu’nun diplomasına ilişkin açıklama: \"Geçerliliği yok\"",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6012155/bakan-tekin-den-imamoglu-nun-diplomasina-iliskin-aciklama-gecerliligi-yok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "also_in": [
+            "Dokuz8 Haber"
+          ]
+        },
+        {
+          "title": "Boğaziçi ve ODTÜ'den Belçika'daki üniversiteye ilişkin karar: Ortaklıklar askıya alındı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/02/odtu-belcikadaki-vrije-universiteit-brussel-ile-is-birliklerini-askiya-aldi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Spor ve Ziraat Türkiye Kupası",
+      "meta_category": "Spor",
+      "summary": "Ziraat Türkiye Kupası'nda oynanan 4. tur maçları ve Süper Lig'in Avrupa yayın geliri sıralamasındaki başarısı spor dünyasının ana gündemi oldu.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Kocaelispor, 5. tura 5 golle çıktı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-kocaelispor-5-tura-5-golle-cikti-434070",
+          "also_in": [
+            "NTV Spor Futbol",
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Amed Sportif Faaliyetler, Ziraat Türkiye Kupası'nda Karşıyaka'yı 3 golle geçerek turladı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/02/amed-sportif-faaliyetler-ziraat-turkiye-kupasinda-karsiyakayi-3-golle-gecerek-turladi",
+          "also_in": []
+        },
+        {
+          "title": "Kocaelispor'dan Ziraat Türkiye Kupası'nda gol şov! Serik Spor'u 5 golle geçerek turladı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/02/kocaelispordan-ziraat-turkiye-kupasinda-gol-sov-serik-sporu-5-golle-gecerek-turladi",
+          "also_in": []
+        },
+        {
+          "title": "Ziraat Türkiye Kupası'nda 4. tur ilk gününde 8 maç oynandı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/01/ziraat-turkiye-kupasinda-4-tur-ilk-gununde-8-mac-oynandi",
+          "also_in": []
+        },
+        {
+          "title": "Süper Lig'in Avrupa'daki yeni sıralaması 342 milyon dolarlık yayın geliriyle 6. sıra",
+          "source": "F5 Haber",
+          "link": "https://www.f5haber.com/spor/super-ligin-avrupadaki-yeni-siralamasi-342-milyon-dolarlik-yayin-geliriyle-6-sira-7003996",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Otomotiv Sektöründe Pazar Değişimleri",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Elektrikli araç satışlarının Avrupa'da benzinli araçları geçmesi ve Türkiye pazarındaki satış verileri, sektördeki dönüşümü somutlaştırdı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "AB’de elektrikli otomobiller ilk kez benzinli araçları satışlarda geçti",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/ab-de-elektrikli-otomobiller-ilk-kez-benzinli-araclari-gecti--213671",
+          "also_in": []
+        },
+        {
+          "title": "Türkiye’de en çok satılan SUV’lar belli oldu - Kasım 2026",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/turkiye-de-en-cok-satilan-suv-lar-belli-oldu-kasim-2026--213670",
+          "also_in": []
+        },
+        {
+          "title": "Türkiye’de en çok satılan elektrikli otomobiller belli oldu",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/turkiye-de-en-cok-satilan-elektrikli-otomobiller-belli-oldu--213658",
+          "also_in": []
+        },
+        {
+          "title": "Kasımda en çok satılan otomobiller belli oldu: Zirvede Togg var",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/kasimda-en-cok-satilan-otomobiller-belli-oldu-zirvede-togg-var--213655",
+          "also_in": []
+        },
+        {
+          "title": "AB'de elektrikli araç satışları 12 ayda ilk kez benzinli araçları geride bıraktı",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/ab-de-elektrikli-arac-satislari-12-ayda-ilk-kez-benzinli-araclari-geride-birakti-3796299",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Tower of Babel (Bruegel)",
+    "artist": "Pieter Bruegel the Elder",
+    "year": "1563",
+    "form": "resim",
+    "medium": "Oil on panel",
+    "location": "Kunsthistorisches Museum",
+    "description": "Büyük ölçekli toplumsal projelerin ve kurumsal karmaşanın sembolü olan bu eser, bugünün siyasi diplomasi trafiği ve UNESCO tescilleriyle gelen kültürel yapılanma çabasının karmaşık doğasını yansıtıyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Tower_of_Babel_(Bruegel)",
+    "wikipedia_extract": "The Tower of Babel was the subject of two surviving paintings and one lost painting by Dutch and Flemish Renaissance painter Pieter Bruegel the Elder. The earliest of the three, a miniature painted on ivory, was completed in 1552–1553 while Bruegel was in Rome, and is now lost. The two surviving works are oil paintings on wood panels, sometimes distinguished by the prefix \"Great\" and \"Little\" and by their present location: Kunsthistorisches Museum Wien in Vienna and the latter in the Museum Boijmans Van Beuningen in Rotterdam. The Tower of Babel in Vienna is dated 1563, while the version in Rotterdam is undated but widely believed to have been painted sometime after.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg/3840px-Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"
+  },
+  "music": {
+    "title": "Windowlicker",
+    "artists": "Aphex Twin",
+    "album": "Windowlicker",
+    "duration": "6:05",
+    "spotify_url": "https://open.spotify.com/track/409z4jUHpq7eIkg3N3FzZh",
+    "spotify_id": "409z4jUHpq7eIkg3N3FzZh",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273478bfd5562acad46103b858a",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/409z4jUHpq7eIkg3N3FzZh\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "2 Aralık 2026, tarihin kadim taşları ile geleceğin dijital kodları arasında sıkışmış, yüksek tempolu ve arayışlarla dolu bir gün olarak zihnimize kazınıyor. Pieter Bruegel’in Babil Kulesi, bugün UNESCO ile taçlanan kültürel mirasımızın ağırlığını taşırken, aynı zamanda insanlığın göğe uzanan bitmek bilmez teknolojik hırsını ve yarım kalmışlık sancısını hatırlatıyor. Aphex Twin’in Windowlicker adlı eseri, bu tarihi ihtişamın üzerine adeta bir siber-dünya katmanı ekleyerek, ekonomik beklentilerin ve yapay zeka devriminin yarattığı o kaotik dinamizmi sonik bir labirente dönüştürüyor. Diplomatik koridorlardaki hareketlilik ile sınıfsal kaygıların iç içe geçtiği bu atmosferde, eski dünyanın mimari kibri ile modern dünyanın dijital hızı arasında tuhaf bir uyum yakalıyoruz. Babil’in o meşhur karmaşası, bugün otomotivden teknolojiye uzanan pazar değişimlerinde yeniden şekilleniyor ve bize her dönemin kendi kulessini inşa etme telaşını miras bırakıyor."
+}
