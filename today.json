@@ -1,21 +1,22 @@
 {
-  "date": "2026-12-02",
-  "date_human": "02 December 2026",
-  "generated_at": "2026-12-02T01:30:52.529601+00:00",
+  "date": "2026-11-08",
+  "date_human": "08 November 2026",
+  "generated_at": "2026-12-02T18:50:10.447399+00:00",
   "stats": {
     "feeds_collected": 287,
-    "news_total": 4922,
-    "news_analyzed": 623,
-    "clusters": 9
+    "news_total": 4921,
+    "news_analyzed": 613,
+    "clusters": 10
   },
   "mood": {
-    "description": "Türkiye ve dünya gündeminde jeopolitik değişim rüzgarları eserken, teknolojik gelişmelerin yarattığı heyecan ve kış mevsiminin getirdiği toplumsal hareketlilik bir arada yaşanıyor.",
+    "description": "Türkiye, diplomatik hareketlilik, savunma sanayii başarıları ve yerel kültürel mirasın UNESCO tesciliyle gurur duyarken, ekonomik belirsizlikler ve soğuk hava dalgasının getirdiği hayat zorluklarıyla güne başlıyor.",
     "dominant_emotion": "Beklenti",
     "key_themes": [
-      "F-35 ve Savunma Sanayii diplomasisi",
-      "Yapay zeka ve dijital dönüşümün etik/güvenlik tartışmaları",
-      "Kış koşulları ve kamu sağlığı uyarıları",
-      "Ekonomik büyüme ve piyasa düzenlemeleri"
+      "Diplomatik ve Askeri Hareketlilik",
+      "UNESCO Kültürel Miras Tescilleri",
+      "Asgari Ücret ve Ekonomik Beklentiler",
+      "Yapay Zeka ve Teknoloji Atılımları",
+      "Spor ve Transfer Gündemi"
     ]
   },
   "weather": {
@@ -26,484 +27,542 @@
       {
         "date": "2026-12-02",
         "code": 2,
-        "temp_max": 10.3,
-        "temp_min": 6.3
+        "temp_max": 10.7,
+        "temp_min": 6.2
       },
       {
         "date": "2026-12-03",
         "code": 80,
-        "temp_max": 12.1,
-        "temp_min": 7.4
+        "temp_max": 11.8,
+        "temp_min": 6.4
       },
       {
         "date": "2026-12-04",
-        "code": 1,
-        "temp_max": 12.5,
-        "temp_min": 5.5
+        "code": 3,
+        "temp_max": 12.9,
+        "temp_min": 6.0
       },
       {
         "date": "2026-12-05",
-        "code": 2,
-        "temp_max": 11.7,
-        "temp_min": 4.9
+        "code": 3,
+        "temp_max": 12.1,
+        "temp_min": 5.2
       },
       {
         "date": "2026-12-06",
-        "code": 2,
-        "temp_max": 9.3,
-        "temp_min": 4.3
+        "code": 3,
+        "temp_max": 9.6,
+        "temp_min": 5.2
       },
       {
         "date": "2026-12-07",
         "code": 1,
-        "temp_max": 7.1,
-        "temp_min": 1.9
+        "temp_max": 6.7,
+        "temp_min": 1.2
       },
       {
         "date": "2026-12-08",
         "code": 1,
-        "temp_max": 7.5,
-        "temp_min": 1.1
+        "temp_max": 6.6,
+        "temp_min": 0.4
       }
     ]
   },
   "clusters": [
     {
-      "title": "Türkiye'ye F-35 Satışı ve Savunma Diplomasisi",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "ABD Başkanı Trump'ın Türkiye'ye F-35 uçaklarının verileceğine dair açıklamaları, savunma sanayii ve dış politikada geniş yankı uyandırdı.",
-      "importance": 10,
+      "title": "Asgari Ücret ve Ekonomi Gündemi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Asgari ücret görüşmeleri için ilk toplantı tarihi belli oldu ve hükümet yetkililerinden refah odaklı açıklamalar geldi.",
+      "importance": 9,
       "story_count": 5,
       "stories": [
         {
-          "title": "Trump: Türkiye'ye F-35'leri vereceğiz",
-          "source": "Diken",
-          "link": "https://www.diken.com.tr/trump-turkiyeye-f-35leri-verecegiz/?utm_source=rss&utm_medium=rss&utm_campaign=trump-turkiyeye-f-35leri-verecegiz",
+          "title": "Bakan Işıkhan'dan asgari ücret açıklaması",
+          "source": "CNN Türk",
+          "link": "https://www.cnnturk.com/ekonomi/bakan-isikhandan-asgari-ucret-aciklamasi-3500841",
           "also_in": [
-            "Fayn",
-            "Habertürk",
-            "F5 Haber",
-            "Dokuz8 Haber",
+            "Ekonomim",
+            "Doğru Haber",
+            "Elips Haber",
+            "Haberler",
             "Sözcü",
-            "Sputnik",
-            "DefenceTurk",
-            "Yeniçağ Gazetesi",
+            "Sözcü Gündem",
+            "TRT Haber",
+            "Ulusal Kanal",
+            "Döviz"
+          ]
+        },
+        {
+          "title": "Bakan Işıkhan'dan asgari ücret açıklaması: Ortak aklı esas alacağız",
+          "source": "Haber Global",
+          "link": "https://haberglobal.com/gundem/bakan-isikhandan-asgari-ucret-aciklamasi-ortak-akli-esas-alacagiz-556219",
+          "also_in": [
+            "Karar",
+            "NTV",
+            "TürkInform"
+          ]
+        },
+        {
+          "title": "Asgari ücrette ilk toplantı tarihi belli oldu",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/gundem/asgari-ucrette-ilk-toplanti-tarihi-belli-oldu-111554",
+          "also_in": [
             "Bloomberg HT",
             "Foreks"
           ]
         },
         {
-          "title": "ABD Başkanı Donald Trump: Türkiye'ye F-35'leri vereceğiz",
-          "source": "Aydınlık",
-          "link": "https://www.aydinlik.com.tr/haber/abd-baskani-donald-trump-turkiyeye-f-35leri-verecegiz-601650",
-          "also_in": [
-            "Cumhuriyet",
-            "Mynet",
-            "TRT Haber"
-          ]
+          "title": "Bakan Işıkhan'dan asgari ücret açıklaması: İlk toplantı 9 Aralık'ta yapılacak!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/bakan-isikhandan-asgari-ucret-aciklamasi-ilk-toplanti-9-aralikta-yapilacak-879115",
+          "also_in": []
         },
         {
-          "title": "Trump açıkladı: F-35'leri Türkiye'ye vereceğiz",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/01/trump-acikladi-f-35leri-turkiyeye-verecegiz",
-          "also_in": [
-            "CGTN Türk"
-          ]
-        },
-        {
-          "title": "Son dakika! ABD Başkanı Trump: Türkiye'ye F-35'leri vereceğiz",
-          "source": "Dünya",
-          "link": "https://www.dunya.com/dunya/son-dakika-abd-baskani-trump-turkiyeye-f-35leri-verecegiz-haberi-849535",
-          "also_in": [
-            "Halk TV"
-          ]
-        },
-        {
-          "title": "Trump Açıkladı: Türkiye’ye F-35’leri Vereceğiz",
-          "source": "SavunmaSanayiST",
-          "link": "https://www.savunmasanayist.com/trump-acikladi-turkiyeye-f-35leri-verecegiz/",
+          "title": "Bakan Işıkhan'dan asgari ücret açıklaması: O tarihi işaret etti",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/ekonomi/bakan-isikhandan-asgari-ucret-aciklamasi-o-tarihi-isaret-etti-879112",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Yapay Zeka ve Teknolojide Güvenlik Krizi",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Yapay zeka modellerindeki sansür, veri gizliliği ve siber güvenlik tehditleri teknoloji dünyasının ana gündemi haline geldi.",
+      "title": "Diplomatik ve Siyasi Hareketlilik",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Cumhurbaşkanı Erdoğan'ın DEM Parti heyetiyle görüşmesi ve Suriye ile ilişkilerin normalleşme süreci ön planda.",
       "importance": 9,
       "story_count": 5,
       "stories": [
         {
-          "title": "Yapay zekâ pazarında Çin rüzgarı sürüyor: DeepSeek bir haftada 100 trilyon token işledi",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/deepseek-ten-tarihi-rekor-bir-haftada-100-trilyon-token-isledi--213603",
+          "title": "Cumhurbaşkanı Erdoğan, DEM Parti heyetini kabul etti",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti-1",
           "also_in": [
-            "Teknolojioku"
-          ]
-        },
-        {
-          "title": "Yapay zekadaki sansürü kaldıran geliştirici hayatını kaybetti!",
-          "source": "Megabayt",
-          "link": "https://www.megabayt.com/siber-guvenlik/yapay-zekadaki-sansuru-kaldiran-gelistirici-hayatini-kaybetti/104550",
-          "also_in": [
-            "Megabayt Siber Güvenlik"
-          ]
-        },
-        {
-          "title": "Akıllı televizyonunuz sizi mi dinliyor? Hisense cihazlarda şok eden veri takibi",
-          "source": "Megabayt",
-          "link": "https://www.megabayt.com/teknoloji/akilli-televizyonunuz-sizi-mi-dinliyor-hisense-cihazlarda-sok-eden-veri-takibi/104545",
-          "also_in": [
-            "Megabayt Teknoloji"
-          ]
-        },
-        {
-          "title": "WhatsApp kullanıcılarına kritik uyarı: Hesabınız bir tıkla çalınabilir",
-          "source": "Megabayt",
-          "link": "https://www.megabayt.com/teknoloji/whatsapp-kullanicilarina-kritik-uyari-hesabiniz-bir-tikla-calinabilir/104536",
-          "also_in": [
-            "Megabayt Teknoloji"
-          ]
-        },
-        {
-          "title": "Dijital dünyada şifreleme krizi: Anthropic'in keşfi güvenlik standartlarını sarstı",
-          "source": "Megabayt",
-          "link": "https://www.megabayt.com/teknoloji/dijital-dunyada-sifreleme-krizi-anthropicin-kesfi-guvenlik-standartlarini-sarsti/104527",
-          "also_in": [
-            "Megabayt Teknoloji"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Sektörel Yatırım Fonları ve SPK Düzenlemeleri",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "SPK'nın 26 yatırım fonunu yeniden işleme açması ve piyasalardaki finansal düzenlemeler ekonomi gündeminin odağında yer aldı.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "SPK, 26 fonu yeniden alım ve satım işlemlerine açtı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/ekonomi/spk-26-fonu-yeniden-alim-ve-satim-islemlerine-acti/4144603",
-          "also_in": [
-            "Doğru Haber",
-            "Bengütürk",
-            "Evrensel",
+            "Haber Global",
             "Hürriyet",
+            "Polemik Haber",
+            "Sputnik",
+            "Yeni Şafak",
+            "TGRT Haber"
+          ]
+        },
+        {
+          "title": "Suriye'nin Ankara Büyükelçiliği 14 yıl aradan sonra faaliyetlerine başladı",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/suriyenin-ankara-buyukelciligi-14-yil-aradan-sonra-faaliyetlerine-basladi",
+          "also_in": [
+            "Haberet",
+            "Haberler",
             "TRT Haber",
             "Yeniçağ Gazetesi"
           ]
         },
         {
-          "title": "SPK, 26 fonu yeniden alım ve satıma açtı",
-          "source": "Cumhuriyet",
-          "link": "https://www.cumhuriyet.com.tr/turkiye/spk-26-fonu-yeniden-alim-ve-satima-acti-2561234",
-          "also_in": [
-            "Karar",
-            "Sözcü",
-            "Sözcü Ekonomi"
-          ]
-        },
-        {
-          "title": "SPK'dan 26 fon için yeni karar: Yeniden alım satıma açıldı",
-          "source": "Haber 7",
-          "link": "https://ekonomi.haber7.com/ekonomi/haber/3681484-spkdan-26-fon-icin-yeni-karar-yeniden-alim-satima-acildi",
-          "also_in": [
-            "Türkgün"
-          ]
-        },
-        {
-          "title": "SPK'dan piyasa açıklaması: Toplamda 26 fon yeniden alım ve satım işlemlerine açıldı",
-          "source": "Akşam",
-          "link": "https://www.aksam.com.tr/ekonomi/spkdan-piyasa-aciklamasi-toplamda-26-fon-yeniden-alim-ve-satim-islemlerine-acildi/haber-1718984",
-          "also_in": []
-        },
-        {
-          "title": "SPK, işleme kapalı 26 yatırım fonunu yeniden alım satıma açtı",
-          "source": "Savunma Sanayi Gazetesi",
-          "link": "https://savunmasanayigazetesi.com.tr/spk-isleme-kapali-26-yatirim-fonunu-yeniden-alim-satima-acti/353387/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Efsanevi Oyuncu Michael Caine'in Vefatı",
-      "meta_category": "Kültür, Sanat ve Düşünce",
-      "summary": "İki Oscar ödüllü İngiliz aktör Michael Caine'in 93 yaşında hayatını kaybetmesi sanat dünyasını yasa boğdu.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Usta Oyuncu Michael Caine 93 Yaşında Hayatını Kaybetti",
-          "source": "Merlin'in Kazanı",
-          "link": "https://www.merlininkazani.com/usta-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti-sinema-264727",
-          "also_in": [
-            "Dünya"
-          ]
-        },
-        {
-          "title": "Sinema Dünyasının Efsanesi Sir Michael Caine 93 Yaşında Hayatını Kaybetti!",
-          "source": "Beyaz Perde",
-          "link": "https://www.beyazperde.com/haberler/filmler/haberler-1000235058/",
-          "also_in": []
-        },
-        {
-          "title": "Michael Caine Hayatını Kaybetti: İki Oscar Ödüllü Oyuncu 93 Yaşındaydı",
-          "source": "FRPNET",
-          "link": "https://frpnet.net/haberler/sinema-haberleri/michael-caine-hayatini-kaybetti-iki-oscar-odullu-oyuncu-93-yasindaydi",
-          "also_in": []
-        },
-        {
-          "title": "Oscar ödüllü İngiliz aktör Michael Caine 93 yaşında hayatını kaybetti",
-          "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/oscar-odullu-ingiliz-aktor-michael-caine-93-yasinda-hayatini-kaybetti",
-          "also_in": []
-        },
-        {
-          "title": "Hollywood'un efsane oyuncusu Michael Caine hayatını kaybetti",
-          "source": "F5 Haber",
-          "link": "https://www.f5haber.com/kultur-sanat/hollywoodun-efsane-oyuncusu-michael-caine-hayatini-kaybetti-7003655",
-          "also_in": [
-            "Haber Global"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Sahte Tıbbi Ürünlere Operasyon",
-      "meta_category": "Sağlık",
-      "summary": "81 ilde eş zamanlı düzenlenen operasyonlarda 200 bine yakın sahte tıbbi ürün ele geçirildi.",
-      "importance": 8,
-      "story_count": 3,
-      "stories": [
-        {
-          "title": "81 ilde dev operasyon! 200 bine yakın sahte tıbbi ürün ele geçirildi!",
-          "source": "Haber 3",
-          "link": "https://www.haber3.com/video-galeri/haber/81-ilde-dev-operasyon-200-bine-yakin-sahte-tibbi-urun-ele-gecirildi-video-6270230",
-          "also_in": [
-            "Haber 3"
-          ]
-        },
-        {
-          "title": "81 ilde 'sahte tıbbi ürünler' operasyonu",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/01/81-ilde-sahte-tibbi-urunler-operasyonu",
-          "also_in": []
-        },
-        {
-          "title": "İçişleri Bakanlığı duyurdu: 81 ilde sahte tıbbi ürün operasyonu",
-          "source": "Döviz",
-          "link": "https://haber.doviz.com/gundem-haberleri/icisleri-bakanligi-duyurdu-81-ilde-sahte-tibbi-urun-operasyonu/960807",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Kış Şartları ve Eğitim Tatilleri",
-      "meta_category": "Toplum ve Yaşam",
-      "summary": "Yurt genelinde etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle birçok il ve ilçede eğitime ara verildi, deniz seferleri iptal edildi.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Kırklareli'nin 3 ilçesinde eğitime kar engeli",
-          "source": "CNN Türk",
-          "link": "https://www.cnnturk.com/turkiye/kirklarelinin-3-ilcesinde-egitime-kar-engeli-3500282",
-          "also_in": [
-            "Cumhuriyet"
-          ]
-        },
-        {
-          "title": "Konya’nın altı ilçesinde eğitime kar engeli",
-          "source": "Cumhuriyet",
-          "link": "https://www.cumhuriyet.com.tr/turkiye/konya-nin-alti-ilcesinde-egitime-kar-engeli-2561244",
-          "also_in": [
-            "Dünya"
-          ]
-        },
-        {
-          "title": "Konya’nın bazı ilçelerinde eğitime kar engeli",
+          "title": "Bakan Uraloğlu: Bir sonraki yıl trenle inşallah Şam'a kadar ulaşmış olacağız",
           "source": "Doğru Haber",
-          "link": "https://dogruhaber.com.tr/konyanin-bazi-ilcelerinde-egitime-kar-engeli",
+          "link": "https://dogruhaber.com.tr/bakan-uraloglu-bir-sonraki-yil-trenle-insallah-sama-kadar-ulasmis-olacagiz",
+          "also_in": [
+            "Sabah",
+            "TRT Haber",
+            "Ulusal Kanal"
+          ]
+        },
+        {
+          "title": "Erdoğan DEM Parti heyetini kabul etti",
+          "source": "10Haber",
+          "link": "https://10haber.net/siyaset/erdogan-dem-parti-heyetini-kabul-etti-760410/",
+          "also_in": [
+            "Serbestiyet",
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "Cumhurbaşkanı Erdoğan, DEM heyetini kabul etti",
+          "source": "İstiklal",
+          "link": "https://www.istiklal.com.tr/siyaset/cumhurbaskani-erdogan-dem-heyetini-kabul-etti-1112224h",
           "also_in": [
             "TRT Haber"
           ]
+        }
+      ]
+    },
+    {
+      "title": "F-35 ve Savunma Sanayii Gelişmeleri",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "ABD'den gelen F-35 açıklamaları ve yerli savunma sanayii projelerindeki üretim hedefleri dikkat çekiyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Trump açıkladı: \"Türkiye S-400'leri satacak, F-35 alacak\"",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/trump-acikladi-turkiye-s-400-leri-satacak-f-35-alacak--213645",
+          "also_in": []
         },
         {
-          "title": "Kar yağışı eğitimi vurdu: Çok sayıda il ve ilçede okullar tatil edildi",
-          "source": "Sözcü",
-          "link": "https://www.sozcu.com.tr/okullar-yarin-tatil-mi-2-aralik-2026-p385991",
+          "title": "ABD Başkanı Trump’tan F35 açıklaması; “Türkiye’ye F-35’leri vereceğiz”",
+          "source": "Bir Gazete",
+          "link": "https://www.birgazete.com/dunya/abd-baskani-trumptan-f35-aciklamasi-turkiyeye-f-35leri-verecegiz/369139/",
           "also_in": [
-            "Sözcü Gündem"
+            "BHA"
           ]
         },
         {
-          "title": "Kar yağışı birçok ili etkisi altına aldı! 2 Aralık'ta okullar hangi il ve ilçelerde tatil edildi?",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/gundem/kar-yagisi-bircok-ili-etkisi-altina-aldi-2-aralikta-okullar-hangi-il-ve-ilcelerde-879032",
+          "title": "Erdoğan, Trump’ın F-35 sözleri için ‘Hayırlı olsun’ dedi",
+          "source": "10Haber",
+          "link": "https://10haber.net/dunya/erdogan-trumpin-f-35-sozleri-icin-hayirli-olsun-dedi-760455/",
+          "also_in": []
+        },
+        {
+          "title": "TB2 ve AKINCI TİHA’nın yıllık üretim adetleri açıklandı; KIZILELMA’da hedef 100 adet!",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/tb2-ve-akinci-tihanin-yillik-uretim-adetleri-aciklandi-kizilelmada-hedef-100-adet",
+          "also_in": []
+        },
+        {
+          "title": "Trump'tan Türkiye'ye F-35 açıklaması! \"Türkiye'ye F-35'leri vereceğiz\" dedi: Türkiye F-35 alacak mı?",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/trumptan-turkiyeye-f-35-aciklamasi-turkiyeye-f-35leri-verecegiz-dedi-272150",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Süper Lig'de Tartışmalı Kararlar ve PFDK Süreçleri",
-      "meta_category": "Spor",
-      "summary": "Süper Lig'de 13. hafta sonrası yaşanan hakem tartışmaları ve 9 kulübün PFDK'ya sevk edilmesi spor gündemini meşgul etti.",
-      "importance": 7,
+      "title": "Yapay Zeka ve Teknoloji Hamleleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin yerli yapay zeka modeli BİLGE için tarih verildi ve küresel çapta yapay zeka çalışmaları hız kazandı.",
+      "importance": 8,
       "story_count": 5,
       "stories": [
         {
-          "title": "Süper Lig'de 13. haftanın VAR kayıtları açıklandı",
-          "source": "NTV Spor Anasayfa",
-          "link": "https://www.ntvspor.net/futbol/super-ligde-13-haftanin-var-kayitlari-aciklandi-434010",
+          "title": "TÜRKSAT'tan yerli yapay zeka hamlesi: ATLAS ile veriler güvende",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/turksattan-yerli-yapay-zeka-hamlesi-atlas-ile-veriler-guvende/104567",
           "also_in": [
-            "NTV Spor Futbol",
-            "Fotospor",
-            "GZT"
+            "Megabayt Teknoloji"
           ]
         },
         {
-          "title": "Süper Lig'den 9 takım PFDK'ya sevk edildi",
-          "source": "NTV Spor Anasayfa",
-          "link": "https://www.ntvspor.net/futbol/galeri-super-ligden-9-takim-pfdkya-sevk-edildi-434011",
+          "title": "Türkiye'nin yerli yapay zeka hamlesi BİLGE için tarih verildi: İşte tüm detaylar",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/turkiyenin-yerli-yapay-zeka-hamlesi-bilge-icin-tarih-verildi-iste-tum-detaylar/104564",
           "also_in": [
-            "NTV Spor Futbol",
-            "Gerçek Gündem"
+            "Megabayt Teknoloji"
           ]
         },
         {
-          "title": "Süper Lig’den 9 kulüp PFDK’ye sevk edildi",
-          "source": "Futboo",
-          "link": "https://www.futboo.com/super-lig-9-kulup-pfdk-sevk/93228/",
-          "also_in": [
-            "Dünya"
-          ]
-        },
-        {
-          "title": "Trednyol Süper Lig'den 9 kulüp PFDK'ya sevk edildi",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/01/trednyol-super-ligden-9-kulup-pfdkya-sevk-edildi",
+          "title": "TÜBİTAK'ın yerli yapay zeka modeli BİLGE için tarih açıklandı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi--213674",
           "also_in": []
         },
         {
-          "title": "Süper Lig'den 9 kulüp PFDK'ya sevk edildi!",
-          "source": "Hürriyet",
-          "link": "https://www.hurriyet.com.tr/sporarena/super-ligden-9-kulup-pfdkya-sevk-edildi-43397836",
+          "title": "Erdoğan'dan yapay zeka açıklaması: Vicdanın yerini alamaz",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/erdogan-dan-yapay-zeka-aciklamasi-vicdanin-yerini-alamaz--213637",
+          "also_in": []
+        },
+        {
+          "title": "Alışverişi yapay zekâya danışanların oranı yüzde 31",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/gunluk-hayatin-yeni-yol-arkadasi-alisverisi-yapay-zekaya-danisanlarin-orani-yuzde-31-1832983",
           "also_in": [
-            "Haber Global",
             "Türkiye Gazetesi"
           ]
         }
       ]
     },
     {
-      "title": "Ford'un Almanya'daki Üretimi Sonlandırma Kararı",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Otomotiv devi Ford'un Almanya'daki 100 yıllık üretim faaliyetlerini durdurma kararı sanayi dünyasında dikkat çekti.",
+      "title": "UNESCO Kültürel Miras Listesi",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Baklava, yoğurt ve keçe yapımı UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Listesi'ne girdi.",
       "importance": 7,
       "story_count": 5,
       "stories": [
         {
-          "title": "Ford Almanya’daki 100 yıllık otomobil üretimini sonlandırıyor",
-          "source": "Campaign Türkiye",
-          "link": "https://www.campaigntr.com/haberler/ford-almanyadaki-100-yillik-otomobil-uretimini-sonlandiriyor/",
-          "also_in": [
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "Ford, Almanya'daki yüz yıllık otomobil üretimini sonlandırma kararı aldı",
-          "source": "Megabayt",
-          "link": "https://www.megabayt.com/otomobil/ford-almanyadaki-yuz-yillik-otomobil-uretimini-sonlandirma-karari-aldi/104546",
-          "also_in": [
-            "Megabayt Otomobil"
-          ]
-        },
-        {
-          "title": "Ford, Almanya'da 100 yıllık otomobil üretimini sona erdiriyor",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/ford-almanya-da-100-yillik-otomobil-uretimini-sona-erdiriyor--213615",
+          "title": "Baklava ve keçenin ardından yoğurt da UNESCO Somut Olmayan Kültürel Miras Listesi'ne girdi",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/baklava-ve-kecenin-ardindan-yogurt-da-unesco-somut-olmayan-kulturel-miras-listesine-girdi",
           "also_in": []
         },
         {
-          "title": "Ford, Köln'deki fabrikasında üretimi sonlandırıyor",
-          "source": "Döviz",
-          "link": "https://haber.doviz.com/gundem-haberleri/ford-koln-deki-fabrikasinda-uretimi-sonlandiriyor/960678",
+          "title": "Gaziantep baklavası 'UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsili Listesi'nde",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/gaziantep-baklavasi-unesco-insanligin-somut-olmayan-kulturel-mirasi-temsili-listesinde",
           "also_in": []
         },
         {
-          "title": "Ford'dan Almanya'daki 100 yıllık otomobil üretimini sonlandırma kararı",
-          "source": "Bloomberg HT",
-          "link": "https://www.bloomberght.com/ford-dan-almanya-daki-100-yillik-otomobil-uretimini-sonlandirma-karari-3796219",
+          "title": "UNESCO’dan Türkiye’ye kültürel miras müjdesi: Baklava, keçe ve yoğurt listede",
+          "source": "Bir Gazete",
+          "link": "https://www.birgazete.com/gundem/unescodan-turkiyeye-kulturel-miras-mujdesi-baklava-kece-ve-yogurt-listede/369151/",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "Türkiye'nin eşsiz 3 lezzeti daha UNESCO listesinde: Artık onlar da İnsanlığın Ortak Mirası!",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/turkiyenin-essiz-3-lezzeti-daha-unesco-listesinde-artik-onlar-da-insanligin-ortak-mirasi-video-6270281",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Bakan Ersoy'dan UNESCO müjdesi: Baklava ve geleneksel keçe yapımı artık dünya kültürel miras listesinde",
+          "source": "İşin Detayı Gastronomi",
+          "link": "https://www.isindetayi.com/bakan-ersoydan-unesco-mujdesi-baklava-ve-geleneksel-kece-yapimi-artik-dunya-kulturel-miras-listesinde",
           "also_in": []
         }
       ]
     },
     {
-      "title": "GTA 6 ve Oyun Dünyasındaki Gelişmeler",
+      "title": "Vefat Eden Ünlü İsimler",
       "meta_category": "Magazin ve Eğlence",
-      "summary": "GTA 6 ile ilgili sızıntılar, oyun içi mekanikler ve oyun stüdyolarının geleceği oyuncuların en çok konuştuğu konular oldu.",
+      "summary": "Dünyaca ünlü yatırımcı Warren Buffett ve efsane aktör Michael Caine'in hayatını kaybetmesi dünyada yankı uyandırdı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Warren Buffett, 96 yaşında hayatını kaybetti",
+          "source": "Webrazzi",
+          "link": "https://webrazzi.com/2026/12/02/warren-buffett-96-yasinda-hayatini-kaybetti/",
+          "also_in": [
+            "Mynet"
+          ]
+        },
+        {
+          "title": "Efsane aktör Michael Caine hayatını kaybetti",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/michael-caine-e-veda--213641",
+          "also_in": []
+        },
+        {
+          "title": "96 Yaşında Hayatını Kaybeden Warren Buffett'in Pek Bilinmeyen Yönleri - Ekşi Şeyler",
+          "source": "Ekşi Şeyler",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSmlaQV9pdlFhMUxVOEJSZENaNnE5YVZLQ1A5TjdBcUdvcG8zTXN6VlJfWGppbFJMcDJSMVh4Z242SDdkdW02eWs1ZDlRa1FqMEdybjg2LUpERTU5WTNyMnJyQ2k5MVNNQUEwd3pPS0ZIYXh5V0VXX2pqNlM2OHpuQ3BNVXROdEhiWmNMcnE2UkVIOGJFU3c?oc=5",
+          "also_in": []
+        },
+        {
+          "title": "Michael Caine hayatını kaybetti: Kara Şövalye üçlemesinin Alfred’i ve iki Oscar’lı oyuncu 93 yaşındaydı",
+          "source": "Geekyapar",
+          "link": "https://geekyapar.com/michael-caine-hayatini-kaybetti-alfred-93-yasindaydi/",
+          "also_in": []
+        },
+        {
+          "title": "Duayen yatırımcı Warren Buffett hayatını kaybetti",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/duayen-yatirimci-warren-buffett-hayatini-kaybetti-3796262",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İmamoğlu'nun Belçika Diploması Tartışması",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Boğaziçi ve ODTÜ'nün, İmamoğlu'nun diploma aldığı VUB ile iş birliklerini askıya alması siyasi tartışmaları alevlendirdi.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Boğaziçi Üniversitesi, Belçika'daki Vrije Universiteit Brussel ile tüm ikili işbirliklerini askıya aldı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/bogazici-universitesi-belcikadaki-vrije-universiteit-brussel-ile-tum-ikili-isbirliklerini-askiya-aldi/4145777",
+          "also_in": [
+            "Haberet"
+          ]
+        },
+        {
+          "title": "ODTÜ, İmamoğlu'nun diploma aldığı VUB ile iş birliklerini askıya aldı",
+          "source": "Artı Gerçek",
+          "link": "https://artigercek.com/politika/odtu-imamoglunun-diploma-aldigi-vub-ile-is-birliklerini-askiya-aldi-353381h",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "Boğaziçi Üniversitesi, İmamoğlu’nun diploma aldığı üniversiteyle iş birliğini bitirdi",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/bogazici-universitesi-imamoglunun-diploma-aldigi-universiteyle-is-birligini-bitirdi",
+          "also_in": [
+            "Karar"
+          ]
+        },
+        {
+          "title": "ODTÜ İmamoğlu’na diploma veren üniversiteyle iş birliğini askıya aldı",
+          "source": "Fayn",
+          "link": "https://www.fayn.press/odtu-imamogluna-diploma-veren-universiteyle-is-birligini-askiya-aldi/",
+          "also_in": [
+            "Ulusal Post"
+          ]
+        },
+        {
+          "title": "ODTÜ'den sonra Boğaziçi Üniversitesi de İmamoğlu'nun diplomasını aldığı VUB ile ilişkileri kesti!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/odtuden-sonra-bogazici-universitesi-de-imamoglunun-diplomasini-aldigi-vub-ile-ilis-879103",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Ziraat Türkiye Kupası Heyecanı",
+      "meta_category": "Spor",
+      "summary": "Kupada 4. tur maçları oynanıyor, birçok takım bir üst tura çıkmak için kıyasıya mücadele ediyor.",
       "importance": 6,
       "story_count": 5,
       "stories": [
         {
-          "title": "GTA 6 Online Var mı? GTA 6 Arkadaşlarla Oynanır mı, Online Ne Zaman Çıkacak?",
-          "source": "Atarita",
-          "link": "https://www.atarita.com/gta-6-online/",
+          "title": "Kocaelispor, 5. tura 5 golle çıktı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-kocaelispor-5-tura-5-golle-cikti-434070",
+          "also_in": [
+            "NTV Spor Futbol",
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Çorum FK, Moukoko'nun hat-trick'iyle turladı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/corum-fk-moukokonun-hat-trickiyle-turladi-434062",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Kocaelispor'dan Ziraat Türkiye Kupası'nda gol şov! Serik Spor'u 5 golle geçerek turladı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/02/kocaelispordan-ziraat-turkiye-kupasinda-gol-sov-serik-sporu-5-golle-gecerek-turladi",
           "also_in": []
         },
         {
-          "title": "GTA 6’da Hikâye Dışında Yapabileceğiniz En Eğlenceli 15 Aktivite: Mini Golften Dalışa",
-          "source": "Atarita",
-          "link": "https://www.atarita.com/gta-6-aktiviteler/",
+          "title": "Youssoufa Moukoko hat-trick yaptı, Arca Çorum FK Ziraat Türkiye Kupası'nda turladı!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/02/youssoufa-moukoko-hat-trick-yapti-arca-corum-fk-ziraat-turkiye-kupasinda-turladi",
           "also_in": []
         },
         {
-          "title": "Rockstar: GTA 6’nın Haritasında Gelecekte Kullanılabilecek Bölgeler Var",
-          "source": "Atarita",
-          "link": "https://www.atarita.com/gta-6-harita-gelecek/",
+          "title": "Ziraat Türkiye Kupası'nda 4. tur ilk gününde 8 maç oynandı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/01/ziraat-turkiye-kupasinda-4-tur-ilk-gununde-8-mac-oynandi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İstanbul ve Türkiye'de Hava Durumu",
+      "meta_category": "Doğa, Çevre ve İklim",
+      "summary": "Yurtta etkili olan kar yağışı ve fırtına ulaşımı olumsuz etkilerken, soğuk hava dalgası uyarıları yapılıyor.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Gökçeada ve Bozcaada hatlarında bazı feribot seferlerine fırtına engeli",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/gokceada-ve-bozcaada-hatlarinda-bazi-feribot-seferlerine-firtina-engeli",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "İstanbul Boğazı'nı fırtına vurdu: 39 gemi beklemiyor, karaya oturan gemide mahsur kalanlar var",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/istanbul-bogazini-firtina-vurdu-39-gemi-beklemiyor-karaya-oturan-gemide-mahsur-kalanlar-var-video-6270274",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Edirne'de kar etkisini artırırken Selimiye Camisi karla güzel görüntüler oluşturdu",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/edirnede-kar-etkisini-artirirken-selimiye-camisi-karla-guzel-goruntuler-olusturdu/287214",
+          "also_in": [
+            "Haberler"
+          ]
+        },
+        {
+          "title": "Bolu Dağı'nda tipi etkili olurken Karayolları ekipleri tuzlama çalışması başlattı",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/bolu-daginda-tipi-etkili-olurken-karayollari-ekipleri-tuzlama-calismasi-baslatti/287209",
+          "also_in": [
+            "Haberler"
+          ]
+        },
+        {
+          "title": "Türkiye'ye yeni soğuk hava dalgası geliyor: 7 Aralık'a dikkat!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/turkiyeye-yeni-soguk-hava-dalgasi-geliyor-7-aralika-dikkat-879094",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Spotify Wrapped 2026",
+      "meta_category": "Magazin ve Eğlence",
+      "summary": "Yılın en çok dinlenen sanatçılarını ve müzik tercihlerini içeren Spotify Wrapped 2026 listeleri yayınlandı.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Müzik zevkiniz karakterinizi ele veriyor: Spotify Wrapped 2026 yayında",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/muzik-zevkiniz-karakterinizi-ele-veriyor-spotify-wrapped-2026-yayinda/104569",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "Spotify Wrapped 2026 yayınlandı",
+          "source": "Webrazzi",
+          "link": "https://webrazzi.com/2026/12/02/spotify-wrapped-2026-yayinlandi/",
+          "also_in": [
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "YouTube ve YouTube Music 2026 özetleri yayınlandı: İşte yenilikler",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/youtube-ve-youtube-music-2026-ozetleri-yayinlandi--213640",
           "also_in": []
         },
         {
-          "title": "GTA 6 Güç, Kondisyon ve Odak Nasıl Artırılır? Spor Salonu, Dayanıklılık ve Hızlı Koşma Rehberi",
-          "source": "Atarita",
-          "link": "https://www.atarita.com/gta-6-guc-kondisyon-artirma/",
-          "also_in": []
+          "title": "Spotify Wrapped 2026 yayınlandı: İşte müzik raporuna bakmanın yolu",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/spotify-wrapped-2026-yayinlandi-iste-muzik-raporuna-bakmanin-yolu-p386197",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
         },
         {
-          "title": "GTA 6 PC Çıkış Tarihi Ortaya Çıkmış Olabilir",
-          "source": "Merlin'in Kazanı",
-          "link": "https://www.merlininkazani.com/gta-6-pc-cikis-tarihi-haber-264720",
+          "title": "Spotify Wrapped 2026 Açıklandı! Türkiye'de Zirve El Değiştirdi, İşte İlk 5!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/kultur-sanat/spotify-wrapped-2026-aciklandi-turkiyede-zirve-el-degistirdi-iste-ilk-5-879101",
           "also_in": []
         }
       ]
     }
   ],
   "artwork": {
-    "title": "Study after Velázquez's Portrait of Pope Innocent X",
-    "artist": "Francis Bacon",
-    "year": "1953",
-    "form": "resim",
-    "medium": "Oil on canvas",
-    "location": "Des Moines Art Center, Iowa",
-    "description": "Otorite ve güç figürlerinin içsel çöküşünü yansıtan bu çalışma, günümüzün jeopolitik değişim rüzgarları ve güç odaklı diplomasi trafiğiyle paralellik gösteriyor.",
+    "title": "The Gates",
+    "artist": "Christo and Jeanne-Claude",
+    "year": "2005",
+    "form": "enstalasyon",
+    "medium": "Vinyl, steel, fabric",
+    "location": "Central Park, New York",
+    "description": "Siyasi hareketliliğin ve geçiş süreçlerinin getirdiği belirsizliği, açık kapılar ve umut dolu bir yolculuk metaforuyla birleştiriyor; değişime duyulan beklentiyi vurguluyor.",
     "verified": true,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Study_after_Vel%C3%A1zquez's_Portrait_of_Pope_Innocent_X",
-    "wikipedia_extract": "Study after Velázquez's Portrait of Pope Innocent X is a 1953 painting by Irish-British artist Francis Bacon. It shows a distorted version of Pope Innocent X, head of the Catholic Church from 1644 to 1655, as depicted in Spanish artist Diego Velázquez's Portrait of Innocent X. After Head VI (1949), the work is one of the first in a series of around 50 variants of Velázquez's portrait which Bacon painted from 1949 to 1971.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/en/5/56/Study_after_Velazquez%27s_Portrait_of_Pope_Innocent_X.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Francis_Bacon"
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Gates",
+    "wikipedia_extract": "The Gates was a site-specific work of art by Bulgarian artist Christo Yavacheff and French artist Jeanne-Claude, known jointly as Christo and Jeanne-Claude. The artists installed 7,503 steel \"gates\" along 23 miles (37 km) of pathways in Central Park in New York City. From each gate hung a panel of deep saffron-colored nylon fabric. The exhibit ran from February 12 through February 27, 2005.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/The_Gates%2C_a_site-specific_work_of_art_by_Christo_and_Jeanne-Claude_in_Central_Park%2C_New_York_City_LCCN2011633978.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Christo_and_Jeanne-Claude"
   },
   "music": {
-    "title": "On the Nature of Daylight",
-    "artists": "Max Richter, Louisa Fuller, Natalia Bonner, John Metcalfe, Philip Sheppard, Chris Worsey",
-    "album": "The Blue Notebooks (15 Years)",
-    "duration": "6:11",
-    "spotify_url": "https://open.spotify.com/track/56oReVXIfUO9xkX7pHmEU0",
-    "spotify_id": "56oReVXIfUO9xkX7pHmEU0",
-    "album_image": "https://i.scdn.co/image/ab67616d0000b273e2821b1458ab996fdf2c47ad",
-    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/56oReVXIfUO9xkX7pHmEU0\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "title": "True Love Waits",
+    "artists": "Radiohead",
+    "album": "A Moon Shaped Pool",
+    "duration": "4:43",
+    "spotify_url": "https://open.spotify.com/track/07XaOyTS5hyaWiUK1Bc3bR",
+    "spotify_id": "07XaOyTS5hyaWiUK1Bc3bR",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b27345643f5cf119cbc9d2811c22",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/07XaOyTS5hyaWiUK1Bc3bR\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
     "preview_url": null
   },
-  "curator_statement": "Jeopolitik fay hatlarının yeniden çizildiği ve yapay zekanın sunduğu dijital belirsizliklerin geleceği bir sis perdesi gibi sardığı bugün, toplumsal beklentimiz hiç olmadığı kadar keskin bir gerilime evriliyor. Francis Bacon’ın fırçasında çığlığa dönüşen Papa figürü, iktidarın ve otoritenin sarsılmaz zannedilen o kadim ağırlığının, çağımızın teknolojik ve ekonomik çalkantıları karşısında nasıl parçalanıp yeniden biçimlendiğini gözler önüne seriyor. Max Richter’in On the Nature of Daylight bestesinin katmanlı yaylıları ise, bu kışın soğuk gerçekliği ile yarının umut dolu vaatleri arasında asılı kalan ruh halimize, melankolik bir huzurla eşlik ediyor. Otoritenin sessiz çığlığı ile müziğin sonsuz yankısı birleştiğinde, savunma sanayiinden etik tartışmalara kadar uzanan bu karmaşık gündem, kendi içinde estetik bir yüzleşmeye dönüşüyor. Beklenti, belki de tam bu noktada; yani kaosun içinde kendi anlamını arayan insanın, yıkımın içinden yükselen o kırılgan sessizliği duyabildiği yerde gizleniyor."
+  "curator_statement": "Türkiye'nin savunma sanayiindeki yükselişi ve kültürel mirasın evrensel tesciliyle gelen gurur, bugün ekonomik zorlukların getirdiği soğuk bir sisle harmanlanarak tekinsiz bir beklenti iklimi yaratıyor. Christo ve Jeanne-Claude'un Central Park'a yerleştirdiği o turuncu kapılar, tıpkı ülkemizin diplomatik ve teknolojik eşikleri gibi, belirsizliğin ortasında yeni bir geçişin imkanını fısıldıyor. Radiohead'in True Love Waits parçası ise bu geçişin melodik bir izdüşümü olarak, ekonomik endişelerin ağırlığı altında ezilen ruhlarımıza, bekleyişin aslında en saf ve en melankolik eylem olduğunu hatırlatıyor. Yapay zekanın hızla değiştirdiği gerçekliğimizde, tıpkı o kumaşların rüzgarda savruluşu gibi, hem geçmişin mirasına tutunuyor hem de meçhul bir geleceğin kapısını aralıyoruz. Bu kürasyon, gurur ile kaygının, somut başarılar ile dokunulamayan umutların kesiştiği o ince çizgide, hepimizi ortak bir bekleyişin sessiz şahidi olmaya davet ediyor."
 }

@@ -1,0 +1,568 @@
+{
+  "date": "2026-11-08",
+  "date_human": "08 November 2026",
+  "generated_at": "2026-12-02T18:50:10.447399+00:00",
+  "stats": {
+    "feeds_collected": 287,
+    "news_total": 4921,
+    "news_analyzed": 613,
+    "clusters": 10
+  },
+  "mood": {
+    "description": "Türkiye, diplomatik hareketlilik, savunma sanayii başarıları ve yerel kültürel mirasın UNESCO tesciliyle gurur duyarken, ekonomik belirsizlikler ve soğuk hava dalgasının getirdiği hayat zorluklarıyla güne başlıyor.",
+    "dominant_emotion": "Beklenti",
+    "key_themes": [
+      "Diplomatik ve Askeri Hareketlilik",
+      "UNESCO Kültürel Miras Tescilleri",
+      "Asgari Ücret ve Ekonomik Beklentiler",
+      "Yapay Zeka ve Teknoloji Atılımları",
+      "Spor ve Transfer Gündemi"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-02",
+        "code": 2,
+        "temp_max": 10.7,
+        "temp_min": 6.2
+      },
+      {
+        "date": "2026-12-03",
+        "code": 80,
+        "temp_max": 11.8,
+        "temp_min": 6.4
+      },
+      {
+        "date": "2026-12-04",
+        "code": 3,
+        "temp_max": 12.9,
+        "temp_min": 6.0
+      },
+      {
+        "date": "2026-12-05",
+        "code": 3,
+        "temp_max": 12.1,
+        "temp_min": 5.2
+      },
+      {
+        "date": "2026-12-06",
+        "code": 3,
+        "temp_max": 9.6,
+        "temp_min": 5.2
+      },
+      {
+        "date": "2026-12-07",
+        "code": 1,
+        "temp_max": 6.7,
+        "temp_min": 1.2
+      },
+      {
+        "date": "2026-12-08",
+        "code": 1,
+        "temp_max": 6.6,
+        "temp_min": 0.4
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Asgari Ücret ve Ekonomi Gündemi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Asgari ücret görüşmeleri için ilk toplantı tarihi belli oldu ve hükümet yetkililerinden refah odaklı açıklamalar geldi.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Bakan Işıkhan'dan asgari ücret açıklaması",
+          "source": "CNN Türk",
+          "link": "https://www.cnnturk.com/ekonomi/bakan-isikhandan-asgari-ucret-aciklamasi-3500841",
+          "also_in": [
+            "Ekonomim",
+            "Doğru Haber",
+            "Elips Haber",
+            "Haberler",
+            "Sözcü",
+            "Sözcü Gündem",
+            "TRT Haber",
+            "Ulusal Kanal",
+            "Döviz"
+          ]
+        },
+        {
+          "title": "Bakan Işıkhan'dan asgari ücret açıklaması: Ortak aklı esas alacağız",
+          "source": "Haber Global",
+          "link": "https://haberglobal.com/gundem/bakan-isikhandan-asgari-ucret-aciklamasi-ortak-akli-esas-alacagiz-556219",
+          "also_in": [
+            "Karar",
+            "NTV",
+            "TürkInform"
+          ]
+        },
+        {
+          "title": "Asgari ücrette ilk toplantı tarihi belli oldu",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/gundem/asgari-ucrette-ilk-toplanti-tarihi-belli-oldu-111554",
+          "also_in": [
+            "Bloomberg HT",
+            "Foreks"
+          ]
+        },
+        {
+          "title": "Bakan Işıkhan'dan asgari ücret açıklaması: İlk toplantı 9 Aralık'ta yapılacak!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/bakan-isikhandan-asgari-ucret-aciklamasi-ilk-toplanti-9-aralikta-yapilacak-879115",
+          "also_in": []
+        },
+        {
+          "title": "Bakan Işıkhan'dan asgari ücret açıklaması: O tarihi işaret etti",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/ekonomi/bakan-isikhandan-asgari-ucret-aciklamasi-o-tarihi-isaret-etti-879112",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Diplomatik ve Siyasi Hareketlilik",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Cumhurbaşkanı Erdoğan'ın DEM Parti heyetiyle görüşmesi ve Suriye ile ilişkilerin normalleşme süreci ön planda.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Cumhurbaşkanı Erdoğan, DEM Parti heyetini kabul etti",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti-1",
+          "also_in": [
+            "Haber Global",
+            "Hürriyet",
+            "Polemik Haber",
+            "Sputnik",
+            "Yeni Şafak",
+            "TGRT Haber"
+          ]
+        },
+        {
+          "title": "Suriye'nin Ankara Büyükelçiliği 14 yıl aradan sonra faaliyetlerine başladı",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/suriyenin-ankara-buyukelciligi-14-yil-aradan-sonra-faaliyetlerine-basladi",
+          "also_in": [
+            "Haberet",
+            "Haberler",
+            "TRT Haber",
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "Bakan Uraloğlu: Bir sonraki yıl trenle inşallah Şam'a kadar ulaşmış olacağız",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/bakan-uraloglu-bir-sonraki-yil-trenle-insallah-sama-kadar-ulasmis-olacagiz",
+          "also_in": [
+            "Sabah",
+            "TRT Haber",
+            "Ulusal Kanal"
+          ]
+        },
+        {
+          "title": "Erdoğan DEM Parti heyetini kabul etti",
+          "source": "10Haber",
+          "link": "https://10haber.net/siyaset/erdogan-dem-parti-heyetini-kabul-etti-760410/",
+          "also_in": [
+            "Serbestiyet",
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "Cumhurbaşkanı Erdoğan, DEM heyetini kabul etti",
+          "source": "İstiklal",
+          "link": "https://www.istiklal.com.tr/siyaset/cumhurbaskani-erdogan-dem-heyetini-kabul-etti-1112224h",
+          "also_in": [
+            "TRT Haber"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "F-35 ve Savunma Sanayii Gelişmeleri",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "ABD'den gelen F-35 açıklamaları ve yerli savunma sanayii projelerindeki üretim hedefleri dikkat çekiyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Trump açıkladı: \"Türkiye S-400'leri satacak, F-35 alacak\"",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/trump-acikladi-turkiye-s-400-leri-satacak-f-35-alacak--213645",
+          "also_in": []
+        },
+        {
+          "title": "ABD Başkanı Trump’tan F35 açıklaması; “Türkiye’ye F-35’leri vereceğiz”",
+          "source": "Bir Gazete",
+          "link": "https://www.birgazete.com/dunya/abd-baskani-trumptan-f35-aciklamasi-turkiyeye-f-35leri-verecegiz/369139/",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "Erdoğan, Trump’ın F-35 sözleri için ‘Hayırlı olsun’ dedi",
+          "source": "10Haber",
+          "link": "https://10haber.net/dunya/erdogan-trumpin-f-35-sozleri-icin-hayirli-olsun-dedi-760455/",
+          "also_in": []
+        },
+        {
+          "title": "TB2 ve AKINCI TİHA’nın yıllık üretim adetleri açıklandı; KIZILELMA’da hedef 100 adet!",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/tb2-ve-akinci-tihanin-yillik-uretim-adetleri-aciklandi-kizilelmada-hedef-100-adet",
+          "also_in": []
+        },
+        {
+          "title": "Trump'tan Türkiye'ye F-35 açıklaması! \"Türkiye'ye F-35'leri vereceğiz\" dedi: Türkiye F-35 alacak mı?",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/trumptan-turkiyeye-f-35-aciklamasi-turkiyeye-f-35leri-verecegiz-dedi-272150",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Teknoloji Hamleleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin yerli yapay zeka modeli BİLGE için tarih verildi ve küresel çapta yapay zeka çalışmaları hız kazandı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "TÜRKSAT'tan yerli yapay zeka hamlesi: ATLAS ile veriler güvende",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/turksattan-yerli-yapay-zeka-hamlesi-atlas-ile-veriler-guvende/104567",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "Türkiye'nin yerli yapay zeka hamlesi BİLGE için tarih verildi: İşte tüm detaylar",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/turkiyenin-yerli-yapay-zeka-hamlesi-bilge-icin-tarih-verildi-iste-tum-detaylar/104564",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "TÜBİTAK'ın yerli yapay zeka modeli BİLGE için tarih açıklandı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi--213674",
+          "also_in": []
+        },
+        {
+          "title": "Erdoğan'dan yapay zeka açıklaması: Vicdanın yerini alamaz",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/erdogan-dan-yapay-zeka-aciklamasi-vicdanin-yerini-alamaz--213637",
+          "also_in": []
+        },
+        {
+          "title": "Alışverişi yapay zekâya danışanların oranı yüzde 31",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/gunluk-hayatin-yeni-yol-arkadasi-alisverisi-yapay-zekaya-danisanlarin-orani-yuzde-31-1832983",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "UNESCO Kültürel Miras Listesi",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Baklava, yoğurt ve keçe yapımı UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Listesi'ne girdi.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Baklava ve keçenin ardından yoğurt da UNESCO Somut Olmayan Kültürel Miras Listesi'ne girdi",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/baklava-ve-kecenin-ardindan-yogurt-da-unesco-somut-olmayan-kulturel-miras-listesine-girdi",
+          "also_in": []
+        },
+        {
+          "title": "Gaziantep baklavası 'UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsili Listesi'nde",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/gaziantep-baklavasi-unesco-insanligin-somut-olmayan-kulturel-mirasi-temsili-listesinde",
+          "also_in": []
+        },
+        {
+          "title": "UNESCO’dan Türkiye’ye kültürel miras müjdesi: Baklava, keçe ve yoğurt listede",
+          "source": "Bir Gazete",
+          "link": "https://www.birgazete.com/gundem/unescodan-turkiyeye-kulturel-miras-mujdesi-baklava-kece-ve-yogurt-listede/369151/",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "Türkiye'nin eşsiz 3 lezzeti daha UNESCO listesinde: Artık onlar da İnsanlığın Ortak Mirası!",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/turkiyenin-essiz-3-lezzeti-daha-unesco-listesinde-artik-onlar-da-insanligin-ortak-mirasi-video-6270281",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Bakan Ersoy'dan UNESCO müjdesi: Baklava ve geleneksel keçe yapımı artık dünya kültürel miras listesinde",
+          "source": "İşin Detayı Gastronomi",
+          "link": "https://www.isindetayi.com/bakan-ersoydan-unesco-mujdesi-baklava-ve-geleneksel-kece-yapimi-artik-dunya-kulturel-miras-listesinde",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Vefat Eden Ünlü İsimler",
+      "meta_category": "Magazin ve Eğlence",
+      "summary": "Dünyaca ünlü yatırımcı Warren Buffett ve efsane aktör Michael Caine'in hayatını kaybetmesi dünyada yankı uyandırdı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Warren Buffett, 96 yaşında hayatını kaybetti",
+          "source": "Webrazzi",
+          "link": "https://webrazzi.com/2026/12/02/warren-buffett-96-yasinda-hayatini-kaybetti/",
+          "also_in": [
+            "Mynet"
+          ]
+        },
+        {
+          "title": "Efsane aktör Michael Caine hayatını kaybetti",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/michael-caine-e-veda--213641",
+          "also_in": []
+        },
+        {
+          "title": "96 Yaşında Hayatını Kaybeden Warren Buffett'in Pek Bilinmeyen Yönleri - Ekşi Şeyler",
+          "source": "Ekşi Şeyler",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSmlaQV9pdlFhMUxVOEJSZENaNnE5YVZLQ1A5TjdBcUdvcG8zTXN6VlJfWGppbFJMcDJSMVh4Z242SDdkdW02eWs1ZDlRa1FqMEdybjg2LUpERTU5WTNyMnJyQ2k5MVNNQUEwd3pPS0ZIYXh5V0VXX2pqNlM2OHpuQ3BNVXROdEhiWmNMcnE2UkVIOGJFU3c?oc=5",
+          "also_in": []
+        },
+        {
+          "title": "Michael Caine hayatını kaybetti: Kara Şövalye üçlemesinin Alfred’i ve iki Oscar’lı oyuncu 93 yaşındaydı",
+          "source": "Geekyapar",
+          "link": "https://geekyapar.com/michael-caine-hayatini-kaybetti-alfred-93-yasindaydi/",
+          "also_in": []
+        },
+        {
+          "title": "Duayen yatırımcı Warren Buffett hayatını kaybetti",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/duayen-yatirimci-warren-buffett-hayatini-kaybetti-3796262",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İmamoğlu'nun Belçika Diploması Tartışması",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Boğaziçi ve ODTÜ'nün, İmamoğlu'nun diploma aldığı VUB ile iş birliklerini askıya alması siyasi tartışmaları alevlendirdi.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Boğaziçi Üniversitesi, Belçika'daki Vrije Universiteit Brussel ile tüm ikili işbirliklerini askıya aldı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/bogazici-universitesi-belcikadaki-vrije-universiteit-brussel-ile-tum-ikili-isbirliklerini-askiya-aldi/4145777",
+          "also_in": [
+            "Haberet"
+          ]
+        },
+        {
+          "title": "ODTÜ, İmamoğlu'nun diploma aldığı VUB ile iş birliklerini askıya aldı",
+          "source": "Artı Gerçek",
+          "link": "https://artigercek.com/politika/odtu-imamoglunun-diploma-aldigi-vub-ile-is-birliklerini-askiya-aldi-353381h",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "Boğaziçi Üniversitesi, İmamoğlu’nun diploma aldığı üniversiteyle iş birliğini bitirdi",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/bogazici-universitesi-imamoglunun-diploma-aldigi-universiteyle-is-birligini-bitirdi",
+          "also_in": [
+            "Karar"
+          ]
+        },
+        {
+          "title": "ODTÜ İmamoğlu’na diploma veren üniversiteyle iş birliğini askıya aldı",
+          "source": "Fayn",
+          "link": "https://www.fayn.press/odtu-imamogluna-diploma-veren-universiteyle-is-birligini-askiya-aldi/",
+          "also_in": [
+            "Ulusal Post"
+          ]
+        },
+        {
+          "title": "ODTÜ'den sonra Boğaziçi Üniversitesi de İmamoğlu'nun diplomasını aldığı VUB ile ilişkileri kesti!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/odtuden-sonra-bogazici-universitesi-de-imamoglunun-diplomasini-aldigi-vub-ile-ilis-879103",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Ziraat Türkiye Kupası Heyecanı",
+      "meta_category": "Spor",
+      "summary": "Kupada 4. tur maçları oynanıyor, birçok takım bir üst tura çıkmak için kıyasıya mücadele ediyor.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Kocaelispor, 5. tura 5 golle çıktı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-kocaelispor-5-tura-5-golle-cikti-434070",
+          "also_in": [
+            "NTV Spor Futbol",
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Çorum FK, Moukoko'nun hat-trick'iyle turladı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/corum-fk-moukokonun-hat-trickiyle-turladi-434062",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Kocaelispor'dan Ziraat Türkiye Kupası'nda gol şov! Serik Spor'u 5 golle geçerek turladı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/02/kocaelispordan-ziraat-turkiye-kupasinda-gol-sov-serik-sporu-5-golle-gecerek-turladi",
+          "also_in": []
+        },
+        {
+          "title": "Youssoufa Moukoko hat-trick yaptı, Arca Çorum FK Ziraat Türkiye Kupası'nda turladı!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/02/youssoufa-moukoko-hat-trick-yapti-arca-corum-fk-ziraat-turkiye-kupasinda-turladi",
+          "also_in": []
+        },
+        {
+          "title": "Ziraat Türkiye Kupası'nda 4. tur ilk gününde 8 maç oynandı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/01/ziraat-turkiye-kupasinda-4-tur-ilk-gununde-8-mac-oynandi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İstanbul ve Türkiye'de Hava Durumu",
+      "meta_category": "Doğa, Çevre ve İklim",
+      "summary": "Yurtta etkili olan kar yağışı ve fırtına ulaşımı olumsuz etkilerken, soğuk hava dalgası uyarıları yapılıyor.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Gökçeada ve Bozcaada hatlarında bazı feribot seferlerine fırtına engeli",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/gokceada-ve-bozcaada-hatlarinda-bazi-feribot-seferlerine-firtina-engeli",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "İstanbul Boğazı'nı fırtına vurdu: 39 gemi beklemiyor, karaya oturan gemide mahsur kalanlar var",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/istanbul-bogazini-firtina-vurdu-39-gemi-beklemiyor-karaya-oturan-gemide-mahsur-kalanlar-var-video-6270274",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Edirne'de kar etkisini artırırken Selimiye Camisi karla güzel görüntüler oluşturdu",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/edirnede-kar-etkisini-artirirken-selimiye-camisi-karla-guzel-goruntuler-olusturdu/287214",
+          "also_in": [
+            "Haberler"
+          ]
+        },
+        {
+          "title": "Bolu Dağı'nda tipi etkili olurken Karayolları ekipleri tuzlama çalışması başlattı",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/bolu-daginda-tipi-etkili-olurken-karayollari-ekipleri-tuzlama-calismasi-baslatti/287209",
+          "also_in": [
+            "Haberler"
+          ]
+        },
+        {
+          "title": "Türkiye'ye yeni soğuk hava dalgası geliyor: 7 Aralık'a dikkat!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/turkiyeye-yeni-soguk-hava-dalgasi-geliyor-7-aralika-dikkat-879094",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Spotify Wrapped 2026",
+      "meta_category": "Magazin ve Eğlence",
+      "summary": "Yılın en çok dinlenen sanatçılarını ve müzik tercihlerini içeren Spotify Wrapped 2026 listeleri yayınlandı.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Müzik zevkiniz karakterinizi ele veriyor: Spotify Wrapped 2026 yayında",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/muzik-zevkiniz-karakterinizi-ele-veriyor-spotify-wrapped-2026-yayinda/104569",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "Spotify Wrapped 2026 yayınlandı",
+          "source": "Webrazzi",
+          "link": "https://webrazzi.com/2026/12/02/spotify-wrapped-2026-yayinlandi/",
+          "also_in": [
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "YouTube ve YouTube Music 2026 özetleri yayınlandı: İşte yenilikler",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/youtube-ve-youtube-music-2026-ozetleri-yayinlandi--213640",
+          "also_in": []
+        },
+        {
+          "title": "Spotify Wrapped 2026 yayınlandı: İşte müzik raporuna bakmanın yolu",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/spotify-wrapped-2026-yayinlandi-iste-muzik-raporuna-bakmanin-yolu-p386197",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Spotify Wrapped 2026 Açıklandı! Türkiye'de Zirve El Değiştirdi, İşte İlk 5!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/kultur-sanat/spotify-wrapped-2026-aciklandi-turkiyede-zirve-el-degistirdi-iste-ilk-5-879101",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Gates",
+    "artist": "Christo and Jeanne-Claude",
+    "year": "2005",
+    "form": "enstalasyon",
+    "medium": "Vinyl, steel, fabric",
+    "location": "Central Park, New York",
+    "description": "Siyasi hareketliliğin ve geçiş süreçlerinin getirdiği belirsizliği, açık kapılar ve umut dolu bir yolculuk metaforuyla birleştiriyor; değişime duyulan beklentiyi vurguluyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Gates",
+    "wikipedia_extract": "The Gates was a site-specific work of art by Bulgarian artist Christo Yavacheff and French artist Jeanne-Claude, known jointly as Christo and Jeanne-Claude. The artists installed 7,503 steel \"gates\" along 23 miles (37 km) of pathways in Central Park in New York City. From each gate hung a panel of deep saffron-colored nylon fabric. The exhibit ran from February 12 through February 27, 2005.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/The_Gates%2C_a_site-specific_work_of_art_by_Christo_and_Jeanne-Claude_in_Central_Park%2C_New_York_City_LCCN2011633978.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Christo_and_Jeanne-Claude"
+  },
+  "music": {
+    "title": "True Love Waits",
+    "artists": "Radiohead",
+    "album": "A Moon Shaped Pool",
+    "duration": "4:43",
+    "spotify_url": "https://open.spotify.com/track/07XaOyTS5hyaWiUK1Bc3bR",
+    "spotify_id": "07XaOyTS5hyaWiUK1Bc3bR",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b27345643f5cf119cbc9d2811c22",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/07XaOyTS5hyaWiUK1Bc3bR\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Türkiye'nin savunma sanayiindeki yükselişi ve kültürel mirasın evrensel tesciliyle gelen gurur, bugün ekonomik zorlukların getirdiği soğuk bir sisle harmanlanarak tekinsiz bir beklenti iklimi yaratıyor. Christo ve Jeanne-Claude'un Central Park'a yerleştirdiği o turuncu kapılar, tıpkı ülkemizin diplomatik ve teknolojik eşikleri gibi, belirsizliğin ortasında yeni bir geçişin imkanını fısıldıyor. Radiohead'in True Love Waits parçası ise bu geçişin melodik bir izdüşümü olarak, ekonomik endişelerin ağırlığı altında ezilen ruhlarımıza, bekleyişin aslında en saf ve en melankolik eylem olduğunu hatırlatıyor. Yapay zekanın hızla değiştirdiği gerçekliğimizde, tıpkı o kumaşların rüzgarda savruluşu gibi, hem geçmişin mirasına tutunuyor hem de meçhul bir geleceğin kapısını aralıyoruz. Bu kürasyon, gurur ile kaygının, somut başarılar ile dokunulamayan umutların kesiştiği o ince çizgide, hepimizi ortak bir bekleyişin sessiz şahidi olmaya davet ediyor."
+}
