@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-02",
+  "date_human": "02 December 2026",
+  "generated_at": "2026-12-02T01:30:52.529601+00:00",
+  "stats": {
+    "feeds_collected": 287,
+    "news_total": 4922,
+    "news_analyzed": 623,
+    "clusters": 9
+  },
+  "mood": {
+    "description": "Türkiye ve dünya gündeminde jeopolitik değişim rüzgarları eserken, teknolojik gelişmelerin yarattığı heyecan ve kış mevsiminin getirdiği toplumsal hareketlilik bir arada yaşanıyor.",
+    "dominant_emotion": "Beklenti",
+    "key_themes": [
+      "F-35 ve Savunma Sanayii diplomasisi",
+      "Yapay zeka ve dijital dönüşümün etik/güvenlik tartışmaları",
+      "Kış koşulları ve kamu sağlığı uyarıları",
+      "Ekonomik büyüme ve piyasa düzenlemeleri"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-02",
+        "code": 2,
+        "temp_max": 10.3,
+        "temp_min": 6.3
+      },
+      {
+        "date": "2026-12-03",
+        "code": 80,
+        "temp_max": 12.1,
+        "temp_min": 7.4
+      },
+      {
+        "date": "2026-12-04",
+        "code": 1,
+        "temp_max": 12.5,
+        "temp_min": 5.5
+      },
+      {
+        "date": "2026-12-05",
+        "code": 2,
+        "temp_max": 11.7,
+        "temp_min": 4.9
+      },
+      {
+        "date": "2026-12-06",
+        "code": 2,
+        "temp_max": 9.3,
+        "temp_min": 4.3
+      },
+      {
+        "date": "2026-12-07",
+        "code": 1,
+        "temp_max": 7.1,
+        "temp_min": 1.9
+      },
+      {
+        "date": "2026-12-08",
+        "code": 1,
+        "temp_max": 7.5,
+        "temp_min": 1.1
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Türkiye'ye F-35 Satışı ve Savunma Diplomasisi",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "ABD Başkanı Trump'ın Türkiye'ye F-35 uçaklarının verileceğine dair açıklamaları, savunma sanayii ve dış politikada geniş yankı uyandırdı.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Trump: Türkiye'ye F-35'leri vereceğiz",
+          "source": "Diken",
+          "link": "https://www.diken.com.tr/trump-turkiyeye-f-35leri-verecegiz/?utm_source=rss&utm_medium=rss&utm_campaign=trump-turkiyeye-f-35leri-verecegiz",
+          "also_in": [
+            "Fayn",
+            "Habertürk",
+            "F5 Haber",
+            "Dokuz8 Haber",
+            "Sözcü",
+            "Sputnik",
+            "DefenceTurk",
+            "Yeniçağ Gazetesi",
+            "Bloomberg HT",
+            "Foreks"
+          ]
+        },
+        {
+          "title": "ABD Başkanı Donald Trump: Türkiye'ye F-35'leri vereceğiz",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/abd-baskani-donald-trump-turkiyeye-f-35leri-verecegiz-601650",
+          "also_in": [
+            "Cumhuriyet",
+            "Mynet",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Trump açıkladı: F-35'leri Türkiye'ye vereceğiz",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/01/trump-acikladi-f-35leri-turkiyeye-verecegiz",
+          "also_in": [
+            "CGTN Türk"
+          ]
+        },
+        {
+          "title": "Son dakika! ABD Başkanı Trump: Türkiye'ye F-35'leri vereceğiz",
+          "source": "Dünya",
+          "link": "https://www.dunya.com/dunya/son-dakika-abd-baskani-trump-turkiyeye-f-35leri-verecegiz-haberi-849535",
+          "also_in": [
+            "Halk TV"
+          ]
+        },
+        {
+          "title": "Trump Açıkladı: Türkiye’ye F-35’leri Vereceğiz",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/trump-acikladi-turkiyeye-f-35leri-verecegiz/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Teknolojide Güvenlik Krizi",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Yapay zeka modellerindeki sansür, veri gizliliği ve siber güvenlik tehditleri teknoloji dünyasının ana gündemi haline geldi.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Yapay zekâ pazarında Çin rüzgarı sürüyor: DeepSeek bir haftada 100 trilyon token işledi",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/deepseek-ten-tarihi-rekor-bir-haftada-100-trilyon-token-isledi--213603",
+          "also_in": [
+            "Teknolojioku"
+          ]
+        },
+        {
+          "title": "Yapay zekadaki sansürü kaldıran geliştirici hayatını kaybetti!",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/siber-guvenlik/yapay-zekadaki-sansuru-kaldiran-gelistirici-hayatini-kaybetti/104550",
+          "also_in": [
+            "Megabayt Siber Güvenlik"
+          ]
+        },
+        {
+          "title": "Akıllı televizyonunuz sizi mi dinliyor? Hisense cihazlarda şok eden veri takibi",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/akilli-televizyonunuz-sizi-mi-dinliyor-hisense-cihazlarda-sok-eden-veri-takibi/104545",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "WhatsApp kullanıcılarına kritik uyarı: Hesabınız bir tıkla çalınabilir",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/whatsapp-kullanicilarina-kritik-uyari-hesabiniz-bir-tikla-calinabilir/104536",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "Dijital dünyada şifreleme krizi: Anthropic'in keşfi güvenlik standartlarını sarstı",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/dijital-dunyada-sifreleme-krizi-anthropicin-kesfi-guvenlik-standartlarini-sarsti/104527",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sektörel Yatırım Fonları ve SPK Düzenlemeleri",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "SPK'nın 26 yatırım fonunu yeniden işleme açması ve piyasalardaki finansal düzenlemeler ekonomi gündeminin odağında yer aldı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "SPK, 26 fonu yeniden alım ve satım işlemlerine açtı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/ekonomi/spk-26-fonu-yeniden-alim-ve-satim-islemlerine-acti/4144603",
+          "also_in": [
+            "Doğru Haber",
+            "Bengütürk",
+            "Evrensel",
+            "Hürriyet",
+            "TRT Haber",
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "SPK, 26 fonu yeniden alım ve satıma açtı",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/turkiye/spk-26-fonu-yeniden-alim-ve-satima-acti-2561234",
+          "also_in": [
+            "Karar",
+            "Sözcü",
+            "Sözcü Ekonomi"
+          ]
+        },
+        {
+          "title": "SPK'dan 26 fon için yeni karar: Yeniden alım satıma açıldı",
+          "source": "Haber 7",
+          "link": "https://ekonomi.haber7.com/ekonomi/haber/3681484-spkdan-26-fon-icin-yeni-karar-yeniden-alim-satima-acildi",
+          "also_in": [
+            "Türkgün"
+          ]
+        },
+        {
+          "title": "SPK'dan piyasa açıklaması: Toplamda 26 fon yeniden alım ve satım işlemlerine açıldı",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/ekonomi/spkdan-piyasa-aciklamasi-toplamda-26-fon-yeniden-alim-ve-satim-islemlerine-acildi/haber-1718984",
+          "also_in": []
+        },
+        {
+          "title": "SPK, işleme kapalı 26 yatırım fonunu yeniden alım satıma açtı",
+          "source": "Savunma Sanayi Gazetesi",
+          "link": "https://savunmasanayigazetesi.com.tr/spk-isleme-kapali-26-yatirim-fonunu-yeniden-alim-satima-acti/353387/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Efsanevi Oyuncu Michael Caine'in Vefatı",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "İki Oscar ödüllü İngiliz aktör Michael Caine'in 93 yaşında hayatını kaybetmesi sanat dünyasını yasa boğdu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Usta Oyuncu Michael Caine 93 Yaşında Hayatını Kaybetti",
+          "source": "Merlin'in Kazanı",
+          "link": "https://www.merlininkazani.com/usta-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti-sinema-264727",
+          "also_in": [
+            "Dünya"
+          ]
+        },
+        {
+          "title": "Sinema Dünyasının Efsanesi Sir Michael Caine 93 Yaşında Hayatını Kaybetti!",
+          "source": "Beyaz Perde",
+          "link": "https://www.beyazperde.com/haberler/filmler/haberler-1000235058/",
+          "also_in": []
+        },
+        {
+          "title": "Michael Caine Hayatını Kaybetti: İki Oscar Ödüllü Oyuncu 93 Yaşındaydı",
+          "source": "FRPNET",
+          "link": "https://frpnet.net/haberler/sinema-haberleri/michael-caine-hayatini-kaybetti-iki-oscar-odullu-oyuncu-93-yasindaydi",
+          "also_in": []
+        },
+        {
+          "title": "Oscar ödüllü İngiliz aktör Michael Caine 93 yaşında hayatını kaybetti",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/oscar-odullu-ingiliz-aktor-michael-caine-93-yasinda-hayatini-kaybetti",
+          "also_in": []
+        },
+        {
+          "title": "Hollywood'un efsane oyuncusu Michael Caine hayatını kaybetti",
+          "source": "F5 Haber",
+          "link": "https://www.f5haber.com/kultur-sanat/hollywoodun-efsane-oyuncusu-michael-caine-hayatini-kaybetti-7003655",
+          "also_in": [
+            "Haber Global"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sahte Tıbbi Ürünlere Operasyon",
+      "meta_category": "Sağlık",
+      "summary": "81 ilde eş zamanlı düzenlenen operasyonlarda 200 bine yakın sahte tıbbi ürün ele geçirildi.",
+      "importance": 8,
+      "story_count": 3,
+      "stories": [
+        {
+          "title": "81 ilde dev operasyon! 200 bine yakın sahte tıbbi ürün ele geçirildi!",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/81-ilde-dev-operasyon-200-bine-yakin-sahte-tibbi-urun-ele-gecirildi-video-6270230",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "81 ilde 'sahte tıbbi ürünler' operasyonu",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/01/81-ilde-sahte-tibbi-urunler-operasyonu",
+          "also_in": []
+        },
+        {
+          "title": "İçişleri Bakanlığı duyurdu: 81 ilde sahte tıbbi ürün operasyonu",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/icisleri-bakanligi-duyurdu-81-ilde-sahte-tibbi-urun-operasyonu/960807",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kış Şartları ve Eğitim Tatilleri",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Yurt genelinde etkili olan kar yağışı ve olumsuz hava koşulları nedeniyle birçok il ve ilçede eğitime ara verildi, deniz seferleri iptal edildi.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Kırklareli'nin 3 ilçesinde eğitime kar engeli",
+          "source": "CNN Türk",
+          "link": "https://www.cnnturk.com/turkiye/kirklarelinin-3-ilcesinde-egitime-kar-engeli-3500282",
+          "also_in": [
+            "Cumhuriyet"
+          ]
+        },
+        {
+          "title": "Konya’nın altı ilçesinde eğitime kar engeli",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/turkiye/konya-nin-alti-ilcesinde-egitime-kar-engeli-2561244",
+          "also_in": [
+            "Dünya"
+          ]
+        },
+        {
+          "title": "Konya’nın bazı ilçelerinde eğitime kar engeli",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/konyanin-bazi-ilcelerinde-egitime-kar-engeli",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Kar yağışı eğitimi vurdu: Çok sayıda il ve ilçede okullar tatil edildi",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/okullar-yarin-tatil-mi-2-aralik-2026-p385991",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Kar yağışı birçok ili etkisi altına aldı! 2 Aralık'ta okullar hangi il ve ilçelerde tatil edildi?",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/kar-yagisi-bircok-ili-etkisi-altina-aldi-2-aralikta-okullar-hangi-il-ve-ilcelerde-879032",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Süper Lig'de Tartışmalı Kararlar ve PFDK Süreçleri",
+      "meta_category": "Spor",
+      "summary": "Süper Lig'de 13. hafta sonrası yaşanan hakem tartışmaları ve 9 kulübün PFDK'ya sevk edilmesi spor gündemini meşgul etti.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Süper Lig'de 13. haftanın VAR kayıtları açıklandı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/super-ligde-13-haftanin-var-kayitlari-aciklandi-434010",
+          "also_in": [
+            "NTV Spor Futbol",
+            "Fotospor",
+            "GZT"
+          ]
+        },
+        {
+          "title": "Süper Lig'den 9 takım PFDK'ya sevk edildi",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-super-ligden-9-takim-pfdkya-sevk-edildi-434011",
+          "also_in": [
+            "NTV Spor Futbol",
+            "Gerçek Gündem"
+          ]
+        },
+        {
+          "title": "Süper Lig’den 9 kulüp PFDK’ye sevk edildi",
+          "source": "Futboo",
+          "link": "https://www.futboo.com/super-lig-9-kulup-pfdk-sevk/93228/",
+          "also_in": [
+            "Dünya"
+          ]
+        },
+        {
+          "title": "Trednyol Süper Lig'den 9 kulüp PFDK'ya sevk edildi",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/01/trednyol-super-ligden-9-kulup-pfdkya-sevk-edildi",
+          "also_in": []
+        },
+        {
+          "title": "Süper Lig'den 9 kulüp PFDK'ya sevk edildi!",
+          "source": "Hürriyet",
+          "link": "https://www.hurriyet.com.tr/sporarena/super-ligden-9-kulup-pfdkya-sevk-edildi-43397836",
+          "also_in": [
+            "Haber Global",
+            "Türkiye Gazetesi"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ford'un Almanya'daki Üretimi Sonlandırma Kararı",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Otomotiv devi Ford'un Almanya'daki 100 yıllık üretim faaliyetlerini durdurma kararı sanayi dünyasında dikkat çekti.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Ford Almanya’daki 100 yıllık otomobil üretimini sonlandırıyor",
+          "source": "Campaign Türkiye",
+          "link": "https://www.campaigntr.com/haberler/ford-almanyadaki-100-yillik-otomobil-uretimini-sonlandiriyor/",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Ford, Almanya'daki yüz yıllık otomobil üretimini sonlandırma kararı aldı",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/otomobil/ford-almanyadaki-yuz-yillik-otomobil-uretimini-sonlandirma-karari-aldi/104546",
+          "also_in": [
+            "Megabayt Otomobil"
+          ]
+        },
+        {
+          "title": "Ford, Almanya'da 100 yıllık otomobil üretimini sona erdiriyor",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/ford-almanya-da-100-yillik-otomobil-uretimini-sona-erdiriyor--213615",
+          "also_in": []
+        },
+        {
+          "title": "Ford, Köln'deki fabrikasında üretimi sonlandırıyor",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/ford-koln-deki-fabrikasinda-uretimi-sonlandiriyor/960678",
+          "also_in": []
+        },
+        {
+          "title": "Ford'dan Almanya'daki 100 yıllık otomobil üretimini sonlandırma kararı",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/ford-dan-almanya-daki-100-yillik-otomobil-uretimini-sonlandirma-karari-3796219",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "GTA 6 ve Oyun Dünyasındaki Gelişmeler",
+      "meta_category": "Magazin ve Eğlence",
+      "summary": "GTA 6 ile ilgili sızıntılar, oyun içi mekanikler ve oyun stüdyolarının geleceği oyuncuların en çok konuştuğu konular oldu.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "GTA 6 Online Var mı? GTA 6 Arkadaşlarla Oynanır mı, Online Ne Zaman Çıkacak?",
+          "source": "Atarita",
+          "link": "https://www.atarita.com/gta-6-online/",
+          "also_in": []
+        },
+        {
+          "title": "GTA 6’da Hikâye Dışında Yapabileceğiniz En Eğlenceli 15 Aktivite: Mini Golften Dalışa",
+          "source": "Atarita",
+          "link": "https://www.atarita.com/gta-6-aktiviteler/",
+          "also_in": []
+        },
+        {
+          "title": "Rockstar: GTA 6’nın Haritasında Gelecekte Kullanılabilecek Bölgeler Var",
+          "source": "Atarita",
+          "link": "https://www.atarita.com/gta-6-harita-gelecek/",
+          "also_in": []
+        },
+        {
+          "title": "GTA 6 Güç, Kondisyon ve Odak Nasıl Artırılır? Spor Salonu, Dayanıklılık ve Hızlı Koşma Rehberi",
+          "source": "Atarita",
+          "link": "https://www.atarita.com/gta-6-guc-kondisyon-artirma/",
+          "also_in": []
+        },
+        {
+          "title": "GTA 6 PC Çıkış Tarihi Ortaya Çıkmış Olabilir",
+          "source": "Merlin'in Kazanı",
+          "link": "https://www.merlininkazani.com/gta-6-pc-cikis-tarihi-haber-264720",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "Study after Velázquez's Portrait of Pope Innocent X",
+    "artist": "Francis Bacon",
+    "year": "1953",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "Des Moines Art Center, Iowa",
+    "description": "Otorite ve güç figürlerinin içsel çöküşünü yansıtan bu çalışma, günümüzün jeopolitik değişim rüzgarları ve güç odaklı diplomasi trafiğiyle paralellik gösteriyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Study_after_Vel%C3%A1zquez's_Portrait_of_Pope_Innocent_X",
+    "wikipedia_extract": "Study after Velázquez's Portrait of Pope Innocent X is a 1953 painting by Irish-British artist Francis Bacon. It shows a distorted version of Pope Innocent X, head of the Catholic Church from 1644 to 1655, as depicted in Spanish artist Diego Velázquez's Portrait of Innocent X. After Head VI (1949), the work is one of the first in a series of around 50 variants of Velázquez's portrait which Bacon painted from 1949 to 1971.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/5/56/Study_after_Velazquez%27s_Portrait_of_Pope_Innocent_X.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Francis_Bacon"
+  },
+  "music": {
+    "title": "On the Nature of Daylight",
+    "artists": "Max Richter, Louisa Fuller, Natalia Bonner, John Metcalfe, Philip Sheppard, Chris Worsey",
+    "album": "The Blue Notebooks (15 Years)",
+    "duration": "6:11",
+    "spotify_url": "https://open.spotify.com/track/56oReVXIfUO9xkX7pHmEU0",
+    "spotify_id": "56oReVXIfUO9xkX7pHmEU0",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273e2821b1458ab996fdf2c47ad",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/56oReVXIfUO9xkX7pHmEU0\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Jeopolitik fay hatlarının yeniden çizildiği ve yapay zekanın sunduğu dijital belirsizliklerin geleceği bir sis perdesi gibi sardığı bugün, toplumsal beklentimiz hiç olmadığı kadar keskin bir gerilime evriliyor. Francis Bacon’ın fırçasında çığlığa dönüşen Papa figürü, iktidarın ve otoritenin sarsılmaz zannedilen o kadim ağırlığının, çağımızın teknolojik ve ekonomik çalkantıları karşısında nasıl parçalanıp yeniden biçimlendiğini gözler önüne seriyor. Max Richter’in On the Nature of Daylight bestesinin katmanlı yaylıları ise, bu kışın soğuk gerçekliği ile yarının umut dolu vaatleri arasında asılı kalan ruh halimize, melankolik bir huzurla eşlik ediyor. Otoritenin sessiz çığlığı ile müziğin sonsuz yankısı birleştiğinde, savunma sanayiinden etik tartışmalara kadar uzanan bu karmaşık gündem, kendi içinde estetik bir yüzleşmeye dönüşüyor. Beklenti, belki de tam bu noktada; yani kaosun içinde kendi anlamını arayan insanın, yıkımın içinden yükselen o kırılgan sessizliği duyabildiği yerde gizleniyor."
+}
