@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-08",
-  "date_human": "08 November 2026",
-  "generated_at": "2026-12-02T18:50:10.447399+00:00",
+  "date": "2026-11-09",
+  "date_human": "09 November 2026",
+  "generated_at": "2026-12-02T19:06:42.881983+00:00",
   "stats": {
-    "feeds_collected": 287,
-    "news_total": 4921,
+    "feeds_collected": 288,
+    "news_total": 4923,
     "news_analyzed": 613,
-    "clusters": 10
+    "clusters": 8
   },
   "mood": {
-    "description": "Türkiye, diplomatik hareketlilik, savunma sanayii başarıları ve yerel kültürel mirasın UNESCO tesciliyle gurur duyarken, ekonomik belirsizlikler ve soğuk hava dalgasının getirdiği hayat zorluklarıyla güne başlıyor.",
-    "dominant_emotion": "Beklenti",
+    "description": "Türkiye, UNESCO mirası başarıları ve diplomatik hareketliliğin getirdiği gurur ile ekonomik belirsizliklerin ve bölgesel güvenlik endişelerinin yarattığı temkinli bir atmosferde güne başladı.",
+    "dominant_emotion": "Temkinli",
     "key_themes": [
-      "Diplomatik ve Askeri Hareketlilik",
-      "UNESCO Kültürel Miras Tescilleri",
-      "Asgari Ücret ve Ekonomik Beklentiler",
-      "Yapay Zeka ve Teknoloji Atılımları",
-      "Spor ve Transfer Gündemi"
+      "UNESCO Kültürel Miras Başarıları",
+      "Ekonomik Düzenlemeler ve Asgari Ücret Süreci",
+      "Bölgesel Diplomaside Hareketlilik",
+      "Yapay Zeka ve Teknolojik Dönüşüm",
+      "Kış Şartları ve İklim Değişikliği"
     ]
   },
   "weather": {
@@ -70,9 +70,9 @@
   },
   "clusters": [
     {
-      "title": "Asgari Ücret ve Ekonomi Gündemi",
+      "title": "Asgari Ücret ve Ekonomi Politikaları",
       "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Asgari ücret görüşmeleri için ilk toplantı tarihi belli oldu ve hükümet yetkililerinden refah odaklı açıklamalar geldi.",
+      "summary": "Asgari ücret görüşmeleri için ilk toplantı tarihi belirlenirken, hükümetin KOBİ'lere yönelik yeni destek paketleri ve refah artırıcı düzenlemeler gündeme geldi.",
       "importance": 9,
       "story_count": 5,
       "stories": [
@@ -81,25 +81,15 @@
           "source": "CNN Türk",
           "link": "https://www.cnnturk.com/ekonomi/bakan-isikhandan-asgari-ucret-aciklamasi-3500841",
           "also_in": [
-            "Ekonomim",
             "Doğru Haber",
+            "Ekonomim",
             "Elips Haber",
             "Haberler",
             "Sözcü",
-            "Sözcü Gündem",
             "TRT Haber",
             "Ulusal Kanal",
+            "Sözcü Gündem",
             "Döviz"
-          ]
-        },
-        {
-          "title": "Bakan Işıkhan'dan asgari ücret açıklaması: Ortak aklı esas alacağız",
-          "source": "Haber Global",
-          "link": "https://haberglobal.com/gundem/bakan-isikhandan-asgari-ucret-aciklamasi-ortak-akli-esas-alacagiz-556219",
-          "also_in": [
-            "Karar",
-            "NTV",
-            "TürkInform"
           ]
         },
         {
@@ -112,39 +102,34 @@
           ]
         },
         {
+          "title": "Asgari ücrette ilk toplantının tarihi belli oldu",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/asgari-ucrette-ilk-toplanti-tarihi-belli-oldu-1833031",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
           "title": "Bakan Işıkhan'dan asgari ücret açıklaması: İlk toplantı 9 Aralık'ta yapılacak!",
           "source": "ABC Haber",
           "link": "https://abcgazetesi.com.tr/gundem/bakan-isikhandan-asgari-ucret-aciklamasi-ilk-toplanti-9-aralikta-yapilacak-879115",
           "also_in": []
         },
         {
-          "title": "Bakan Işıkhan'dan asgari ücret açıklaması: O tarihi işaret etti",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/ekonomi/bakan-isikhandan-asgari-ucret-aciklamasi-o-tarihi-isaret-etti-879112",
+          "title": "Yılmaz'dan emekli aylıklarında düzenleme mesajı: Yılbaşından önce tamamlamayı hedefliyoruz",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/yilmaz-dan-emekli-ayliklarinda-duzenleme-mesaji-yilbasindan-once-tamamlamayi-hedefliyoruz/961373",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Diplomatik ve Siyasi Hareketlilik",
+      "title": "Bölgesel Diplomasi ve F-35 Gelişmeleri",
       "meta_category": "Politika ve Diplomasi",
-      "summary": "Cumhurbaşkanı Erdoğan'ın DEM Parti heyetiyle görüşmesi ve Suriye ile ilişkilerin normalleşme süreci ön planda.",
+      "summary": "Suriye ile diplomatik ilişkilerin yeniden başlaması ve ABD'den F-35 sürecine dair gelen olumlu mesajlar dış politikada yoğun bir gün yaşattı.",
       "importance": 9,
       "story_count": 5,
       "stories": [
-        {
-          "title": "Cumhurbaşkanı Erdoğan, DEM Parti heyetini kabul etti",
-          "source": "CGTN Türk",
-          "link": "https://www.cgtnturk.com/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti-1",
-          "also_in": [
-            "Haber Global",
-            "Hürriyet",
-            "Polemik Haber",
-            "Sputnik",
-            "Yeni Şafak",
-            "TGRT Haber"
-          ]
-        },
         {
           "title": "Suriye'nin Ankara Büyükelçiliği 14 yıl aradan sonra faaliyetlerine başladı",
           "source": "CGTN Türk",
@@ -157,46 +142,14 @@
           ]
         },
         {
-          "title": "Bakan Uraloğlu: Bir sonraki yıl trenle inşallah Şam'a kadar ulaşmış olacağız",
-          "source": "Doğru Haber",
-          "link": "https://dogruhaber.com.tr/bakan-uraloglu-bir-sonraki-yil-trenle-insallah-sama-kadar-ulasmis-olacagiz",
+          "title": "Suriye'nin Ankara Büyükelçiliği 14 yıl aradan sonra yeniden açıldı",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/suriye-nin-ankara-buyukelciligi-14-yil-aradan-sonra-yeniden-acildi-3931912",
           "also_in": [
-            "Sabah",
-            "TRT Haber",
-            "Ulusal Kanal"
+            "Dokuz8 Haber",
+            "Haber 7",
+            "Sputnik"
           ]
-        },
-        {
-          "title": "Erdoğan DEM Parti heyetini kabul etti",
-          "source": "10Haber",
-          "link": "https://10haber.net/siyaset/erdogan-dem-parti-heyetini-kabul-etti-760410/",
-          "also_in": [
-            "Serbestiyet",
-            "Türkiye Gazetesi"
-          ]
-        },
-        {
-          "title": "Cumhurbaşkanı Erdoğan, DEM heyetini kabul etti",
-          "source": "İstiklal",
-          "link": "https://www.istiklal.com.tr/siyaset/cumhurbaskani-erdogan-dem-heyetini-kabul-etti-1112224h",
-          "also_in": [
-            "TRT Haber"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "F-35 ve Savunma Sanayii Gelişmeleri",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "ABD'den gelen F-35 açıklamaları ve yerli savunma sanayii projelerindeki üretim hedefleri dikkat çekiyor.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Trump açıkladı: \"Türkiye S-400'leri satacak, F-35 alacak\"",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/trump-acikladi-turkiye-s-400-leri-satacak-f-35-alacak--213645",
-          "also_in": []
         },
         {
           "title": "ABD Başkanı Trump’tan F35 açıklaması; “Türkiye’ye F-35’leri vereceğiz”",
@@ -207,15 +160,9 @@
           ]
         },
         {
-          "title": "Erdoğan, Trump’ın F-35 sözleri için ‘Hayırlı olsun’ dedi",
-          "source": "10Haber",
-          "link": "https://10haber.net/dunya/erdogan-trumpin-f-35-sozleri-icin-hayirli-olsun-dedi-760455/",
-          "also_in": []
-        },
-        {
-          "title": "TB2 ve AKINCI TİHA’nın yıllık üretim adetleri açıklandı; KIZILELMA’da hedef 100 adet!",
+          "title": "Trump: “Türkiye’ye F-35’leri vereceğiz”",
           "source": "DefenceTurk",
-          "link": "https://www.defenceturk.net/tb2-ve-akinci-tihanin-yillik-uretim-adetleri-aciklandi-kizilelmada-hedef-100-adet",
+          "link": "https://www.defenceturk.net/trump-turkiyeye-f-35leri-verecegiz",
           "also_in": []
         },
         {
@@ -227,55 +174,10 @@
       ]
     },
     {
-      "title": "Yapay Zeka ve Teknoloji Hamleleri",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Türkiye'nin yerli yapay zeka modeli BİLGE için tarih verildi ve küresel çapta yapay zeka çalışmaları hız kazandı.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "TÜRKSAT'tan yerli yapay zeka hamlesi: ATLAS ile veriler güvende",
-          "source": "Megabayt",
-          "link": "https://www.megabayt.com/teknoloji/turksattan-yerli-yapay-zeka-hamlesi-atlas-ile-veriler-guvende/104567",
-          "also_in": [
-            "Megabayt Teknoloji"
-          ]
-        },
-        {
-          "title": "Türkiye'nin yerli yapay zeka hamlesi BİLGE için tarih verildi: İşte tüm detaylar",
-          "source": "Megabayt",
-          "link": "https://www.megabayt.com/teknoloji/turkiyenin-yerli-yapay-zeka-hamlesi-bilge-icin-tarih-verildi-iste-tum-detaylar/104564",
-          "also_in": [
-            "Megabayt Teknoloji"
-          ]
-        },
-        {
-          "title": "TÜBİTAK'ın yerli yapay zeka modeli BİLGE için tarih açıklandı",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/tubitak-in-yerli-yapay-zeka-modeli-bilge-cikis-tarihi--213674",
-          "also_in": []
-        },
-        {
-          "title": "Erdoğan'dan yapay zeka açıklaması: Vicdanın yerini alamaz",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/erdogan-dan-yapay-zeka-aciklamasi-vicdanin-yerini-alamaz--213637",
-          "also_in": []
-        },
-        {
-          "title": "Alışverişi yapay zekâya danışanların oranı yüzde 31",
-          "source": "Türkiye Gazetesi",
-          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/gunluk-hayatin-yeni-yol-arkadasi-alisverisi-yapay-zekaya-danisanlarin-orani-yuzde-31-1832983",
-          "also_in": [
-            "Türkiye Gazetesi"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "UNESCO Kültürel Miras Listesi",
+      "title": "UNESCO Miras Listesi ve Kültürel Başarılar",
       "meta_category": "Kültür, Sanat ve Düşünce",
-      "summary": "Baklava, yoğurt ve keçe yapımı UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Listesi'ne girdi.",
-      "importance": 7,
+      "summary": "Baklava, keçe yapımı ve yoğurdun UNESCO Somut Olmayan Kültürel Miras Listesi'ne girmesi ülkede büyük bir sevinçle karşılandı.",
+      "importance": 8,
       "story_count": 5,
       "stories": [
         {
@@ -299,11 +201,11 @@
           ]
         },
         {
-          "title": "Türkiye'nin eşsiz 3 lezzeti daha UNESCO listesinde: Artık onlar da İnsanlığın Ortak Mirası!",
-          "source": "Haber 3",
-          "link": "https://www.haber3.com/video-galeri/haber/turkiyenin-essiz-3-lezzeti-daha-unesco-listesinde-artik-onlar-da-insanligin-ortak-mirasi-video-6270281",
+          "title": "Baklava, UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Listesi'nde",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/baklava-unesco-insanligin-somut-olmayan-kulturel-mirasi-listesinde-video-galerisi-2470822.htm",
           "also_in": [
-            "Haber 3"
+            "İnternet Haber"
           ]
         },
         {
@@ -315,10 +217,10 @@
       ]
     },
     {
-      "title": "Vefat Eden Ünlü İsimler",
+      "title": "Ünlü İsimlerin Vefatı",
       "meta_category": "Magazin ve Eğlence",
-      "summary": "Dünyaca ünlü yatırımcı Warren Buffett ve efsane aktör Michael Caine'in hayatını kaybetmesi dünyada yankı uyandırdı.",
-      "importance": 7,
+      "summary": "Warren Buffett ve efsane aktör Michael Caine'in vefatı dünya basınında geniş yer buldu.",
+      "importance": 8,
       "story_count": 5,
       "stories": [
         {
@@ -356,57 +258,57 @@
       ]
     },
     {
-      "title": "İmamoğlu'nun Belçika Diploması Tartışması",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "Boğaziçi ve ODTÜ'nün, İmamoğlu'nun diploma aldığı VUB ile iş birliklerini askıya alması siyasi tartışmaları alevlendirdi.",
+      "title": "Yapay Zeka ve Siber Güvenlik Hamleleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin yerli yapay zeka hamlesi BİLGE ve küresel ölçekte yapay zeka tabanlı siber güvenlik tehditleri üzerine yoğun tartışmalar yaşandı.",
       "importance": 7,
       "story_count": 5,
       "stories": [
         {
-          "title": "Boğaziçi Üniversitesi, Belçika'daki Vrije Universiteit Brussel ile tüm ikili işbirliklerini askıya aldı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/gundem/bogazici-universitesi-belcikadaki-vrije-universiteit-brussel-ile-tum-ikili-isbirliklerini-askiya-aldi/4145777",
+          "title": "TÜRKSAT'tan yerli yapay zeka hamlesi: ATLAS ile veriler güvende",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/turksattan-yerli-yapay-zeka-hamlesi-atlas-ile-veriler-guvende/104567",
           "also_in": [
-            "Haberet"
+            "Megabayt Teknoloji"
           ]
         },
         {
-          "title": "ODTÜ, İmamoğlu'nun diploma aldığı VUB ile iş birliklerini askıya aldı",
-          "source": "Artı Gerçek",
-          "link": "https://artigercek.com/politika/odtu-imamoglunun-diploma-aldigi-vub-ile-is-birliklerini-askiya-aldi-353381h",
+          "title": "Türkiye'nin yerli yapay zeka hamlesi BİLGE için tarih verildi: İşte tüm detaylar",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/turkiyenin-yerli-yapay-zeka-hamlesi-bilge-icin-tarih-verildi-iste-tum-detaylar/104564",
           "also_in": [
-            "BHA"
+            "Megabayt Teknoloji"
           ]
         },
         {
-          "title": "Boğaziçi Üniversitesi, İmamoğlu’nun diploma aldığı üniversiteyle iş birliğini bitirdi",
-          "source": "CGTN Türk",
-          "link": "https://www.cgtnturk.com/bogazici-universitesi-imamoglunun-diploma-aldigi-universiteyle-is-birligini-bitirdi",
+          "title": "Yapay zekada korkutan hız: İngiltere'nin en zorlu siber testini 5 saatte geçti",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/yapay-zekada-korkutan-hiz-ingilterenin-en-zorlu-siber-testini-5-saatte-gecti/104553",
           "also_in": [
-            "Karar"
+            "Megabayt Teknoloji"
           ]
         },
         {
-          "title": "ODTÜ İmamoğlu’na diploma veren üniversiteyle iş birliğini askıya aldı",
-          "source": "Fayn",
-          "link": "https://www.fayn.press/odtu-imamogluna-diploma-veren-universiteyle-is-birligini-askiya-aldi/",
-          "also_in": [
-            "Ulusal Post"
-          ]
-        },
-        {
-          "title": "ODTÜ'den sonra Boğaziçi Üniversitesi de İmamoğlu'nun diplomasını aldığı VUB ile ilişkileri kesti!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/gundem/odtuden-sonra-bogazici-universitesi-de-imamoglunun-diplomasini-aldigi-vub-ile-ilis-879103",
+          "title": "OpenAI'ın yapay zekası İngiltere’nin en zor siber güvenlik testini 5 saatte geçti",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/ingiltere-nin-en-zor-siber-guvenlik-testi-openai-a-5-saat-dayandi--213675",
           "also_in": []
+        },
+        {
+          "title": "Cumhurbaşkanı Yardımcısı Yılmaz: \"10 bin ileri düzey yapay zeka uzmanı ve 100 bin yapay zeka uygulama profesyoneli yetiştirmeyi hedefliyoruz\"",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/cumhurbaskani-yardimcisi-yilmaz-10-bin-ileri-duzey-yapay-zeka-uzmani-ve-100-bin-yapay-zeka-uygulama-profesyoneli-yetistirmeyi-hedefliyoruz-1042233.html",
+          "also_in": [
+            "Haberler"
+          ]
         }
       ]
     },
     {
-      "title": "Ziraat Türkiye Kupası Heyecanı",
+      "title": "Spor Dünyasında Ziraat Türkiye Kupası",
       "meta_category": "Spor",
-      "summary": "Kupada 4. tur maçları oynanıyor, birçok takım bir üst tura çıkmak için kıyasıya mücadele ediyor.",
-      "importance": 6,
+      "summary": "Ziraat Türkiye Kupası'nda oynanan maçlarda sürpriz sonuçlar ve farklı galibiyetler dikkat çekti.",
+      "importance": 7,
       "story_count": 5,
       "stories": [
         {
@@ -433,48 +335,79 @@
           "also_in": []
         },
         {
-          "title": "Youssoufa Moukoko hat-trick yaptı, Arca Çorum FK Ziraat Türkiye Kupası'nda turladı!",
+          "title": "Samsunspor Ziraat Türkiye Kupası'nda Eskişehir Anadolu SF'yi mağlup etti!",
           "source": "A Spor",
-          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/02/youssoufa-moukoko-hat-trick-yapti-arca-corum-fk-ziraat-turkiye-kupasinda-turladi",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/02/samsunspor-ziraat-turkiye-kupasinda-eskisehir-anadolu-sfyi-maglup-etti",
           "also_in": []
         },
         {
-          "title": "Ziraat Türkiye Kupası'nda 4. tur ilk gününde 8 maç oynandı",
+          "title": "Youssoufa Moukoko hat-trick yaptı, Arca Çorum FK Ziraat Türkiye Kupası'nda turladı!",
           "source": "A Spor",
-          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/01/ziraat-turkiye-kupasinda-4-tur-ilk-gununde-8-mac-oynandi",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/02/youssoufa-moukoko-hat-trick-yapti-arca-corum-fk-ziraat-turkiye-kupasinda-turladi",
           "also_in": []
         }
       ]
     },
     {
-      "title": "İstanbul ve Türkiye'de Hava Durumu",
-      "meta_category": "Doğa, Çevre ve İklim",
-      "summary": "Yurtta etkili olan kar yağışı ve fırtına ulaşımı olumsuz etkilerken, soğuk hava dalgası uyarıları yapılıyor.",
+      "title": "İmamoğlu'nun Diplomasına Yönelik Tartışmalar",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "İBB Başkanı İmamoğlu'nun diplomasına ilişkin üniversitelerin aldığı kararlar ve siyasilerin bu konudaki açıklamaları tartışılmaya devam ediyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "İmamoğlu’nun diploma aldığı üniversitenin rektöründen yeni açıklama",
+          "source": "Açık Gazete",
+          "link": "https://acikgazete.com/turkiye/imamoglunun-diploma-aldigi-universitenin-rektorunden-yeni-aciklama/",
+          "also_in": [
+            "Tele2"
+          ]
+        },
+        {
+          "title": "ODTÜ'nün İmamoğlu'nun diplomasına ilişkin kararına Özgür Özel cephesinden tepki",
+          "source": "F5 Haber",
+          "link": "https://www.f5haber.com/siyaset/odtunun-imamoglunun-diplomasina-iliskin-kararina-ozgur-ozel-cephesinden-tepki-7003980",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "ODTÜ İmamoğlu’na diploma veren üniversiteyle iş birliğini askıya aldı",
+          "source": "Fayn",
+          "link": "https://www.fayn.press/odtu-imamogluna-diploma-veren-universiteyle-is-birligini-askiya-aldi/",
+          "also_in": [
+            "Ulusal Post"
+          ]
+        },
+        {
+          "title": "Bakan Tekin’den İmamoğlu’nun diplomasına ilişkin açıklama: \"Geçerliliği yok\"",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6012155/bakan-tekin-den-imamoglu-nun-diplomasina-iliskin-aciklama-gecerliligi-yok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "also_in": [
+            "Dokuz8 Haber"
+          ]
+        },
+        {
+          "title": "Dervişoğlu: İnsanlar, gaspedilmiş hakları nedeniyle yurtdışından diploma almak zorunda bırakılıyor",
+          "source": "10Haber",
+          "link": "https://10haber.net/siyaset/dervisoglu-insanlar-gaspedilmis-haklari-nedeniyle-yurtdisindan-diploma-almak-zorunda-birakiliyor-760459/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kışın Etkisi ve Ulaşım Kazaları",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Yurt genelinde etkisini artıran kar yağışı ve soğuk hava, ulaşımda aksamalara ve üzücü trafik kazalarına yol açtı.",
       "importance": 6,
       "story_count": 5,
       "stories": [
         {
-          "title": "Gökçeada ve Bozcaada hatlarında bazı feribot seferlerine fırtına engeli",
-          "source": "CGTN Türk",
-          "link": "https://www.cgtnturk.com/gokceada-ve-bozcaada-hatlarinda-bazi-feribot-seferlerine-firtina-engeli",
+          "title": "Yedigöller'de araçtan fırlayan kadın öldü: Yaralı sürücü yardım bulmak için 6 saat yürüdü",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/3-sayfa/yedigollerde-aractan-firlayan-kadin-oldu-yarali-surucu-yardim-bulmak-icin-6-saat-yurudu-111573",
           "also_in": [
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "İstanbul Boğazı'nı fırtına vurdu: 39 gemi beklemiyor, karaya oturan gemide mahsur kalanlar var",
-          "source": "Haber 3",
-          "link": "https://www.haber3.com/video-galeri/haber/istanbul-bogazini-firtina-vurdu-39-gemi-beklemiyor-karaya-oturan-gemide-mahsur-kalanlar-var-video-6270274",
-          "also_in": [
-            "Haber 3"
-          ]
-        },
-        {
-          "title": "Edirne'de kar etkisini artırırken Selimiye Camisi karla güzel görüntüler oluşturdu",
-          "source": "İşçi Haber",
-          "link": "https://www.iscihaber.net/gundem/edirnede-kar-etkisini-artirirken-selimiye-camisi-karla-guzel-goruntuler-olusturdu/287214",
-          "also_in": [
-            "Haberler"
+            "Yeni Akit"
           ]
         },
         {
@@ -486,83 +419,52 @@
           ]
         },
         {
-          "title": "Türkiye'ye yeni soğuk hava dalgası geliyor: 7 Aralık'a dikkat!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/gundem/turkiyeye-yeni-soguk-hava-dalgasi-geliyor-7-aralika-dikkat-879094",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Spotify Wrapped 2026",
-      "meta_category": "Magazin ve Eğlence",
-      "summary": "Yılın en çok dinlenen sanatçılarını ve müzik tercihlerini içeren Spotify Wrapped 2026 listeleri yayınlandı.",
-      "importance": 5,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Müzik zevkiniz karakterinizi ele veriyor: Spotify Wrapped 2026 yayında",
-          "source": "Megabayt",
-          "link": "https://www.megabayt.com/teknoloji/muzik-zevkiniz-karakterinizi-ele-veriyor-spotify-wrapped-2026-yayinda/104569",
-          "also_in": [
-            "Megabayt Teknoloji"
-          ]
-        },
-        {
-          "title": "Spotify Wrapped 2026 yayınlandı",
-          "source": "Webrazzi",
-          "link": "https://webrazzi.com/2026/12/02/spotify-wrapped-2026-yayinlandi/",
-          "also_in": [
-            "Haber Global"
-          ]
-        },
-        {
-          "title": "YouTube ve YouTube Music 2026 özetleri yayınlandı: İşte yenilikler",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/youtube-ve-youtube-music-2026-ozetleri-yayinlandi--213640",
-          "also_in": []
-        },
-        {
-          "title": "Spotify Wrapped 2026 yayınlandı: İşte müzik raporuna bakmanın yolu",
+          "title": "Kar yağışı nedeniyle bir ilçede eğitime ara verildi",
           "source": "Sözcü",
-          "link": "https://www.sozcu.com.tr/spotify-wrapped-2026-yayinlandi-iste-muzik-raporuna-bakmanin-yolu-p386197",
+          "link": "https://www.sozcu.com.tr/kar-yagisi-nedeniyle-bir-ilcede-egitime-ara-verildi-p386227",
           "also_in": [
             "Sözcü Gündem"
           ]
         },
         {
-          "title": "Spotify Wrapped 2026 Açıklandı! Türkiye'de Zirve El Değiştirdi, İşte İlk 5!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/kultur-sanat/spotify-wrapped-2026-aciklandi-turkiyede-zirve-el-degistirdi-iste-ilk-5-879101",
+          "title": "Bazı illerde kar etkili oluyor",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/bazi-illerde-kar-etkili-oluyor/4145816",
+          "also_in": []
+        },
+        {
+          "title": "'Soğuk hava kalbin çalışma yükünü artırıyor'",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/soguk-hava-kalbin-calisma-yukunu-artiriyor",
           "also_in": []
         }
       ]
     }
   ],
   "artwork": {
-    "title": "The Gates",
-    "artist": "Christo and Jeanne-Claude",
-    "year": "2005",
-    "form": "enstalasyon",
-    "medium": "Vinyl, steel, fabric",
-    "location": "Central Park, New York",
-    "description": "Siyasi hareketliliğin ve geçiş süreçlerinin getirdiği belirsizliği, açık kapılar ve umut dolu bir yolculuk metaforuyla birleştiriyor; değişime duyulan beklentiyi vurguluyor.",
+    "title": "The Ancient of Days",
+    "artist": "William Blake",
+    "year": "1794",
+    "form": "resim",
+    "medium": "Watercolor and etching",
+    "location": "British Museum, London",
+    "description": "UNESCO mirası ve kültürel köklerimize duyulan saygıyı, evrenin ölçümü ve bilgeliğin inşası temasıyla birleştiriyor. Tarihin derinliklerinden gelen bu imgeler, günümüzün diplomatik ve teknolojik arayışlarına mitolojik bir derinlik katıyor.",
     "verified": true,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Gates",
-    "wikipedia_extract": "The Gates was a site-specific work of art by Bulgarian artist Christo Yavacheff and French artist Jeanne-Claude, known jointly as Christo and Jeanne-Claude. The artists installed 7,503 steel \"gates\" along 23 miles (37 km) of pathways in Central Park in New York City. From each gate hung a panel of deep saffron-colored nylon fabric. The exhibit ran from February 12 through February 27, 2005.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/The_Gates%2C_a_site-specific_work_of_art_by_Christo_and_Jeanne-Claude_in_Central_Park%2C_New_York_City_LCCN2011633978.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Christo_and_Jeanne-Claude"
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Ancient_of_Days",
+    "wikipedia_extract": "The Ancient of Days is a design by William Blake, originally published as the frontispiece to the 1794 work Europe a Prophecy. It draws its name from one of God's titles in the Book of Daniel and shows Urizen crouching in a circular design with a cloud-like background. His outstretched hand holds a compass over the darker void below. The same concept of a crouching figure holding a compass was used by Blake in his Newton, completed the next year. As noted in Alexander Gilchrist's 1863 book, Life of William Blake, the design of The Ancient of Days was \"a singular favourite with Blake and as one it was always a happiness to him to copy\". As such there are many versions of the work extant, including one completed for Frederick Tatham only weeks before Blake's death.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Europe_a_Prophecy_copy_K_plate_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/William_Blake"
   },
   "music": {
-    "title": "True Love Waits",
-    "artists": "Radiohead",
-    "album": "A Moon Shaped Pool",
-    "duration": "4:43",
-    "spotify_url": "https://open.spotify.com/track/07XaOyTS5hyaWiUK1Bc3bR",
-    "spotify_id": "07XaOyTS5hyaWiUK1Bc3bR",
-    "album_image": "https://i.scdn.co/image/ab67616d0000b27345643f5cf119cbc9d2811c22",
-    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/07XaOyTS5hyaWiUK1Bc3bR\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "title": "Roads",
+    "artists": "Portishead",
+    "album": "Dummy",
+    "duration": "5:03",
+    "spotify_url": "https://open.spotify.com/track/2sW8fmnISifQTRgnRrQTYW",
+    "spotify_id": "2sW8fmnISifQTRgnRrQTYW",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273dc20397b139223620af148f6",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/2sW8fmnISifQTRgnRrQTYW\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
     "preview_url": null
   },
-  "curator_statement": "Türkiye'nin savunma sanayiindeki yükselişi ve kültürel mirasın evrensel tesciliyle gelen gurur, bugün ekonomik zorlukların getirdiği soğuk bir sisle harmanlanarak tekinsiz bir beklenti iklimi yaratıyor. Christo ve Jeanne-Claude'un Central Park'a yerleştirdiği o turuncu kapılar, tıpkı ülkemizin diplomatik ve teknolojik eşikleri gibi, belirsizliğin ortasında yeni bir geçişin imkanını fısıldıyor. Radiohead'in True Love Waits parçası ise bu geçişin melodik bir izdüşümü olarak, ekonomik endişelerin ağırlığı altında ezilen ruhlarımıza, bekleyişin aslında en saf ve en melankolik eylem olduğunu hatırlatıyor. Yapay zekanın hızla değiştirdiği gerçekliğimizde, tıpkı o kumaşların rüzgarda savruluşu gibi, hem geçmişin mirasına tutunuyor hem de meçhul bir geleceğin kapısını aralıyoruz. Bu kürasyon, gurur ile kaygının, somut başarılar ile dokunulamayan umutların kesiştiği o ince çizgide, hepimizi ortak bir bekleyişin sessiz şahidi olmaya davet ediyor."
+  "curator_statement": "Güne başlarken üzerimize çöken temkinli atmosfer, hem kadim kültürel mirasımızın gurur verici yankılarını hem de yarının ekonomik ve diplomatik belirsizliklerinin getirdiği o ağır sessizliği taşıyor. William Blake’in Ancient of Days eseri, evreni bir pergelin keskin uçlarıyla ölçen Urizen figürüyle, tam da bu geçiş dönemindeki kontrollü ve hesapçı ruh halimizi somutlaştırıyor. Portishead’in Roads parçası, bu sinematik yalnızlığa eşlik eden melankolik ritmiyle, kışın soğuğuyla değişen iklimin ve teknolojik dönüşümün getirdiği tekinsizliği derin bir içsel yolculuğa dönüştürüyor. Sanatın tarihsel derinliği ile müziğin modern hüznü arasında kurulan bu köprüde, belirsizliğin ortasında dengede kalmaya çalışan bir toplumun sessiz çabası saklı. Bugün, elimizdeki pergelle geleceğin sınırlarını çizerken, geçmişin ışığı ve değişimin ağırlığı arasında temkinli bir yürüme disiplini sergiliyoruz."
 }
