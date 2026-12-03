@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-03",
+  "date_human": "03 December 2026",
+  "generated_at": "2026-12-03T01:31:14.120103+00:00",
+  "stats": {
+    "feeds_collected": 287,
+    "news_total": 4975,
+    "news_analyzed": 611,
+    "clusters": 7
+  },
+  "mood": {
+    "description": "Türkiye, yoğun bir siyasi polemik ve diplomatik hareketlilikle güne başlarken, teknolojik atılımlar ve kültürel mirasın tesciliyle gururlu, ekonomik belirsizlikler ve sert kış koşullarıyla ise teyakkuz halinde bir atmosfer yaşıyor.",
+    "dominant_emotion": "Gergin",
+    "key_themes": [
+      "Siyasi diplomasi ve dış politika (F-35, Suriye, AB)",
+      "Yapay zeka ve dijitalleşme hamleleri",
+      "Kültürel miras ve UNESCO tescilleri",
+      "Ekonomik zorluklar ve asgari ücret beklentileri",
+      "Kış şartları ve doğal afetler"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-03",
+        "code": 3,
+        "temp_max": 12.2,
+        "temp_min": 7.3
+      },
+      {
+        "date": "2026-12-04",
+        "code": 3,
+        "temp_max": 13.1,
+        "temp_min": 6.3
+      },
+      {
+        "date": "2026-12-05",
+        "code": 3,
+        "temp_max": 12.2,
+        "temp_min": 5.5
+      },
+      {
+        "date": "2026-12-06",
+        "code": 61,
+        "temp_max": 9.6,
+        "temp_min": 5.4
+      },
+      {
+        "date": "2026-12-07",
+        "code": 2,
+        "temp_max": 7.4,
+        "temp_min": 2.6
+      },
+      {
+        "date": "2026-12-08",
+        "code": 3,
+        "temp_max": 8.5,
+        "temp_min": 1.8
+      },
+      {
+        "date": "2026-12-09",
+        "code": 1,
+        "temp_max": 10.6,
+        "temp_min": 1.7
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Siyasi Diploma ve F-35 Polemiği",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "İmamoğlu'nun diploması üzerine yürütülen tartışmalar ve Erdoğan-Özel arasındaki 'soyguncu' polemiği, ABD ile F-35 görüşmeleriyle birlikte siyasi gündemi domine ediyor.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Erdoğan ile Özel arasında 'okutma' polemiği",
+          "source": "Artı Gerçek",
+          "link": "https://artigercek.com/politika/erdogan-ile-ozel-arasinda-okutma-polemigi-353401h",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Erdoğan'dan Özgür Özel'e 'veli' yanıtı: 'Soyguncuları bu millete okutamazsınız'",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6012179/erdogan-dan-ozgur-ozel-e-veli-yaniti-soygunculari-bu-millete-okutamazsiniz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "also_in": [
+            "Dokuz8 Haber"
+          ]
+        },
+        {
+          "title": "İmamoğlu’nun diploma tartışmasında yeni ayrıntı! Özel’den üniversite açıklaması!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/imamoglunun-diploma-tartismasinda-yeni-ayrinti-ozelden-universite-aciklamasi-879161",
+          "also_in": []
+        },
+        {
+          "title": "ABD'den Türkiye'ye F-35 satışı hazırlığı! Başkan Erdoğan: Hayırlı olsun",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/02/abdden-turkiyeye-f-35-satisi-hazirligi-baskan-erdogan-hayirli-olsun",
+          "also_in": []
+        },
+        {
+          "title": "Sipariş diplomada kirli ittifak: Özgür Özel ve Ekrem İmamoğlu eliyle Türkiye’ye Avrupa tezgahı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/02/ozgur-ozel-ve-ekrem-imamoglu-eliyle-turkiyeye-avrupa-tezgahi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Asgari Ücret ve Ekonomi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Asgari ücret tespit süreci için ilk toplantı tarihleri belli olurken, sendikalar zam beklentilerini ve hayat pahalılığını gündeme getiriyor.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Bakan Işıkhan'dan asgari ücret açıklaması",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/ekonomi/bakan-isikhandan-asgari-ucret-aciklamasi-haberi-934972",
+          "also_in": [
+            "Sözcü",
+            "Sözcü Gündem",
+            "TRT Haber",
+            "Ulusal Kanal",
+            "Döviz"
+          ]
+        },
+        {
+          "title": "Asgari ücrette ilk toplantı tarihi belli oldu",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/gundem/asgari-ucrette-ilk-toplanti-tarihi-belli-oldu-111554",
+          "also_in": [
+            "Bloomberg HT",
+            "Foreks"
+          ]
+        },
+        {
+          "title": "Bakan Işıkhan'dan asgari ücret açıklaması: ''Çalışanlarımızın refahını gözeteceğiz''",
+          "source": "F5 Haber",
+          "link": "https://www.f5haber.com/ekonomi/bakan-isikhandan-asgari-ucret-aciklamasi-calisanlarimizin-refahini-gozetecegiz-7004004",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "Asgari ücret için ilk toplantı tarihi belli oldu",
+          "source": "Veryansın TV",
+          "link": "https://www.veryansintv.com/asgari-ucret-icin-ilk-toplanti-tarihi-belli-oldu-2",
+          "also_in": [
+            "Sözcü Ekonomi"
+          ]
+        },
+        {
+          "title": "Asgari ücretliye yılda iki zam talebi! DİSK 2027 için beklentisini açıkladı",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/ekonomi/asgari-ucretliye-yilda-iki-zam-talebi-disk-2027-icin-beklentisini-acikladi-879176",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kültürel Mirasın UNESCO Tescili",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Türkiye'nin baklava, keçe ve yoğurt yapımı gibi geleneksel değerleri UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Listesi'ne alındı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Baklava UNESCO İnsanlık Mirası listesine girdi",
+          "source": "BBC Türkçe",
+          "link": "https://www.bbc.com/turkce/articles/cm15e7d1xvlvo?at_medium=RSS&at_campaign=rss",
+          "also_in": [
+            "Evrensel"
+          ]
+        },
+        {
+          "title": "UNESCO’dan Türkiye’ye kültürel miras müjdesi: Baklava, keçe ve yoğurt listede",
+          "source": "Bir Gazete",
+          "link": "https://www.birgazete.com/gundem/unescodan-turkiyeye-kulturel-miras-mujdesi-baklava-kece-ve-yogurt-listede/369151/",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "Türkiye'nin eşsiz 3 lezzeti daha UNESCO listesinde: Artık onlar da İnsanlığın Ortak Mirası!",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/turkiyenin-essiz-3-lezzeti-daha-unesco-listesinde-artik-onlar-da-insanligin-ortak-mirasi-video-6270281",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Baklava, UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Listesi'nde",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/baklava-unesco-insanligin-somut-olmayan-kulturel-mirasi-listesinde-video-galerisi-2470822.htm",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "Geleneksel yoğurt yapımı UNESCO listesinde! Bakan Ersoy duyurdu: Baklava ve keçenin ardından yeni tescil",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/02/geleneksel-yogurt-yapimi-unesco-listesine-kaydedildi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İstanbul'da Fırtına ve Kış Koşulları",
+      "meta_category": "Doğa, Çevre ve İklim",
+      "summary": "İstanbul Boğazı'nı etkileyen fırtına nedeniyle gemiler karaya otururken, yurt genelinde kar yağışı ulaşımı ve eğitimi aksatıyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Sarıyer açıklarında kargo gemisi karaya oturdu: 10 denizci mahsur kaldı",
+          "source": "Bir Gazete",
+          "link": "https://www.birgazete.com/gundem/sariyer-aciklarinda-kargo-gemisi-karaya-oturdu-10-denizci-mahsur-kaldi/369140/",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "İstanbul Boğazı'nı fırtına vurdu: 39 gemi beklemiyor, karaya oturan gemide mahsur kalanlar var",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/istanbul-bogazini-firtina-vurdu-39-gemi-beklemiyor-karaya-oturan-gemide-mahsur-kalanlar-var-video-6270274",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Edirne'de kar yağışı kazayı beraberinde getirdi: İki otomobil çarpıştı",
+          "source": "Haber 7",
+          "link": "https://www.haber7.com/guncel/haber/3681789-edirnede-kar-yagisi-kazayi-beraberinde-getirdi-iki-otomobil-carpisti",
+          "also_in": [
+            "OdaTV"
+          ]
+        },
+        {
+          "title": "Kar yağışı okulları tatil ettirdi: 3 Aralık Perşembe eğitime ara verilen il ve ilçeler",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/kar-yagisi-okullari-tatil-ettirdi-3-aralik-persembe-egitime-ara-verilen-il-ve-ilceler-foto-galerisi-2470855.htm",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "İstanbul'da fırtına kargo gemisini karaya oturttu! 10 mürettebat tahliye istedi",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/02/sariyerde-78-metrelik-kuru-yuk-gemisi-karaya-oturdu",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Teknoloji Hamleleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin yerli yapay zeka hamlesi BİLGE ve eğitim odaklı yapay zeka projeleri öne çıkarken, globalde yapay zeka güvenliği tartışılıyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "TÜRKSAT'tan yerli yapay zeka hamlesi: ATLAS ile veriler güvende",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/turksattan-yerli-yapay-zeka-hamlesi-atlas-ile-veriler-guvende/104567",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "Türkiye'nin yerli yapay zeka hamlesi BİLGE için tarih verildi: İşte tüm detaylar",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/turkiyenin-yerli-yapay-zeka-hamlesi-bilge-icin-tarih-verildi-iste-tum-detaylar/104564",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "Cumhurbaşkanı Yardımcısı Yılmaz: 10 bin ileri düzey yapay zeka uzmanı ve 100 bin yapay zeka uygulama profesyoneli yetiştirmeyi hedefliyoruz",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/cumhurbaskani-yardimcisi-yilmaz-10-bin-ileri-duzey-yapay-zeka-uzmani-ve-100-bin-yapay-zeka-uygulama-profesyoneli-yetistirmeyi-hedefliyoruz-1042233.html",
+          "also_in": [
+            "Haberler"
+          ]
+        },
+        {
+          "title": "Yerli yapay zekâ BİLGE erişime açılıyor",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/egitim/sifirdan-egitildi-yerli-yapay-zeka-bilge-erisime-aciliyor-1833198",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "Apple'dan yapay zeka araştırması: Sağlık verileri mercek altında... 200 bin gönüllü aranıyor!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/bilim-teknoloji/appledan-yapay-zeka-arastirmasi-saglik-verileri-mercek-altinda-200-bin-go-879147",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Arda Güler'in Real Madrid'deki Başarısı",
+      "meta_category": "Spor",
+      "summary": "Milli futbolcu Arda Güler, Real Madrid formasıyla gösterdiği performansla dünya basınında ve Türkiye'de geniş yankı uyandırdı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Real Madrid'in farklı galibiyetinde Arda Güler'den resital",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-real-madridin-farkli-galibiyetinde-arda-gulerden-resital-434072",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Real Madrid Arda Güler'in şovuyla kazandı! 1 gol ve 2 asist",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/futbol/2026/12/02/real-madrid-arda-gulerin-sovuyla-kazandi-1-gol-ve-2-asist",
+          "also_in": []
+        },
+        {
+          "title": "Arda Güler'den muhteşem frikik golü! Kaleciyi çaresiz bıraktı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/futbol/2026/12/02/arda-gulerden-muhtesem-frikik-golu-kaleciyi-caresiz-birakti",
+          "also_in": []
+        },
+        {
+          "title": "Arda Güler, Real Madrid'de gecenin yıldızı oldu: Frikik golü ve 2 asist",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/arda-guler-real-madridde-gecenin-yildizi-oldu-frikik-golu-ve-2-asist-2470853h.htm",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "Arda Güler'den Real Sociedad karşısında unutulmaz performans! 12 dakikada 3 gole imza attı!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/spor/arda-gulerden-real-sociedad-karsisinda-unutulmaz-performans-12-dakikada-3-gole-imza-879157",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Warren Buffett'ın Vefatı",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Dünyanın en ünlü yatırımcılarından Warren Buffett 96 yaşında hayatını kaybetti, iş dünyasında büyük üzüntü yarattı.",
+      "importance": 6,
+      "story_count": 3,
+      "stories": [
+        {
+          "title": "Warren Buffett, 96 yaşında hayatını kaybetti",
+          "source": "Webrazzi",
+          "link": "https://webrazzi.com/2026/12/02/warren-buffett-96-yasinda-hayatini-kaybetti/",
+          "also_in": [
+            "Mynet"
+          ]
+        },
+        {
+          "title": "96 Yaşında Hayatını Kaybeden Warren Buffett'in Pek Bilinmeyen Yönleri - Ekşi Şeyler",
+          "source": "Ekşi Şeyler",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSmlaQV9pdlFhMUxVOEJSZENaNnE5YVZLQ1A5TjdBcUdvcG8zTXN6VlJfWGppbFJMcDJSMVh4Z242SDdkdW02eWs1ZDlRa1FqMEdybjg2LUpERTU5WTNyMnJyQ2k5MVNNQUEwd3pPS0ZIYXh5V0VXX2pqNlM2OHpuQ3BNVXROdEhiWmNMcnE2UkVIOGJFU3c?oc=5",
+          "also_in": []
+        },
+        {
+          "title": "Duayen yatırımcı Warren Buffett hayatını kaybetti",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/duayen-yatirimci-warren-buffett-hayatini-kaybetti-3796262",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Third of May 1808",
+    "artist": "Francisco Goya",
+    "year": "1814",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "Museo del Prado, Madrid",
+    "description": "Toplumsal gerginlik, savunmasızlık ve otoriteyle olan sert çatışmayı merkeze alan eser, bugünün siyasi polemiklerinin ve toplumsal huzursuzlukların yarattığı baskın gerginliği yansıtıyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Third_of_May_1808",
+    "wikipedia_extract": "The Third of May 1808 in Madrid and also known, in Spanish, as El tres de mayo de 1808 en Madrid or Los fusilamientos de la montaña del Príncipe Pío, or Los fusilamientos del tres de mayo, is a painting completed in 1814 by the Spanish painter Francisco Goya. In the work, Goya sought to commemorate Spanish resistance to Napoleon's armies during the occupation of Madrid in 1808 at the start of the Peninsular War. Along with its companion piece of the same size, The Second of May 1808, it was commissioned by the provisional government of Spain at Goya's own suggestion shortly after the ousting of the French occupation and the restoration of King Ferdinand VII.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg/3840px-El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Francisco_Goya"
+  },
+  "music": {
+    "title": "Idiots Rule",
+    "artists": "Jane's Addiction",
+    "album": "Nothing's Shocking",
+    "duration": "3:01",
+    "spotify_url": "https://open.spotify.com/track/51Nh6X9tfaBLQF3YyK6s2A",
+    "spotify_id": "51Nh6X9tfaBLQF3YyK6s2A",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b2736253200d8b0f566f252fc3c4",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/51Nh6X9tfaBLQF3YyK6s2A\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Bugünün atmosferi, diplomasinin keskin koridorları ile ekonomik belirsizliğin soğuk nefesi arasında sıkışmış, adeta bir barut fıçısı gibi gergin ve teyakkuza zorlayan bir ritimle atıyor. Francisco Goya’nın 3 Mayıs 1808 tablosu, iktidarın soğuk namluları karşısında insan onurunun savunmasız ama sarsılmaz duruşunu hatırlatırken, Jane’s Addiction’ın kaotik tınıları bu tarihsel trajediyi günümüzün dijitalleşen ve teknolojik hırslarla şekillenen çarpık gerçekliğine taşıyor. Kültürel mirasımızın kadim sessizliği, bugün siyasetin gürültülü polemikleri ve geçim derdinin sert kış koşullarıyla çatışarak ruhumuzda huzursuz bir yankı uyandırıyor. İnsanlık, tarih boyunca olduğu gibi bugün de bir yanda büyük atılımların vaadi diğer yanda ise hayatta kalma mücadelesinin acımasızlığı arasında, bir uçurumun kenarında dengesini bulmaya çalışıyor. Bu karmaşa içinde sanat, hem bir uyarı levhası hem de bu kaotik düzenin içinde kaybolmamak için tutunduğumuz son fener görevi görüyor."
+}
