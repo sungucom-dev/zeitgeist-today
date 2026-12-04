@@ -1,22 +1,21 @@
 {
-  "date": "2026-12-03",
-  "date_human": "03 December 2026",
-  "generated_at": "2026-12-03T01:31:14.120103+00:00",
+  "date": "2026-12-04",
+  "date_human": "04 December 2026",
+  "generated_at": "2026-12-04T01:30:55.825760+00:00",
   "stats": {
-    "feeds_collected": 287,
-    "news_total": 4975,
-    "news_analyzed": 611,
-    "clusters": 7
+    "feeds_collected": 288,
+    "news_total": 5007,
+    "news_analyzed": 616,
+    "clusters": 10
   },
   "mood": {
-    "description": "Türkiye, yoğun bir siyasi polemik ve diplomatik hareketlilikle güne başlarken, teknolojik atılımlar ve kültürel mirasın tesciliyle gururlu, ekonomik belirsizlikler ve sert kış koşullarıyla ise teyakkuz halinde bir atmosfer yaşıyor.",
-    "dominant_emotion": "Gergin",
+    "description": "Türkiye, Çorum'da meydana gelen 5.5 büyüklüğündeki depremin yarattığı tedirginlik ve bir dizi ekonomik/güvenlik odaklı gündem maddesiyle oldukça hareketli ve temkinli bir gün geçiriyor.",
+    "dominant_emotion": "Tedirginlik",
     "key_themes": [
-      "Siyasi diplomasi ve dış politika (F-35, Suriye, AB)",
-      "Yapay zeka ve dijitalleşme hamleleri",
-      "Kültürel miras ve UNESCO tescilleri",
-      "Ekonomik zorluklar ve asgari ücret beklentileri",
-      "Kış şartları ve doğal afetler"
+      "Deprem ve Doğal Afetler",
+      "Savunma Sanayii ve İhracat Başarıları",
+      "Yapay Zeka ve Siber Güvenlik Riskleri",
+      "Ekonomi, Enflasyon ve Finansal Düzenlemeler"
     ]
   },
   "weather": {
@@ -25,383 +24,508 @@
     "longitude": 27.1287,
     "days": [
       {
-        "date": "2026-12-03",
-        "code": 3,
-        "temp_max": 12.2,
-        "temp_min": 7.3
-      },
-      {
         "date": "2026-12-04",
         "code": 3,
         "temp_max": 13.1,
-        "temp_min": 6.3
+        "temp_min": 6.4
       },
       {
         "date": "2026-12-05",
         "code": 3,
-        "temp_max": 12.2,
-        "temp_min": 5.5
+        "temp_max": 12.4,
+        "temp_min": 5.7
       },
       {
         "date": "2026-12-06",
-        "code": 61,
-        "temp_max": 9.6,
-        "temp_min": 5.4
+        "code": 3,
+        "temp_max": 9.2,
+        "temp_min": 5.1
       },
       {
         "date": "2026-12-07",
-        "code": 2,
-        "temp_max": 7.4,
-        "temp_min": 2.6
+        "code": 1,
+        "temp_max": 8.0,
+        "temp_min": 3.0
       },
       {
         "date": "2026-12-08",
-        "code": 3,
-        "temp_max": 8.5,
-        "temp_min": 1.8
+        "code": 0,
+        "temp_max": 8.9,
+        "temp_min": -0.7
       },
       {
         "date": "2026-12-09",
         "code": 1,
-        "temp_max": 10.6,
-        "temp_min": 1.7
+        "temp_max": 11.3,
+        "temp_min": 2.0
+      },
+      {
+        "date": "2026-12-10",
+        "code": 61,
+        "temp_max": 16.2,
+        "temp_min": 9.6
       }
     ]
   },
   "clusters": [
     {
-      "title": "Siyasi Diploma ve F-35 Polemiği",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "İmamoğlu'nun diploması üzerine yürütülen tartışmalar ve Erdoğan-Özel arasındaki 'soyguncu' polemiği, ABD ile F-35 görüşmeleriyle birlikte siyasi gündemi domine ediyor.",
-      "importance": 9,
+      "title": "Çorum'da 5.5 Büyüklüğünde Deprem",
+      "meta_category": "Doğa, Çevre ve İklim",
+      "summary": "Çorum İskilip merkezli 5.5 büyüklüğünde bir deprem meydana geldi, çevre illerde de hissedilen deprem sonrası okullar tatil edildi.",
+      "importance": 10,
       "story_count": 5,
       "stories": [
         {
-          "title": "Erdoğan ile Özel arasında 'okutma' polemiği",
-          "source": "Artı Gerçek",
-          "link": "https://artigercek.com/politika/erdogan-ile-ozel-arasinda-okutma-polemigi-353401h",
+          "title": "Çorum’da 5,5 büyüklüğünde deprem",
+          "source": "10Haber",
+          "link": "https://10haber.net/gundem/corumda-55-buyuklugunde-deprem-760754/",
           "also_in": [
-            "İşçi Haber"
+            "Diyanet Haber",
+            "Fayn",
+            "Haberet",
+            "Kısa Dalga",
+            "TRT Haber"
           ]
         },
         {
-          "title": "Erdoğan'dan Özgür Özel'e 'veli' yanıtı: 'Soyguncuları bu millete okutamazsınız'",
+          "title": "Çorum'da deprem: Çevre illerde de hissedildi",
           "source": "Evrensel",
-          "link": "https://www.evrensel.net/haber/6012179/erdogan-dan-ozgur-ozel-e-veli-yaniti-soygunculari-bu-millete-okutamazsiniz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "link": "https://www.evrensel.net/haber/6012356/corum-da-deprem-cevre-illerde-de-hissedildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "also_in": [
-            "Dokuz8 Haber"
+            "KRT TV"
           ]
         },
         {
-          "title": "İmamoğlu’nun diploma tartışmasında yeni ayrıntı! Özel’den üniversite açıklaması!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/gundem/imamoglunun-diploma-tartismasinda-yeni-ayrinti-ozelden-universite-aciklamasi-879161",
-          "also_in": []
-        },
-        {
-          "title": "ABD'den Türkiye'ye F-35 satışı hazırlığı! Başkan Erdoğan: Hayırlı olsun",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/02/abdden-turkiyeye-f-35-satisi-hazirligi-baskan-erdogan-hayirli-olsun",
-          "also_in": []
-        },
-        {
-          "title": "Sipariş diplomada kirli ittifak: Özgür Özel ve Ekrem İmamoğlu eliyle Türkiye’ye Avrupa tezgahı",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/02/ozgur-ozel-ve-ekrem-imamoglu-eliyle-turkiyeye-avrupa-tezgahi",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Asgari Ücret ve Ekonomi",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Asgari ücret tespit süreci için ilk toplantı tarihleri belli olurken, sendikalar zam beklentilerini ve hayat pahalılığını gündeme getiriyor.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Bakan Işıkhan'dan asgari ücret açıklaması",
-          "source": "Ekonomim",
-          "link": "https://www.ekonomim.com/ekonomi/bakan-isikhandan-asgari-ucret-aciklamasi-haberi-934972",
+          "title": "Çorum İskilip'te 5,5 büyüklüğünde deprem",
+          "source": "NTV",
+          "link": "https://www.ntv.com.tr/turkiye/son-dakika-corum-iskilipte-55-buyuklugunde-deprem-ankara-ve-cevre-illerden-de-hissedildi-1753804",
           "also_in": [
-            "Sözcü",
-            "Sözcü Gündem",
-            "TRT Haber",
-            "Ulusal Kanal",
-            "Döviz"
-          ]
-        },
-        {
-          "title": "Asgari ücrette ilk toplantı tarihi belli oldu",
-          "source": "Haberet",
-          "link": "https://www.haberet.com/gundem/asgari-ucrette-ilk-toplanti-tarihi-belli-oldu-111554",
-          "also_in": [
-            "Bloomberg HT",
             "Foreks"
           ]
         },
         {
-          "title": "Bakan Işıkhan'dan asgari ücret açıklaması: ''Çalışanlarımızın refahını gözeteceğiz''",
-          "source": "F5 Haber",
-          "link": "https://www.f5haber.com/ekonomi/bakan-isikhandan-asgari-ucret-aciklamasi-calisanlarimizin-refahini-gozetecegiz-7004004",
+          "title": "Çorum İskilip'te deprem sonrası okullar tatil edildi",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/corum-iskilip-okul-tatil-mi-4-aralik-2026-cuma-deprem-p386544",
           "also_in": [
-            "İnternet Haber"
+            "Sözcü Gündem"
           ]
         },
         {
-          "title": "Asgari ücret için ilk toplantı tarihi belli oldu",
-          "source": "Veryansın TV",
-          "link": "https://www.veryansintv.com/asgari-ucret-icin-ilk-toplanti-tarihi-belli-oldu-2",
-          "also_in": [
-            "Sözcü Ekonomi"
-          ]
-        },
-        {
-          "title": "Asgari ücretliye yılda iki zam talebi! DİSK 2027 için beklentisini açıkladı",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/ekonomi/asgari-ucretliye-yilda-iki-zam-talebi-disk-2027-icin-beklentisini-acikladi-879176",
+          "title": "AFAD açıkladı: Çorum’da 5,5 büyüklüğünde deprem oldu",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/afad-acikladi-corum-da-5-5-buyuklugunde-deprem-oldu/962203",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Kültürel Mirasın UNESCO Tescili",
-      "meta_category": "Kültür, Sanat ve Düşünce",
-      "summary": "Türkiye'nin baklava, keçe ve yoğurt yapımı gibi geleneksel değerleri UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Listesi'ne alındı.",
-      "importance": 8,
+      "title": "Savunma Sanayiinde İhracat Rekorları ve F-35 Görüşmeleri",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Savunma sanayii ihracatı 11 ayda 9.3 milyar dolara ulaştı; öte yandan ABD ile F-35 ve S-400 konularındaki görüşmelerin olumlu geçtiği bildirildi.",
+      "importance": 9,
       "story_count": 5,
       "stories": [
         {
-          "title": "Baklava UNESCO İnsanlık Mirası listesine girdi",
-          "source": "BBC Türkçe",
-          "link": "https://www.bbc.com/turkce/articles/cm15e7d1xvlvo?at_medium=RSS&at_campaign=rss",
-          "also_in": [
-            "Evrensel"
-          ]
+          "title": "Savunmada ihracat 11 ayda 9,3 milyar dolara ulaştı: Kasımda payı yüzde 5'i geçti!",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/savunma-ve-havacilik-ihracati-11-ayda-9-3-milyar-dolara-ulasti--213734",
+          "also_in": []
         },
         {
-          "title": "UNESCO’dan Türkiye’ye kültürel miras müjdesi: Baklava, keçe ve yoğurt listede",
-          "source": "Bir Gazete",
-          "link": "https://www.birgazete.com/gundem/unescodan-turkiyeye-kulturel-miras-mujdesi-baklava-kece-ve-yogurt-listede/369151/",
-          "also_in": [
-            "BHA"
-          ]
-        },
-        {
-          "title": "Türkiye'nin eşsiz 3 lezzeti daha UNESCO listesinde: Artık onlar da İnsanlığın Ortak Mirası!",
-          "source": "Haber 3",
-          "link": "https://www.haber3.com/video-galeri/haber/turkiyenin-essiz-3-lezzeti-daha-unesco-listesinde-artik-onlar-da-insanligin-ortak-mirasi-video-6270281",
-          "also_in": [
-            "Haber 3"
-          ]
-        },
-        {
-          "title": "Baklava, UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Listesi'nde",
-          "source": "İnternet Haber",
-          "link": "https://www.internethaber.com/baklava-unesco-insanligin-somut-olmayan-kulturel-mirasi-listesinde-video-galerisi-2470822.htm",
-          "also_in": [
-            "İnternet Haber"
-          ]
-        },
-        {
-          "title": "Geleneksel yoğurt yapımı UNESCO listesinde! Bakan Ersoy duyurdu: Baklava ve keçenin ardından yeni tescil",
+          "title": "Savunma sanayii ihracatında 11,85 milyar dolarlık başarı! Kasım ayında yüzde 66 artış kaydedildi",
           "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/02/geleneksel-yogurt-yapimi-unesco-listesine-kaydedildi",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/turkiyenin-savunma-sanayii-ihracati-kasim-ayinda-yuzde-66-artti",
+          "also_in": []
+        },
+        {
+          "title": "MSB: Pentagon'daki görüşmeler olumlu ve yapıcı! F-35 mesajı: Hakkaniyetli bir şekilde çözüme kavuşturulmalı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/msb-pentagon-gorusmeleri-olumlu-ve-yapici",
+          "also_in": []
+        },
+        {
+          "title": "Savunma ve havacılık ihracatı 11 ayda 9,3 milyar dolara ulaştı",
+          "source": "10Haber",
+          "link": "https://10haber.net/ekonomi/savunma-ve-havacilik-ihracati-11-ayda-93-milyar-dolara-ulasti-760733/",
+          "also_in": []
+        },
+        {
+          "title": "MSB’den F-35 açıklaması: Pentagon’daki görüşmeler son derece olumlu geçti",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/msb-den-f-35-aciklamasi-pentagon-daki-gorusmeler-son-derece-olumlu-gecti/962059",
           "also_in": []
         }
       ]
     },
     {
-      "title": "İstanbul'da Fırtına ve Kış Koşulları",
-      "meta_category": "Doğa, Çevre ve İklim",
-      "summary": "İstanbul Boğazı'nı etkileyen fırtına nedeniyle gemiler karaya otururken, yurt genelinde kar yağışı ulaşımı ve eğitimi aksatıyor.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Sarıyer açıklarında kargo gemisi karaya oturdu: 10 denizci mahsur kaldı",
-          "source": "Bir Gazete",
-          "link": "https://www.birgazete.com/gundem/sariyer-aciklarinda-kargo-gemisi-karaya-oturdu-10-denizci-mahsur-kaldi/369140/",
-          "also_in": [
-            "BHA"
-          ]
-        },
-        {
-          "title": "İstanbul Boğazı'nı fırtına vurdu: 39 gemi beklemiyor, karaya oturan gemide mahsur kalanlar var",
-          "source": "Haber 3",
-          "link": "https://www.haber3.com/video-galeri/haber/istanbul-bogazini-firtina-vurdu-39-gemi-beklemiyor-karaya-oturan-gemide-mahsur-kalanlar-var-video-6270274",
-          "also_in": [
-            "Haber 3"
-          ]
-        },
-        {
-          "title": "Edirne'de kar yağışı kazayı beraberinde getirdi: İki otomobil çarpıştı",
-          "source": "Haber 7",
-          "link": "https://www.haber7.com/guncel/haber/3681789-edirnede-kar-yagisi-kazayi-beraberinde-getirdi-iki-otomobil-carpisti",
-          "also_in": [
-            "OdaTV"
-          ]
-        },
-        {
-          "title": "Kar yağışı okulları tatil ettirdi: 3 Aralık Perşembe eğitime ara verilen il ve ilçeler",
-          "source": "İnternet Haber",
-          "link": "https://www.internethaber.com/kar-yagisi-okullari-tatil-ettirdi-3-aralik-persembe-egitime-ara-verilen-il-ve-ilceler-foto-galerisi-2470855.htm",
-          "also_in": [
-            "İşçi Haber"
-          ]
-        },
-        {
-          "title": "İstanbul'da fırtına kargo gemisini karaya oturttu! 10 mürettebat tahliye istedi",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/02/sariyerde-78-metrelik-kuru-yuk-gemisi-karaya-oturdu",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Yapay Zeka ve Teknoloji Hamleleri",
+      "title": "Yapay Zeka ve Kuantum Şifreleme Alarmı",
       "meta_category": "Bilim ve Teknoloji",
-      "summary": "Türkiye'nin yerli yapay zeka hamlesi BİLGE ve eğitim odaklı yapay zeka projeleri öne çıkarken, globalde yapay zeka güvenliği tartışılıyor.",
-      "importance": 7,
+      "summary": "Teknoloji devleri ve uzmanlar, yapay zekanın mevcut şifreleme sistemlerini (RSA-2048) kırma potansiyeline karşı acil güncelleme çağrısında bulundu.",
+      "importance": 8,
       "story_count": 5,
       "stories": [
         {
-          "title": "TÜRKSAT'tan yerli yapay zeka hamlesi: ATLAS ile veriler güvende",
+          "title": "8 teknoloji devinden tüm dünyaya acil uyarı: Kuantum sonrası şifreleme çağrısı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/8-teknoloji-devi-uyardi-kuantum-sonrasi-guvenlige-hemen-gecin--213700",
+          "also_in": [
+            "Teknolojioku"
+          ]
+        },
+        {
+          "title": "Dijital dünyanın kilit taşı RSA-2048 tehlikede mi? Kriptografi dünyasını sarsan iddiaların perde arkası",
           "source": "Megabayt",
-          "link": "https://www.megabayt.com/teknoloji/turksattan-yerli-yapay-zeka-hamlesi-atlas-ile-veriler-guvende/104567",
+          "link": "https://www.megabayt.com/teknoloji/dijital-dunyanin-kilit-tasi-rsa-2048-tehlikede-mi-kriptografi-dunyasini-sarsan-iddialarin-perde-arkasi/104588",
           "also_in": [
             "Megabayt Teknoloji"
           ]
         },
         {
-          "title": "Türkiye'nin yerli yapay zeka hamlesi BİLGE için tarih verildi: İşte tüm detaylar",
+          "title": "Dijital dünyada şifreleme krizi: Yapay zeka bildiğimiz tüm güvenlik duvarlarını yıkabilir mi?",
           "source": "Megabayt",
-          "link": "https://www.megabayt.com/teknoloji/turkiyenin-yerli-yapay-zeka-hamlesi-bilge-icin-tarih-verildi-iste-tum-detaylar/104564",
+          "link": "https://www.megabayt.com/teknoloji/dijital-dunyada-sifreleme-krizi-yapay-zeka-bildigimiz-tum-guvenlik-duvarlarini-yikabilir-mi/104580",
           "also_in": [
             "Megabayt Teknoloji"
           ]
         },
         {
-          "title": "Cumhurbaşkanı Yardımcısı Yılmaz: 10 bin ileri düzey yapay zeka uzmanı ve 100 bin yapay zeka uygulama profesyoneli yetiştirmeyi hedefliyoruz",
-          "source": "dikGAZETE",
-          "link": "https://www.dikgazete.com/haber/cumhurbaskani-yardimcisi-yilmaz-10-bin-ileri-duzey-yapay-zeka-uzmani-ve-100-bin-yapay-zeka-uygulama-profesyoneli-yetistirmeyi-hedefliyoruz-1042233.html",
+          "title": "Teknoloji devlerinden kritik uyarı: Şifreleme sistemlerinizi hemen güncelleyin",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/teknoloji-devlerinden-kritik-uyari-sifreleme-sistemlerinizi-hemen-guncelleyin/104579",
           "also_in": [
-            "Haberler"
+            "Megabayt Teknoloji"
           ]
         },
         {
-          "title": "Yerli yapay zekâ BİLGE erişime açılıyor",
-          "source": "Türkiye Gazetesi",
-          "link": "https://www.turkiyegazetesi.com.tr/egitim/sifirdan-egitildi-yerli-yapay-zeka-bilge-erisime-aciliyor-1833198",
+          "title": "Yapay zeka mevcut şifreleme sistemlerini tehdit ediyor",
+          "source": "İstiklal",
+          "link": "https://www.istiklal.com.tr/teknoloji/yapay-zeka-mevcut-sifreleme-sistemlerini-tehdit-ediyor-1112356h",
+          "also_in": [
+            "TRT Haber"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kasım Ayı Enflasyonu ve Ekonomik Veriler",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Kasım ayı enflasyon verileri açıklandı ve dış ticaret açığında enerji kaynaklı artışlar gözlemlendi; piyasalar rezervlerdeki azalmaya odaklandı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Kasım ayı enflasyonu TÜİK'e göre %30,08; ENAG'a göre %44,57",
+          "source": "BBC Türkçe",
+          "link": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss",
+          "also_in": [
+            "Açık Gazete"
+          ]
+        },
+        {
+          "title": "Kasım enflasyonu açıklandı",
+          "source": "Diyanet Haber",
+          "link": "https://www.diyanethaber.com.tr/kasim-enflasyonu-aciklandi",
+          "also_in": [
+            "Haberet"
+          ]
+        },
+        {
+          "title": "Grafiklerle Kasım enflasyonu",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/grafiklerle-kasim-enflasyonu-3796439",
+          "also_in": []
+        },
+        {
+          "title": "Kasım'da dış ticaret açığında enerji kaynaklı hızlı artış",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/kasim-da-dis-ticaret-aciginda-enerji-kaynakli-hizli-artis-3796391",
+          "also_in": []
+        },
+        {
+          "title": "Şimşek'ten enflasyon açıklaması: Yıllık kira enflasyonu 30 aydır geriliyor",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/simsek-ten-enflasyon-aciklamasi-yillik-kira-enflasyonu-30-aydir-geriliyor-3796399",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Suriye Operasyonları ve MİT'in Başarısı",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "MİT, Suriye'de düzenlediği operasyonlarla organize suç örgütü lideri Mehmet Ali Bahçeci ve diğer hedefleri yakalayarak Türkiye'ye getirdi.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "MİT'ten Suriye'de operasyon: Suç örgütü lideri Mehmet Ali Bahçeci yakalandı",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/mitten-suriyede-operasyon-suc-orgutu-lideri-mehmet-ali-bahceci-yakalandi",
+          "also_in": [
+            "Ekonomim",
+            "Yeni Şafak"
+          ]
+        },
+        {
+          "title": "MİT’ten Suriye’de operasyon: Organize suç örgütü lideri yakalandı",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/turkiye/mit-ten-suriye-de-operasyon-organize-suc-orgutu-lideri-yakalandi-2561780",
+          "also_in": [
+            "En Son Haber"
+          ]
+        },
+        {
+          "title": "MİT'ten Suriye'de operasyon",
+          "source": "Elips Haber",
+          "link": "https://www.elipshaber.com/mitten-suriyede-operasyon-2",
           "also_in": [
             "Türkiye Gazetesi"
           ]
         },
         {
-          "title": "Apple'dan yapay zeka araştırması: Sağlık verileri mercek altında... 200 bin gönüllü aranıyor!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/bilim-teknoloji/appledan-yapay-zeka-arastirmasi-saglik-verileri-mercek-altinda-200-bin-go-879147",
+          "title": "MİT Organize Suç Örgütü liderini Suriye'de yakaladı",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/suc-orgutu-lideri-mit-operasyonu-ile-suriye-de-yakalandi-p386550",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "MİT'ten Suriye'de nokta operasyon! Organize suç lideri Mehmet Ali Bahçeci yakalandı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/mitten-sinir-otesinde-operasyon-organize-suc-lideri-bahceci-suriyede-yakalandi",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Arda Güler'in Real Madrid'deki Başarısı",
-      "meta_category": "Spor",
-      "summary": "Milli futbolcu Arda Güler, Real Madrid formasıyla gösterdiği performansla dünya basınında ve Türkiye'de geniş yankı uyandırdı.",
+      "title": "İmamoğlu'nun Diploma Tartışmaları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Ekrem İmamoğlu'nun diplomasına yönelik soruşturma ve Belçika'dan gelen belgeler üzerindeki hukuki tartışmalar gündemdeki yerini koruyor.",
       "importance": 7,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Diploma soruşturmasında çarpıcı gelişme: YÖK kayıtlarında İmamoğlu'nun denklik başvurusu yok",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/diploma-sorusturmasinda-carpici-gelisme-yok-kayitlarinda-imamoglunun-denklik-basvurusu-yok",
+          "also_in": []
+        },
+        {
+          "title": "İmamoğlu'na Belçika'dan verilen skandal diploma! Ömer Çelik: Kırmızı kartı kendilerine gösterdiler",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/omer-celikten-diploma-yorumu-kirmizi-karti-kendilerine-gosterdiler",
+          "also_in": []
+        },
+        {
+          "title": "Belçika'ya 19 başlıkta soru! İmamoğlu'nun sahte diplomasında yeni gelişme: İstinabe talebi bakanlığa ulaştı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/belcikaya-19-baslikta-soru-imamoglunun-sahte-diplomasinda-yeni-gelisme-istinabe-talebi-bakanliga-ulasti",
+          "also_in": []
+        },
+        {
+          "title": "Ekrem İmamoğlu’nun diploma skandalında yeni ifade! Talimat İmamoğlu’nun kara kutusundan",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/ekrem-imamoglunu-diploma-skandalinda-cinar-livane-ozerin-ifadesi-ortaya-cikti",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "GSS Prim Borçları Düzenlemesi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "TBMM'de kabul edilen düzenleme ile 2017 öncesi GSS prim borçlarının silinmesi ve milyonlarca kişiyi kapsayan yapılandırma süreci başladı.",
+      "importance": 7,
+      "story_count": 3,
+      "stories": [
+        {
+          "title": "GSS borçlarının silinmesini öngören kanun teklifi TBMM'de kabul edildi",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/gss-borclarinin-silinmesini-ongoren-kanun-teklifi-tbmmde-kabul-edildi",
+          "also_in": [
+            "En Son Haber",
+            "Haberet"
+          ]
+        },
+        {
+          "title": "Meclis'ten geçti: 2017'den önceki GSS prim borçları siliniyor",
+          "source": "Diken",
+          "link": "https://www.diken.com.tr/meclisten-gecti-2017den-onceki-gss-prim-borclari-siliniyor/?utm_source=rss&utm_medium=rss&utm_campaign=meclisten-gecti-2017den-onceki-gss-prim-borclari-siliniyor",
+          "also_in": [
+            "İstiklal"
+          ]
+        },
+        {
+          "title": "GSS prim borçları siliniyor: 2 milyon kişiyi ilgilendiriyor",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/gss-prim-borclari-siliniyor-2-milyon-kisiyi-ilgilendiriyor-p386548",
+          "also_in": [
+            "Sözcü Ekonomi"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Michelin Rehberi Türkiye Seçkisi",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Michelin Rehberi'nin Türkiye genelini kapsayan ilk seçkisi açıklandı; 286 restoran listeye girdi ve 19 restoran yıldız kazandı.",
+      "importance": 6,
       "story_count": 5,
       "stories": [
         {
-          "title": "Real Madrid'in farklı galibiyetinde Arda Güler'den resital",
+          "title": "Michelin Rehberi'nin Türkiye genelini kapsayan ilk seçkisi açıklandı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/kultur/michelin-rehberinin-turkiye-genelini-kapsayan-ilk-seckisi-aciklandi/4147235",
+          "also_in": [
+            "CNN Türk",
+            "Diriliş Postası"
+          ]
+        },
+        {
+          "title": "Michelin Rehberi’nde büyük sürpriz! Türkiye’nin ilk ulusal seçkisinde 286 restoran, 19’u yıldızlı",
+          "source": "Hürriyet",
+          "link": "https://www.hurriyet.com.tr/gundem/michelin-rehberinde-buyuk-surpriz-turkiyenin-ilk-ulusal-seckisinde-286-restoran-19u-yildizli-43400653",
+          "also_in": [
+            "Haber Global",
+            "Beyaz Gazete"
+          ]
+        },
+        {
+          "title": "Bakan Ersoy: \"Gastronomi, turizm stratejimizin öncelikli alanlarından biridir\"",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/bakan-ersoy-gastronomi-turizm-stratejimizin-oncelikli-alanlarindan-biridir-1042975.html",
+          "also_in": [
+            "Haber 7"
+          ]
+        },
+        {
+          "title": "MICHELIN Rehberi’nde Türkiye sürprizi: 286 restoran listeye girdi, 19’u yıldız kazandı",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/michelin-rehberi-nde-turkiye-surprizi-286-restoran-listeye-girdi-19-u-yildiz-kazandi-p386543",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Michelin Rehberi'nin ilk ulusal Türkiye seçkisinde 286 restoran yer aldı",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/michelin-rehberi-nin-ilk-ulusal-turkiye-seckisinde-286-restoran-yer-aldi-3796509",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Togg Hisselerinde Varlık Fonu Dönemi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Togg'un ortaklık yapısında değişikliğe gidilerek hisselerin Türkiye Varlık Fonu'na devir süreci resmen tamamlandı.",
+      "importance": 6,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Togg hisselerinin TVF'ye devir süreci tamamlandı",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/ekonomi/togg-hisselerinin-tvf-ye-devir-sureci-tamamlandi-3932184",
+          "also_in": [
+            "İstiklal",
+            "TRT Haber",
+            "Bloomberg HT"
+          ]
+        },
+        {
+          "title": "Togg'da yeni dönem: Türkiye Varlık Fonu en büyük hissedar oldu",
+          "source": "Dünya",
+          "link": "https://www.dunya.com/sektorler/otomotiv/toggda-yeni-donem-turkiye-varlik-fonu-en-buyuk-hissedar-oldu-haberi-849828",
+          "also_in": [
+            "Karar"
+          ]
+        },
+        {
+          "title": "Togg hisseleri TVF’ye devredildi",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/togg-hisseleri-tvf-ye-devredildi-p386533",
+          "also_in": [
+            "Sözcü Ekonomi"
+          ]
+        },
+        {
+          "title": "Togg'un ortaklık yapısı değişti! İşte en büyük hissedarı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/toggun-ortaklik-yapisi-degisti-iste-en-buyuk-hissedari",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Süper Lig'de Hakem ve Disiplin Gündemi",
+      "meta_category": "Spor",
+      "summary": "PFDK'nın 7 Süper Lig kulübüne verdiği cezalar ve 14. hafta hakem atamaları futbol gündeminin ana maddeleri oldu.",
+      "importance": 5,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "PFDK'den 7 Süper Lig kulübüne para cezası",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/futbol/2026/12/03/pfdkden-7-super-lig-kulubune-para-cezasi",
+          "also_in": [
+            "Sabah Spor",
+            "Fotospor",
+            "Anadolu Ajansı",
+            "Diriliş Postası",
+            "Dünya",
+            "Elips Haber",
+            "F5 Haber",
+            "Haberler"
+          ]
+        },
+        {
+          "title": "PFDK kararları açıklandı: Dört büyüklere para cezası",
           "source": "NTV Spor Anasayfa",
-          "link": "https://www.ntvspor.net/futbol/galeri-real-madridin-farkli-galibiyetinde-arda-gulerden-resital-434072",
+          "link": "https://www.ntvspor.net/futbol/pfdk-kararlari-aciklandi-dort-buyuklere-para-cezasi-434128",
           "also_in": [
             "NTV Spor Futbol"
           ]
         },
         {
-          "title": "Real Madrid Arda Güler'in şovuyla kazandı! 1 gol ve 2 asist",
+          "title": "Trendyol Süper Lig'de 14. haftanın hakemleri açıklandı! Beşiktaş, Fenerbahçe, Galatasaray, Trabzonspor...",
           "source": "A Spor",
-          "link": "https://www.aspor.com.tr/futbol/2026/12/02/real-madrid-arda-gulerin-sovuyla-kazandi-1-gol-ve-2-asist",
+          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/03/trendyol-super-ligde-14-haftanin-hakemleri-aciklandi-besiktas-fenerbahce-galatasaray-trabzonspor",
           "also_in": []
         },
         {
-          "title": "Arda Güler'den muhteşem frikik golü! Kaleciyi çaresiz bıraktı",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/futbol/2026/12/02/arda-gulerden-muhtesem-frikik-golu-kaleciyi-caresiz-birakti",
-          "also_in": []
-        },
-        {
-          "title": "Arda Güler, Real Madrid'de gecenin yıldızı oldu: Frikik golü ve 2 asist",
-          "source": "İnternet Haber",
-          "link": "https://www.internethaber.com/arda-guler-real-madridde-gecenin-yildizi-oldu-frikik-golu-ve-2-asist-2470853h.htm",
+          "title": "PFDK'dan 7 Süper Lig kulübüne para cezası",
+          "source": "Haber Global",
+          "link": "https://haberglobal.com/spor/pfdkdan-7-super-lig-kulubune-para-cezasi-556420",
           "also_in": [
-            "İnternet Haber"
+            "Türkiye Gazetesi"
           ]
-        },
-        {
-          "title": "Arda Güler'den Real Sociedad karşısında unutulmaz performans! 12 dakikada 3 gole imza attı!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/spor/arda-gulerden-real-sociedad-karsisinda-unutulmaz-performans-12-dakikada-3-gole-imza-879157",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Warren Buffett'ın Vefatı",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Dünyanın en ünlü yatırımcılarından Warren Buffett 96 yaşında hayatını kaybetti, iş dünyasında büyük üzüntü yarattı.",
-      "importance": 6,
-      "story_count": 3,
-      "stories": [
-        {
-          "title": "Warren Buffett, 96 yaşında hayatını kaybetti",
-          "source": "Webrazzi",
-          "link": "https://webrazzi.com/2026/12/02/warren-buffett-96-yasinda-hayatini-kaybetti/",
-          "also_in": [
-            "Mynet"
-          ]
-        },
-        {
-          "title": "96 Yaşında Hayatını Kaybeden Warren Buffett'in Pek Bilinmeyen Yönleri - Ekşi Şeyler",
-          "source": "Ekşi Şeyler",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSmlaQV9pdlFhMUxVOEJSZENaNnE5YVZLQ1A5TjdBcUdvcG8zTXN6VlJfWGppbFJMcDJSMVh4Z242SDdkdW02eWs1ZDlRa1FqMEdybjg2LUpERTU5WTNyMnJyQ2k5MVNNQUEwd3pPS0ZIYXh5V0VXX2pqNlM2OHpuQ3BNVXROdEhiWmNMcnE2UkVIOGJFU3c?oc=5",
-          "also_in": []
-        },
-        {
-          "title": "Duayen yatırımcı Warren Buffett hayatını kaybetti",
-          "source": "Bloomberg HT",
-          "link": "https://www.bloomberght.com/duayen-yatirimci-warren-buffett-hayatini-kaybetti-3796262",
-          "also_in": []
         }
       ]
     }
   ],
   "artwork": {
-    "title": "The Third of May 1808",
-    "artist": "Francisco Goya",
-    "year": "1814",
+    "title": "The Destruction of Sodom and Gomorrah",
+    "artist": "John Martin",
+    "year": "1852",
     "form": "resim",
     "medium": "Oil on canvas",
-    "location": "Museo del Prado, Madrid",
-    "description": "Toplumsal gerginlik, savunmasızlık ve otoriteyle olan sert çatışmayı merkeze alan eser, bugünün siyasi polemiklerinin ve toplumsal huzursuzlukların yarattığı baskın gerginliği yansıtıyor.",
+    "location": "Laing Art Gallery",
+    "description": "Doğal afetlerin yıkıcı gücü ve beraberinde getirdiği belirsizlik, Martin'in bu epik ve kaotik sahnesiyle Çorum depreminin yarattığı tedirginliği yansıtıyor.",
     "verified": true,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Third_of_May_1808",
-    "wikipedia_extract": "The Third of May 1808 in Madrid and also known, in Spanish, as El tres de mayo de 1808 en Madrid or Los fusilamientos de la montaña del Príncipe Pío, or Los fusilamientos del tres de mayo, is a painting completed in 1814 by the Spanish painter Francisco Goya. In the work, Goya sought to commemorate Spanish resistance to Napoleon's armies during the occupation of Madrid in 1808 at the start of the Peninsular War. Along with its companion piece of the same size, The Second of May 1808, it was commissioned by the provisional government of Spain at Goya's own suggestion shortly after the ousting of the French occupation and the restoration of King Ferdinand VII.",
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg/3840px-El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Francisco_Goya"
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Destruction_of_Sodom_and_Gomorrah",
+    "wikipedia_extract": "The Destruction of Sodom and Gomorrah is a painting by the English painter John Martin, from 1852. It is in the collection of the Laing Art Gallery in Newcastle upon Tyne.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/John_Martin_-_Sodom_and_Gomorrah.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/John_Martin"
   },
   "music": {
-    "title": "Idiots Rule",
-    "artists": "Jane's Addiction",
-    "album": "Nothing's Shocking",
-    "duration": "3:01",
-    "spotify_url": "https://open.spotify.com/track/51Nh6X9tfaBLQF3YyK6s2A",
-    "spotify_id": "51Nh6X9tfaBLQF3YyK6s2A",
-    "album_image": "https://i.scdn.co/image/ab67616d0000b2736253200d8b0f566f252fc3c4",
-    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/51Nh6X9tfaBLQF3YyK6s2A\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "title": "Disintegration - Remastered",
+    "artists": "The Cure",
+    "album": "Disintegration (Deluxe Edition)",
+    "duration": "8:19",
+    "spotify_url": "https://open.spotify.com/track/5LO3M8pfuprpwNN1p3tuxW",
+    "spotify_id": "5LO3M8pfuprpwNN1p3tuxW",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273c6e47e1240c011b60691559c",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/5LO3M8pfuprpwNN1p3tuxW\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
     "preview_url": null
   },
-  "curator_statement": "Bugünün atmosferi, diplomasinin keskin koridorları ile ekonomik belirsizliğin soğuk nefesi arasında sıkışmış, adeta bir barut fıçısı gibi gergin ve teyakkuza zorlayan bir ritimle atıyor. Francisco Goya’nın 3 Mayıs 1808 tablosu, iktidarın soğuk namluları karşısında insan onurunun savunmasız ama sarsılmaz duruşunu hatırlatırken, Jane’s Addiction’ın kaotik tınıları bu tarihsel trajediyi günümüzün dijitalleşen ve teknolojik hırslarla şekillenen çarpık gerçekliğine taşıyor. Kültürel mirasımızın kadim sessizliği, bugün siyasetin gürültülü polemikleri ve geçim derdinin sert kış koşullarıyla çatışarak ruhumuzda huzursuz bir yankı uyandırıyor. İnsanlık, tarih boyunca olduğu gibi bugün de bir yanda büyük atılımların vaadi diğer yanda ise hayatta kalma mücadelesinin acımasızlığı arasında, bir uçurumun kenarında dengesini bulmaya çalışıyor. Bu karmaşa içinde sanat, hem bir uyarı levhası hem de bu kaotik düzenin içinde kaybolmamak için tutunduğumuz son fener görevi görüyor."
+  "curator_statement": "Bugün topraklarımızın altından gelen o tanıdık ve ürkütücü sarsıntı, zihinlerimizde yer alan ekonomik kaygılar ve siber dünyanın görünmez tehditleriyle birleşerek kolektif bir tedirginlik dalgası yaratıyor. John Martinin Sodom ve Gomorranın Yıkılışı adlı eserindeki o kıyametvari ihtişam, tam da bu belirsizlik anında doğanın dizginlenemez gücü ile insanın inşa ettiği medeniyetin kırılganlığını çarpıcı bir aynada buluşturuyor. The Cure grubunun Disintegration parçası, bu tablodaki yıkım atmosferini derin bir melankoliyle sarmalarken, modern dünyanın savunma ve finans odaklı hırslarının ne kadar geçici bir zeminde yükseldiğini bizlere hatırlatıyor. Bugünün ruhu, hem yerin altındaki hareketliliğin getirdiği korkuyu hem de dijital çağın karmaşık güvensizliklerini aynı anda taşıyan ağır bir sessizlikten ibaret. Bu eser ve müzik seçkisi, yıkımın kaçınılmazlığı ile ayakta kalma mücadelesinin o ince çizgisinde, hepimizi kendi içsel sığınaklarımızı sorgulamaya davet ediyor."
 }

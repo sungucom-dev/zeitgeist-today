@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-04",
+  "date_human": "04 December 2026",
+  "generated_at": "2026-12-04T01:30:55.825760+00:00",
+  "stats": {
+    "feeds_collected": 288,
+    "news_total": 5007,
+    "news_analyzed": 616,
+    "clusters": 10
+  },
+  "mood": {
+    "description": "Türkiye, Çorum'da meydana gelen 5.5 büyüklüğündeki depremin yarattığı tedirginlik ve bir dizi ekonomik/güvenlik odaklı gündem maddesiyle oldukça hareketli ve temkinli bir gün geçiriyor.",
+    "dominant_emotion": "Tedirginlik",
+    "key_themes": [
+      "Deprem ve Doğal Afetler",
+      "Savunma Sanayii ve İhracat Başarıları",
+      "Yapay Zeka ve Siber Güvenlik Riskleri",
+      "Ekonomi, Enflasyon ve Finansal Düzenlemeler"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-04",
+        "code": 3,
+        "temp_max": 13.1,
+        "temp_min": 6.4
+      },
+      {
+        "date": "2026-12-05",
+        "code": 3,
+        "temp_max": 12.4,
+        "temp_min": 5.7
+      },
+      {
+        "date": "2026-12-06",
+        "code": 3,
+        "temp_max": 9.2,
+        "temp_min": 5.1
+      },
+      {
+        "date": "2026-12-07",
+        "code": 1,
+        "temp_max": 8.0,
+        "temp_min": 3.0
+      },
+      {
+        "date": "2026-12-08",
+        "code": 0,
+        "temp_max": 8.9,
+        "temp_min": -0.7
+      },
+      {
+        "date": "2026-12-09",
+        "code": 1,
+        "temp_max": 11.3,
+        "temp_min": 2.0
+      },
+      {
+        "date": "2026-12-10",
+        "code": 61,
+        "temp_max": 16.2,
+        "temp_min": 9.6
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Çorum'da 5.5 Büyüklüğünde Deprem",
+      "meta_category": "Doğa, Çevre ve İklim",
+      "summary": "Çorum İskilip merkezli 5.5 büyüklüğünde bir deprem meydana geldi, çevre illerde de hissedilen deprem sonrası okullar tatil edildi.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Çorum’da 5,5 büyüklüğünde deprem",
+          "source": "10Haber",
+          "link": "https://10haber.net/gundem/corumda-55-buyuklugunde-deprem-760754/",
+          "also_in": [
+            "Diyanet Haber",
+            "Fayn",
+            "Haberet",
+            "Kısa Dalga",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Çorum'da deprem: Çevre illerde de hissedildi",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6012356/corum-da-deprem-cevre-illerde-de-hissedildi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "also_in": [
+            "KRT TV"
+          ]
+        },
+        {
+          "title": "Çorum İskilip'te 5,5 büyüklüğünde deprem",
+          "source": "NTV",
+          "link": "https://www.ntv.com.tr/turkiye/son-dakika-corum-iskilipte-55-buyuklugunde-deprem-ankara-ve-cevre-illerden-de-hissedildi-1753804",
+          "also_in": [
+            "Foreks"
+          ]
+        },
+        {
+          "title": "Çorum İskilip'te deprem sonrası okullar tatil edildi",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/corum-iskilip-okul-tatil-mi-4-aralik-2026-cuma-deprem-p386544",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "AFAD açıkladı: Çorum’da 5,5 büyüklüğünde deprem oldu",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/afad-acikladi-corum-da-5-5-buyuklugunde-deprem-oldu/962203",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Savunma Sanayiinde İhracat Rekorları ve F-35 Görüşmeleri",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Savunma sanayii ihracatı 11 ayda 9.3 milyar dolara ulaştı; öte yandan ABD ile F-35 ve S-400 konularındaki görüşmelerin olumlu geçtiği bildirildi.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Savunmada ihracat 11 ayda 9,3 milyar dolara ulaştı: Kasımda payı yüzde 5'i geçti!",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/savunma-ve-havacilik-ihracati-11-ayda-9-3-milyar-dolara-ulasti--213734",
+          "also_in": []
+        },
+        {
+          "title": "Savunma sanayii ihracatında 11,85 milyar dolarlık başarı! Kasım ayında yüzde 66 artış kaydedildi",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/turkiyenin-savunma-sanayii-ihracati-kasim-ayinda-yuzde-66-artti",
+          "also_in": []
+        },
+        {
+          "title": "MSB: Pentagon'daki görüşmeler olumlu ve yapıcı! F-35 mesajı: Hakkaniyetli bir şekilde çözüme kavuşturulmalı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/msb-pentagon-gorusmeleri-olumlu-ve-yapici",
+          "also_in": []
+        },
+        {
+          "title": "Savunma ve havacılık ihracatı 11 ayda 9,3 milyar dolara ulaştı",
+          "source": "10Haber",
+          "link": "https://10haber.net/ekonomi/savunma-ve-havacilik-ihracati-11-ayda-93-milyar-dolara-ulasti-760733/",
+          "also_in": []
+        },
+        {
+          "title": "MSB’den F-35 açıklaması: Pentagon’daki görüşmeler son derece olumlu geçti",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/msb-den-f-35-aciklamasi-pentagon-daki-gorusmeler-son-derece-olumlu-gecti/962059",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Kuantum Şifreleme Alarmı",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Teknoloji devleri ve uzmanlar, yapay zekanın mevcut şifreleme sistemlerini (RSA-2048) kırma potansiyeline karşı acil güncelleme çağrısında bulundu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "8 teknoloji devinden tüm dünyaya acil uyarı: Kuantum sonrası şifreleme çağrısı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/8-teknoloji-devi-uyardi-kuantum-sonrasi-guvenlige-hemen-gecin--213700",
+          "also_in": [
+            "Teknolojioku"
+          ]
+        },
+        {
+          "title": "Dijital dünyanın kilit taşı RSA-2048 tehlikede mi? Kriptografi dünyasını sarsan iddiaların perde arkası",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/dijital-dunyanin-kilit-tasi-rsa-2048-tehlikede-mi-kriptografi-dunyasini-sarsan-iddialarin-perde-arkasi/104588",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "Dijital dünyada şifreleme krizi: Yapay zeka bildiğimiz tüm güvenlik duvarlarını yıkabilir mi?",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/dijital-dunyada-sifreleme-krizi-yapay-zeka-bildigimiz-tum-guvenlik-duvarlarini-yikabilir-mi/104580",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "Teknoloji devlerinden kritik uyarı: Şifreleme sistemlerinizi hemen güncelleyin",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/teknoloji-devlerinden-kritik-uyari-sifreleme-sistemlerinizi-hemen-guncelleyin/104579",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "Yapay zeka mevcut şifreleme sistemlerini tehdit ediyor",
+          "source": "İstiklal",
+          "link": "https://www.istiklal.com.tr/teknoloji/yapay-zeka-mevcut-sifreleme-sistemlerini-tehdit-ediyor-1112356h",
+          "also_in": [
+            "TRT Haber"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kasım Ayı Enflasyonu ve Ekonomik Veriler",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Kasım ayı enflasyon verileri açıklandı ve dış ticaret açığında enerji kaynaklı artışlar gözlemlendi; piyasalar rezervlerdeki azalmaya odaklandı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Kasım ayı enflasyonu TÜİK'e göre %30,08; ENAG'a göre %44,57",
+          "source": "BBC Türkçe",
+          "link": "https://www.bbc.com/turkce/articles/cw99e75gy8l0o?at_medium=RSS&at_campaign=rss",
+          "also_in": [
+            "Açık Gazete"
+          ]
+        },
+        {
+          "title": "Kasım enflasyonu açıklandı",
+          "source": "Diyanet Haber",
+          "link": "https://www.diyanethaber.com.tr/kasim-enflasyonu-aciklandi",
+          "also_in": [
+            "Haberet"
+          ]
+        },
+        {
+          "title": "Grafiklerle Kasım enflasyonu",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/grafiklerle-kasim-enflasyonu-3796439",
+          "also_in": []
+        },
+        {
+          "title": "Kasım'da dış ticaret açığında enerji kaynaklı hızlı artış",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/kasim-da-dis-ticaret-aciginda-enerji-kaynakli-hizli-artis-3796391",
+          "also_in": []
+        },
+        {
+          "title": "Şimşek'ten enflasyon açıklaması: Yıllık kira enflasyonu 30 aydır geriliyor",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/simsek-ten-enflasyon-aciklamasi-yillik-kira-enflasyonu-30-aydir-geriliyor-3796399",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Suriye Operasyonları ve MİT'in Başarısı",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "MİT, Suriye'de düzenlediği operasyonlarla organize suç örgütü lideri Mehmet Ali Bahçeci ve diğer hedefleri yakalayarak Türkiye'ye getirdi.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "MİT'ten Suriye'de operasyon: Suç örgütü lideri Mehmet Ali Bahçeci yakalandı",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/mitten-suriyede-operasyon-suc-orgutu-lideri-mehmet-ali-bahceci-yakalandi",
+          "also_in": [
+            "Ekonomim",
+            "Yeni Şafak"
+          ]
+        },
+        {
+          "title": "MİT’ten Suriye’de operasyon: Organize suç örgütü lideri yakalandı",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/turkiye/mit-ten-suriye-de-operasyon-organize-suc-orgutu-lideri-yakalandi-2561780",
+          "also_in": [
+            "En Son Haber"
+          ]
+        },
+        {
+          "title": "MİT'ten Suriye'de operasyon",
+          "source": "Elips Haber",
+          "link": "https://www.elipshaber.com/mitten-suriyede-operasyon-2",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "MİT Organize Suç Örgütü liderini Suriye'de yakaladı",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/suc-orgutu-lideri-mit-operasyonu-ile-suriye-de-yakalandi-p386550",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "MİT'ten Suriye'de nokta operasyon! Organize suç lideri Mehmet Ali Bahçeci yakalandı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/mitten-sinir-otesinde-operasyon-organize-suc-lideri-bahceci-suriyede-yakalandi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İmamoğlu'nun Diploma Tartışmaları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Ekrem İmamoğlu'nun diplomasına yönelik soruşturma ve Belçika'dan gelen belgeler üzerindeki hukuki tartışmalar gündemdeki yerini koruyor.",
+      "importance": 7,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Diploma soruşturmasında çarpıcı gelişme: YÖK kayıtlarında İmamoğlu'nun denklik başvurusu yok",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/diploma-sorusturmasinda-carpici-gelisme-yok-kayitlarinda-imamoglunun-denklik-basvurusu-yok",
+          "also_in": []
+        },
+        {
+          "title": "İmamoğlu'na Belçika'dan verilen skandal diploma! Ömer Çelik: Kırmızı kartı kendilerine gösterdiler",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/omer-celikten-diploma-yorumu-kirmizi-karti-kendilerine-gosterdiler",
+          "also_in": []
+        },
+        {
+          "title": "Belçika'ya 19 başlıkta soru! İmamoğlu'nun sahte diplomasında yeni gelişme: İstinabe talebi bakanlığa ulaştı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/belcikaya-19-baslikta-soru-imamoglunun-sahte-diplomasinda-yeni-gelisme-istinabe-talebi-bakanliga-ulasti",
+          "also_in": []
+        },
+        {
+          "title": "Ekrem İmamoğlu’nun diploma skandalında yeni ifade! Talimat İmamoğlu’nun kara kutusundan",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/ekrem-imamoglunu-diploma-skandalinda-cinar-livane-ozerin-ifadesi-ortaya-cikti",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "GSS Prim Borçları Düzenlemesi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "TBMM'de kabul edilen düzenleme ile 2017 öncesi GSS prim borçlarının silinmesi ve milyonlarca kişiyi kapsayan yapılandırma süreci başladı.",
+      "importance": 7,
+      "story_count": 3,
+      "stories": [
+        {
+          "title": "GSS borçlarının silinmesini öngören kanun teklifi TBMM'de kabul edildi",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/gss-borclarinin-silinmesini-ongoren-kanun-teklifi-tbmmde-kabul-edildi",
+          "also_in": [
+            "En Son Haber",
+            "Haberet"
+          ]
+        },
+        {
+          "title": "Meclis'ten geçti: 2017'den önceki GSS prim borçları siliniyor",
+          "source": "Diken",
+          "link": "https://www.diken.com.tr/meclisten-gecti-2017den-onceki-gss-prim-borclari-siliniyor/?utm_source=rss&utm_medium=rss&utm_campaign=meclisten-gecti-2017den-onceki-gss-prim-borclari-siliniyor",
+          "also_in": [
+            "İstiklal"
+          ]
+        },
+        {
+          "title": "GSS prim borçları siliniyor: 2 milyon kişiyi ilgilendiriyor",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/gss-prim-borclari-siliniyor-2-milyon-kisiyi-ilgilendiriyor-p386548",
+          "also_in": [
+            "Sözcü Ekonomi"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Michelin Rehberi Türkiye Seçkisi",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Michelin Rehberi'nin Türkiye genelini kapsayan ilk seçkisi açıklandı; 286 restoran listeye girdi ve 19 restoran yıldız kazandı.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Michelin Rehberi'nin Türkiye genelini kapsayan ilk seçkisi açıklandı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/kultur/michelin-rehberinin-turkiye-genelini-kapsayan-ilk-seckisi-aciklandi/4147235",
+          "also_in": [
+            "CNN Türk",
+            "Diriliş Postası"
+          ]
+        },
+        {
+          "title": "Michelin Rehberi’nde büyük sürpriz! Türkiye’nin ilk ulusal seçkisinde 286 restoran, 19’u yıldızlı",
+          "source": "Hürriyet",
+          "link": "https://www.hurriyet.com.tr/gundem/michelin-rehberinde-buyuk-surpriz-turkiyenin-ilk-ulusal-seckisinde-286-restoran-19u-yildizli-43400653",
+          "also_in": [
+            "Haber Global",
+            "Beyaz Gazete"
+          ]
+        },
+        {
+          "title": "Bakan Ersoy: \"Gastronomi, turizm stratejimizin öncelikli alanlarından biridir\"",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/bakan-ersoy-gastronomi-turizm-stratejimizin-oncelikli-alanlarindan-biridir-1042975.html",
+          "also_in": [
+            "Haber 7"
+          ]
+        },
+        {
+          "title": "MICHELIN Rehberi’nde Türkiye sürprizi: 286 restoran listeye girdi, 19’u yıldız kazandı",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/michelin-rehberi-nde-turkiye-surprizi-286-restoran-listeye-girdi-19-u-yildiz-kazandi-p386543",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Michelin Rehberi'nin ilk ulusal Türkiye seçkisinde 286 restoran yer aldı",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/michelin-rehberi-nin-ilk-ulusal-turkiye-seckisinde-286-restoran-yer-aldi-3796509",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Togg Hisselerinde Varlık Fonu Dönemi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Togg'un ortaklık yapısında değişikliğe gidilerek hisselerin Türkiye Varlık Fonu'na devir süreci resmen tamamlandı.",
+      "importance": 6,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Togg hisselerinin TVF'ye devir süreci tamamlandı",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/ekonomi/togg-hisselerinin-tvf-ye-devir-sureci-tamamlandi-3932184",
+          "also_in": [
+            "İstiklal",
+            "TRT Haber",
+            "Bloomberg HT"
+          ]
+        },
+        {
+          "title": "Togg'da yeni dönem: Türkiye Varlık Fonu en büyük hissedar oldu",
+          "source": "Dünya",
+          "link": "https://www.dunya.com/sektorler/otomotiv/toggda-yeni-donem-turkiye-varlik-fonu-en-buyuk-hissedar-oldu-haberi-849828",
+          "also_in": [
+            "Karar"
+          ]
+        },
+        {
+          "title": "Togg hisseleri TVF’ye devredildi",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/togg-hisseleri-tvf-ye-devredildi-p386533",
+          "also_in": [
+            "Sözcü Ekonomi"
+          ]
+        },
+        {
+          "title": "Togg'un ortaklık yapısı değişti! İşte en büyük hissedarı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/03/toggun-ortaklik-yapisi-degisti-iste-en-buyuk-hissedari",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Süper Lig'de Hakem ve Disiplin Gündemi",
+      "meta_category": "Spor",
+      "summary": "PFDK'nın 7 Süper Lig kulübüne verdiği cezalar ve 14. hafta hakem atamaları futbol gündeminin ana maddeleri oldu.",
+      "importance": 5,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "PFDK'den 7 Süper Lig kulübüne para cezası",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/futbol/2026/12/03/pfdkden-7-super-lig-kulubune-para-cezasi",
+          "also_in": [
+            "Sabah Spor",
+            "Fotospor",
+            "Anadolu Ajansı",
+            "Diriliş Postası",
+            "Dünya",
+            "Elips Haber",
+            "F5 Haber",
+            "Haberler"
+          ]
+        },
+        {
+          "title": "PFDK kararları açıklandı: Dört büyüklere para cezası",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/pfdk-kararlari-aciklandi-dort-buyuklere-para-cezasi-434128",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Trendyol Süper Lig'de 14. haftanın hakemleri açıklandı! Beşiktaş, Fenerbahçe, Galatasaray, Trabzonspor...",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/03/trendyol-super-ligde-14-haftanin-hakemleri-aciklandi-besiktas-fenerbahce-galatasaray-trabzonspor",
+          "also_in": []
+        },
+        {
+          "title": "PFDK'dan 7 Süper Lig kulübüne para cezası",
+          "source": "Haber Global",
+          "link": "https://haberglobal.com/spor/pfdkdan-7-super-lig-kulubune-para-cezasi-556420",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Destruction of Sodom and Gomorrah",
+    "artist": "John Martin",
+    "year": "1852",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "Laing Art Gallery",
+    "description": "Doğal afetlerin yıkıcı gücü ve beraberinde getirdiği belirsizlik, Martin'in bu epik ve kaotik sahnesiyle Çorum depreminin yarattığı tedirginliği yansıtıyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Destruction_of_Sodom_and_Gomorrah",
+    "wikipedia_extract": "The Destruction of Sodom and Gomorrah is a painting by the English painter John Martin, from 1852. It is in the collection of the Laing Art Gallery in Newcastle upon Tyne.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/John_Martin_-_Sodom_and_Gomorrah.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/John_Martin"
+  },
+  "music": {
+    "title": "Disintegration - Remastered",
+    "artists": "The Cure",
+    "album": "Disintegration (Deluxe Edition)",
+    "duration": "8:19",
+    "spotify_url": "https://open.spotify.com/track/5LO3M8pfuprpwNN1p3tuxW",
+    "spotify_id": "5LO3M8pfuprpwNN1p3tuxW",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273c6e47e1240c011b60691559c",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/5LO3M8pfuprpwNN1p3tuxW\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Bugün topraklarımızın altından gelen o tanıdık ve ürkütücü sarsıntı, zihinlerimizde yer alan ekonomik kaygılar ve siber dünyanın görünmez tehditleriyle birleşerek kolektif bir tedirginlik dalgası yaratıyor. John Martinin Sodom ve Gomorranın Yıkılışı adlı eserindeki o kıyametvari ihtişam, tam da bu belirsizlik anında doğanın dizginlenemez gücü ile insanın inşa ettiği medeniyetin kırılganlığını çarpıcı bir aynada buluşturuyor. The Cure grubunun Disintegration parçası, bu tablodaki yıkım atmosferini derin bir melankoliyle sarmalarken, modern dünyanın savunma ve finans odaklı hırslarının ne kadar geçici bir zeminde yükseldiğini bizlere hatırlatıyor. Bugünün ruhu, hem yerin altındaki hareketliliğin getirdiği korkuyu hem de dijital çağın karmaşık güvensizliklerini aynı anda taşıyan ağır bir sessizlikten ibaret. Bu eser ve müzik seçkisi, yıkımın kaçınılmazlığı ile ayakta kalma mücadelesinin o ince çizgisinde, hepimizi kendi içsel sığınaklarımızı sorgulamaya davet ediyor."
+}
