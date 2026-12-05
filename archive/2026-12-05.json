@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-05",
+  "date_human": "05 December 2026",
+  "generated_at": "2026-12-05T01:30:48.264166+00:00",
+  "stats": {
+    "feeds_collected": 290,
+    "news_total": 4884,
+    "news_analyzed": 619,
+    "clusters": 9
+  },
+  "mood": {
+    "description": "Dijitalleşme ve savunma sanayii atılımlarının yarattığı gelecek odaklı bir heyecan, ekonomik verilerin getirdiği belirsizlik ve dikkat çeken tahliye kararlarıyla şekillenen hareketli bir gün.",
+    "dominant_emotion": "Beklenti",
+    "key_themes": [
+      "Savunma sanayii başarıları ve yerli teknoloji",
+      "Ekonomik piyasalardaki dalgalanmalar ve enflasyon",
+      "Hukuki süreçler ve belediye gündemleri",
+      "Yapay zeka ve dijital dönüşümün etkileri"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-05",
+        "code": 3,
+        "temp_max": 12.6,
+        "temp_min": 5.5
+      },
+      {
+        "date": "2026-12-06",
+        "code": 61,
+        "temp_max": 8.9,
+        "temp_min": 4.9
+      },
+      {
+        "date": "2026-12-07",
+        "code": 2,
+        "temp_max": 7.3,
+        "temp_min": 1.2
+      },
+      {
+        "date": "2026-12-08",
+        "code": 1,
+        "temp_max": 8.4,
+        "temp_min": -0.9
+      },
+      {
+        "date": "2026-12-09",
+        "code": 3,
+        "temp_max": 10.0,
+        "temp_min": -2.6
+      },
+      {
+        "date": "2026-12-10",
+        "code": 3,
+        "temp_max": 13.2,
+        "temp_min": 7.3
+      },
+      {
+        "date": "2026-12-11",
+        "code": 3,
+        "temp_max": 16.5,
+        "temp_min": 12.4
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Savunma Sanayiinde Yerli Başarılar",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Bayraktar TB3’ün 10 bin uçuş saatini aşması ve SİPER 1-D füze sisteminin başarılı atışları Türkiye'nin savunma kapasitesini güçlendiriyor.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Bayraktar TB3'ten yeni başarı: 10 bin uçuş saatini aştı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/bayraktar-tb3-ten-yeni-basari-10-bin-ucus-saatini--213780",
+          "also_in": [
+            "Haber"
+          ]
+        },
+        {
+          "title": "TCG İstanbul'dan SİPER 1-D atışı: Savunma menzili 100 km’ye çıktı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/tcg-istanbul-dan-siper-1-d-atisi-savunma-menzili-100-km-ye-cikti--213771",
+          "also_in": []
+        },
+        {
+          "title": "Gök Vatan'da kritik eşik aşıldı! Bayraktar TB3, 10 bin uçuş saatini geride bıraktı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/05/bayraktar-tb3ten-10-bin-saatlik-ucus-basarisi",
+          "also_in": []
+        },
+        {
+          "title": "Mavi Vatan'da tarihi atış! SİPER 1-D, TCG İstanbul'dan ateşlendi: Hedef doğrudan vuruşla imha edildi",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/04/siper-1-d-fuzesi-hedefi-tam-isabetle-vurdu",
+          "also_in": []
+        },
+        {
+          "title": "BAYRAKTAR TB3 10.000 UÇUŞ SAATİNİ AŞTI",
+          "source": "SavunmaTR",
+          "link": "https://www.savunmatr.com/bayraktar-tb3-10-000-ucus-saatini-asti/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İzmir'de Kooperatif Davasında Tahliyeler",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Tunç Soyer ve diğer sanıkların İzmir'deki kooperatif davasında tahliye edilmesi, günün öne çıkan hukuki ve siyasi gelişmesi oldu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Tahliyesinin ardından Tunç Soyer’den ilk açıklama: Nerede kalmıştık?",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/tahliyesinin-ardindan-tunc-soyerden-ilk-aciklama-nerede-kalmistik-602160",
+          "also_in": [
+            "Cumhuriyet",
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "İzmir’deki kooperatif davasında Tunç Soyer dahil 14 sanığa tahliye kararı",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/izmirdeki-kooperatif-davasinda-tunc-soyer-dahil-14-saniga-tahliye-karari",
+          "also_in": [
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "Tunç Soyer hakkında tahliye kararı",
+          "source": "GZT",
+          "link": "https://www.gzt.com/gundem/tunc-soyer-tahliye-oldu-mu-son-dakika-4286150",
+          "also_in": [
+            "Yeni Asır Gazetesi"
+          ]
+        },
+        {
+          "title": "İzmir'deki kooperatif davasında Tunç Soyer için tahliye kararı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/04/izmirdeki-kooperatif-davasinda-tunc-soyer-icin-tahliye-karari",
+          "also_in": []
+        },
+        {
+          "title": "Tunç Soyer 17 ay sonra cezaevinden çıktı! Tahliye sonrası ilk sözleri gündem oldu!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/tunc-soyer-17-ay-sonra-cezaevinden-cikti-tahliye-sonrasi-ilk-sozleri-gundem-oldu-879413",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Piyasalarda Bitcoin ve Borsa Çalkantısı",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Bitcoin'in 50 bin doların altına gerilemesi ve Borsa İstanbul'daki hareketlilik yatırımcılar arasında tedirginlik yarattı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Bitcoin 50 bin doların altına gerileyerek Ağustos 2024'ten bu yana en düşük seviyesini gördü",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/ekonomi/bitcoin-50-bin-dolarin-altina-gerileyerek-agustos-2024ten-bu-yana-en-dusuk-seviyesini-gordu/4148331",
+          "also_in": [
+            "Independent Türkçe"
+          ]
+        },
+        {
+          "title": "Bitcoin 50 bin doların altına düştü! Kripto piyasasında şifreleme depremi devam ediyor",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/ekonomi/bitcoin-50-bin-dolarin-altina-dustu-kripto-piyasasinda-sifreleme-depremi-devam-ed-879443",
+          "also_in": []
+        },
+        {
+          "title": "Bitcoin zamana karşı yarışıyor: Yükseltme süreci endişe yaratıyor... Tarihi düşüş!",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/kripto/bitcoin-zamana-karsi-yarisiyor-yukseltme-sureci-endise-yaratiyor-tarihi-dusus-h43349",
+          "also_in": []
+        },
+        {
+          "title": "Bitcoin'de 3 yılın en düşük seviyesi: 50 bin doların altına indi! Peki dip bitti mi?",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/kripto/bitcoinde-3-yilin-en-dusuk-seviyesi-50-bin-dolarin-altina-indi-peki-dip-bitti-mi-h43343",
+          "also_in": []
+        },
+        {
+          "title": "Borsa İstanbul'dan 2 hisseye 1 ay kredili işlem ve açığa satış yasağı: İşte o hisseler",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/borsa/borsa-istanbuldan-2-hisseye-1-ay-kredili-islem-ve-aciga-satis-yasagi-iste-o-hisseler-h43331",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Hürmüz Boğazı'nda Gerilim",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Hürmüz Boğazı'ndaki petrol tankeri patlaması ve ABD'ye ait F-16'nın düşmesi Orta Doğu'da güvenlik endişelerini artırdı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "ABD'ye ait F-16 savaş uçağı Hürmüz Boğazı yakınlarında düştü",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/abdye-ait-f-16-savas-ucagi-hurmuz-bogazi-yakinlarinda-dustu-602163",
+          "also_in": [
+            "En Son Haber"
+          ]
+        },
+        {
+          "title": "İran Duyurdu, Hürmüz Boğazı'nda Petrol Tankerinde Patlama",
+          "source": "Gerçek Gündem",
+          "link": "https://www.gercekgundem.com/dunya/iran-duyurdu-hurmuz-bogazinda-petrol-tankerinde-patlama-583982",
+          "also_in": [
+            "Haber"
+          ]
+        },
+        {
+          "title": "Hürmüz Boğazı yakınlarında ABD'ye ait F-16 düştü! Trump'tan ilk açıklama",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/hurmuz-bogazi-yakinlarinda-abdye-ait-f-16-dustu-trumptan-ilk-aciklama-879446",
+          "also_in": []
+        },
+        {
+          "title": "İran Devrim Muhafızları Ordusu: Hürmüz Boğazı'nın doğusunda bir petrol tankerinde patlama meydana geldi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/iran-devrim-muhafizlari-ordusu-hurmuz-bogazinin-dogusunda-bir-petrol-tankerinde-patlama-meydana-geldi/4148374",
+          "also_in": []
+        },
+        {
+          "title": "CENTCOM: Hürmüz Boğazı'nda mayın döşemeye çalışan İran'a ait insansız deniz aracı imha edildi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/centcom-hurmuz-bogazinda-mayin-dosemeye-calisan-irana-ait-insansiz-deniz-araci-imha-edildi/4148325",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Süper Lig'de Derbi ve Maç Gündemi",
+      "meta_category": "Spor",
+      "summary": "Galatasaray'ın Rizespor galibiyeti ve Beşiktaş ile Fenerbahçe'nin yoğun maç hazırlıkları spor gündeminin merkezinde.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Galatasaray, Çaykur Rizespor’u 3-2 mağlup etti",
+          "source": "Futboo",
+          "link": "https://www.futboo.com/galatasaray-caykur-rizespor-maci-3-2/93288/",
+          "also_in": [
+            "Aydınlık",
+            "Dokuz8 Haber"
+          ]
+        },
+        {
+          "title": "Beşiktaş Fuzul, EuroLeague'de Panathinaikos'a mağlup!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/basketbol/2026/12/04/besiktas-fuzul-euroleaguede-panathinaikosa-maglup",
+          "also_in": [
+            "NTV Spor Basketbol"
+          ]
+        },
+        {
+          "title": "Haftanın açılışı nefes kesti: 5 gollü maçta kazanan Galatasaray",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-haftanin-acilisi-nefes-kesti-5-gollu-macta-kazanan-galatasaray-434170",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Galatasaray, Barış'la 'Gül'dü! Sarı-kırmızılılar evinde Çaykur Rizespor'u mağlup etti",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/04/galatasaray-barisla-guldu-sari-kirmizililar-evinde-caykur-rizesporu-maglup-etti",
+          "also_in": []
+        },
+        {
+          "title": "Galatasaray, Çaykur Rizespor karşısında 3 puanı 3 golle aldı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/spor/galatasaray-caykur-rizespor-karsisinda-3-puani-3-golle-aldi/4148291",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Küresel Teknoloji Krizi",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Nvidia CEO'sunun çiplerin Çin'e kaçak girişine dair açıklamaları ve OpenAI'ın maliyet krizi teknoloji dünyasında yankı buldu.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Nvidia CEO'su Jensen Huang'dan Kongre'de şok itiraf: Çiplerimiz Çin'e kaçak yollarla giriyor",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/nvidia-ceosu-jensen-huangdan-kongrede-sok-itiraf-ciplerimiz-cine-kacak-yollarla-giriyor/104606",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "OpenAI'da devasa maliyet krizi: 45 milyar dolarlık nakit erimesi",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/teknoloji/openaida-devasa-maliyet-krizi-45-milyar-dolarlik-nakit-erimesi/104596",
+          "also_in": [
+            "Megabayt Teknoloji"
+          ]
+        },
+        {
+          "title": "Çinli teknoloji devleri Nvidia'dan uzaklaşıyor: Milyarlarca dolarlık bütçe yerli çiplere kayıyor",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/cin-in-teknoloji-devleri-nvidia-ya-sirtini-donuyor--213736",
+          "also_in": []
+        },
+        {
+          "title": "Nvidia CEO’su Jensen Huang’e zor sorular: İşte tarihi ifadeden öne çıkanlar",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/nvidia-ceo-su-huang-e-zor-sorular-tarihi-ifadeden-one-cikanlar--213757",
+          "also_in": []
+        },
+        {
+          "title": "Nvidia, üç aylık finansal raporunu zamanında sunamayacağını açıkladı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/ekonomi/nvidia-uc-aylik-finansal-raporunu-zamaninda-sunamayacagini-acikladi/4148508",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kış Hazırlıkları ve İstanbul'da Hava Durumu",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "AKOM'dan gelen kar yağışı uyarısı ve kış hastalıklarına karşı alınan önlemler toplumsal gündemi etkiliyor.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "AKOM'dan İstanbul için kar yağışı uyarısı",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/akomdan-istanbul-icin-kar-yagisi-uyarisi-h1588271",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "İstanbul'da kar yağışı Pazartesi başlayacak, 38 saat etkili olacak",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/istanbul-da-kar-pazartesi-gece-baslayacak-38-saat-etkili-olacak-p386810",
+          "also_in": [
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "İSTANBUL'A KAR GELİYOR",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/gundem/sibirya-soguklari-daha-da-bastiracak-7-ile-sari-kodlu-uyari-istanbulda-kar-yagisi-ici-1833486",
+          "also_in": [
+            "TGRT Haber"
+          ]
+        },
+        {
+          "title": "İstanbul'a lapa lapa kar yağacak, saat verildi! AKOM'dan sarı kodlu kritik uyarı",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/turkiye/istanbula-lapa-lapa-kar-yagacak-saat-verildi-akomdan-sari-kodlu-kritik-uyari-879429",
+          "also_in": []
+        },
+        {
+          "title": "Van'da kış hastalıklarına karşı sıvı tüketimi uyarısı",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/vanda-kis-hastaliklarina-karsi-sivi-tuketimi-uyarisi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Eyüpsultan Belediyesi Seçimlerinde Hukuki Karar",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Eyüpsultan Belediye Başkan Vekilliği seçiminde mahkemenin yürütmeyi durdurma kararı alması yerel siyasette krize yol açtı.",
+      "importance": 6,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Eyüpsultan'da seçim kararı durduruldu",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/gundem/eyupsultanda-secim-karari-durduruldu-haberi-935465",
+          "also_in": [
+            "Habertürk",
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "Eyüpsultan Belediyesi Başkan Vekilliği Seçiminde Yürütmeyi Durdurma Kararı",
+          "source": "Haber",
+          "link": "https://www.haber.com/gundem/eyupsultan-belediyesi-baskan-vekilligi-seciminde-yurutmeyi-durdurma-karari-35292",
+          "also_in": [
+            "TRT Haber",
+            "Türkgün"
+          ]
+        },
+        {
+          "title": "Mahkemeden Eyüpsultan Belediye Başkan Vekilliği seçimi kararı",
+          "source": "Dünya",
+          "link": "https://www.dunya.com/gundem/mahkemeden-eyupsultan-belediye-baskan-vekilligi-secimi-karari-haberi-849921",
+          "also_in": [
+            "Haber 7"
+          ]
+        },
+        {
+          "title": "Eyüpsultan Belediyesi başkan vekili seçimine AK Parti itiraz etmişti: Mahkemeden oy birliğiyle yürütmeyi durdurma kararı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/04/eyupsultanda-secim-kararinin-yurutmesi-durduruldu",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kültürel Etkinlikler ve Sanat",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Yeni sergiler, edebiyat ödülleri ve klasik sanat etkinlikleri sanatseverlerle buluşmaya devam ediyor.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Kalyon Kültür’ün Yeni Sergisi “Yolu Taş Konaktan Geçenler” Sanatseverlerle Buluştu",
+          "source": "Artkolik",
+          "link": "https://www.artkolik.net/sergiler/kalyon-kulturun-yeni-sergisi-yolu-tas-konaktan-gecenler-sanatseverlerle-bulustu-26153",
+          "also_in": []
+        },
+        {
+          "title": "ST. PETERSBURG’DA TÜRK VİRTÜÖZLERLE YENİ BİR SANAT GELENEĞİ BAŞLADI TÜRK VİRTÜÖZLER ST. PETERSBURG’UN SANAT TAKVİMİNDE YER ALACAK",
+          "source": "Artkolik",
+          "link": "https://www.artkolik.net/konser/st-petersburgda-turk-virtuozlerle-yeni-bir-sanat-gelenegi-basladi-turk-virtuozler-st-petersburgun-sanat-takviminde-yer-alacak-26149",
+          "also_in": []
+        },
+        {
+          "title": "Mersin Üniversitesinde 'Soğuk Gravür' sergisi açıldı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/mersin-universitesinde-soguk-gravur-sergisi-acildi",
+          "also_in": []
+        },
+        {
+          "title": "Goodreads 2026 Okur Ödülleri belli oldu",
+          "source": "Edebiyat Haber",
+          "link": "https://www.edebiyathaber.net/goodreads-2026-okur-odulleri-belli-oldu/",
+          "also_in": []
+        },
+        {
+          "title": "CSO Ada Ankara'da \"Kuzey Işıkları\" konseri düzenlendi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/kultur/cso-ada-ankarada-kuzey-isiklari-konseri-duzenlendi/4148308",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Goldfinch (painting)",
+    "artist": "Carel Fabritius",
+    "year": "1654",
+    "form": "resim",
+    "medium": "Oil on panel",
+    "location": "Mauritshuis, The Hague",
+    "description": "Zarafet ve sadelik ile piyasalardaki karmaşanın yarattığı gerilimi dengeleyen bir eser. Zincire vurulmuş kuş, hukuki süreçlerin ve kısıtlamaların toplumsal yaşam üzerindeki sessiz ama etkili gölgesini yansıtıyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Goldfinch_(painting)",
+    "wikipedia_extract": "The Goldfinch is an oil painting by Carel Fabritius, a Dutch Golden Age artist, of a life-sized chained European goldfinch. Signed and dated 1654, it has been in the collection of the Mauritshuis in The Hague, Netherlands since 1896. The work is a trompe-l'œil oil on panel measuring 33.5 by 22.8 centimetres that was once part of a larger structure, perhaps a window jamb or a protective cover. It is possible that the painting was in its creator's workshop in Delft at the time of the gunpowder explosion that killed him and destroyed much of the city.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Fabritius-vink.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Carel_Fabritius"
+  },
+  "music": {
+    "title": "The Departure",
+    "artists": "Max Richter",
+    "album": "The Leftovers: Season 1 (Music from the HBO Series)",
+    "duration": "1:15",
+    "spotify_url": "https://open.spotify.com/track/3KG9I4JXpDwNQOsotE3uLh",
+    "spotify_id": "3KG9I4JXpDwNQOsotE3uLh",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b27358ebfd9621b687d56309c8d0",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/3KG9I4JXpDwNQOsotE3uLh\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Bugünün ruhu, dijitalin soğuk ışıklarıyla ekonomik belirsizliğin gölgeleri arasında asılı kalan, yüksek bir beklenti ikliminde şekilleniyor. Carel Fabritiusun zincire vurulmuş saka kuşu, tam da bu atmosferi yansıtır biçimde; kırılganlığına rağmen hayata tutunan bir direnişin, teknolojik atılımların getirdiği o mesafeli ve tekinsiz gelecekle olan sessiz imtihanını simgeliyor. Max Richterin The Departure bestesi, piyasalardaki dalgalanmaların yarattığı huzursuzluğu ve savunma sanayiinin yarınlara dair vaat ettiği o keskin, dijital umudu bir arada işliyor. Eserin trompe-loeil tekniğindeki yanılsama, bugünün hukuki ve toplumsal haber akışındaki değişken hakikat algısıyla örtüşerek, bizleri belirsizliğin ortasında bir denge arayışına davet ediyor. Bu müzikal ve görsel birliktelik, zincirleri olsa da gökyüzüne bakmaktan vazgeçmeyen zihnin, değişim rüzgarları karşısındaki melankolik ama kararlı duruşunu temsil ediyor."
+}
