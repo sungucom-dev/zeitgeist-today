@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-07",
+  "date_human": "07 December 2026",
+  "generated_at": "2026-12-07T01:30:39.942303+00:00",
+  "stats": {
+    "feeds_collected": 290,
+    "news_total": 4126,
+    "news_analyzed": 608,
+    "clusters": 8
+  },
+  "mood": {
+    "description": "Türkiye genelinde kar yağışı ve soğuk hava dalgasının getirdiği kış atmosferi, hem spor dünyasındaki heyecan verici başarılar hem de KKTC seçimleri ve diplomatik hareketlilikle birleşen yoğun bir gündem yaratıyor.",
+    "dominant_emotion": "Hareketli",
+    "key_themes": [
+      "Kış şartları ve kar tatilleri",
+      "EURO 2028 elemeleri ve spor başarıları",
+      "KKTC seçim sonuçları",
+      "Ekonomik reform beklentileri ve bütçe görüşmeleri"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-07",
+        "code": 2,
+        "temp_max": 6.8,
+        "temp_min": 1.0
+      },
+      {
+        "date": "2026-12-08",
+        "code": 0,
+        "temp_max": 8.0,
+        "temp_min": -1.0
+      },
+      {
+        "date": "2026-12-09",
+        "code": 3,
+        "temp_max": 11.6,
+        "temp_min": -2.0
+      },
+      {
+        "date": "2026-12-10",
+        "code": 61,
+        "temp_max": 14.1,
+        "temp_min": 2.5
+      },
+      {
+        "date": "2026-12-11",
+        "code": 61,
+        "temp_max": 15.4,
+        "temp_min": 9.5
+      },
+      {
+        "date": "2026-12-12",
+        "code": 80,
+        "temp_max": 15.4,
+        "temp_min": 13.8
+      },
+      {
+        "date": "2026-12-13",
+        "code": 61,
+        "temp_max": 14.1,
+        "temp_min": 2.7
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "EURO 2028 Elemeleri ve Spor Başarıları",
+      "meta_category": "Spor",
+      "summary": "Türkiye'nin EURO 2028 elemelerindeki rakipleri belli olurken, milli yüzücü Emre Sakçı'nın dünya şampiyonluğu ve Süper Lig'deki hareketli maç sonuçları öne çıktı.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Euro 2028 Elemeleri'nde Türkiye'nin rakipleri belli oldu! İşte maç takvimi ve tüm detaylar",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-euro-2028-elemelerinde-turkiyenin-rakipleri-belli-oldu-iste-mac-takvimi-ve-tum-detaylar-434315",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "A Milli Takım'ın EURO 2028 Elemeleri'ndeki rakipleri belli oldu",
+          "source": "Fotospor",
+          "link": "https://www.fotospor.com.tr/milli-takim/a-milli-takimin-euro-2028-elemelerindeki-rakipleri-belli-oldu-718552",
+          "also_in": [
+            "Dokuz8 Haber"
+          ]
+        },
+        {
+          "title": "Milli sporcu Emre Sakçı Dünya Şampiyonu oldu!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/diger-sporlar/2026/12/06/milli-sporcu-emre-sakci-dunya-sampiyonu-oldu",
+          "also_in": []
+        },
+        {
+          "title": "Türkiye'nin EURO 2028 yolundaki rakipleri belli oldu! İşte Milli Takım'ın grubu",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/spor/turkiyenin-euro-2028-yolundaki-rakipleri-belli-oldu-iste-milli-takimin-grubu-879535",
+          "also_in": []
+        },
+        {
+          "title": "Emre Sakçı'dan tarihi şampiyonluk",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/spor/emre-sakcidan-tarihi-sampiyonluk/haber-1720244",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Türkiye'de Kar Yağışı ve Eğitim Engelleri",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "İstanbul dahil birçok ilde etkili olan kar yağışı nedeniyle valilikler peş peşe okullarda eğitime ara verildiğini duyurdu.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Birçok ilde eğitime kar engeli",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/bircok-ilde-egitime-kar-engeli-3932791",
+          "also_in": [
+            "Haber Global",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Birçok il ve ilçede eğitime kar engeli",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/bircok-il-ve-ilcede-egitime-kar-engeli-602439",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "Erzurum'da eğitime kar engeli: Okullar tatil edildi",
+          "source": "GZT",
+          "link": "https://www.gzt.com/gundem/erzurum-valiligi-acikladi-erzurumda-yarin-okullar-tatil-mi-son-dakika-7-aralik-erzurumda-universiteler-yarin-tatil-mi-4286680",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "Meteoroloji uyardı, valilikler harekete geçti: Çok sayıda il ve ilçede okullar tatil edildi",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/meteoroloji-uyardi-valilikler-harekete-gecti-cok-sayida-il-ve-ilcede-okullar-tatil-edildi/288384",
+          "also_in": [
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "Kar Tatili Haberleri Peş Peşe Geldi! 10 İlde Okullar Tatil Edildi: İşte İl İl Liste!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/kar-tatili-haberleri-pes-pese-geldi-10-ilde-okullar-tatil-edildi-iste-il-il-liste-879543",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "KKTC Genel Seçimleri",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Kuzey Kıbrıs Türk Cumhuriyeti'nde yapılan genel seçimlerde resmi olmayan sonuçlara göre CTP birinci parti oldu.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "KKTC'de seçimler için oy kullanma işlemleri tamamlandı",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/dunya/kktc-de-secimler-icin-oy-kullanma-islemleri-tamamlandi-2562526",
+          "also_in": [
+            "Sözcü",
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "KKTC'de sandıkların yüzde 90'ı açıldı! CTP'den zafer açıklaması",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/kktcde-sandiklarin-yuzde-90i-acildi-ctpden-zafer-aciklamasi/288386",
+          "also_in": [
+            "Sözcü",
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "KKTC'de genel seçimin resmi olmayan sonuçlarına göre CTP birinci parti oldu",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/kktcde-genel-secimin-resmi-olmayan-sonuclarina-gore-ctp-birinci-parti-oldu/4149975",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Kıbrıs’ta oy sayımına başlandı",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6012758/kibris-ta-oy-sayimina-baslandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "also_in": [
+            "İlke TV"
+          ]
+        },
+        {
+          "title": "KKTC Seçimlerinde Son Durum! Sandıkların Yüzde 90'ı Açıldı, CTP Önde!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/dunya/kktc-secimlerinde-son-durum-sandiklarin-yuzde-90i-acildi-ctp-onde-879568",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Adana'da Mahsur Kalan Dağcıların Kurtarılması",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Adana'da dağlık alanda mahsur kalan 36 dağcı, uzun süren arama kurtarma çalışmaları sonucunda sağ salim bulundu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Adana'da dağda mahsur kalan 36 kişi bulundu",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/adanada-dagda-mahsur-kalan-36-kisi-bulundu/4149858",
+          "also_in": [
+            "Yeni Asır Gazetesi"
+          ]
+        },
+        {
+          "title": "Adana'da kaybolan 36 dağcı bulundu",
+          "source": "Diken",
+          "link": "https://www.diken.com.tr/adanada-kaybolan-36-dagci-bulundu/?utm_source=rss&utm_medium=rss&utm_campaign=adanada-kaybolan-36-dagci-bulundu",
+          "also_in": [
+            "Habertürk"
+          ]
+        },
+        {
+          "title": "Adana'da 36 dağcı mahsur kaldı; saatlerce süren korku dolu bekleyiş müjdeyle bitti!",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/adanada-36-dagci-mahsur-kaldi-saatlerce-suren-korku-dolu-bekleyis-mujdeyle-bitti-video-6270500",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Adana'da hareketli gece! 36 dağcı kayboldu, kısa sürede bulundu",
+          "source": "Haberler",
+          "link": "https://www.haberler.com/guncel/adanada-yollarini-kaybeden-36-dagci-ile-iletisim-20497930-haberi/",
+          "also_in": [
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "İçişleri Bakanı Çiftçi duyurdu: Adana'da kaybolan 36 dağcıya ulaşıldı",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/adana-da-36-dagci-kayboldu-p387304",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ekonomik Reformlar ve Bütçe Görüşmeleri",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "TBMM'de 2027 bütçe görüşmeleri başlarken, hükümet yetkilileri yeni dönemde atılacak reform adımları ve ekonomi politikalarına dair açıklamalarda bulundu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "TBMM Genel Kurulu'nda 2027 yılı bütçe görüşmeleri başlıyor",
+          "source": "Gazete Zebra",
+          "link": "https://www.gazetezebra.com.tr/tbmm-genel-kurulunda-2027-yili-butce-gorusmeleri-basliyor",
+          "also_in": [
+            "Dokuz8 Haber"
+          ]
+        },
+        {
+          "title": "TBMM'de 2027 bütçe maratonu başlıyor: İki haftalık kesintisiz mesainin takvimi belli oldu",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/06/tbmmde-2027-butce-gorusmeleri-basliyor",
+          "also_in": []
+        },
+        {
+          "title": "TBMM Genel Kurulunda “bütçe maratonu” başlıyor",
+          "source": "10Haber",
+          "link": "https://10haber.net/siyaset/tbmm-genel-kurulunda-butce-maratonu-yarin-basliyor-761664/",
+          "also_in": []
+        },
+        {
+          "title": "Bakan Şimşek: 2027'nin başında birçok alanda reformu Meclise sunacağız",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/bakan-simsek-2027-nin-basinda-bircok-alanda-reformu-meclise-sunacagiz/963619",
+          "also_in": []
+        },
+        {
+          "title": "Kabine yarın toplanıyor: Asgari ücret ve emekli zammı masada!",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/kabine-yarin-toplaniyor-asgari-ucret-ve-emekli-zammi-masada-h43403",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İsrail'de Hükümet Krizi ve Değişim",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "İsrail'de Gadi Eisenkot'un yeni hükümeti kurduğunu duyurmasıyla Netanyahu dönemi resmen sona erdi.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "İsrail’de yeni hükümet için süre gece yarısı doluyor",
+          "source": "Açık Gazete",
+          "link": "https://acikgazete.com/dunya/israilde-yeni-hukumet-icin-sure-gece-yarisi-doluyor/",
+          "also_in": [
+            "Kısa Dalga"
+          ]
+        },
+        {
+          "title": "Gadi Eisenkot İsrail'de hükümeti kurduğunu duyurdu",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/gadi-eisenkot-israilde-hukumeti-kurdugunu-duyurdu-h1588818",
+          "also_in": [
+            "Elips Haber"
+          ]
+        },
+        {
+          "title": "İsrail'de Netanyahu Dönemi Resmen Sona Erdi! Yeni Hükümet Kuruldu!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/dunya/israilde-netanyahu-donemi-resmen-sona-erdi-yeni-hukumet-kuruldu-879561",
+          "also_in": []
+        },
+        {
+          "title": "İsrail'de hükümet kuruldu! Eisenkot'tan tek kelimelik mesaj: 'Başardım'",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/politika/israilde-hukumet-kuruldu-eisenkottan-tek-kelimelik-mesaj-basardim-879557",
+          "also_in": []
+        },
+        {
+          "title": "İsrail'de Netanyahu için yolun sonu mu? Eisenkot hükümeti kurduğunu açıkladı",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/israilde-netanyahu-icin-yolun-sonu-mu-eisenkot-hukumeti-kurdugunu-acikladi-h43411",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Teknoloji Dünyasında Siber Güvenlik ve Yapay Zeka",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "OpenAI, Anthropic ve NSA gibi kurumlar yapay zeka ve şifreleme sistemlerindeki güvenlik açıklarına karşı acil eylem çağrısında bulundu.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "OpenAI ve Anthropic, şifreleme sistemlerinde zayıflık keşfetti",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/openai-ve-anthropic-sifreleme-sistemlerinde-zayiflik-kesfetti--213826",
+          "also_in": []
+        },
+        {
+          "title": "Hugging Face CEO’su: İki yapay zekâ laboratuvarının şifreleme açığı bulması ‘korkutucu’",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/hugging-face-ceosu-iki-yapay-zeka-laboratuvarinin-sifreleme-acigi-bulmasi-korkutucu/",
+          "also_in": []
+        },
+        {
+          "title": "NSA, yapay zekâyla şifre kırma araştırmalarına güvenlik izni şartı getirebilir",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/nsa-yapay-zekayla-sifre-kirma-arastirmalarina-guvenlik-izni-sarti-getirebilir/",
+          "also_in": []
+        },
+        {
+          "title": "Post-Quantum Cryptography’ye Geçiş: NSA’in Acil Eylem Çağrısı ve Windows Server 2025 ile PQC PKI",
+          "source": "ÇözümPark",
+          "link": "https://www.cozumpark.com/post-quantum-cryptographyye-gecis-nsain-acil-eylem-cagrisi-ve-windows-server-2025-ile-pqc-pki/",
+          "also_in": []
+        },
+        {
+          "title": "OpenAI ve Anthropic'ten kriptografi uyarısı: İnternetin güvenliğinde zayıflıklar tespit edildi",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/teknoloji/openai-ve-anthropicten-kriptografi-uyarisi-internetin-guvenliginde-zayifliklar-tespit-edildi-h43387",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kültür ve Sanat Etkinlikleri",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Türkiye genelinde çeşitli film festivalleri, konserler ve dergi yayınları ile kültürel faaliyetler yoğun bir şekilde devam ediyor.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "New York'ta Türk Dilleri ve Kültürel Miras Film Festivali gerçekleştirildi",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/new-yorkta-turk-dilleri-ve-kulturel-miras-film-festivali-gerceklestirildi",
+          "also_in": []
+        },
+        {
+          "title": "'Türk Basın Fotoğrafı Kongresi 2026'da foto muhabirliğinin geleceği konuşuldu",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/turk-basin-fotografi-kongresi-2026da-foto-muhabirliginin-gelecegi-konusuldu",
+          "also_in": []
+        },
+        {
+          "title": "Soma Emek Film Günleri başladı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/soma-emek-film-gunleri-basladi",
+          "also_in": []
+        },
+        {
+          "title": "Muhit Dergisi 84. Sayı Yayınlandı",
+          "source": "Kitap Haber",
+          "link": "https://www.kitaphaber.com.tr/muhit-dergisi-84-sayi-yayinlandi-k8554.html",
+          "also_in": []
+        },
+        {
+          "title": "Trabzon’da üç gün sürecek film festivali! Gösterimler ücretsiz olacak",
+          "source": "Edebiyat Burada",
+          "link": "https://edebiyatburada.com/trabzonda-uc-gun-surecek-film-festivali-gosterimler-ucretsiz-olacak/",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Hunters in the Snow",
+    "artist": "Pieter Bruegel the Elder",
+    "year": "1565",
+    "form": "resim",
+    "medium": "Oil on wood",
+    "location": "Kunsthistorisches Museum",
+    "description": "Türkiye'yi etkisi altına alan yoğun kar yağışını ve kışın getirdiği durağanlığı mükemmel bir şekilde yansıtıyor. Doğa ile insan arasındaki zorlu etkileşimi, dağcıların kurtarılma hikayesindeki o hayatta kalma mücadelesiyle bağdaştırıyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow",
+    "wikipedia_extract": "The Hunters in the Snow, also known as The Return of the Hunters, is a 1565 oil-on-wood painting by Pieter Bruegel the Elder. The Northern Renaissance work is one of a series of works, five of which still survive, that depict different times of the year. The painting is in the collection of the Kunsthistorisches Museum in Vienna, Austria. This scene is set in the depths of winter during December/January.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/3840px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"
+  },
+  "music": {
+    "title": "Winterreise, D. 911: No. 12, Einsamkeit",
+    "artists": "Franz Schubert, Dietrich Fischer-Dieskau, Gerald Moore",
+    "album": "Schubert: Winterreise",
+    "duration": "2:42",
+    "spotify_url": "https://open.spotify.com/track/28J4NomCqwEBdUp3hbwf1E",
+    "spotify_id": "28J4NomCqwEBdUp3hbwf1E",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b27367604119991945e450110b87",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/28J4NomCqwEBdUp3hbwf1E\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Dışarıda lapa lapa yağan karın sessizliği ile gündemin baş döndürücü hızı arasında, Pieter Bruegel’in avcılarının yorgun adımlarında hayatın döngüselliğine ve belirsizliğine dair kadim bir hakikati buluyoruz. Karlı tepelerin arasında süzülen bu tablo, tıpkı seçim sandıklarından yükselen beklentiler ve diplomatik koridorlardaki hareketlilik gibi, insanın hem doğaya hem de kendi yarattığı düzene karşı verdiği bitmek bilmez çabayı simgeliyor. Schubert’in Einsamkeit adlı eseri ise bu kış manzarasının derinliklerine işleyerek, zaferlerin ve reformların ötesindeki o çıplak yalnızlığı, ruhun en mahrem köşesinde yankılandırıyor. Spordaki başarıların coşkusu ile bütçe görüşmelerinin ağır aksak ritmi, Bruegel’in fırçasındaki soğuk mavi tonlarda birleşirken, hepimiz bir yandan ısınmaya çalışıyor bir yandan da değişimin kaçınılmaz soğuğuyla yüzleşiyoruz. Bu geçiş dönemi, kışın dondurucu nefesiyle kendi içsel yolculuğumuzu harmanladığımız, hareketli ama bir o kadar da içe dönük bir arayışın sahnesi haline geliyor."
+}

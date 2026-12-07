@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-06",
-  "date_human": "06 December 2026",
-  "generated_at": "2026-12-06T01:30:50.479657+00:00",
+  "date": "2026-12-07",
+  "date_human": "07 December 2026",
+  "generated_at": "2026-12-07T01:30:39.942303+00:00",
   "stats": {
     "feeds_collected": 290,
-    "news_total": 4289,
-    "news_analyzed": 612,
-    "clusters": 10
+    "news_total": 4126,
+    "news_analyzed": 608,
+    "clusters": 8
   },
   "mood": {
-    "description": "Teknolojik distopya korkuları, bölgesel çatışma gerilimi ve spor dünyasındaki rekabetin gölgelediği, soğuk kış günlerinin getirdiği bir belirsizlik atmosferi hakim.",
-    "dominant_emotion": "Gerginlik",
+    "description": "Türkiye genelinde kar yağışı ve soğuk hava dalgasının getirdiği kış atmosferi, hem spor dünyasındaki heyecan verici başarılar hem de KKTC seçimleri ve diplomatik hareketlilikle birleşen yoğun bir gündem yaratıyor.",
+    "dominant_emotion": "Hareketli",
     "key_themes": [
-      "Yapay zeka ve şifreleme güvenliği endişeleri",
-      "Hürmüz Boğazı'ndaki askeri gerilim ve jeopolitik istikrarsızlık",
-      "Süper Lig'de zirve yarışı ve tartışmalı hakem kararları",
-      "Kışın gelişiyle artan hava muhalefeti ve ulaşım aksamaları"
+      "Kış şartları ve kar tatilleri",
+      "EURO 2028 elemeleri ve spor başarıları",
+      "KKTC seçim sonuçları",
+      "Ekonomik reform beklentileri ve bütçe görüşmeleri"
     ]
   },
   "weather": {
@@ -24,432 +24,358 @@
     "longitude": 27.1287,
     "days": [
       {
-        "date": "2026-12-06",
-        "code": 61,
-        "temp_max": 9.0,
-        "temp_min": 4.9
-      },
-      {
         "date": "2026-12-07",
         "code": 2,
-        "temp_max": 6.7,
-        "temp_min": 1.1
+        "temp_max": 6.8,
+        "temp_min": 1.0
       },
       {
         "date": "2026-12-08",
         "code": 0,
-        "temp_max": 7.9,
-        "temp_min": -1.8
+        "temp_max": 8.0,
+        "temp_min": -1.0
       },
       {
         "date": "2026-12-09",
         "code": 3,
-        "temp_max": 11.3,
-        "temp_min": -1.3
+        "temp_max": 11.6,
+        "temp_min": -2.0
       },
       {
         "date": "2026-12-10",
         "code": 61,
-        "temp_max": 14.4,
-        "temp_min": 1.4
+        "temp_max": 14.1,
+        "temp_min": 2.5
       },
       {
         "date": "2026-12-11",
-        "code": 80,
-        "temp_max": 15.8,
-        "temp_min": 13.0
+        "code": 61,
+        "temp_max": 15.4,
+        "temp_min": 9.5
       },
       {
         "date": "2026-12-12",
+        "code": 80,
+        "temp_max": 15.4,
+        "temp_min": 13.8
+      },
+      {
+        "date": "2026-12-13",
         "code": 61,
-        "temp_max": 16.1,
-        "temp_min": 14.1
+        "temp_max": 14.1,
+        "temp_min": 2.7
       }
     ]
   },
   "clusters": [
     {
-      "title": "Hürmüz Boğazı'nda Askeri Gerilim",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "Hürmüz Boğazı'nda petrol tankerlerinin patlaması ve ABD'ye ait bir F-16'nın düşmesi bölgede tansiyonu yükseltti; taraflar arasında suçlamalar sürüyor.",
+      "title": "EURO 2028 Elemeleri ve Spor Başarıları",
+      "meta_category": "Spor",
+      "summary": "Türkiye'nin EURO 2028 elemelerindeki rakipleri belli olurken, milli yüzücü Emre Sakçı'nın dünya şampiyonluğu ve Süper Lig'deki hareketli maç sonuçları öne çıktı.",
       "importance": 10,
       "story_count": 5,
       "stories": [
         {
-          "title": "İran: Hürmüz Boğazı'nın doğusunda 5 petrol tankerinde patlama meydana geldi",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/iran-hurmuz-bogazinin-dogusunda-5-petrol-tankerinde-patlama-meydana-geldi/4149156",
-          "also_in": [
-            "Sputnik",
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "Hürmüz Boğazı'nda 5 petrol tankeri patladı",
-          "source": "Doğru Haber",
-          "link": "https://dogruhaber.com.tr/hurmuz-bogazinda-5-petrol-tankeri-patladi",
-          "also_in": [
-            "Haber 7"
-          ]
-        },
-        {
-          "title": "ABD'ye ait F-16 savaş uçağı Hürmüz Boğazı yakınlarında düştü",
-          "source": "Dokuz8 Haber",
-          "link": "https://dokuz8haber.net/abdye-ait-f-16-savas-ucagi-hurmuz-bogazi-yakinlarinda-dustu",
-          "also_in": [
-            "IRNA Türkçe"
-          ]
-        },
-        {
-          "title": "İran’dan şaşırtan iddia: ‘ABD kendi F-16’sını vurdu’",
-          "source": "10Haber",
-          "link": "https://10haber.net/dunya/irandan-sasirtan-iddia-abd-kendi-f-16sini-vurdu-761327/",
-          "also_in": []
-        },
-        {
-          "title": "Hürmüz Boğazı’nda F-16 savaş uçağı düştü",
-          "source": "DefenceTurk",
-          "link": "https://www.defenceturk.net/hurmuz-bogazinda-f-16-savas-ucagi-dustu",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Yapay Zekada Güvenlik ve Etik Alarmı",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Önde gelen yapay zeka şirketleri şifreleme zafiyetlerini kabul ederken, uzmanlar yapay zekanın kontrolsüz gelişimine karşı sert uyarılarda bulunuyor.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "OpenAI ve Anthropic doğruladı: Şifreleme açıklarını yayımlanmamış yapay zekâ modelleri buldu",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/openai-ve-anthropic-dogruladi-sifreleme-aciklarini-yayimlanmamis-yapay-zeka-modelleri-buldu/",
-          "also_in": []
-        },
-        {
-          "title": "FT: OpenAI ve Anthropic, Çinli hackerlara karşı savunmasız; güvenlikte 5’te 3. seviye",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/ft-openai-ve-anthropic-cinli-hackerlara-karsi-savunmasiz-guvenlikte-5te-3-seviye/",
-          "also_in": []
-        },
-        {
-          "title": "OpenAI ve Anthropic araştırmacıları, internetin güvenliğini sağlayan bazı kriptografi yöntemlerinde zayıflıklar keşfetti",
-          "source": "LOG",
-          "link": "https://www.log.com.tr/openai-ve-anthropic-arastirmacilari-internetin-guvenligini-saglayan-bazi-kriptografi-yontemlerinde-zayifliklar-kesfetti/",
-          "also_in": []
-        },
-        {
-          "title": "Anthropic ve OpenAI, internetin kriptografik güvenliğinde zayıflıklar tespit ettiklerini bildirdi",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-ve-openai-internetin-kriptografik-guvenliginde-zayifliklar-tespit-ettiklerini-bildirdi/4149124",
-          "also_in": []
-        },
-        {
-          "title": "Anthropic ve OpenAI internet şifrelemesinde zayıflıklar saptadı",
-          "source": "Bloomberg HT",
-          "link": "https://www.bloomberght.com/anthropic-ve-openai-internet-sifrelemesinde-zayifliklar-saptadi-3796711",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Süper Lig'de Zirve Yarışı ve Hakem Tartışmaları",
-      "meta_category": "Spor",
-      "summary": "Fenerbahçe'nin Başakşehir beraberliği sonrası ligdeki puan kayıpları ve hakem kararları spor kamuoyunda geniş yankı buldu.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Fenerbahçe, Başakşehir'e takıldı",
+          "title": "Euro 2028 Elemeleri'nde Türkiye'nin rakipleri belli oldu! İşte maç takvimi ve tüm detaylar",
           "source": "NTV Spor Anasayfa",
-          "link": "https://www.ntvspor.net/futbol/galeri-fenerbahce-basaksehire-takildi-434224",
+          "link": "https://www.ntvspor.net/futbol/galeri-euro-2028-elemelerinde-turkiyenin-rakipleri-belli-oldu-iste-mac-takvimi-ve-tum-detaylar-434315",
           "also_in": [
             "NTV Spor Futbol"
           ]
         },
         {
-          "title": "Fenerbahçe, Başakşehir deplasmanında 2 puan bıraktı!",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/05/fenerbahce-basaksehir-deplasmaninda-2-puan-birakti",
-          "also_in": []
-        },
-        {
-          "title": "Fenerbahçe, Başakşehir ile 2-2 berabere kaldı",
-          "source": "Aydınlık",
-          "link": "https://www.aydinlik.com.tr/haber/fenerbahce-basaksehir-ile-2-2-berabere-kaldi-602288",
+          "title": "A Milli Takım'ın EURO 2028 Elemeleri'ndeki rakipleri belli oldu",
+          "source": "Fotospor",
+          "link": "https://www.fotospor.com.tr/milli-takim/a-milli-takimin-euro-2028-elemelerindeki-rakipleri-belli-oldu-718552",
           "also_in": [
-            "CGTN Türk"
+            "Dokuz8 Haber"
           ]
         },
         {
-          "title": "Fenerbahçe zirve yarışında büyük yara aldı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/spor/fenerbahce-zirve-yarisinda-buyuk-yara-aldi/4149083",
+          "title": "Milli sporcu Emre Sakçı Dünya Şampiyonu oldu!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/diger-sporlar/2026/12/06/milli-sporcu-emre-sakci-dunya-sampiyonu-oldu",
           "also_in": []
         },
         {
-          "title": "Başakşehir Fener'i Selke'ledi!",
+          "title": "Türkiye'nin EURO 2028 yolundaki rakipleri belli oldu! İşte Milli Takım'ın grubu",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/spor/turkiyenin-euro-2028-yolundaki-rakipleri-belli-oldu-iste-milli-takimin-grubu-879535",
+          "also_in": []
+        },
+        {
+          "title": "Emre Sakçı'dan tarihi şampiyonluk",
           "source": "Akşam",
-          "link": "https://www.aksam.com.tr/spor/basaksehir-feneri-selkeledi/haber-1719986",
+          "link": "https://www.aksam.com.tr/spor/emre-sakcidan-tarihi-sampiyonluk/haber-1720244",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Ekonomide Enflasyon ve Piyasalar",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Bakan Şimşek'in ekonomi programı vurguları ve altın piyasasındaki hareketlilik yatırımcıların ana gündem maddesi oldu.",
+      "title": "Türkiye'de Kar Yağışı ve Eğitim Engelleri",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "İstanbul dahil birçok ilde etkili olan kar yağışı nedeniyle valilikler peş peşe okullarda eğitime ara verildiğini duyurdu.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Birçok ilde eğitime kar engeli",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/bircok-ilde-egitime-kar-engeli-3932791",
+          "also_in": [
+            "Haber Global",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Birçok il ve ilçede eğitime kar engeli",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/bircok-il-ve-ilcede-egitime-kar-engeli-602439",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "Erzurum'da eğitime kar engeli: Okullar tatil edildi",
+          "source": "GZT",
+          "link": "https://www.gzt.com/gundem/erzurum-valiligi-acikladi-erzurumda-yarin-okullar-tatil-mi-son-dakika-7-aralik-erzurumda-universiteler-yarin-tatil-mi-4286680",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "Meteoroloji uyardı, valilikler harekete geçti: Çok sayıda il ve ilçede okullar tatil edildi",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/meteoroloji-uyardi-valilikler-harekete-gecti-cok-sayida-il-ve-ilcede-okullar-tatil-edildi/288384",
+          "also_in": [
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "Kar Tatili Haberleri Peş Peşe Geldi! 10 İlde Okullar Tatil Edildi: İşte İl İl Liste!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/kar-tatili-haberleri-pes-pese-geldi-10-ilde-okullar-tatil-edildi-iste-il-il-liste-879543",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "KKTC Genel Seçimleri",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Kuzey Kıbrıs Türk Cumhuriyeti'nde yapılan genel seçimlerde resmi olmayan sonuçlara göre CTP birinci parti oldu.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "KKTC'de seçimler için oy kullanma işlemleri tamamlandı",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/dunya/kktc-de-secimler-icin-oy-kullanma-islemleri-tamamlandi-2562526",
+          "also_in": [
+            "Sözcü",
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "KKTC'de sandıkların yüzde 90'ı açıldı! CTP'den zafer açıklaması",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/kktcde-sandiklarin-yuzde-90i-acildi-ctpden-zafer-aciklamasi/288386",
+          "also_in": [
+            "Sözcü",
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "KKTC'de genel seçimin resmi olmayan sonuçlarına göre CTP birinci parti oldu",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/kktcde-genel-secimin-resmi-olmayan-sonuclarina-gore-ctp-birinci-parti-oldu/4149975",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Kıbrıs’ta oy sayımına başlandı",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6012758/kibris-ta-oy-sayimina-baslandi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "also_in": [
+            "İlke TV"
+          ]
+        },
+        {
+          "title": "KKTC Seçimlerinde Son Durum! Sandıkların Yüzde 90'ı Açıldı, CTP Önde!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/dunya/kktc-secimlerinde-son-durum-sandiklarin-yuzde-90i-acildi-ctp-onde-879568",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Adana'da Mahsur Kalan Dağcıların Kurtarılması",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Adana'da dağlık alanda mahsur kalan 36 dağcı, uzun süren arama kurtarma çalışmaları sonucunda sağ salim bulundu.",
       "importance": 8,
       "story_count": 5,
       "stories": [
         {
-          "title": "Mehmet Şimşek: 'Savaş olmasaydı enflasyon en az 7 puan daha düşük olacaktı'",
-          "source": "Cumhuriyet",
-          "link": "https://www.cumhuriyet.com.tr/ekonomi/mehmet-simsek-savas-olmasaydi-enflasyon-en-az-7-puan-daha-dusuk-olacakti-2562283",
-          "also_in": [
-            "Dokuz8 Haber",
-            "Yurt Gazetesi"
-          ]
-        },
-        {
-          "title": "Gözler faiz kararlarında",
-          "source": "Türkiye Gazetesi",
-          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/hem-tcmb-hem-fed-gozler-faiz-kararlarinda-1833860",
-          "also_in": [
-            "Türkiye Gazetesi"
-          ]
-        },
-        {
-          "title": "Altın için kritik viraj! 2,5 haftanın zirvesinde",
-          "source": "Türkiye Gazetesi",
-          "link": "https://www.turkiyegazetesi.com.tr/tasarruf-ortagim/altin-icin-kritik-viraj-gram-fiyati-25-haftanin-zirvesinde-1833676",
-          "also_in": [
-            "Türkiye Gazetesi"
-          ]
-        },
-        {
-          "title": "Bakan Şimşek'ten 3 vurgu: \"2027'de sanayi, enerji ve dijital dönüşüm önceliğimiz olacak\"",
-          "source": "CNBC-e",
-          "link": "https://www.cnbce.com/haberler/bakan-simsekten-3-vurgu-2027de-sanayi-enerji-ve-dijital-donusum-onceligimiz-olacak-h43368",
-          "also_in": []
-        },
-        {
-          "title": "Rezervler Düşerken TCMB 10 Aralık’ta Faiz İndirir mi?",
-          "source": "Investing Genel",
-          "link": "https://tr.investing.com/analysis/rezervler-duserken-tcmb-10-aralkta-faiz-indirir-mi-200507406",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Türkiye'de Kar Yağışı ve Kış Etkileri",
-      "meta_category": "Doğa, Çevre ve İklim",
-      "summary": "İstanbul dahil birçok ilde kar yağışı etkili olmaya başladı; BUDO seferleri iptal edildi ve ulaşımda aksamalar yaşanıyor.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "BUDO’nun yarınki tüm seferleri iptal edildi",
-          "source": "Dünya",
-          "link": "https://www.dunya.com/gundem/budonun-yarinki-tum-seferleri-iptal-edildi-haberi-850003",
-          "also_in": [
-            "Haber 7",
-            "TRT Haber",
-            "Yeni Şafak"
-          ]
-        },
-        {
-          "title": "İstanbul’da kar yağışı başladı, Arnavutköy’de araçların üzeri beyaza büründü",
-          "source": "dikGAZETE",
-          "link": "https://www.dikgazete.com/haber/istanbul-da-kar-yagisi-basladi-arnavutkoy-de-araclarin-uzeri-beyaza-burundu-1044174.html",
-          "also_in": [
-            "İşin Detayı"
-          ]
-        },
-        {
-          "title": "Sıcaklıklar düşüyor! İstanbul’a kar geliyor…",
-          "source": "F5 Haber",
-          "link": "https://www.f5haber.com/gundem/sicakliklar-dusuyor-istanbula-kar-geliyor-7004958",
-          "also_in": [
-            "İşçi Haber"
-          ]
-        },
-        {
-          "title": "İstanbul'da kar başladı: Sokaklar beyaza büründü",
-          "source": "Sözcü",
-          "link": "https://www.sozcu.com.tr/istanbulda-kar-basladi-sokaklar-beyaza-burundu-p387065",
-          "also_in": [
-            "Sözcü Gündem"
-          ]
-        },
-        {
-          "title": "İstanbul'da pazar gününden itibaren soğuk hava ve kar yağışı etkili olacak",
+          "title": "Adana'da dağda mahsur kalan 36 kişi bulundu",
           "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/gundem/istanbulda-pazar-gununden-itibaren-soguk-hava-ve-kar-yagisi-etkili-olacak/4149114",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Savunma Sanayinde Yerli Atılımlar",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Türkiye, savunma sanayiinde yerli mühimmat ve İHA'lar ile Güneydoğu Asya pazarında stratejik açılımlar yapıyor.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "K2 Kamikaze İHA testten geçti: Yeniden kullanım sahada denendi",
-          "source": "F5 Haber",
-          "link": "https://www.f5haber.com/gundem/k2-kamikaze-iha-testten-gecti-yeniden-kullanim-sahada-denendi-7004938",
+          "link": "https://www.aa.com.tr/tr/gundem/adanada-dagda-mahsur-kalan-36-kisi-bulundu/4149858",
           "also_in": [
-            "İşçi Haber"
+            "Yeni Asır Gazetesi"
           ]
         },
         {
-          "title": "JASSM ACE GL Tanıtıldı: 900+ Km Menzilli Yeni Seyir Füzesi",
-          "source": "C4 Defence",
-          "link": "https://www.c4defence.com/tr/jassm-ace-gl-seyir-fuzesi/",
-          "also_in": []
-        },
-        {
-          "title": "BAYKAR K2’den İlk Kez Atılan MKE AZAK E6’dan Tam İsabet",
-          "source": "SavunmaSanayiST",
-          "link": "https://www.savunmasanayist.com/baykar-k2den-ilk-kez-atilan-mke-azak-e6dan-tam-isabet/",
-          "also_in": []
-        },
-        {
-          "title": "Kamikaze İHA ile yerli mühimmat buluştu: İlk atış tam isabet",
-          "source": "Sanayi Gazetesi",
-          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/kamikaze-iha-ile-yerli-muhimmat-bulustu-ilk-atis-tam-isabet-272451",
-          "also_in": []
-        },
-        {
-          "title": "Türkiye, Güneydoğu Asya’da Savunma Ortaklıklarını Derinleştiriyor",
-          "source": "SavunmaTR",
-          "link": "https://www.savunmatr.com/turkiye-guneydogu-asyada-savunma-ortakliklarini-derinlestiriyor/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Küresel Siyaset ve İdam Tartışmaları",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "ABD'de Fort Hood saldırganı Nidal Hasan'ın uzun yıllar sonra kurşuna dizilerek idam edilmesi dünya basınında tartışılıyor.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "ABD ordusu, 13 kişiyi öldüren eski binbaşı Nidal Hasan’ı kurşuna dizerek infaz etti",
-          "source": "dikGAZETE",
-          "link": "https://www.dikgazete.com/haber/abd-ordusu-13-kisiyi-olduren-eski-binbasi-nidal-hasan-i-kursuna-dizerek-infaz-etti-1044159.html",
-          "also_in": [
-            "GZT",
-            "Türkgün"
-          ]
-        },
-        {
-          "title": "ABD'de 81 yıldır ilk: Asker kurşuna dizilerek idam edildi",
+          "title": "Adana'da kaybolan 36 dağcı bulundu",
           "source": "Diken",
-          "link": "https://www.diken.com.tr/abdde-81-yildir-ilk-asker-kursuna-dizilerek-idam-edildi/?utm_source=rss&utm_medium=rss&utm_campaign=abdde-81-yildir-ilk-asker-kursuna-dizilerek-idam-edildi",
+          "link": "https://www.diken.com.tr/adanada-kaybolan-36-dagci-bulundu/?utm_source=rss&utm_medium=rss&utm_campaign=adanada-kaybolan-36-dagci-bulundu",
           "also_in": [
-            "Haber"
+            "Habertürk"
           ]
         },
         {
-          "title": "Fort Hood saldırısında 13 kişiyi öldüren Nidal Hasan kurşuna dizilerek idam edildi",
+          "title": "Adana'da 36 dağcı mahsur kaldı; saatlerce süren korku dolu bekleyiş müjdeyle bitti!",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/adanada-36-dagci-mahsur-kaldi-saatlerce-suren-korku-dolu-bekleyis-mujdeyle-bitti-video-6270500",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Adana'da hareketli gece! 36 dağcı kayboldu, kısa sürede bulundu",
           "source": "Haberler",
-          "link": "https://www.haberler.com/3-sayfa/fort-hood-saldirisinda-13-kisiyi-olduren-nidal-20495495-haberi/",
+          "link": "https://www.haberler.com/guncel/adanada-yollarini-kaybeden-36-dagci-ile-iletisim-20497930-haberi/",
           "also_in": [
-            "Haberler"
+            "Haber Global"
           ]
         },
         {
-          "title": "Trump: Nidal Hasan’ın idamı Fort Hood saldırısında hayatını kaybedenler için adalet",
-          "source": "Savunma Sanayi Gazetesi",
-          "link": "https://savunmasanayigazetesi.com.tr/trump-nidal-hasanin-idami-fort-hood-saldirisinda-hayatini-kaybedenler-icin-adalet/355385/",
-          "also_in": []
-        },
-        {
-          "title": "ABD ordusu, Nidal Hasan’ın idam edildiğini duyurdu",
-          "source": "Savunma Sanayi Gazetesi",
-          "link": "https://savunmasanayigazetesi.com.tr/abd-ordusu-nidal-hasanin-idam-edildigini-duyurdu/355375/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "İmamoğlu'nun Diploması Tartışması",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "İmamoğlu'nun diplomasına yönelik tartışmalar Bahçeli ve Bakan Tekin'in açıklamalarıyla siyasetin gündemini meşgul ediyor.",
-      "importance": 6,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Bahçeli'den İmamoğlu'nun diploması için flaş çıkış: Hodri meydan dedi",
-          "source": "Megabayt",
-          "link": "https://www.megabayt.com/teknoloji/bahceliden-imamoglunun-diplomasi-icin-flas-cikis-hodri-meydan-dedi/104630",
-          "also_in": [
-            "Megabayt Teknoloji"
-          ]
-        },
-        {
-          "title": "Bahçeli’den Özel’e 'diploma' çağrısı",
-          "source": "Artı Gerçek",
-          "link": "https://artigercek.com/politika/bahceliden-ozele-diploma-cagrisi-353511h",
-          "also_in": [
-            "F5 Haber"
-          ]
-        },
-        {
-          "title": "İmamoğlu’ndan diploma açıklaması: Okudum, yazdım, çalıştım ve başardım",
-          "source": "Evrensel",
-          "link": "https://www.evrensel.net/haber/6012608/imamoglu-ndan-diploma-aciklamasi-okudum-yazdim-calistim-ve-basardim?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "also_in": [
-            "KRT TV"
-          ]
-        },
-        {
-          "title": "Bakan Tekin: (İmamoğlu'na Belçika'dan diploma verilmesi) YÖK'ün bunu mutlaka teyit etmesi lazım",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/gundem/bakan-tekin-imamogluna-belcikadan-diploma-verilmesi-yokun-bunu-mutlaka-teyit-etmesi-lazim/4149198",
-          "also_in": []
-        },
-        {
-          "title": "İmamoğlu Erdoğan’a seslendi: ‘Sen kendinden umudu kesmişsin’",
-          "source": "10Haber",
-          "link": "https://10haber.net/siyaset/imamoglu-mesajiyla-erdogana-seslendi-sen-kendinden-umudu-kesmissin-761311/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Rojin Kabaiş Soruşturması",
-      "meta_category": "Toplum ve Yaşam",
-      "summary": "Rojin Kabaiş dosyasında feth-i kabir kararı ile soruşturmanın derinleştirilmesi bekleniyor.",
-      "importance": 6,
-      "story_count": 3,
-      "stories": [
-        {
-          "title": "Rojin Kabaiş dosyasında kritik gelişme! Feth-i kabir başvurusu yapılacak",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/gundem/rojin-kabais-dosyasinda-kritik-gelisme-feth-i-kabir-basvurusu-yapilacak-879474",
-          "also_in": [
-            "Yeni Şafak"
-          ]
-        },
-        {
-          "title": "Rojin Kabaiş dosyasında kritik başvuru!",
+          "title": "İçişleri Bakanı Çiftçi duyurdu: Adana'da kaybolan 36 dağcıya ulaşıldı",
           "source": "Sözcü",
-          "link": "https://www.sozcu.com.tr/rojin-kabais-dosyasinda-kritik-basvuru-p386987",
+          "link": "https://www.sozcu.com.tr/adana-da-36-dagci-kayboldu-p387304",
           "also_in": [
             "Sözcü Gündem"
           ]
+        }
+      ]
+    },
+    {
+      "title": "Ekonomik Reformlar ve Bütçe Görüşmeleri",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "TBMM'de 2027 bütçe görüşmeleri başlarken, hükümet yetkilileri yeni dönemde atılacak reform adımları ve ekonomi politikalarına dair açıklamalarda bulundu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "TBMM Genel Kurulu'nda 2027 yılı bütçe görüşmeleri başlıyor",
+          "source": "Gazete Zebra",
+          "link": "https://www.gazetezebra.com.tr/tbmm-genel-kurulunda-2027-yili-butce-gorusmeleri-basliyor",
+          "also_in": [
+            "Dokuz8 Haber"
+          ]
         },
         {
-          "title": "Rojin Kabaiş soruşturması: Feth-i Kabir başvurusu yapılacak",
+          "title": "TBMM'de 2027 bütçe maratonu başlıyor: İki haftalık kesintisiz mesainin takvimi belli oldu",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/06/tbmmde-2027-butce-gorusmeleri-basliyor",
+          "also_in": []
+        },
+        {
+          "title": "TBMM Genel Kurulunda “bütçe maratonu” başlıyor",
           "source": "10Haber",
-          "link": "https://10haber.net/gundem/rojin-kabais-sorusturmasi-feth-i-kabir-basvurusu-yapilacak-761392/",
+          "link": "https://10haber.net/siyaset/tbmm-genel-kurulunda-butce-maratonu-yarin-basliyor-761664/",
+          "also_in": []
+        },
+        {
+          "title": "Bakan Şimşek: 2027'nin başında birçok alanda reformu Meclise sunacağız",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/bakan-simsek-2027-nin-basinda-bircok-alanda-reformu-meclise-sunacagiz/963619",
+          "also_in": []
+        },
+        {
+          "title": "Kabine yarın toplanıyor: Asgari ücret ve emekli zammı masada!",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/kabine-yarin-toplaniyor-asgari-ucret-ve-emekli-zammi-masada-h43403",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İsrail'de Hükümet Krizi ve Değişim",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "İsrail'de Gadi Eisenkot'un yeni hükümeti kurduğunu duyurmasıyla Netanyahu dönemi resmen sona erdi.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "İsrail’de yeni hükümet için süre gece yarısı doluyor",
+          "source": "Açık Gazete",
+          "link": "https://acikgazete.com/dunya/israilde-yeni-hukumet-icin-sure-gece-yarisi-doluyor/",
+          "also_in": [
+            "Kısa Dalga"
+          ]
+        },
+        {
+          "title": "Gadi Eisenkot İsrail'de hükümeti kurduğunu duyurdu",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/gadi-eisenkot-israilde-hukumeti-kurdugunu-duyurdu-h1588818",
+          "also_in": [
+            "Elips Haber"
+          ]
+        },
+        {
+          "title": "İsrail'de Netanyahu Dönemi Resmen Sona Erdi! Yeni Hükümet Kuruldu!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/dunya/israilde-netanyahu-donemi-resmen-sona-erdi-yeni-hukumet-kuruldu-879561",
+          "also_in": []
+        },
+        {
+          "title": "İsrail'de hükümet kuruldu! Eisenkot'tan tek kelimelik mesaj: 'Başardım'",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/politika/israilde-hukumet-kuruldu-eisenkottan-tek-kelimelik-mesaj-basardim-879557",
+          "also_in": []
+        },
+        {
+          "title": "İsrail'de Netanyahu için yolun sonu mu? Eisenkot hükümeti kurduğunu açıkladı",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/israilde-netanyahu-icin-yolun-sonu-mu-eisenkot-hukumeti-kurdugunu-acikladi-h43411",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Teknoloji Dünyasında Siber Güvenlik ve Yapay Zeka",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "OpenAI, Anthropic ve NSA gibi kurumlar yapay zeka ve şifreleme sistemlerindeki güvenlik açıklarına karşı acil eylem çağrısında bulundu.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "OpenAI ve Anthropic, şifreleme sistemlerinde zayıflık keşfetti",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/openai-ve-anthropic-sifreleme-sistemlerinde-zayiflik-kesfetti--213826",
+          "also_in": []
+        },
+        {
+          "title": "Hugging Face CEO’su: İki yapay zekâ laboratuvarının şifreleme açığı bulması ‘korkutucu’",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/hugging-face-ceosu-iki-yapay-zeka-laboratuvarinin-sifreleme-acigi-bulmasi-korkutucu/",
+          "also_in": []
+        },
+        {
+          "title": "NSA, yapay zekâyla şifre kırma araştırmalarına güvenlik izni şartı getirebilir",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/nsa-yapay-zekayla-sifre-kirma-arastirmalarina-guvenlik-izni-sarti-getirebilir/",
+          "also_in": []
+        },
+        {
+          "title": "Post-Quantum Cryptography’ye Geçiş: NSA’in Acil Eylem Çağrısı ve Windows Server 2025 ile PQC PKI",
+          "source": "ÇözümPark",
+          "link": "https://www.cozumpark.com/post-quantum-cryptographyye-gecis-nsain-acil-eylem-cagrisi-ve-windows-server-2025-ile-pqc-pki/",
+          "also_in": []
+        },
+        {
+          "title": "OpenAI ve Anthropic'ten kriptografi uyarısı: İnternetin güvenliğinde zayıflıklar tespit edildi",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/teknoloji/openai-ve-anthropicten-kriptografi-uyarisi-internetin-guvenliginde-zayifliklar-tespit-edildi-h43387",
           "also_in": []
         }
       ]
@@ -457,69 +383,67 @@
     {
       "title": "Kültür ve Sanat Etkinlikleri",
       "meta_category": "Kültür, Sanat ve Düşünce",
-      "summary": "Palandöken Ekonomi Forumu, edebiyat söyleşileri ve yeni yıl hazırlıkları ile kültürel takvim yoğun geçiyor.",
-      "importance": 5,
+      "summary": "Türkiye genelinde çeşitli film festivalleri, konserler ve dergi yayınları ile kültürel faaliyetler yoğun bir şekilde devam ediyor.",
+      "importance": 6,
       "story_count": 5,
       "stories": [
         {
-          "title": "4-10 Aralık etkinlik rehberi",
-          "source": "Bant Mag",
-          "link": "https://bantmag.com/4-10-aralik-etkinlik-rehberi/",
-          "also_in": []
-        },
-        {
-          "title": "Kültürpark'ı yeni yıl coşkusu sardı",
+          "title": "New York'ta Türk Dilleri ve Kültürel Miras Film Festivali gerçekleştirildi",
           "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/kulturparki-yeni-yil-coskusu-sardi",
+          "link": "https://www.isindetayi.com/new-yorkta-turk-dilleri-ve-kulturel-miras-film-festivali-gerceklestirildi",
           "also_in": []
         },
         {
-          "title": "Nazan Öncel kendi hayat yolculuğunu gelecek kuşaklar için kaleme aldı: “Hayat Bi’ Karış”",
-          "source": "Edebiyat Haber",
-          "link": "https://www.edebiyathaber.net/nazan-oncel-kendi-hayat-yolculugunu-gelecek-kusaklar-icin-kaleme-aldi-hayat-bi-karis/",
+          "title": "'Türk Basın Fotoğrafı Kongresi 2026'da foto muhabirliğinin geleceği konuşuldu",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/turk-basin-fotografi-kongresi-2026da-foto-muhabirliginin-gelecegi-konusuldu",
           "also_in": []
         },
         {
-          "title": "2. Palandöken Ekonomi Forumu kapsamında \"Türk Dünyası Stratejik İşbirliği Paneli\" düzenlendi",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/ekonomi/2-palandoken-ekonomi-forumu-kapsaminda-turk-dunyasi-stratejik-isbirligi-paneli-duzenlendi/4149089",
-          "also_in": [
-            "Haberler"
-          ]
+          "title": "Soma Emek Film Günleri başladı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/soma-emek-film-gunleri-basladi",
+          "also_in": []
         },
         {
-          "title": "\"2 Aile Arasında\" filminin Ankara galası yapıldı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/kultur/2-aile-arasinda-filminin-ankara-galasi-yapildi/4149173",
+          "title": "Muhit Dergisi 84. Sayı Yayınlandı",
+          "source": "Kitap Haber",
+          "link": "https://www.kitaphaber.com.tr/muhit-dergisi-84-sayi-yayinlandi-k8554.html",
+          "also_in": []
+        },
+        {
+          "title": "Trabzon’da üç gün sürecek film festivali! Gösterimler ücretsiz olacak",
+          "source": "Edebiyat Burada",
+          "link": "https://edebiyatburada.com/trabzonda-uc-gun-surecek-film-festivali-gosterimler-ucretsiz-olacak/",
           "also_in": []
         }
       ]
     }
   ],
   "artwork": {
-    "title": "Metropolis (Grosz)",
-    "artist": "George Grosz",
-    "year": "1916-1917",
+    "title": "The Hunters in the Snow",
+    "artist": "Pieter Bruegel the Elder",
+    "year": "1565",
     "form": "resim",
-    "medium": "Oil on canvas",
-    "location": "Museo Thyssen-Bornemisza",
-    "description": "Teknolojik distopya korkuları ve toplumsal karmaşayı, modern şehrin kaotik ve endişe verici yapısı üzerinden mükemmel bir şekilde görselleştiriyor.",
+    "medium": "Oil on wood",
+    "location": "Kunsthistorisches Museum",
+    "description": "Türkiye'yi etkisi altına alan yoğun kar yağışını ve kışın getirdiği durağanlığı mükemmel bir şekilde yansıtıyor. Doğa ile insan arasındaki zorlu etkileşimi, dağcıların kurtarılma hikayesindeki o hayatta kalma mücadelesiyle bağdaştırıyor.",
     "verified": true,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Metropolis_(Grosz)",
-    "wikipedia_extract": "Metropolis is an oil on canvas painting by the German artist George Grosz, executed in 1916–1917. It belongs to the collection of the Thyssen-Bornemisza Museum in Madrid.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/en/8/8d/George_Grosz_-_Metropolis_%281916-17%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/George_Grosz"
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow",
+    "wikipedia_extract": "The Hunters in the Snow, also known as The Return of the Hunters, is a 1565 oil-on-wood painting by Pieter Bruegel the Elder. The Northern Renaissance work is one of a series of works, five of which still survive, that depict different times of the year. The painting is in the collection of the Kunsthistorisches Museum in Vienna, Austria. This scene is set in the depths of winter during December/January.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/3840px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"
   },
   "music": {
-    "title": "Idioteque",
-    "artists": "Radiohead",
-    "album": "Kid A",
-    "duration": "5:09",
-    "spotify_url": "https://open.spotify.com/track/1W5XugQJGhnSATMI5n002M",
-    "spotify_id": "1W5XugQJGhnSATMI5n002M",
-    "album_image": "https://i.scdn.co/image/ab67616d0000b2736c7112082b63beefffe40151",
-    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/1W5XugQJGhnSATMI5n002M\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "title": "Winterreise, D. 911: No. 12, Einsamkeit",
+    "artists": "Franz Schubert, Dietrich Fischer-Dieskau, Gerald Moore",
+    "album": "Schubert: Winterreise",
+    "duration": "2:42",
+    "spotify_url": "https://open.spotify.com/track/28J4NomCqwEBdUp3hbwf1E",
+    "spotify_id": "28J4NomCqwEBdUp3hbwf1E",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b27367604119991945e450110b87",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/28J4NomCqwEBdUp3hbwf1E\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
     "preview_url": null
   },
-  "curator_statement": "Dışarıda kışın soğuk nefesiyle ağırlaşan belirsizlik, jeopolitik fay hatlarının kırılması ve dijital çağın tekinsiz gölgeleriyle birleşerek ruhumuzda derin bir gerginlik düğümü oluşturuyor. George Grosz un Metropolis tablosundaki kaotik ve parçalanmış şehir silüeti, bugün Hürmüz Boğazı ndan stadyumların hararetli rekabetine kadar uzanan o tanıdık huzursuzluğun, tarihsel bir yankısı gibi karşımızda duruyor. Radiohead in Idioteque parçası bu görsel karmaşaya katılarak, mekanik ritmi ve kıyametvari tınısıyla yapay zeka korkularımızın ve teknolojik distopya kaygılarımızın sesli bir dışavurumuna dönüşüyor. Eser ve müzik, modern yaşamın çarkları arasında sıkışmışlığımızı vurgularken, aslında hepimizin ortak bir endişe sarmalında aynı soğuk kış akşamını paylaştığımızı hatırlatıyor. Bu kürasyon, kontrolü kaybetme korkusuyla geleceğe bakan bizler için parçalanmış bir dünyanın içinde anlam arayışına açılan melankolik bir pencere sunuyor."
+  "curator_statement": "Dışarıda lapa lapa yağan karın sessizliği ile gündemin baş döndürücü hızı arasında, Pieter Bruegel’in avcılarının yorgun adımlarında hayatın döngüselliğine ve belirsizliğine dair kadim bir hakikati buluyoruz. Karlı tepelerin arasında süzülen bu tablo, tıpkı seçim sandıklarından yükselen beklentiler ve diplomatik koridorlardaki hareketlilik gibi, insanın hem doğaya hem de kendi yarattığı düzene karşı verdiği bitmek bilmez çabayı simgeliyor. Schubert’in Einsamkeit adlı eseri ise bu kış manzarasının derinliklerine işleyerek, zaferlerin ve reformların ötesindeki o çıplak yalnızlığı, ruhun en mahrem köşesinde yankılandırıyor. Spordaki başarıların coşkusu ile bütçe görüşmelerinin ağır aksak ritmi, Bruegel’in fırçasındaki soğuk mavi tonlarda birleşirken, hepimiz bir yandan ısınmaya çalışıyor bir yandan da değişimin kaçınılmaz soğuğuyla yüzleşiyoruz. Bu geçiş dönemi, kışın dondurucu nefesiyle kendi içsel yolculuğumuzu harmanladığımız, hareketli ama bir o kadar da içe dönük bir arayışın sahnesi haline geliyor."
 }
