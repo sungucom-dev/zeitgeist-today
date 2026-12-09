@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-08",
-  "date_human": "08 December 2026",
-  "generated_at": "2026-12-08T01:31:36.749407+00:00",
+  "date": "2026-12-09",
+  "date_human": "09 December 2026",
+  "generated_at": "2026-12-09T01:30:44.768059+00:00",
   "stats": {
-    "feeds_collected": 290,
-    "news_total": 4980,
-    "news_analyzed": 621,
+    "feeds_collected": 288,
+    "news_total": 5014,
+    "news_analyzed": 617,
     "clusters": 8
   },
   "mood": {
-    "description": "Türkiye, kışın sert yüzünü gösteren hava koşulları ve maden kazası haberiyle sarsılırken, ekonomi ve savunma sanayiindeki stratejik atılımların getirdiği yoğun bir gündemle karşı karşıya.",
-    "dominant_emotion": "Endişe",
+    "description": "Türkiye, Bekir Bozdağ'ın vefatının getirdiği siyasi ağırlık ve yoğun kış şartlarının etkisindeyken; spor dünyasındaki skandallar, savunma sanayiindeki teknolojik atılımlar ve yapay zeka tartışmalarıyla hareketli, yer yer gergin bir gün geçiriyor.",
+    "dominant_emotion": "Gergin",
     "key_themes": [
-      "Kış koşulları ve eğitimde kar tatili",
-      "Savunma sanayiinde yerli üretim başarıları",
-      "Ekonomik belirsizlikler ve bütçe tartışmaları",
-      "Yapay zeka ve teknoloji dünyasındaki hızlı değişimler"
+      "Siyaset ve Diplomasi (Bekir Bozdağ'ın vefatı, F-35 ve Suriye ilişkileri)",
+      "Spor Dünyasında Skandal ve Gerilim (Hakem/futbolcu gözaltıları, AEK-Galatasaray maçı arbedesi)",
+      "Teknolojik Gelişmeler ve Yapay Zeka (AI kısıtlamaları, savunma sanayii atılımları)",
+      "Kış Şartları ve Altyapı (Kar yağışı, ulaşım engelleri ve enerji)"
     ]
   },
   "weather": {
@@ -24,436 +24,434 @@
     "longitude": 27.1287,
     "days": [
       {
-        "date": "2026-12-08",
-        "code": 0,
-        "temp_max": 8.3,
-        "temp_min": -0.4
-      },
-      {
         "date": "2026-12-09",
         "code": 3,
-        "temp_max": 11.5,
-        "temp_min": -1.1
+        "temp_max": 11.0,
+        "temp_min": -2.0
       },
       {
         "date": "2026-12-10",
-        "code": 61,
-        "temp_max": 13.9,
-        "temp_min": 0.9
+        "code": 3,
+        "temp_max": 14.1,
+        "temp_min": 1.1
       },
       {
         "date": "2026-12-11",
         "code": 80,
-        "temp_max": 14.8,
-        "temp_min": 8.2
+        "temp_max": 15.6,
+        "temp_min": 9.9
       },
       {
         "date": "2026-12-12",
-        "code": 61,
-        "temp_max": 13.9,
-        "temp_min": 5.8
+        "code": 63,
+        "temp_max": 15.8,
+        "temp_min": 10.6
       },
       {
         "date": "2026-12-13",
         "code": 80,
         "temp_max": 13.2,
-        "temp_min": 6.0
+        "temp_min": 6.6
       },
       {
         "date": "2026-12-14",
         "code": 3,
-        "temp_max": 9.4,
-        "temp_min": 3.9
+        "temp_max": 10.2,
+        "temp_min": 4.6
+      },
+      {
+        "date": "2026-12-15",
+        "code": 3,
+        "temp_max": 11.4,
+        "temp_min": 5.3
       }
     ]
   },
   "clusters": [
     {
-      "title": "Maden Kazaları ve İş Güvenliği",
-      "meta_category": "Toplum ve Yaşam",
-      "summary": "Bartın Amasra'da maden ocağında meydana gelen patlama ve göçük sonucu çok sayıda işçi yaralandı, kurtarma çalışmaları başlatıldı.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Bartın'da maden ocağında patlama",
-          "source": "En Son Haber",
-          "link": "https://www.ensonhaber.com/bartinda-maden-ocaginda-patlama-iceride-kalan-isciler-var-h1589099",
-          "also_in": [
-            "Dokuz8 Haber",
-            "Ulusal Kanal",
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "Bartın Amasra'da madende metan parlaması sonucu göçük oluştu, 15 işçi tedavi altında",
-          "source": "Haberler",
-          "link": "https://www.haberler.com/guncel/bartin-amasra-da-madende-metan-parlamasi-sonucu-20501880-haberi/",
-          "also_in": [
-            "İşçi Haber"
-          ]
-        },
-        {
-          "title": "Bartın'da maden ocağında patlama: 14 işçi yaralı olarak kurtarıldı",
-          "source": "İstiklal",
-          "link": "https://www.istiklal.com.tr/genel/bartinda-maden-ocaginda-patlama-1112688h",
-          "also_in": [
-            "Son Mühür"
-          ]
-        },
-        {
-          "title": "Bartın'da maden ocağında patlama: 14 işçi kurtarıldı, 16 yaralı var",
-          "source": "Sözcü Gündem",
-          "link": "https://www.sozcu.com.tr/bartin-maden-ocagi-patlama-7-aralik-2026-p387598",
-          "also_in": [
-            "Sözcü"
-          ]
-        },
-        {
-          "title": "Bartın'da özel maden ocağında parlama sonucu göçük meydana geldi",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/gundem/bartinda-ozel-maden-ocaginda-parlama-sonucu-gocuk-meydana-geldi/4150928",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Savunma Sanayiinde İhracat ve Teknoloji Başarısı",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Türk savunma şirketlerinin dünya sıralamasındaki yükselişi, ASELSAN'ın 100 ülkeye ulaşan ihracat ağı ve yerli çip üretimindeki yatırımlar öne çıktı.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "5 Türk savunma şirketi dünyanın en büyük 100'üne girdi: Gelir 14 milyar doları geçti",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/5-turk-savunma-sirketi-dunyanin-en-buyuk-100-une-girdi--213848",
-          "also_in": []
-        },
-        {
-          "title": "ASELSAN’ın ihracat yaptığı ülke sayısı 100’e ulaştı",
-          "source": "10Haber",
-          "link": "https://10haber.net/ekonomi/aselsanin-ihracat-yaptigi-ulke-sayisi-100e-ulasti-762034/",
-          "also_in": [
-            "Bloomberg HT"
-          ]
-        },
-        {
-          "title": "SIPRI’nın ilk 100 listesinde 5 Türk şirketi",
-          "source": "DefenceTurk",
-          "link": "https://www.defenceturk.net/siprinin-ilk-100-listesinde-5-turk-sirketi",
-          "also_in": []
-        },
-        {
-          "title": "Dünyanın en büyük 100 silah şirketi arasında 5 Türk devi",
-          "source": "Sanayi Gazetesi",
-          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/dunyanin-en-buyuk-100-silah-sirketi-arasinda-5-turk-devi-272596",
-          "also_in": []
-        },
-        {
-          "title": "ASELSAN İhracatta 100 Ülkeye Ulaştı: Savunma Sanayiinde Tarihi Eşik",
-          "source": "Mavi Savunma",
-          "link": "https://www.mavisavunma.com/aselsan-ihracatta-100-ulkeye-ulasti/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Kış Şartları ve Kar Tatilleri",
-      "meta_category": "Toplum ve Yaşam",
-      "summary": "Yurdu etkisi altına alan yoğun kar yağışı ve tipi nedeniyle birçok ilde eğitime ara verildi, ulaşımda aksamalar yaşandı.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Kar Yağışı Nedeniyle 3 İlde Okullar Tatil Edildi! Valiliklerden Peş Peşe Açıklamalar!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/gundem/kar-yagisi-nedeniyle-3-ilde-okullar-tatil-edildi-valiliklerden-pes-pese-aciklamala-879625",
-          "also_in": [
-            "Yeniçağ Gazetesi"
-          ]
-        },
-        {
-          "title": "Kuvvetli kar, fırtına ve buzlanma alarmı verildi! Sıcaklıklar 4 ila 6 derece daha düşecek!",
-          "source": "Haber 3",
-          "link": "https://www.haber3.com/foto-galeri/yasam/kuvvetli-kar-firtina-ve-buzlanma-alarmi-verildi-sicakliklar-4-ila-6-derece-daha-dusecek-galeri-6270566",
-          "also_in": [
-            "İşçi Haber"
-          ]
-        },
-        {
-          "title": "Kar yurdu etkisi altına aldı: Birçok il ve ilçede eğitime ara verildi",
-          "source": "İşçi Haber",
-          "link": "https://www.iscihaber.net/gundem/kar-yurdu-etkisi-altina-aldi-bircok-il-ve-ilcede-egitime-ara-verildi/288718",
-          "also_in": [
-            "Yeniçağ Gazetesi"
-          ]
-        },
-        {
-          "title": "Kar yağışı nedeniyle çok sayıda ilde okullar tatil edildi",
-          "source": "Sözcü Gündem",
-          "link": "https://www.sozcu.com.tr/8-aralik-2026-sali-okullar-tatil-mi-hangi-illerde-egitime-ara-verildi-p387587",
-          "also_in": [
-            "Sözcü"
-          ]
-        },
-        {
-          "title": "İstanbul'un 2 İlçesinde Okullar Tatil Edildi! Vali Davut Gül Kararı Duyurdu!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/gundem/istanbulun-2-ilcesinde-okullar-tatil-edildi-vali-davut-gul-karari-duyurdu-879637",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Ekonomi, Bütçe ve Maaş Düzenlemeleri",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "2027 bütçe görüşmeleri, emekli ve memur maaş zamları ile asgari ücret beklentileri Türkiye'nin ana gündem maddeleri arasında yer aldı.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Birleşik Kamu-İş’ten 2027 bütçesine tepki: Soyguna değil, yoksulluğa bütçe istiyoruz",
-          "source": "Aydınlık",
-          "link": "https://www.aydinlik.com.tr/haber/birlesik-kamu-isten-2027-butcesine-tepki-soyguna-degil-yoksulluga-butce-istiyoruz-602578",
-          "also_in": [
-            "Dokuz8 Haber"
-          ]
-        },
-        {
-          "title": "2027 yılı bütçesi TBMM Genel Kurulunda",
-          "source": "Haberler",
-          "link": "https://www.haberler.com/politika/2027-yili-butcesi-tbmm-genel-kurulunda-20502230-haberi/",
-          "also_in": [
-            "Haberler"
-          ]
-        },
-        {
-          "title": "Emekli ve memur maaşında ocak hesabı değişti: 30 bin TL formülü ve zamlı maaş tablosu",
-          "source": "Haber Global",
-          "link": "https://haberglobal.com/ekonomi/emekli-ve-memur-maasinda-ocak-hesabi-degisti-30-bin-tl-formulu-ve-zamli-maas-tablosu-556983",
-          "also_in": [
-            "İşçi Haber"
-          ]
-        },
-        {
-          "title": "Yılmaz'dan emeklilere enflasyon üstü zam mesajı: Asgari ücrette denge açıklaması",
-          "source": "İşçi Haber",
-          "link": "https://www.iscihaber.net/gundem/yilmazdan-emeklilere-enflasyon-ustu-zam-mesaji-asgari-ucrette-denge-aciklamasi/288721",
-          "also_in": [
-            "CNBC-e"
-          ]
-        },
-        {
-          "title": "Emekli maaşlarında yeni düzenleme hazırlığı! Cevdet Yılmaz’dan prim günü ve yaş vurgusu!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/ekonomi/emekli-maaslarinda-yeni-duzenleme-hazirligi-cevdet-yilmazdan-prim-gunu-ve-yas-vur-879652",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Hukuki Kararlar ve Soruşturmalar",
+      "title": "Bekir Bozdağ'ın Vefatı ve Siyasi Yankıları",
       "meta_category": "Politika ve Diplomasi",
-      "summary": "Seçil Erzan'a verilen hapis cezası ve bazı belediye başkanlarının görevden uzaklaştırılması gibi hukuki gelişmeler kamuoyunda yankı buldu.",
-      "importance": 8,
+      "summary": "Eski Adalet Bakanı Bekir Bozdağ'ın hayatını kaybetmesi, siyaset dünyasında derin bir üzüntüyle karşılanırken, hakkında yapılan paylaşımlara yönelik hukuki süreçler başlatıldı.",
+      "importance": 10,
       "story_count": 5,
       "stories": [
         {
-          "title": "Karakeçili Belediye Başkanı Hüseyin Özçelik Görevden Uzaklaştırıldı",
-          "source": "Gerçek Gündem",
-          "link": "https://www.gercekgundem.com/guncel/karakecili-belediye-baskani-huseyin-ozcelik-gorevden-uzaklastirildi-584173",
+          "title": "Eski Adalet Bakanı Bekir Bozdağ Hayatını Kaybetti",
+          "source": "Onedio",
+          "link": "https://onedio.com/haber/eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-1400890",
           "also_in": [
-            "Haber 7",
-            "Dokuz8 Haber",
-            "Yeniçağ Gazetesi",
-            "Savunma Sanayi Gazetesi"
+            "Bir Gazete",
+            "BHA",
+            "Kısa Dalga",
+            "Korkusuz",
+            "Ulusal Kanal",
+            "Serbestiyet",
+            "Veryansın TV",
+            "Yurt Gazetesi"
           ]
         },
         {
-          "title": "Seçil Erzan'a 48 yıl 2 ay 5 gün hapis cezası",
+          "title": "Bekir Bozdağ hayatını kaybetti",
+          "source": "Gazete Emek",
+          "link": "https://www.gazeteemek.net/bekir-bozdag-hayatini-kaybetti",
+          "also_in": [
+            "Haberet",
+            "KRT TV",
+            "Ekonomi Gazetesi"
+          ]
+        },
+        {
+          "title": "Necati Akpınar hayatını kaybetti",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/magazin/bkm-nin-kurucu-ortagi-necati-akpinar-hayatini-kaybetti-3933134",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "Bekir Bozdağ'ı anlatırken gözyaşlarını tutamadı: Ömer Çelik: ''Çok değerli bir arkadaşımızı kaybettik''",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/bekir-bozdagi-anlatirken-gozyaslarini-tutamadi-omer-celik-cok-degerli-bir-arkadasimizi-kaybettik-video-galerisi-2471460.htm",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Gözyaşlarını tutamadı! Ömer Çelik'ten Bekir Bozdağ için duygu dolu veda: \"15 Temmuz'da ölümü göze aldı\"",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/08/sozcu-celik-bekir-bozdag-omrunu-davaya-adamisti",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Türk Futbolunda Şike ve Bahis Operasyonu",
+      "meta_category": "Spor",
+      "summary": "Türk futbolunda yasa dışı bahis ve şike iddiaları üzerine başlatılan operasyon kapsamında çok sayıda futbolcu ve hakem gözaltına alındı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "1'i Süper Lig'den 20 futbolcu ve 4 hakem hakkında soruşturma başlatıldı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-1i-super-ligden-20-futbolcu-ve-4-hakem-hakkinda-sorusturma-baslatildi-434435",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Futbolda bahis ve şike operasyonu! 4 hakem ve 19 futbolcu gözaltında",
           "source": "CGTN Türk",
-          "link": "https://www.cgtnturk.com/secil-erzanin-cezasi-belli-oldu-48-yil-2-ay-hapis",
+          "link": "https://www.cgtnturk.com/futbolda-bahis-ve-sike-operasyonu-4-hakem-ve-19-futbolcu-gozaltinda",
           "also_in": [
             "Sözcü Gündem",
             "Sözcü"
           ]
         },
         {
-          "title": "Seçil Erzan'ın cezası belli oldu",
+          "title": "4 hakem, 19 futbolcu gözaltında!",
           "source": "Aykırı",
-          "link": "https://www.aykiri.com.tr/gundem-haberleri/secil-erzanin-cezasi-belli-oldu/400214",
+          "link": "https://www.aykiri.com.tr/spor/4-hakem-19-futbolcu-gozaltinda/400218",
           "also_in": [
-            "Dünya"
+            "Habertürk"
           ]
         },
         {
-          "title": "Sağlık personeline saldırmıştı: Karakeçili Belediye Başkanı görevden uzaklaştırıldı",
-          "source": "Haberler",
-          "link": "https://www.haberler.com/guncel/saglik-personeline-saldirmisti-karakecili-20502153-haberi/",
-          "also_in": [
-            "İşçi Haber"
-          ]
-        },
-        {
-          "title": "Yüksek karlı gizli fon davasında karar açıklandı! Seçil Erzan'a 48 yıl 2 ay 5 gün hapis cezası",
+          "title": "Türk futbolunda yasa dışı bahis operasyonu! 19 futbolcu ve 5 hakem gözaltında",
           "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/07/secil-erzana-48-yil-2-ay-5-gun-hapis-cezasi",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/08/turk-futbolunda-yasa-disi-bahis-operasyonu-19-futbolcu-ve-5-hakem-gozaltinda",
+          "also_in": []
+        },
+        {
+          "title": "25 İlde şike ve yasa dışı bahis operasyonu! 19 futbolcu ve 4 hakem gözaltına alındı",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/25-ilde-sike-ve-yasa-disi-bahis-operasyonu-19-futbolcu-ve-4-hakem-gozaltina-alindi-879754",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Yapay Zeka ve Dijital Dönüşüm",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Yapay zeka modellerinin yönetimi, etik kullanımı ve teknoloji devlerinin siber güvenlik uyarıları küresel ölçekte yoğun ilgi görüyor.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "AI Günlükleri: Yapay zekâ dünyasında bu hafta (7 Aralık 2026)",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/yapay-zeka-dunyasinda-bu-hafta-7-aralik-2026--213870",
-          "also_in": [
-            "Haber"
-          ]
-        },
-        {
-          "title": "NSA devreye girdi: Google, OpenAI ve Anthropic şifre kırma araştırmalarını durdurdu",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/nsa-devreye-girdi-google-openai-ve-anthropic-frene-basti--213840",
-          "also_in": []
-        },
-        {
-          "title": "AB, OpenAI ve Anthropic hakkında soruşturma hazırlıyor",
-          "source": "Digital Report",
-          "link": "https://digitalreport.com.tr/ab-openai-ve-anthropic-hakkinda-sorusturma-hazirliyor-216546/",
-          "also_in": []
-        },
-        {
-          "title": "AWS, AI yazılımına yönelik saldırı girişimlerinin %800 arttığını açıkladı",
-          "source": "Digital Report",
-          "link": "https://digitalreport.com.tr/aws-ai-yazilimina-yonelik-saldiri-girisimlerinin-800-216506/",
-          "also_in": []
-        },
-        {
-          "title": "OpenAI, Nvidia ve Microsoft yapay zeka ajanlarının birlikte çalışabilirliği için işbirliği yapacak",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-nvidia-ve-microsoft-yapay-zeka-ajanlarinin-birlikte-calisabilirligi-icin-isbirligi-yapacak/4151208",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Spor Dünyasında Rekabet ve Gelişmeler",
+      "title": "AEK - Galatasaray Maçı ve Gerginlik",
       "meta_category": "Spor",
-      "summary": "Süper Lig'deki puan durumu, EURO 2028 elemeleri ve Galatasaray ile Fenerbahçe'nin Avrupa maçları öncesi hazırlıkları takip ediliyor.",
-      "importance": 7,
+      "summary": "Galatasaray'ın AEK ile berabere kaldığı maçta saha içi arbede ve hakem kararları üzerine Okan Buruk'un sert tepkileri gündeme oturdu.",
+      "importance": 8,
       "story_count": 5,
       "stories": [
         {
-          "title": "EURO 2028 elemeleri simüle edildi: Türkiye'nin doğrudan katılım ihtimali dikkat çekti",
+          "title": "AEK-Galatasaray maçında ortalık karıştı! Okan Buruk'a müdahale sonrası olanlar oldu",
           "source": "NTV Spor Anasayfa",
-          "link": "https://www.ntvspor.net/futbol/galeri-euro-2028-elemeleri-simule-edildi-turkiyenin-dogrudan-katilim-ihtimali-dikkat-cekti-434389",
+          "link": "https://www.ntvspor.net/futbol/galeri-aek-galatasaray-macinda-ortalik-karisti-okan-buruka-mudahale-sonrasi-olanlar-oldu-434443",
           "also_in": [
-            "NTV Spor Futbol",
-            "İşçi Haber"
+            "NTV Spor Futbol"
           ]
         },
         {
-          "title": "A Milli Takım'ın EURO 2028 Elemeleri fikstürü belli oldu! İşte maç tarihleri",
+          "title": "AEK - Galatasaray maçında saha karıştı! Okan Buruk yerde kaldı",
           "source": "A Spor",
-          "link": "https://www.aspor.com.tr/milli-takim/2026/12/07/a-milli-takimin-euro-2028-elemeleri-fiksturu-belli-oldu-iste-mac-tarihleri",
-          "also_in": [
-            "F5 Haber"
-          ]
-        },
-        {
-          "title": "Okan Buruk'tan AEK maçı öncesi açıklama: Milli maç havasına çevrildiğini görüyoruz!",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/galatasaray/2026/12/07/okan-buruktan-aek-maci-oncesi-aciklama-milli-mac-havasina-cevrildigini-goruyoruz",
+          "link": "https://www.aspor.com.tr/galatasaray/2026/12/08/aek-galatasaray-macinda-saha-karisti-okan-buruk-yerde-kaldi",
           "also_in": []
         },
         {
-          "title": "Galatasaray'ın AEK maçı kamp kadrosu açıklandı! İşte kadroda yer alan isimler",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/galatasaray/2026/12/07/galatasarayin-aek-maci-kamp-kadrosu-aciklandi-iste-kadroda-yer-alan-isimler",
+          "title": "AEK'li Futbolcu Okan Buruk'u İtti! Galatasaraylı Futbolcular Sahaya Koştu, İki Kırmızı Kart Çıktı!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/spor/aekli-futbolcu-okan-buruku-itti-galatasarayli-futbolcular-sahaya-kostu-iki-kirmizi-k-879788",
           "also_in": []
         },
         {
-          "title": "Galatasaray, AEK maçı hazırlıklarını kar yağışı altında tamamladı",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/galatasaray/2026/12/07/galatasaray-aek-maci-hazirliklarini-kar-yagisi-altinda-tamamladi",
+          "title": "Galatasaray, AEK deplasmanında son dakikada yediği golle galibiyeti kaçırdı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/spor/galatasaray-aek-deplasmaninda-son-dakikada-yedigi-golle-galibiyeti-kacirdi/4152517",
+          "also_in": []
+        },
+        {
+          "title": "Okan Buruk yerde kaldı! Maç sonu gergin anlar",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/spor/okan-buruk-yerde-kaldi-mac-sonu-gergin-anlar/haber-1720846",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Kültür ve Sanat Dünyasından Haberler",
-      "meta_category": "Kültür, Sanat ve Düşünce",
-      "summary": "Şeb-i Arus törenleri, edebiyat ödülleri ve sinema dünyasındaki adaylıklar (Altın Küre) sanat gündemini oluşturdu.",
+      "title": "Türkiye ve ABD Arasında F-35 Görüşmeleri",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Bakan Güler, F-35 programına geri dönüş konusunda ABD'den olumlu sinyaller alındığını açıkladı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Bakan Güler'den F-35 açıklaması: ABD'den olumlu yanıt aldık",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/gundem/bakan-gulerden-f-35-aciklamasi-abdden-olumlu-yanit-aldik-haberi-936237",
+          "also_in": [
+            "Evrensel",
+            "Haber Global",
+            "İlke TV",
+            "Yeni Şafak"
+          ]
+        },
+        {
+          "title": "Bakan Güler: F-35 için ABD olumlu yanıt verdi",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/bakan-guler-f-35-icin-abd-olumlu-yanit-verdi",
+          "also_in": [
+            "NTV",
+            "soL Haber"
+          ]
+        },
+        {
+          "title": "Bakan Güler duyurdu: 'F-35 için ABD'den olumlu yanıt aldık'",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/turkiye/bakan-guler-duyurdu-f-35-icin-abd-den-olumlu-yanit-aldik-2563204",
+          "also_in": [
+            "Sözcü Gündem",
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "F-35 için ABD'den Türkiye'ye olumlu yanıt! Bakan Güler açıkladı: Programa dönüş gündemde",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/f-35-icin-abdden-turkiyeye-olumlu-yanit-bakan-guler-acikladi-programa-donus-gundemde-272785",
+          "also_in": []
+        },
+        {
+          "title": "Bakan Güler: F-35 Programına Dönüş İçin ABD’den Olumlu Yanıt Alındı",
+          "source": "Mavi Savunma",
+          "link": "https://www.mavisavunma.com/bakan-guler-f-35-programina-donus-icin-abdden-olumlu-yanit-alindi/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Savunma Sanayii ve SİPER-1D Başarısı",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin uzun menzilli hava savunma sistemi SİPER-1D, ADVENT entegrasyonu ile başarıyla test edildi.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "SİPER-1D’nin ilk atışında ADVENT imzası",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/siper-1dnin-ilk-atisinda-advent-imzasi",
+          "also_in": []
+        },
+        {
+          "title": "Milli uzun menzilli hava savunma füzesi SİPER-1D, ADVENT ile entegrasyon atışı yaptı: Hedefi başarıyla vurdu",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/siper-1d-advent-ile-entegrasyon-atisi-yapti-hedefi-basariyla-vurdu-272702",
+          "also_in": []
+        },
+        {
+          "title": "TCG İSTANBUL’dan SİPER-1D Atışı: ADVENT ile Hedef Uçak Tam İsabetle Vuruldu",
+          "source": "Mavi Savunma",
+          "link": "https://www.mavisavunma.com/tcg-istanbuldan-siper-1d-atisi-advent-ile-hedef-ucak-tam-isabetle-vuruldu/",
+          "also_in": []
+        },
+        {
+          "title": "SİPER-1D’nin ADVENT Entegrasyonuyla İlk Atış Başarısı",
+          "source": "SavunmaTR",
+          "link": "https://www.savunmatr.com/siper-1dnin-advent-entegrasyonuyla-ilk-atis-basarisi/",
+          "also_in": []
+        },
+        {
+          "title": "EJDERHA’nın envantere girişi için geri sayım",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/ejderhanin-envantere-girisi-icin-geri-sayim",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Siber Güvenlik Riskleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Yapay zekanın şifre kırma, siber saldırılar ve etik dışı kullanımı üzerine teknoloji devleri kısıtlamalar getiriyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Claude’da yeni yasak: Anthropic, şifre kırma çalışmalarını kullanım politikasıyla engelledi",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/claudeda-yeni-yasak-anthropic-sifre-kirma-calismalarini-kullanim-politikasiyla-engelledi/",
+          "also_in": []
+        },
+        {
+          "title": "NYT: Yapay zekânın bulduğu şifre açığı eliptik eğride, Anthropic ekimde fark etti",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/nyt-yapay-zekanin-buldugu-sifre-acigi-eliptik-egride-anthropic-ekimde-fark-etti/",
+          "also_in": []
+        },
+        {
+          "title": "Anthropic, Claude'un kriptografik sistemleri kırmaya yönelik kullanımını yasakladı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeun-kriptografik-sistemleri-kirmaya-yonelik-kullanimini-yasakladi/4152350",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Microsoft'tan \"yapay zeka ajanlarının insanların anlamadığı bir dilde iletişim kurmaya başladığı\" uyarısı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/microsofttan-yapay-zeka-ajanlarinin-insanlarin-anlamadigi-bir-dilde-iletisim-kurmaya-basladigi-uyarisi/4152527",
+          "also_in": []
+        },
+        {
+          "title": "Anthropic'ten Claude'a kriptografi yasağı: Şifre kırma çalışmalarında yeni kısıtlama",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/yapay-zeka/anthropicten-claudea-kriptografi-yasagi-sifre-kirma-calismalarinda-yeni-kisitlama-h43589",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yoğun Kış Koşulları ve Hayatı Felç Eden Etkileri",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Türkiye genelinde etkili olan kar yağışı ve fırtına nedeniyle köy yolları kapandı, BUDO seferleri iptal edildi ve eğitime kar engeli geldi.",
       "importance": 6,
       "story_count": 5,
       "stories": [
         {
-          "title": "2027 Altın Küre Adayları Açıklandı: Sinemada \"The Odyssey\", Televizyonda \"Beef\" Zirvede!",
-          "source": "Beyaz Perde",
-          "link": "https://www.beyazperde.com/haberler/filmler/haberler-1000235887/",
-          "also_in": []
-        },
-        {
-          "title": "84. Altın Küre Ödülleri İçin Adaylar Açıklandı",
-          "source": "Altyazı",
-          "link": "https://altyazi.net/haberler/84-altin-kure-odulleri-icin-adaylar-aciklandi/",
-          "also_in": []
-        },
-        {
-          "title": "Sennur Sezer Yılın Yazarı Şiir Ödülü Nusret Gürgöz'ün",
-          "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/sennur-sezer-yilin-yazari-siir-odulu-nusret-gurgozun",
+          "title": "BUDO seferlerine hava engeli: 8 sefer yapılamayacak",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/budo-seferlerine-hava-engeli-8-sefer-yapilamayacak",
           "also_in": [
-            "Evrensel"
+            "Sputnik"
           ]
         },
         {
-          "title": "753. Şeb-i Arus açılış programı gerçekleştirildi",
-          "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/753-seb-i-arus-acilis-programi-gerceklestirildi",
+          "title": "Kars-Ardahan karayolu trafiğe kapatıldı: Tırlar metrelerce kuyruk oluşturdu",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/kars-ardahan-karayolu-trafige-kapatildi-tirlar-metrelerce-kuyruk-olusturdu",
+          "also_in": [
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "Kar ve tipi hayatı felç etti: 230 köy yolu ulaşıma kapandı",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/kar-ve-tipi-hayati-felc-etti-230-koy-yolu-ulasima-kapandi-p387953",
+          "also_in": [
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Eğitime kar engeli: İşte okulların tatil edildiği iller",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/egitime-kar-engeli-iste-okullarin-tatil-edildigi-iller-879758",
           "also_in": []
         },
         {
-          "title": "Konya'da Şeb-i Arus programları başladı",
-          "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/konyada-seb-i-arus-programlari-basladi",
+          "title": "Kuvvetli kar ve 90 kilometrelik fırtına geliyor! Meteoroloji saat verdi, 6 il için sarı alarm",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/turkiye/kuvvetli-kar-ve-90-kilometrelik-firtina-geliyor-meteoroloji-saat-verdi-6-il-icin-879755",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Ekonomide Asgari Ücret ve Borçlanma Gündemi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Hazine'nin borçlanma ihaleleri ve 2027 asgari ücret senaryoları piyasaların ana gündem maddesi oldu.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Hazine iki ihalede 75,8 milyar TL borçlandı",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/hazine-iki-ihalede-75-8-milyar-tl-borclandi/964891",
+          "also_in": [
+            "Foreks"
+          ]
+        },
+        {
+          "title": "2027 asgari ücretinde 6 farklı zam senaryosu: Uzman alt sınırı açıkladı",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/2027-asgari-ucretinde-6-farkli-zam-senaryosu-uzman-alt-siniri-acikladi-g43552",
+          "also_in": []
+        },
+        {
+          "title": "Hazine iki ihaleyle 75,8 milyar TL borçlandı",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/piyasalar/hazine-iki-ihaleyle-758-milyar-tl-borclandi-h43570",
+          "also_in": []
+        },
+        {
+          "title": "BES'te yıl sonu kampanyası: 79 bin 272 liralık devlet katkısı fırsatı",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/beste-yil-sonu-kampanyasi-79-bin-272-liralik-devlet-katkisi-firsati-h43568",
+          "also_in": []
+        },
+        {
+          "title": "İSO açıkladı: İhracat pazarlarında BAE öne çıktı, Nijerya üretim artışında zirvede",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/veriler/iso-acikladi-ihracat-pazarlarinda-bae-one-cikti-nijerya-uretim-artisinda-zirvede-h43538",
           "also_in": []
         }
       ]
     }
   ],
   "artwork": {
-    "title": "The Iron Rolling Mill (Modern Cyclopes)",
-    "artist": "Adolph Menzel",
-    "year": "1875",
+    "title": "The Card Players",
+    "artist": "Paul Cézanne",
+    "year": "1892–1893",
     "form": "resim",
     "medium": "Oil on canvas",
-    "location": "Alte Nationalgalerie",
-    "description": "Sanayileşme, çelik üretimi ve ağır sanayinin fiziksel ağırlığını tasvir eden bu çalışma, Türkiye'nin savunma sanayiindeki teknolojik ve endüstriyel atılımlarının bir atası niteliğinde.",
+    "location": "Musée d'Orsay",
+    "description": "Futbol dünyasındaki şike ve bahis skandallarının yarattığı güvensizlik ortamını, rekabetin sessiz ve tekinsiz yüzüyle birleştiren bu eser, sporun içindeki gizli oyunları simgeliyor.",
     "verified": true,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Iron_Rolling_Mill_(Modern_Cyclopes)",
-    "wikipedia_extract": "The Iron Rolling Mill (Modern Cyclopes) is an oil on canvas painting by German artist Adolph Menzel, created in 1872-1875. The painting is one of his main works from the time when the painter was mostly concerned with contemporary issues and the social question as a result of the uninhibited technical advances made during the Industrial Revolution, particularly in Germany. It has the large dimensions of 158 by 254 cm. The signature of the artist can be seen at the lower left: \"Signatur Adolph Menzel. Berlin 1875\". The realistic painting caused a stir at the time and is now part of the collection of the Alte Nationalgalerie, in Berlin.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Adolph_Menzel_-_Eisenwalzwerk_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Adolph_Menzel"
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Card_Players",
+    "wikipedia_extract": "The Card Players is a series of oil paintings by the French Post-Impressionist artist Paul Cézanne. Painted during Cézanne's final period in the early 1890s, there are five paintings in the series. The versions vary in size, the number of players, and the setting in which the game takes place. Cézanne also completed numerous drawings and studies in preparation for The Card Players series.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg/3840px-Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne"
   },
   "music": {
-    "title": "Kettering",
-    "artists": "The Antlers",
-    "album": "Hospice",
-    "duration": "5:11",
-    "spotify_url": "https://open.spotify.com/track/453spNn4mGdYErYt3rGhSX",
-    "spotify_id": "453spNn4mGdYErYt3rGhSX",
-    "album_image": "https://i.scdn.co/image/ab67616d0000b273431ae6d4dfd49d1f5687bc48",
-    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/453spNn4mGdYErYt3rGhSX\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "title": "The Perfect Drug",
+    "artists": "Nine Inch Nails",
+    "album": "Lost Highway",
+    "duration": "5:15",
+    "spotify_url": "https://open.spotify.com/track/14tKBoKXxGakkoEmYuFfor",
+    "spotify_id": "14tKBoKXxGakkoEmYuFfor",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273aa2fb952909df46a2c13fa74",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/14tKBoKXxGakkoEmYuFfor\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
     "preview_url": null
   },
-  "curator_statement": "Dışarıda kışın keskin ayazı ruhlarımızı dondururken, madenlerden gelen acı haberler ve ekonomik belirsizliğin ağırlığı, toplumsal hafızamızda yerli üretimin o sert, metalik tınısıyla tezat bir endişe düğümü oluşturuyor. Adolph Menzel’in The Iron Mill eserindeki modern sikloplar, yerli sanayinin yükselişiyle insani kırılganlığın birbirine karıştığı o tekinsiz anı ölümsüzleştirirken, The Antlers’ın Kettering parçası bu ağır atmosferi kederli bir sis gibi üzerimize yayıyor. Teknolojinin baş döndürücü hızına yetişmeye çalışırken, bir yandan da bütçelerin ve yitip giden hayatların soğuk gerçekliğiyle yüzleştiğimiz bu eşik, bizi sadece bir izleyici değil, büyük bir dönüşümün yas tutan tanıkları kılıyor. Menzel’in tuvalindeki o yoğun duman ve ışık, Kettering’in melankolik notalarıyla birleştiğinde; ilerleme vaadiyle örülü bir çağın, insanın iç dünyasında yarattığı o derin boşluğu ve tekinsiz sessizliği tüm çıplaklığıyla gözler önüne seriyor."
+  "curator_statement": "Dışarıda karın soğukluğu ve siyasi bir vedanın ağırlığı şehri sessizliğe gömerken, zihinlerimiz teknolojik bir belirsizliğin ve sporun kaotik hırslarının arasında sıkışıp kalıyor. Paul Cézanne’ın Kağıt Oyuncuları tablosundaki o tekinsiz durağanlık, bugün içinden geçtiğimiz gerilimin tam kalbini, yani herkesin kendi oyununu oynadığı ama kimsenin birbirini duymadığı o stratejik yalnızlığı temsil ediyor. Nine Inch Nails’in The Perfect Drug parçası, bu durgun tabloda yankılanan bir çığlık gibi, modern dünyanın yapay zekaya, savunma sanayiine ve bitmek bilmeyen rekabete duyduğu o hastalıklı iştahı deşifre ediyor. Masanın iki tarafında vakurla oturan figürlerin sessizliği ile müziğin ritmindeki kaotik nabız, aslında bugün Türkiye’nin ruhunda birleşen o tekinsiz dengeyi, yani her an bozulmaya hazır bir düzenin gerginliğini yansıtıyor. Bu ortamda kartlar tekrar dağıtılırken, teknolojinin soğuk ışığı altında hepimiz, dışarıdaki kar fırtınasının mı yoksa içimizdeki belirsizliğin mi daha yıkıcı olduğunu sorguluyoruz."
 }
