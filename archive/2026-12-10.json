@@ -1,0 +1,566 @@
+{
+  "date": "2026-12-10",
+  "date_human": "10 December 2026",
+  "generated_at": "2026-12-10T01:30:49.807587+00:00",
+  "stats": {
+    "feeds_collected": 287,
+    "news_total": 4715,
+    "news_analyzed": 616,
+    "clusters": 10
+  },
+  "mood": {
+    "description": "Yıl sonu ekonomik belirsizliklerinin, teknolojik gelişmelerin ve bölgesel güvenlik endişelerinin birbirine karıştığı yoğun ve temkinli bir atmosfer hakim.",
+    "dominant_emotion": "Tedirginlik",
+    "key_themes": [
+      "Fed faiz kararı ve küresel piyasalara yansımaları",
+      "Siber güvenlik tehditleri ve dijital dönüşüm",
+      "Savunma sanayii ve teknolojik yerlilik",
+      "Yargı ve kamu yönetimi atamaları"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-10",
+        "code": 61,
+        "temp_max": 13.4,
+        "temp_min": 2.7
+      },
+      {
+        "date": "2026-12-11",
+        "code": 61,
+        "temp_max": 15.5,
+        "temp_min": 8.8
+      },
+      {
+        "date": "2026-12-12",
+        "code": 80,
+        "temp_max": 16.6,
+        "temp_min": 11.0
+      },
+      {
+        "date": "2026-12-13",
+        "code": 80,
+        "temp_max": 13.7,
+        "temp_min": 1.8
+      },
+      {
+        "date": "2026-12-14",
+        "code": 3,
+        "temp_max": 10.7,
+        "temp_min": -0.3
+      },
+      {
+        "date": "2026-12-15",
+        "code": 3,
+        "temp_max": 10.8,
+        "temp_min": 4.9
+      },
+      {
+        "date": "2026-12-16",
+        "code": 2,
+        "temp_max": 10.3,
+        "temp_min": 4.3
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Fed Faiz Kararı ve Ekonomik Etkileri",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Fed'in yılın son toplantısında faiz artışına gitmesi, küresel piyasalarda dalgalanmalara yol açarken altın fiyatlarında düşüşe neden oldu.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Fed faiz kararını açıkladı",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/fed-faiz-kararini-acikladi-602923",
+          "also_in": [
+            "CGTN Türk",
+            "İşçi Haber",
+            "Haber Global",
+            "Habertürk"
+          ]
+        },
+        {
+          "title": "Fed yılın son faiz kararını açıkladı!",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/fed-yilin-son-faiz-kararini-acikladi-1",
+          "also_in": [
+            "Ekonomim",
+            "Sözcü",
+            "Döviz",
+            "Sözcü Ekonomi"
+          ]
+        },
+        {
+          "title": "Fed faizi 25 baz puan artırdı",
+          "source": "Diken",
+          "link": "https://www.diken.com.tr/fed-faizi-25-baz-puan-artirdi-2/?utm_source=rss&utm_medium=rss&utm_campaign=fed-faizi-25-baz-puan-artirdi-2",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Fed kritik faiz kararını açıkladı: Altın ve dolar nasıl etkilendi?",
+          "source": "Dünya",
+          "link": "https://www.dunya.com/ekonomi/fed-kritik-faiz-kararini-acikladi-altin-ve-dolar-nasil-etkilendi-haberi-850470",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Piyasaların beklediği karar geldi: Fed faizi artırma kararı aldı",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/faiz/piyasalarin-bekledigi-karar-geldi-fed-faizi-artirma-karari-aldi-h43672",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Siber Güvenlik Başkanlığı Uyarıları",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Siber Güvenlik Başkanlığı, Microsoft yazılımlarındaki kritik açıklar ve NemesIIS virüsü nedeniyle ülke genelinde acil tarama başlattı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Siber Güvenlik Başkanlığı’ndan kritik Microsoft uyarısı! Türkiye genelinde tarama başlatıldı",
+          "source": "Technopat",
+          "link": "https://www.technopat.net/2026/12/09/siber-guvenlik-baskanligi-microsoft-uyarisi/",
+          "also_in": [
+            "A Haber"
+          ]
+        },
+        {
+          "title": "Siber Güvenlik Başkanlığı acil uyarı yayınladı, NemesIIS tehlike saçıyor",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/nemesiis-tehlikesi--213991",
+          "also_in": []
+        },
+        {
+          "title": "Siber Güvenlik Başkanlığından Microsoft yazılımındaki kritik güvenlik açığına ilişkin uyarı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari/4153610",
+          "also_in": [
+            "CNN Türk",
+            "Hürriyet",
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "Siber Güvenlik Başkanlığından kritik uyarı: Ülke genelinde tarama başlatıldı",
+          "source": "GZT",
+          "link": "https://www.gzt.com/teknoloji/siber-guvenlik-baskanligindan-kritik-uyari-ulke-genelinde-tarama-baslatildi-4287874",
+          "also_in": [
+            "Haber Global",
+            "NTV"
+          ]
+        },
+        {
+          "title": "Siber Güvenlik Başkanlığından kritik uyarı: Güvenlik taramaları başlatıldı",
+          "source": "Bengütürk",
+          "link": "https://www.benguturk.com/gundem/siber-guvenlik-baskanligindan-kritik-uyari-guvenlik-taramalari-baslatildi-292198h",
+          "also_in": [
+            "TRT Haber"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Anayasa Mahkemesi Başkanlığı Ataması",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Anayasa Mahkemesi'nin yeni başkanı Muhterem İnce seçilerek resmi gazetede yayımlandı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Anayasa Mahkemesi Başkanlığına Muhterem İnce'nin seçilmesine ilişkin karar Resmi Gazete'de",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/anayasa-mahkemesi-baskanligina-muhterem-incenin-secilmesine-iliskin-karar-resmi-gazetede/4153735",
+          "also_in": [
+            "Doğru Haber",
+            "İstiklal",
+            "Haber Global",
+            "Yeni Akit",
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "Anayasa Mahkemesi Başkanlığı'na Muhterem İnce seçildi",
+          "source": "Gazete Zebra",
+          "link": "https://www.gazetezebra.com.tr/anayasa-mahkemesi-baskanligina-muhterem-ince-secildi",
+          "also_in": [
+            "Hukuki Haber",
+            "BHA",
+            "Sputnik",
+            "Serbestiyet"
+          ]
+        },
+        {
+          "title": "Yeni Anayasa Mahkemesi Başkanı Muhterem İnce oldu",
+          "source": "BBC Türkçe",
+          "link": "https://www.bbc.com/turkce/articles/crd93kgqgjpvo?at_medium=RSS&at_campaign=rss",
+          "also_in": [
+            "F5 Haber"
+          ]
+        },
+        {
+          "title": "Yeni Anayasa Mahkemesi Başkanı Muhterem İnce kimdir, kaç yaşında ve nereli? İşte hayatı ve görevleri",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/yeni-anayasa-mahkemesi-baskani-muhterem-ince-kimdir-kac-yasinda-ve-nereli-iste-hayati-ve-gorevleri-2471630h.htm",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Muhterem İnce'nin AYM Başkanlığına seçilmesi Resmi Gazete'de",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/muhterem-incenin-aym-baskanligina-secilmesi-resmi-gazetede-p388270",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Baykar'ın Yeni İHA'sı K2 GÖZÜKARA",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Baykar'ın geliştirdiği K2 GÖZÜKARA İHA, zorlu arazi koşullarında kalkış ve yüksek isabetli atış testlerini başarıyla tamamladı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Baykar K2 GÖZÜKARA kara yolundan kalktı, hedefleri tam isabetle vurdu",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/baykar-k2-gozukara-dan-tam-isabetli-atis-testi--213976",
+          "also_in": [
+            "Haber"
+          ]
+        },
+        {
+          "title": "K2 GÖZÜKARA'dan tam isabet! Kritik testi başarıyla geçti",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/09/k2-gozukaradan-tam-isabet-kritik-testi-basariyla-gecti",
+          "also_in": []
+        },
+        {
+          "title": "Otoyoldan havalanan K2’den MKE AZAK ile tam isabet",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/otoyoldan-havalanan-k2den-mke-azak-ile-tam-isabet",
+          "also_in": []
+        },
+        {
+          "title": "BAYKAR K2 GÖZÜKARA Hazırlıksız Yoldan Kalktı, AZAK E6 ile Vurdu",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/baykar-k2-gozukara-hazirliksiz-yoldan-kalkti-azak-e6-ile-vurdu/",
+          "also_in": []
+        },
+        {
+          "title": "Baykar K2 GÖZÜKARA’dan 3 bin kilometrelik hamle",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/baykar-k2-gozukaradan-3-bin-kilometrelik-hamle-272894",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Hürmüz Boğazı'nda Tanker Patlaması",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Hürmüz Boğazı'nda petrol transferi yapan iki tankerde şiddetli patlama ve yangın meydana geldi, bölgedeki gerilim arttı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "İran Devrim Muhafızları: Hürmüz Boğazı'nda ham petrol transferi yapan 2 tankerde patlama meydana geldi",
+          "source": "GZT",
+          "link": "https://www.gzt.com/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-ham-petrol-transferi-yapan-2-tankerde-patlama-meydana-geldi-4287849",
+          "also_in": [
+            "İstiklal",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Hürmüz Boğazı'nda iki petrol tankerinde şiddetli patlama ve yangın",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/hurmuz-bogazinda-iki-petrol-tankerinde-siddetli-patlama-ve-yangin",
+          "also_in": [
+            "Foreks"
+          ]
+        },
+        {
+          "title": "Hürmüz Boğazı’nda petrol transferi yapan iki tankerde yangın",
+          "source": "Haber 7",
+          "link": "https://www.haber7.com/dunya/haber/3683564-hurmuz-bogazinda-petrol-transferi-yapan-iki-tankerde-yangin",
+          "also_in": [
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "İran'ın Londra Büyükelçisi, İngiltere'de Bakanlığa çağrıldı",
+          "source": "Haber Global",
+          "link": "https://haberglobal.com/dunya/iranin-londra-buyukelcisi-ingilterede-bakanliga-cagrildi-557327",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "İran’ın BM Temsilciliği: ABD’nin İranlılara yönelik ekonomik terörizmi insanlığa karşı suçtur",
+          "source": "IRNA Türkçe",
+          "link": "https://tr.irna.ir/news/86345532/%C4%B0ran-%C4%B1n-BM-Temsilcili%C4%9Fi-ABD-nin-%C4%B0ranl%C4%B1lara-y%C3%B6nelik-ekonomik",
+          "also_in": [
+            "IRNA Türkçe"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fenerbahçe'nin Şampiyonlar Ligi Performansı",
+      "meta_category": "Spor",
+      "summary": "Fenerbahçe, LASK Linz ile deplasmanda berabere kalarak Şampiyonlar Ligi'ndeki tur iddiasını sürdürdü.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Fenerbahçe Avusturya deplasmanında LASK'ı elinden kaçırdı!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/fenerbahce/2026/12/09/fenerbahce-avusturya-deplasmaninda-laski-elinden-kacirdi",
+          "also_in": []
+        },
+        {
+          "title": "LASK Linz-Fenerbahçe CANLI İZLE | UEFA Şampiyonlar Ligi 6. hafta maçı CANLI",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/fenerbahce/2026/12/09/lask-linz-fenerbahce-canli-izle-uefa-sampiyonlar-ligi-6-hafta-maci-canli",
+          "also_in": []
+        },
+        {
+          "title": "Fenerbahçe Avusturya'da 1 puana razı oldu",
+          "source": "Dünya",
+          "link": "https://www.dunya.com/spor/fenerbahce-avusturyada-1-puana-razi-oldu-haberi-850476",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Fenerbahçe LASK ile 2-2 berabere kaldı",
+          "source": "F5 Haber",
+          "link": "https://www.f5haber.com/spor/fenerbahce-lask-ile-2-2-berabere-kaldi-7006004",
+          "also_in": [
+            "Sputnik"
+          ]
+        },
+        {
+          "title": "Fenerbahçe LASK Deplasmanında Takıldı! Öne Geçtiği Maçta 2-2'ye Razı Oldu!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/spor/fenerbahce-lask-deplasmaninda-takildi-one-gectigi-macta-2-2ye-razi-oldu-879877",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yargıtay'dan Mutlak Butlan Kararı",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Yargıtay, CHP'nin mutlak butlan davasındaki temyiz başvurusunu reddederek alt mahkeme kararını onadı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Yargıtay'dan 'mutlak butlan' kararı",
+          "source": "Artı Gerçek",
+          "link": "https://artigercek.com/politika/yargitaydan-mutlak-butlan-karari-353638h",
+          "also_in": [
+            "Veryansın TV"
+          ]
+        },
+        {
+          "title": "YENİ Partili Tanrıkulu: ‘Mutlak butlan davasının hukuki dayanağı kalmadı’",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/turkiye/yeni-partili-tanrikulu-mutlak-butlan-davasinin-hukuki-dayanagi-kalmadi-2563603",
+          "also_in": [
+            "Dokuz8 Haber"
+          ]
+        },
+        {
+          "title": "Yargıtay'dan mutlak butlan kararı: CHP'nin temyiz başvurusuna ret",
+          "source": "DW Haber",
+          "link": "https://www.dw.com/tr/yargıtay-dan-mutlak-butlan-kararı-chp-nin-temyiz-başvurusuna-ret/a-80176933?maca=tur-rss-tur-all-1495-rdf",
+          "also_in": [
+            "Serbestiyet"
+          ]
+        },
+        {
+          "title": "Yargıtay CHP'nin mutlak butlan davasında kararını verdi",
+          "source": "Sputnik",
+          "link": "https://anlatilaninotesi.com.tr/20261209/yargitay-chpnin-mutlak-butlan-davasinda-kararini-verdi-1110908020.html",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "Yargıtay’dan ‘mutlak butlan’ itirazına ret",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/gundem/kurultayin-onu-acildi-yargitaydan-mutlak-butlan-itirazina-ret-1834746",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "İstanbul'da Bina Çökmesi ve Arama Kurtarma",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Bayrampaşa'da 5 katlı bir binanın kısmi çökmesi sonucu 35 kişi kurtarıldı, olayla ilgili incelemeler sürüyor.",
+      "importance": 7,
+      "story_count": 3,
+      "stories": [
+        {
+          "title": "Bayrampaşa’da bina duvarının çökme anı ortaya çıktı",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/bayrampasa-da-bina-duvarinin-cokme-ani-ortaya-cikti-1046557.html",
+          "also_in": [
+            "OdaTV"
+          ]
+        },
+        {
+          "title": "İstanbul'da 5 katlı bina çöktü; 35 kişi kurtarıldı",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/istanbulda-5-katli-bina-coktu-35-kisi-kurtarildi-video-6270695",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Bayrampaşa'da 5 katlı binada kısmi çökme; 35 kişi kurtarıldı",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/3-sayfa/bayrampasada-5-katli-binada-kismi-cokme-35-kisi-kurtarildi-111772",
+          "also_in": [
+            "Hürriyet"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Eğitimde Kar Tatili Uygulaması",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Olumsuz hava koşulları ve yoğun kar yağışı nedeniyle Türkiye'nin birçok ilinde eğitime ara verildi.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Bolu'da eğitime kar engeli",
+          "source": "CNN Türk",
+          "link": "https://www.cnnturk.com/yerel-haberler/bolu/boluda-egitime-kar-engeli-3504739",
+          "also_in": [
+            "Aydınlık"
+          ]
+        },
+        {
+          "title": "(10 Aralık 2026) Bugün okullar tatil mi? Ankara, Konya, Kayseri, Bursa okullar tatil mi?",
+          "source": "F5 Haber",
+          "link": "https://www.f5haber.com/gundem/10-aralik-2026-bugun-okullar-tatil-mi-ankara-konya-kayseri-bursa-okullar-tatil-mi-7005996",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Birçok ilde eğitime kar engeli",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/gundem/bircok-ilde-egitime-kar-engeli-111760",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Karabük Üniversitesinde kar nedeniyle eğitime bir gün ara",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/karabuk-universitesinde-kar-nedeniyle-egitime-bir-gun-ara-p388289",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Bazı il ve ilçelerde eğitime kar engeli",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4153663",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Prenses Diana'nın İkonik Elbisesinin Satışı",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Prenses Diana'nın 'intikam elbisesi' olarak bilinen kıyafeti, açık artırmada rekor fiyata alıcı buldu.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Prenses Diana'nın 'intikam elbisesi' 7,1 milyon dolardan fazla fiyata satıldı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/prenses-diananin-intikam-elbisesi-71-milyon-dolardan-fazla-fiyata-satildi",
+          "also_in": [
+            "dikGAZETE"
+          ]
+        },
+        {
+          "title": "Prenses Diana’nın İkonik “Revenge Dress”i Açık Artırmada 7,2 Milyon Dolara Satıldı!",
+          "source": "Artkolik",
+          "link": "https://www.artkolik.net/haber/prenses-diananin-ikonik-revenge-dressi-acik-artirmada-72-milyon-dolara-satildi-26201",
+          "also_in": []
+        },
+        {
+          "title": "Prenses Diana'nın ünlü \"intikam elbisesi\" 5,8 milyon dolara satıldı",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/prenses-diananin-unlu-intikam-elbisesi-58-milyon-dolara-satildi",
+          "also_in": [
+            "Evrensel",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Prenses Diana'nın \"intikam elbisesi\" 5,8 milyon dolara satıldı",
+          "source": "Dünya",
+          "link": "https://www.dunya.com/dunya/prenses-diananin-intikam-elbisesi-58-milyon-dolara-satildi-haberi-850465",
+          "also_in": [
+            "Sputnik"
+          ]
+        },
+        {
+          "title": "Prenses Diana'nın 'intikam elbisesi' rekor fiyata satıldı! 15 dakikada servet değerine ulaştı",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/magazin/prenses-diananin-intikam-elbisesi-rekor-fiyata-satildi-15-dakikada-servet-degerin-879899",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Persistence of Memory",
+    "artist": "Salvador Dalí",
+    "year": "1931",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "Museum of Modern Art, New York",
+    "description": "Zamanın akışkanlığı ve ekonomik belirsizliklerin yarattığı gerçeklik algısındaki bükülmeyi simgeler. Fed faiz kararlarının piyasalarda yarattığı o tekinsiz, eriyen zaman hissini yansıtır.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Persistence_of_Memory",
+    "wikipedia_extract": "The Persistence of Memory is a 1931 painting by artist Salvador Dalí regarded as his most famous, and one of the most recognizable works of Surrealism as a whole. First exhibited at the Julien Levy Gallery in 1932 and sold for $250, The Persistence of Memory was donated to the Museum of Modern Art (MoMA) in New York City two years later in 1934 by an anonymous donor, where it has remained ever since. It is widely recognized and frequently referred to in popular culture, and sometimes referred to by more descriptive titles, such as \"The Melting Clocks\", \"The Soft Watches\" or \"The Melting Watches\".",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+  },
+  "music": {
+    "title": "Small Memory",
+    "artists": "Jon Hopkins",
+    "album": "Insides",
+    "duration": "1:40",
+    "spotify_url": "https://open.spotify.com/track/78kPi2sLwSmILgJXz7wQxg",
+    "spotify_id": "78kPi2sLwSmILgJXz7wQxg",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273e021ba9b3cb2f941c7934c87",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/78kPi2sLwSmILgJXz7wQxg\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Yıl sonunun bu tekinsiz eşiğinde, küresel piyasaların nabzı ile dijital dünyanın soğuk tehditleri arasında sıkışmış, zamana karşı direnen kırılgan bir gerçekliğin içindeyiz. Salvador Dalí’nin eriyen saatleri, tam da bu ekonomik belirsizliklerin ve kurumsal değişimlerin gölgesinde katılaşan zaman algımızın akışkan bir tedirginliğe dönüştüğünü fısıldıyor. Jon Hopkins’in Small Memory parçası, bu eriyen imgelerin üzerine örtülen puslu bir sessizlik gibi çökerek, teknolojik dönüşümün yarattığı o tekinsiz boşluğu ve içsel savunmasızlığımızı derinleştiriyor. Yerlilik arayışı ile siber güvenlik kaygıları arasında savrulan bugünün dünyası, tıpkı bu eserde olduğu gibi, anlamını yitiren bir sürekliliğin peşinde zihinsel bir sığınak arıyor. Zamanın hükmünün belirsizleştiği bu atmosferde, hem estetik hem de varoluşsal bir duraklamaya ihtiyaç duyuyoruz."
+}
