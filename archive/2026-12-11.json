@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-11",
+  "date_human": "11 December 2026",
+  "generated_at": "2026-12-11T01:31:08.955152+00:00",
+  "stats": {
+    "feeds_collected": 289,
+    "news_total": 4783,
+    "news_analyzed": 626,
+    "clusters": 10
+  },
+  "mood": {
+    "description": "Siber saldırıların yarattığı teknolojik tedirginlik ile Regaip Kandili'nin manevi dinginliğinin iç içe geçtiği, ekonomik belirsizliklerin gölgesinde yoğun bir gündem yaşanıyor.",
+    "dominant_emotion": "Tedirginlik",
+    "key_themes": [
+      "Siber güvenlik krizleri ve veri ihlalleri",
+      "İsrail siyasetinde Netanyahu sonrası dönem",
+      "Ekonomide faiz kararları ve enflasyon beklentileri",
+      "Yapay zeka ve savunma sanayii entegrasyonu",
+      "Beşiktaş'ın Avrupa'daki zorlu sınavı"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-11",
+        "code": 63,
+        "temp_max": 15.3,
+        "temp_min": 8.5
+      },
+      {
+        "date": "2026-12-12",
+        "code": 61,
+        "temp_max": 16.7,
+        "temp_min": 9.7
+      },
+      {
+        "date": "2026-12-13",
+        "code": 63,
+        "temp_max": 13.3,
+        "temp_min": 2.0
+      },
+      {
+        "date": "2026-12-14",
+        "code": 3,
+        "temp_max": 10.4,
+        "temp_min": -1.1
+      },
+      {
+        "date": "2026-12-15",
+        "code": 61,
+        "temp_max": 7.5,
+        "temp_min": 1.3
+      },
+      {
+        "date": "2026-12-16",
+        "code": 3,
+        "temp_max": 6.8,
+        "temp_min": 2.0
+      },
+      {
+        "date": "2026-12-17",
+        "code": 2,
+        "temp_max": 11.3,
+        "temp_min": 3.9
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Küresel Siber Saldırı Dalgası",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "n0n çetesinin HSBC saldırısı, Changi Havalimanı veri ihlali ve ABD Siber Komutanlığı'na yönelik saldırı iddiaları dijital güvenlik endişelerini zirveye taşıdı.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "n0n çetesi HSBC’yi hedef aldı: 593 bin kredi başvurusu 14 Aralık’ta sızdırılabilir",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/n0n-cetesi-hsbcyi-hedef-aldi-593-bin-kredi-basvurusu-14-aralikta-sizdirilabilir/",
+          "also_in": []
+        },
+        {
+          "title": "Changi Havalimanı’na siber saldırı: 1,7 milyon yolcunun pasaport bilgileri çalındı",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/changi-havalimanina-siber-saldiri-17-milyon-yolcunun-pasaport-bilgileri-calindi/",
+          "also_in": []
+        },
+        {
+          "title": "6 ülkenin sınır sistemlerinde açık: Macron ve Altman’ın pasaport verileri ifşa oldu",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/6-ulkenin-sinir-sistemlerinde-acik-macron-ve-altmanin-pasaport-verileri-ifsa-oldu/",
+          "also_in": []
+        },
+        {
+          "title": "ABD Siber Komutanlığının iki ağının siber saldırıya uğradığı öne sürüldü",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/abd-siber-komutanliginin-iki-aginin-siber-saldiriya-ugradigi-one-suruldu/4155017",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "ABD Siber Komutanlığı'nın iki ağına siber saldırı iddiası",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/abd-siber-komutanligi-nin-iki-agina-siber-saldiri-iddiasi-3797376",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İsrail'de Netanyahu Dönemi Kapandı",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "İsrail'de Netanyahu hükümetinin sona ermesiyle Gadi Eisenkot güvenoyu alarak başbakanlık koltuğuna oturdu.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "İsrail'de Eisenkot hükümeti güvenoyu aldı, 4 yıllık Netanyahu dönemi sona erdi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/israilde-eisenkot-hukumeti-guvenoyu-aldi-4-yillik-netanyahu-donemi-sona-erdi/4155082",
+          "also_in": [
+            "Independent Türkçe"
+          ]
+        },
+        {
+          "title": "İsrail'de Netanyahu dönemi sona erdi: Eisenkot güvenoyu aldı",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/dunya/israilde-netanyahu-donemi-sona-erdi-eisenkot-guvenoyu-aldi-haberi-936804",
+          "also_in": [
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Netanyahu dönemi sona erdi: İsrail'de Eisenkot hükümeti güvenoyu aldı",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/dunya/netanyahu-donemi-sona-erdi-israil-de-eisenkot-hukumeti-guvenoyu-aldi-2563906",
+          "also_in": [
+            "CNBC-e"
+          ]
+        },
+        {
+          "title": "İsrail'de Netanyahu dönemi sona erdi! Yeni başbakan Gadi Eisenkot oldu",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/dunya/israilde-netanyahu-donemi-sona-erdi-yeni-basbakan-gadi-eisenkot-oldu-111831",
+          "also_in": [
+            "Dokuz8 Haber"
+          ]
+        },
+        {
+          "title": "Netanyahu iktidarı resmen bitti: İşte savaş suçlusunun 4 yıllık sicili",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/dunya/netanyahu-iktidari-resmen-bitti-iste-savas-suclusunun-4-yillik-sicili/haber-1721499",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "TCMB Faiz Kararı ve Ekonomi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Merkez Bankası politika faizini yüzde 36'da sabit tutarken, piyasalar 2027 enflasyon hedefleri ve ekonomik büyüme verilerine odaklandı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Merkez Bankası Yılın Son Faiz Kararını Açıkladı",
+          "source": "Onedio",
+          "link": "https://onedio.com/haber/merkez-bankasi-yilin-son-faiz-kararini-acikladi-1401615",
+          "also_in": [
+            "Artı Gerçek",
+            "Kamudan Haber",
+            "Sputnik",
+            "Tele2",
+            "Ulusal Kanal",
+            "Döviz"
+          ]
+        },
+        {
+          "title": "Merkez Bankası yılın son faiz kararını açıkladı: Politika faizi yüzde 36'da sabit tutuldu",
+          "source": "Dijital Gaste",
+          "link": "https://www.dijitalgaste.com/merkez-bankasi-yilin-son-faiz-kararini-acikladi-politika-faizi-yuzde-36da-sabit-tutuldu",
+          "also_in": [
+            "KRT TV",
+            "Serbestiyet"
+          ]
+        },
+        {
+          "title": "2026'nın son faiz kararı! Merkez Bankası frene bastı",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/2026nin-son-faiz-karari-merkez-bankasi-frene-basti-1834859",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "TCMB faizleri sabit tuttu",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/tcmb-faiz-3797289",
+          "also_in": []
+        },
+        {
+          "title": "Ekonomistler TCMB’nin faiz kararını yorumladı",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/ekonomistler-tcmb-nin-faiz-kararini-yorumladi/966358",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Beşiktaş'ın Avrupa Mağlubiyeti",
+      "meta_category": "Spor",
+      "summary": "Beşiktaş, UEFA Avrupa Ligi'nde Bayer Leverkusen deplasmanında 4-0 mağlup olarak ilk 8 şansını zora soktu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Beşiktaş Almanya'da farklı kayıp: Kartal ilk 8 yolunda yara aldı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-bayer-leverkusen-besiktas-canli-anlatim-434562",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Beşiktaş deplasmanda Bayer Leverkusen'e mağlup oldu! İşte maçın özeti",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/besiktas/2026/12/10/besiktas-deplasmanda-bayer-leverkusene-maglup-oldu-iste-macin-ozeti",
+          "also_in": []
+        },
+        {
+          "title": "Bayer Leverkusen Beşiktaş karşısında 4 farkla kazandı! İşte maçın golleri",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/besiktas/2026/12/10/bayer-leverkusen-besiktas-karsisinda-ustunlugu-yakaladi-iste-macin-golu",
+          "also_in": []
+        },
+        {
+          "title": "Beşiktaş, Leverkusen deplasmanından golsüz ve puansız döndü",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/spor/besiktas-leverkusen-deplasmanindan-golsuz-ve-puansiz-dondu/4155191",
+          "also_in": [
+            "En Son Haber"
+          ]
+        },
+        {
+          "title": "Beşiktaş, Bayer Leverkusen deplasmanında 4-0 mağlup oldu",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/besiktas-bayer-leverkusen-deplasmaninda-4-0-maglup-oldu-2471752h.htm",
+          "also_in": [
+            "Yeniçağ Gazetesi"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Savunma Sanayii",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Macron'un yapay zekayı 5. savaş çağı olarak tanımlaması ve Türkiye'nin insansız araç/savunma sistemlerindeki yeni hamleleri öne çıktı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Fransa Cumhurbaşkanı Macron: \"Yapay zeka 5. savaş çağını başlattı\"",
+          "source": "Bengütürk",
+          "link": "https://www.benguturk.com/bilim-teknoloji/fransa-cumhurbaskani-macron-yapay-zeka-5-savas-cagini-baslatti-292336h",
+          "also_in": [
+            "En Son Haber"
+          ]
+        },
+        {
+          "title": "Macron: Yapay zeka 5. savaş çağını başlattı",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6013426/macron-yapay-zeka-5-savas-cagini-baslatti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "also_in": [
+            "Mynet"
+          ]
+        },
+        {
+          "title": "Macron'dan çarpıcı sözler: 5. savaş çağını başlattı",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/dunya/macrondan-yapay-zeka-itirafi-5-savas-cagini-baslatti-1835006",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "HİSAR-O’dan Zırhlı Tanksavar Aracına: TSK’ya Yeni Takviyeler",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/hisar-odan-zirhli-tanksavar-aracina-tskya-yeni-takviyeler/",
+          "also_in": []
+        },
+        {
+          "title": "Bayraktar: KIZILELMA Millete 1 Kuruş Yük Olmadı",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/bayraktar-kizilelma-millete-1-kurus-yuk-olmadi/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Siyasi Göreve İadeler",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Ahmet Türk ve Sofya Alağaş'ın görevlerine iade edilmesi, günün öne çıkan iç siyaset gelişmeleri arasında yer aldı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Ahmet Türk ve Sofya Alağaş görevlerine iade edildi",
+          "source": "Artı Gerçek",
+          "link": "https://artigercek.com/politika/ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi-353681h",
+          "also_in": [
+            "Agos",
+            "Diken",
+            "Evrensel",
+            "Gazete Emek",
+            "Habertürk",
+            "Haberet",
+            "Dokuz8 Haber",
+            "Haber Global",
+            "Kısa Dalga",
+            "TRT Haber",
+            "Yeni Akit"
+          ]
+        },
+        {
+          "title": "İçişleri Bakanlığı duyurdu: Ahmet Türk ve Sofya Alağaş görevlerine iade edildi",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/10/bakanlik-duyurdu-ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk görevine iade edildi",
+          "source": "DW Haber",
+          "link": "https://www.dw.com/tr/mardin-büyükşehir-belediye-başkanı-ahmet-türk-görevine-iade-edildi/a-80192396?maca=tur-rss-tur-all-1495-rdf",
+          "also_in": [
+            "Yurtsever"
+          ]
+        },
+        {
+          "title": "İçişleri Bakanlığı duyurdu: Ahmet Türk ve Sofya Alağaş göreve iade edildi",
+          "source": "Gazete Zebra",
+          "link": "https://www.gazetezebra.com.tr/ahmet-turk-ve-sofya-alagas-goreve-iade-edildi",
+          "also_in": [
+            "Sputnik"
+          ]
+        },
+        {
+          "title": "Ahmet Türk göreve iade edildi",
+          "source": "İstiklal",
+          "link": "https://www.istiklal.com.tr/siyaset/ahmet-turk-goreve-iade-edildi-1112944h",
+          "also_in": [
+            "NTV"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Erzurum'da Feci Kaza",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Erzurum'da meydana gelen trafik kazasında iki uzman çavuş hayatını kaybetti.",
+      "importance": 7,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Erzurum'da feci kaza: 2 uzman çavuş hayatını kaybetti",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/gundem/erzurumda-feci-kaza-2-uzman-cavus-hayatini-kaybetti-haberi-936784",
+          "also_in": [
+            "Bengütürk",
+            "Haber 7",
+            "Haber Global",
+            "OdaTV"
+          ]
+        },
+        {
+          "title": "Erzurum'da feci kaza! İki jandarma uzman çavuş hayatını kaybetti!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/erzurumda-feci-kaza-iki-jandarma-uzman-cavus-hayatini-kaybetti-879976",
+          "also_in": [
+            "Sözcü Gündem",
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Erzurum'da kamyonetle çarpışan otomobildeki 2 uzman çavuş öldü",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/erzurumda-kamyonetle-carpisan-otomobildeki-2-uzman-cavus-oldu-h1590120",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Acı haber Erzurum’dan geldi; 2 uzman çavuş hayatını kaybetti",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/aci-haber-erzurumdan-geldi-2-uzman-cavus-hayatini-kaybetti-video-6270754",
+          "also_in": [
+            "Haber 3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Regaip Kandili ve Maneviyat",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Türkiye genelinde Regaip Kandili dualarla idrak edilirken, Cumhurbaşkanı Erdoğan ve siyasiler taziye ve kutlama mesajları yayınladı.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Cizreliler Regaip Kandilini camilerde idrak etti",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/cizreliler-regaip-kandilini-camilerde-idrak-etti",
+          "also_in": []
+        },
+        {
+          "title": "Regaip Kandili'nde asırlık 'Epcennet' geleneği yaşatıldı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/regaip-kandilinde-asirlik-epcennet-gelenegi-yasatildi",
+          "also_in": []
+        },
+        {
+          "title": "Yozgat'ta tarihi Çapanoğlu Camii'nde Regaip Kandili dualarla idrak edildi",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/yozgatta-tarihi-capanoglu-camiinde-regaip-kandili-dualarla-idrak-edildi",
+          "also_in": []
+        },
+        {
+          "title": "Cumhurbaşkanı Erdoğan'dan Regaip Kandili mesajı",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/cumhurbaskani-erdogandan-regaip-kandili-mesaji-76177-h1590087",
+          "also_in": [
+            "TRT Haber",
+            "TGRT Haber"
+          ]
+        },
+        {
+          "title": "Devlet Bahçeli'den Regaip Kandili mesajında birlik ve kardeşlik vurgusu",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/10/devlet-bahceliden-regaip-kandili-mesaji-birlik-ve-kardeslik-vurgusu",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Rize'deki Katil Zanlısının Yakalanması",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Rize'de günlerdir aranan firari katil zanlısı Ali Apar operasyonla yakalandı.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Rize'de günlerdir aranan katil zanlısı 6 gün sonra yakalandı; kaçış anı kamerada",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/rizede-gunlerdir-aranan-katil-zanlisi-6-gun-sonra-yakalandi-kacis-ani-kamerada-video-6270736",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Rize'de firari katil zanlısı yakalandı",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/son-dakika-rize-de-firari-katil-zanlisi-yakalandi-3934024",
+          "also_in": [
+            "İstiklal"
+          ]
+        },
+        {
+          "title": "Son dakika...Rize'deki katil zanlısı Ali Apar yakalandı",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/son-dakika-rize-deki-katil-ali-apar-yakalandi-p388555",
+          "also_in": [
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Rize'de firari zanlı Ali Apar 6. günde yakalandı! Gözaltına alındı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/10/rizede-firari-zanli-ali-apar-6-gunde-yakalandi",
+          "also_in": []
+        },
+        {
+          "title": "Rize'de aranan cinayet zanlısı Ali Apar yaralı olarak yakalandı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/rizede-aranan-cinayet-zanlisi-ali-apar-yarali-olarak-yakalandi/4155043",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Teknoloji Dünyasından Ürün Lansmanları",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Xiaomi 18 serisi Türkiye'de satışa sunulurken, Huawei yeni ürünlerini İstanbul'da tanıttı.",
+      "importance": 5,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Xiaomi 18 Pro ve 18 Pro Max Türkiye Fiyatı Açıklandı",
+          "source": "İndir",
+          "link": "https://www.indir.com/haber/xiaomi-18-pro-turkiye-fiyati/",
+          "also_in": [
+            "Webtekno"
+          ]
+        },
+        {
+          "title": "Huawei'nin yeni ürünlerini İstanbul'da tanıttı: WATCH Air, WiFi Mesh X2 Pro ve Pura X Max",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/huawei-nin-yeni-urunlerini-istanbul-da-tanitti-2026--214041",
+          "also_in": []
+        },
+        {
+          "title": "Xiaomi 18 tanıtıldı: Kompakt amiral gemisi",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/xiaomi-18-fiyati-ve-ozellikleri-resmen-aciklandi--214030",
+          "also_in": []
+        },
+        {
+          "title": "Xiaomi 18 Pro ve 18 Pro Max Türkiye'de satışa çıktı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/xiaomi-18-pro-max-turkiye-fiyati-aciklandi--214008",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Empire of Light",
+    "artist": "René Magritte",
+    "year": "1954",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "Royal Museums of Fine Arts of Belgium",
+    "description": "Gündüz ve gecenin bir arada var olduğu bu çalışma, siber dünyadaki aydınlık ile manevi dünyanın dinginliği arasındaki zıtlığı gözler önüne seriyor. Belirsizliğin estetik bir yansıması olarak günün ruhunu tamamlıyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Empire_of_Light",
+    "wikipedia_extract": "The Empire of Light is the title of a succession of paintings by René Magritte. They depict the paradoxical image of a nocturnal landscape beneath a sunlit sky. He explored the theme in 27 paintings from the 1940s to the 1960s. The paintings were not planned as a formal series. They have never all been exhibited together and are rarely exhibited in smaller groups. The original French title, L'Empire des lumières is sometimes translated as singular, The Empire of Light,and sometimes as plural The Empire of Lights. Other translations include The Dominion of Light: making the distinction: \"an empire exists in relation to a ruler, a dominion does not necessarily require this.”",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Empire_of_Light_Belgium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Magritte"
+  },
+  "music": {
+    "title": "Aheym",
+    "artists": "Bryce Dessner, Kronos Quartet",
+    "album": "Aheym",
+    "duration": "9:59",
+    "spotify_url": "https://open.spotify.com/track/5G6E55eG8tvQrwlSAee9bh",
+    "spotify_id": "5G6E55eG8tvQrwlSAee9bh",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b2734e0fc62469fd6e1203748a29",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/5G6E55eG8tvQrwlSAee9bh\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Dijital verilerin görünmez duvarlarının sarsıldığı, ekonomik yankıların ve siyasi belirsizliklerin bir sis gibi üzerimize çöktüğü bu tekinsiz günde, René Magrittein Işık İmparatorluğu tablosu tam da ruh halimizin fotoğrafını çekiyor. Gökyüzündeki aydınlık ile yeryüzündeki karanlığın imkansız buluşması, siber dünyanın soğuk ışıklarıyla manevi arayışların dinginliği arasında sıkışıp kalan modern insanın tedirginliğini somutlaştırıyor. Kronos Quartet tarafından icra edilen Aheym parçası, bu tezatlığı yaylıların gergin titreşimleriyle birleştirerek belirsizliğin içinde bir pusula arayan zihnimizin sesine dönüşüyor. Tıpkı Beşiktaşın sahada verdiği varoluş mücadelesi gibi, bizler de hem rasyonel dünyanın rakamlarıyla hem de ruhumuzun kadim derinlikleriyle baş başa kalarak dengemizi korumaya çalışıyoruz. Bu eser ve melodi, karanlığın içinden yükselen ışığın aslında bir kurtuluş değil, gerçeğin kendine has ürkütücü bir yansıması olduğunu hatırlatıyor."
+}

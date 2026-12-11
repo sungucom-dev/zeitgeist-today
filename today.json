@@ -1,21 +1,22 @@
 {
-  "date": "2026-12-10",
-  "date_human": "10 December 2026",
-  "generated_at": "2026-12-10T01:30:49.807587+00:00",
+  "date": "2026-12-11",
+  "date_human": "11 December 2026",
+  "generated_at": "2026-12-11T01:31:08.955152+00:00",
   "stats": {
-    "feeds_collected": 287,
-    "news_total": 4715,
-    "news_analyzed": 616,
+    "feeds_collected": 289,
+    "news_total": 4783,
+    "news_analyzed": 626,
     "clusters": 10
   },
   "mood": {
-    "description": "Yıl sonu ekonomik belirsizliklerinin, teknolojik gelişmelerin ve bölgesel güvenlik endişelerinin birbirine karıştığı yoğun ve temkinli bir atmosfer hakim.",
+    "description": "Siber saldırıların yarattığı teknolojik tedirginlik ile Regaip Kandili'nin manevi dinginliğinin iç içe geçtiği, ekonomik belirsizliklerin gölgesinde yoğun bir gündem yaşanıyor.",
     "dominant_emotion": "Tedirginlik",
     "key_themes": [
-      "Fed faiz kararı ve küresel piyasalara yansımaları",
-      "Siber güvenlik tehditleri ve dijital dönüşüm",
-      "Savunma sanayii ve teknolojik yerlilik",
-      "Yargı ve kamu yönetimi atamaları"
+      "Siber güvenlik krizleri ve veri ihlalleri",
+      "İsrail siyasetinde Netanyahu sonrası dönem",
+      "Ekonomide faiz kararları ve enflasyon beklentileri",
+      "Yapay zeka ve savunma sanayii entegrasyonu",
+      "Beşiktaş'ın Avrupa'daki zorlu sınavı"
     ]
   },
   "weather": {
@@ -24,543 +25,530 @@
     "longitude": 27.1287,
     "days": [
       {
-        "date": "2026-12-10",
-        "code": 61,
-        "temp_max": 13.4,
-        "temp_min": 2.7
-      },
-      {
         "date": "2026-12-11",
-        "code": 61,
-        "temp_max": 15.5,
-        "temp_min": 8.8
+        "code": 63,
+        "temp_max": 15.3,
+        "temp_min": 8.5
       },
       {
         "date": "2026-12-12",
-        "code": 80,
-        "temp_max": 16.6,
-        "temp_min": 11.0
+        "code": 61,
+        "temp_max": 16.7,
+        "temp_min": 9.7
       },
       {
         "date": "2026-12-13",
-        "code": 80,
-        "temp_max": 13.7,
-        "temp_min": 1.8
+        "code": 63,
+        "temp_max": 13.3,
+        "temp_min": 2.0
       },
       {
         "date": "2026-12-14",
         "code": 3,
-        "temp_max": 10.7,
-        "temp_min": -0.3
+        "temp_max": 10.4,
+        "temp_min": -1.1
       },
       {
         "date": "2026-12-15",
-        "code": 3,
-        "temp_max": 10.8,
-        "temp_min": 4.9
+        "code": 61,
+        "temp_max": 7.5,
+        "temp_min": 1.3
       },
       {
         "date": "2026-12-16",
+        "code": 3,
+        "temp_max": 6.8,
+        "temp_min": 2.0
+      },
+      {
+        "date": "2026-12-17",
         "code": 2,
-        "temp_max": 10.3,
-        "temp_min": 4.3
+        "temp_max": 11.3,
+        "temp_min": 3.9
       }
     ]
   },
   "clusters": [
     {
-      "title": "Fed Faiz Kararı ve Ekonomik Etkileri",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Fed'in yılın son toplantısında faiz artışına gitmesi, küresel piyasalarda dalgalanmalara yol açarken altın fiyatlarında düşüşe neden oldu.",
+      "title": "Küresel Siber Saldırı Dalgası",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "n0n çetesinin HSBC saldırısı, Changi Havalimanı veri ihlali ve ABD Siber Komutanlığı'na yönelik saldırı iddiaları dijital güvenlik endişelerini zirveye taşıdı.",
       "importance": 10,
       "story_count": 5,
       "stories": [
         {
-          "title": "Fed faiz kararını açıkladı",
-          "source": "Aydınlık",
-          "link": "https://www.aydinlik.com.tr/haber/fed-faiz-kararini-acikladi-602923",
-          "also_in": [
-            "CGTN Türk",
-            "İşçi Haber",
-            "Haber Global",
-            "Habertürk"
-          ]
+          "title": "n0n çetesi HSBC’yi hedef aldı: 593 bin kredi başvurusu 14 Aralık’ta sızdırılabilir",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/n0n-cetesi-hsbcyi-hedef-aldi-593-bin-kredi-basvurusu-14-aralikta-sizdirilabilir/",
+          "also_in": []
         },
         {
-          "title": "Fed yılın son faiz kararını açıkladı!",
-          "source": "Doğru Haber",
-          "link": "https://dogruhaber.com.tr/fed-yilin-son-faiz-kararini-acikladi-1",
-          "also_in": [
-            "Ekonomim",
-            "Sözcü",
-            "Döviz",
-            "Sözcü Ekonomi"
-          ]
+          "title": "Changi Havalimanı’na siber saldırı: 1,7 milyon yolcunun pasaport bilgileri çalındı",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/changi-havalimanina-siber-saldiri-17-milyon-yolcunun-pasaport-bilgileri-calindi/",
+          "also_in": []
         },
         {
-          "title": "Fed faizi 25 baz puan artırdı",
-          "source": "Diken",
-          "link": "https://www.diken.com.tr/fed-faizi-25-baz-puan-artirdi-2/?utm_source=rss&utm_medium=rss&utm_campaign=fed-faizi-25-baz-puan-artirdi-2",
+          "title": "6 ülkenin sınır sistemlerinde açık: Macron ve Altman’ın pasaport verileri ifşa oldu",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/6-ulkenin-sinir-sistemlerinde-acik-macron-ve-altmanin-pasaport-verileri-ifsa-oldu/",
+          "also_in": []
+        },
+        {
+          "title": "ABD Siber Komutanlığının iki ağının siber saldırıya uğradığı öne sürüldü",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/abd-siber-komutanliginin-iki-aginin-siber-saldiriya-ugradigi-one-suruldu/4155017",
           "also_in": [
             "TRT Haber"
           ]
         },
         {
-          "title": "Fed kritik faiz kararını açıkladı: Altın ve dolar nasıl etkilendi?",
-          "source": "Dünya",
-          "link": "https://www.dunya.com/ekonomi/fed-kritik-faiz-kararini-acikladi-altin-ve-dolar-nasil-etkilendi-haberi-850470",
-          "also_in": [
-            "İşçi Haber"
-          ]
-        },
-        {
-          "title": "Piyasaların beklediği karar geldi: Fed faizi artırma kararı aldı",
-          "source": "CNBC-e",
-          "link": "https://www.cnbce.com/faiz/piyasalarin-bekledigi-karar-geldi-fed-faizi-artirma-karari-aldi-h43672",
+          "title": "ABD Siber Komutanlığı'nın iki ağına siber saldırı iddiası",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/abd-siber-komutanligi-nin-iki-agina-siber-saldiri-iddiasi-3797376",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Siber Güvenlik Başkanlığı Uyarıları",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Siber Güvenlik Başkanlığı, Microsoft yazılımlarındaki kritik açıklar ve NemesIIS virüsü nedeniyle ülke genelinde acil tarama başlattı.",
+      "title": "İsrail'de Netanyahu Dönemi Kapandı",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "İsrail'de Netanyahu hükümetinin sona ermesiyle Gadi Eisenkot güvenoyu alarak başbakanlık koltuğuna oturdu.",
       "importance": 9,
       "story_count": 5,
       "stories": [
         {
-          "title": "Siber Güvenlik Başkanlığı’ndan kritik Microsoft uyarısı! Türkiye genelinde tarama başlatıldı",
-          "source": "Technopat",
-          "link": "https://www.technopat.net/2026/12/09/siber-guvenlik-baskanligi-microsoft-uyarisi/",
-          "also_in": [
-            "A Haber"
-          ]
-        },
-        {
-          "title": "Siber Güvenlik Başkanlığı acil uyarı yayınladı, NemesIIS tehlike saçıyor",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/nemesiis-tehlikesi--213991",
-          "also_in": []
-        },
-        {
-          "title": "Siber Güvenlik Başkanlığından Microsoft yazılımındaki kritik güvenlik açığına ilişkin uyarı",
+          "title": "İsrail'de Eisenkot hükümeti güvenoyu aldı, 4 yıllık Netanyahu dönemi sona erdi",
           "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/siber-guvenlik-baskanligindan-microsoft-yazilimindaki-kritik-guvenlik-acigina-iliskin-uyari/4153610",
+          "link": "https://www.aa.com.tr/tr/dunya/israilde-eisenkot-hukumeti-guvenoyu-aldi-4-yillik-netanyahu-donemi-sona-erdi/4155082",
           "also_in": [
-            "CNN Türk",
-            "Hürriyet",
-            "Yeniçağ Gazetesi"
+            "Independent Türkçe"
           ]
         },
         {
-          "title": "Siber Güvenlik Başkanlığından kritik uyarı: Ülke genelinde tarama başlatıldı",
-          "source": "GZT",
-          "link": "https://www.gzt.com/teknoloji/siber-guvenlik-baskanligindan-kritik-uyari-ulke-genelinde-tarama-baslatildi-4287874",
+          "title": "İsrail'de Netanyahu dönemi sona erdi: Eisenkot güvenoyu aldı",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/dunya/israilde-netanyahu-donemi-sona-erdi-eisenkot-guvenoyu-aldi-haberi-936804",
           "also_in": [
-            "Haber Global",
-            "NTV"
+            "Sözcü"
           ]
         },
         {
-          "title": "Siber Güvenlik Başkanlığından kritik uyarı: Güvenlik taramaları başlatıldı",
-          "source": "Bengütürk",
-          "link": "https://www.benguturk.com/gundem/siber-guvenlik-baskanligindan-kritik-uyari-guvenlik-taramalari-baslatildi-292198h",
-          "also_in": [
-            "TRT Haber"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Anayasa Mahkemesi Başkanlığı Ataması",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "Anayasa Mahkemesi'nin yeni başkanı Muhterem İnce seçilerek resmi gazetede yayımlandı.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Anayasa Mahkemesi Başkanlığına Muhterem İnce'nin seçilmesine ilişkin karar Resmi Gazete'de",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/gundem/anayasa-mahkemesi-baskanligina-muhterem-incenin-secilmesine-iliskin-karar-resmi-gazetede/4153735",
-          "also_in": [
-            "Doğru Haber",
-            "İstiklal",
-            "Haber Global",
-            "Yeni Akit",
-            "Yeniçağ Gazetesi"
-          ]
-        },
-        {
-          "title": "Anayasa Mahkemesi Başkanlığı'na Muhterem İnce seçildi",
-          "source": "Gazete Zebra",
-          "link": "https://www.gazetezebra.com.tr/anayasa-mahkemesi-baskanligina-muhterem-ince-secildi",
-          "also_in": [
-            "Hukuki Haber",
-            "BHA",
-            "Sputnik",
-            "Serbestiyet"
-          ]
-        },
-        {
-          "title": "Yeni Anayasa Mahkemesi Başkanı Muhterem İnce oldu",
-          "source": "BBC Türkçe",
-          "link": "https://www.bbc.com/turkce/articles/crd93kgqgjpvo?at_medium=RSS&at_campaign=rss",
-          "also_in": [
-            "F5 Haber"
-          ]
-        },
-        {
-          "title": "Yeni Anayasa Mahkemesi Başkanı Muhterem İnce kimdir, kaç yaşında ve nereli? İşte hayatı ve görevleri",
-          "source": "İnternet Haber",
-          "link": "https://www.internethaber.com/yeni-anayasa-mahkemesi-baskani-muhterem-ince-kimdir-kac-yasinda-ve-nereli-iste-hayati-ve-gorevleri-2471630h.htm",
-          "also_in": [
-            "İşçi Haber"
-          ]
-        },
-        {
-          "title": "Muhterem İnce'nin AYM Başkanlığına seçilmesi Resmi Gazete'de",
-          "source": "Sözcü",
-          "link": "https://www.sozcu.com.tr/muhterem-incenin-aym-baskanligina-secilmesi-resmi-gazetede-p388270",
-          "also_in": [
-            "Sözcü Gündem"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Baykar'ın Yeni İHA'sı K2 GÖZÜKARA",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Baykar'ın geliştirdiği K2 GÖZÜKARA İHA, zorlu arazi koşullarında kalkış ve yüksek isabetli atış testlerini başarıyla tamamladı.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Baykar K2 GÖZÜKARA kara yolundan kalktı, hedefleri tam isabetle vurdu",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/baykar-k2-gozukara-dan-tam-isabetli-atis-testi--213976",
-          "also_in": [
-            "Haber"
-          ]
-        },
-        {
-          "title": "K2 GÖZÜKARA'dan tam isabet! Kritik testi başarıyla geçti",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/09/k2-gozukaradan-tam-isabet-kritik-testi-basariyla-gecti",
-          "also_in": []
-        },
-        {
-          "title": "Otoyoldan havalanan K2’den MKE AZAK ile tam isabet",
-          "source": "DefenceTurk",
-          "link": "https://www.defenceturk.net/otoyoldan-havalanan-k2den-mke-azak-ile-tam-isabet",
-          "also_in": []
-        },
-        {
-          "title": "BAYKAR K2 GÖZÜKARA Hazırlıksız Yoldan Kalktı, AZAK E6 ile Vurdu",
-          "source": "SavunmaSanayiST",
-          "link": "https://www.savunmasanayist.com/baykar-k2-gozukara-hazirliksiz-yoldan-kalkti-azak-e6-ile-vurdu/",
-          "also_in": []
-        },
-        {
-          "title": "Baykar K2 GÖZÜKARA’dan 3 bin kilometrelik hamle",
-          "source": "Sanayi Gazetesi",
-          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/baykar-k2-gozukaradan-3-bin-kilometrelik-hamle-272894",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Hürmüz Boğazı'nda Tanker Patlaması",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "Hürmüz Boğazı'nda petrol transferi yapan iki tankerde şiddetli patlama ve yangın meydana geldi, bölgedeki gerilim arttı.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "İran Devrim Muhafızları: Hürmüz Boğazı'nda ham petrol transferi yapan 2 tankerde patlama meydana geldi",
-          "source": "GZT",
-          "link": "https://www.gzt.com/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-ham-petrol-transferi-yapan-2-tankerde-patlama-meydana-geldi-4287849",
-          "also_in": [
-            "İstiklal",
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "Hürmüz Boğazı'nda iki petrol tankerinde şiddetli patlama ve yangın",
-          "source": "CGTN Türk",
-          "link": "https://www.cgtnturk.com/hurmuz-bogazinda-iki-petrol-tankerinde-siddetli-patlama-ve-yangin",
-          "also_in": [
-            "Foreks"
-          ]
-        },
-        {
-          "title": "Hürmüz Boğazı’nda petrol transferi yapan iki tankerde yangın",
-          "source": "Haber 7",
-          "link": "https://www.haber7.com/dunya/haber/3683564-hurmuz-bogazinda-petrol-transferi-yapan-iki-tankerde-yangin",
-          "also_in": [
-            "Haber Global"
-          ]
-        },
-        {
-          "title": "İran'ın Londra Büyükelçisi, İngiltere'de Bakanlığa çağrıldı",
-          "source": "Haber Global",
-          "link": "https://haberglobal.com/dunya/iranin-londra-buyukelcisi-ingilterede-bakanliga-cagrildi-557327",
-          "also_in": [
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "İran’ın BM Temsilciliği: ABD’nin İranlılara yönelik ekonomik terörizmi insanlığa karşı suçtur",
-          "source": "IRNA Türkçe",
-          "link": "https://tr.irna.ir/news/86345532/%C4%B0ran-%C4%B1n-BM-Temsilcili%C4%9Fi-ABD-nin-%C4%B0ranl%C4%B1lara-y%C3%B6nelik-ekonomik",
-          "also_in": [
-            "IRNA Türkçe"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Fenerbahçe'nin Şampiyonlar Ligi Performansı",
-      "meta_category": "Spor",
-      "summary": "Fenerbahçe, LASK Linz ile deplasmanda berabere kalarak Şampiyonlar Ligi'ndeki tur iddiasını sürdürdü.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Fenerbahçe Avusturya deplasmanında LASK'ı elinden kaçırdı!",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/fenerbahce/2026/12/09/fenerbahce-avusturya-deplasmaninda-laski-elinden-kacirdi",
-          "also_in": []
-        },
-        {
-          "title": "LASK Linz-Fenerbahçe CANLI İZLE | UEFA Şampiyonlar Ligi 6. hafta maçı CANLI",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/fenerbahce/2026/12/09/lask-linz-fenerbahce-canli-izle-uefa-sampiyonlar-ligi-6-hafta-maci-canli",
-          "also_in": []
-        },
-        {
-          "title": "Fenerbahçe Avusturya'da 1 puana razı oldu",
-          "source": "Dünya",
-          "link": "https://www.dunya.com/spor/fenerbahce-avusturyada-1-puana-razi-oldu-haberi-850476",
-          "also_in": [
-            "İşçi Haber"
-          ]
-        },
-        {
-          "title": "Fenerbahçe LASK ile 2-2 berabere kaldı",
-          "source": "F5 Haber",
-          "link": "https://www.f5haber.com/spor/fenerbahce-lask-ile-2-2-berabere-kaldi-7006004",
-          "also_in": [
-            "Sputnik"
-          ]
-        },
-        {
-          "title": "Fenerbahçe LASK Deplasmanında Takıldı! Öne Geçtiği Maçta 2-2'ye Razı Oldu!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/spor/fenerbahce-lask-deplasmaninda-takildi-one-gectigi-macta-2-2ye-razi-oldu-879877",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Yargıtay'dan Mutlak Butlan Kararı",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "Yargıtay, CHP'nin mutlak butlan davasındaki temyiz başvurusunu reddederek alt mahkeme kararını onadı.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Yargıtay'dan 'mutlak butlan' kararı",
-          "source": "Artı Gerçek",
-          "link": "https://artigercek.com/politika/yargitaydan-mutlak-butlan-karari-353638h",
-          "also_in": [
-            "Veryansın TV"
-          ]
-        },
-        {
-          "title": "YENİ Partili Tanrıkulu: ‘Mutlak butlan davasının hukuki dayanağı kalmadı’",
+          "title": "Netanyahu dönemi sona erdi: İsrail'de Eisenkot hükümeti güvenoyu aldı",
           "source": "Cumhuriyet",
-          "link": "https://www.cumhuriyet.com.tr/turkiye/yeni-partili-tanrikulu-mutlak-butlan-davasinin-hukuki-dayanagi-kalmadi-2563603",
+          "link": "https://www.cumhuriyet.com.tr/dunya/netanyahu-donemi-sona-erdi-israil-de-eisenkot-hukumeti-guvenoyu-aldi-2563906",
+          "also_in": [
+            "CNBC-e"
+          ]
+        },
+        {
+          "title": "İsrail'de Netanyahu dönemi sona erdi! Yeni başbakan Gadi Eisenkot oldu",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/dunya/israilde-netanyahu-donemi-sona-erdi-yeni-basbakan-gadi-eisenkot-oldu-111831",
           "also_in": [
             "Dokuz8 Haber"
           ]
         },
         {
-          "title": "Yargıtay'dan mutlak butlan kararı: CHP'nin temyiz başvurusuna ret",
-          "source": "DW Haber",
-          "link": "https://www.dw.com/tr/yargıtay-dan-mutlak-butlan-kararı-chp-nin-temyiz-başvurusuna-ret/a-80176933?maca=tur-rss-tur-all-1495-rdf",
+          "title": "Netanyahu iktidarı resmen bitti: İşte savaş suçlusunun 4 yıllık sicili",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/dunya/netanyahu-iktidari-resmen-bitti-iste-savas-suclusunun-4-yillik-sicili/haber-1721499",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "TCMB Faiz Kararı ve Ekonomi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Merkez Bankası politika faizini yüzde 36'da sabit tutarken, piyasalar 2027 enflasyon hedefleri ve ekonomik büyüme verilerine odaklandı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Merkez Bankası Yılın Son Faiz Kararını Açıkladı",
+          "source": "Onedio",
+          "link": "https://onedio.com/haber/merkez-bankasi-yilin-son-faiz-kararini-acikladi-1401615",
           "also_in": [
+            "Artı Gerçek",
+            "Kamudan Haber",
+            "Sputnik",
+            "Tele2",
+            "Ulusal Kanal",
+            "Döviz"
+          ]
+        },
+        {
+          "title": "Merkez Bankası yılın son faiz kararını açıkladı: Politika faizi yüzde 36'da sabit tutuldu",
+          "source": "Dijital Gaste",
+          "link": "https://www.dijitalgaste.com/merkez-bankasi-yilin-son-faiz-kararini-acikladi-politika-faizi-yuzde-36da-sabit-tutuldu",
+          "also_in": [
+            "KRT TV",
             "Serbestiyet"
           ]
         },
         {
-          "title": "Yargıtay CHP'nin mutlak butlan davasında kararını verdi",
-          "source": "Sputnik",
-          "link": "https://anlatilaninotesi.com.tr/20261209/yargitay-chpnin-mutlak-butlan-davasinda-kararini-verdi-1110908020.html",
-          "also_in": [
-            "NTV"
-          ]
-        },
-        {
-          "title": "Yargıtay’dan ‘mutlak butlan’ itirazına ret",
+          "title": "2026'nın son faiz kararı! Merkez Bankası frene bastı",
           "source": "Türkiye Gazetesi",
-          "link": "https://www.turkiyegazetesi.com.tr/gundem/kurultayin-onu-acildi-yargitaydan-mutlak-butlan-itirazina-ret-1834746",
+          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/2026nin-son-faiz-karari-merkez-bankasi-frene-basti-1834859",
           "also_in": [
             "Türkiye Gazetesi"
           ]
+        },
+        {
+          "title": "TCMB faizleri sabit tuttu",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/tcmb-faiz-3797289",
+          "also_in": []
+        },
+        {
+          "title": "Ekonomistler TCMB’nin faiz kararını yorumladı",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/ekonomistler-tcmb-nin-faiz-kararini-yorumladi/966358",
+          "also_in": []
         }
       ]
     },
     {
-      "title": "İstanbul'da Bina Çökmesi ve Arama Kurtarma",
-      "meta_category": "Toplum ve Yaşam",
-      "summary": "Bayrampaşa'da 5 katlı bir binanın kısmi çökmesi sonucu 35 kişi kurtarıldı, olayla ilgili incelemeler sürüyor.",
-      "importance": 7,
-      "story_count": 3,
-      "stories": [
-        {
-          "title": "Bayrampaşa’da bina duvarının çökme anı ortaya çıktı",
-          "source": "dikGAZETE",
-          "link": "https://www.dikgazete.com/haber/bayrampasa-da-bina-duvarinin-cokme-ani-ortaya-cikti-1046557.html",
-          "also_in": [
-            "OdaTV"
-          ]
-        },
-        {
-          "title": "İstanbul'da 5 katlı bina çöktü; 35 kişi kurtarıldı",
-          "source": "Haber 3",
-          "link": "https://www.haber3.com/video-galeri/haber/istanbulda-5-katli-bina-coktu-35-kisi-kurtarildi-video-6270695",
-          "also_in": [
-            "Haber 3"
-          ]
-        },
-        {
-          "title": "Bayrampaşa'da 5 katlı binada kısmi çökme; 35 kişi kurtarıldı",
-          "source": "Haberet",
-          "link": "https://www.haberet.com/3-sayfa/bayrampasada-5-katli-binada-kismi-cokme-35-kisi-kurtarildi-111772",
-          "also_in": [
-            "Hürriyet"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Eğitimde Kar Tatili Uygulaması",
-      "meta_category": "Toplum ve Yaşam",
-      "summary": "Olumsuz hava koşulları ve yoğun kar yağışı nedeniyle Türkiye'nin birçok ilinde eğitime ara verildi.",
-      "importance": 6,
+      "title": "Beşiktaş'ın Avrupa Mağlubiyeti",
+      "meta_category": "Spor",
+      "summary": "Beşiktaş, UEFA Avrupa Ligi'nde Bayer Leverkusen deplasmanında 4-0 mağlup olarak ilk 8 şansını zora soktu.",
+      "importance": 8,
       "story_count": 5,
       "stories": [
         {
-          "title": "Bolu'da eğitime kar engeli",
-          "source": "CNN Türk",
-          "link": "https://www.cnnturk.com/yerel-haberler/bolu/boluda-egitime-kar-engeli-3504739",
+          "title": "Beşiktaş Almanya'da farklı kayıp: Kartal ilk 8 yolunda yara aldı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-bayer-leverkusen-besiktas-canli-anlatim-434562",
           "also_in": [
-            "Aydınlık"
+            "NTV Spor Futbol"
           ]
         },
         {
-          "title": "(10 Aralık 2026) Bugün okullar tatil mi? Ankara, Konya, Kayseri, Bursa okullar tatil mi?",
-          "source": "F5 Haber",
-          "link": "https://www.f5haber.com/gundem/10-aralik-2026-bugun-okullar-tatil-mi-ankara-konya-kayseri-bursa-okullar-tatil-mi-7005996",
-          "also_in": [
-            "İşçi Haber"
-          ]
+          "title": "Beşiktaş deplasmanda Bayer Leverkusen'e mağlup oldu! İşte maçın özeti",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/besiktas/2026/12/10/besiktas-deplasmanda-bayer-leverkusene-maglup-oldu-iste-macin-ozeti",
+          "also_in": []
         },
         {
-          "title": "Birçok ilde eğitime kar engeli",
-          "source": "Haberet",
-          "link": "https://www.haberet.com/gundem/bircok-ilde-egitime-kar-engeli-111760",
-          "also_in": [
-            "TRT Haber"
-          ]
+          "title": "Bayer Leverkusen Beşiktaş karşısında 4 farkla kazandı! İşte maçın golleri",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/besiktas/2026/12/10/bayer-leverkusen-besiktas-karsisinda-ustunlugu-yakaladi-iste-macin-golu",
+          "also_in": []
         },
         {
-          "title": "Karabük Üniversitesinde kar nedeniyle eğitime bir gün ara",
-          "source": "Sözcü",
-          "link": "https://www.sozcu.com.tr/karabuk-universitesinde-kar-nedeniyle-egitime-bir-gun-ara-p388289",
-          "also_in": [
-            "Sözcü Gündem"
-          ]
-        },
-        {
-          "title": "Bazı il ve ilçelerde eğitime kar engeli",
+          "title": "Beşiktaş, Leverkusen deplasmanından golsüz ve puansız döndü",
           "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/gundem/bazi-il-ve-ilcelerde-egitime-kar-engeli/4153663",
+          "link": "https://www.aa.com.tr/tr/spor/besiktas-leverkusen-deplasmanindan-golsuz-ve-puansiz-dondu/4155191",
+          "also_in": [
+            "En Son Haber"
+          ]
+        },
+        {
+          "title": "Beşiktaş, Bayer Leverkusen deplasmanında 4-0 mağlup oldu",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/besiktas-bayer-leverkusen-deplasmaninda-4-0-maglup-oldu-2471752h.htm",
+          "also_in": [
+            "Yeniçağ Gazetesi"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Savunma Sanayii",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Macron'un yapay zekayı 5. savaş çağı olarak tanımlaması ve Türkiye'nin insansız araç/savunma sistemlerindeki yeni hamleleri öne çıktı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Fransa Cumhurbaşkanı Macron: \"Yapay zeka 5. savaş çağını başlattı\"",
+          "source": "Bengütürk",
+          "link": "https://www.benguturk.com/bilim-teknoloji/fransa-cumhurbaskani-macron-yapay-zeka-5-savas-cagini-baslatti-292336h",
+          "also_in": [
+            "En Son Haber"
+          ]
+        },
+        {
+          "title": "Macron: Yapay zeka 5. savaş çağını başlattı",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6013426/macron-yapay-zeka-5-savas-cagini-baslatti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "also_in": [
+            "Mynet"
+          ]
+        },
+        {
+          "title": "Macron'dan çarpıcı sözler: 5. savaş çağını başlattı",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/dunya/macrondan-yapay-zeka-itirafi-5-savas-cagini-baslatti-1835006",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "HİSAR-O’dan Zırhlı Tanksavar Aracına: TSK’ya Yeni Takviyeler",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/hisar-odan-zirhli-tanksavar-aracina-tskya-yeni-takviyeler/",
+          "also_in": []
+        },
+        {
+          "title": "Bayraktar: KIZILELMA Millete 1 Kuruş Yük Olmadı",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/bayraktar-kizilelma-millete-1-kurus-yuk-olmadi/",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Prenses Diana'nın İkonik Elbisesinin Satışı",
-      "meta_category": "Kültür, Sanat ve Düşünce",
-      "summary": "Prenses Diana'nın 'intikam elbisesi' olarak bilinen kıyafeti, açık artırmada rekor fiyata alıcı buldu.",
-      "importance": 5,
+      "title": "Siyasi Göreve İadeler",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Ahmet Türk ve Sofya Alağaş'ın görevlerine iade edilmesi, günün öne çıkan iç siyaset gelişmeleri arasında yer aldı.",
+      "importance": 7,
       "story_count": 5,
       "stories": [
         {
-          "title": "Prenses Diana'nın 'intikam elbisesi' 7,1 milyon dolardan fazla fiyata satıldı",
-          "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/prenses-diananin-intikam-elbisesi-71-milyon-dolardan-fazla-fiyata-satildi",
+          "title": "Ahmet Türk ve Sofya Alağaş görevlerine iade edildi",
+          "source": "Artı Gerçek",
+          "link": "https://artigercek.com/politika/ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi-353681h",
           "also_in": [
-            "dikGAZETE"
-          ]
-        },
-        {
-          "title": "Prenses Diana’nın İkonik “Revenge Dress”i Açık Artırmada 7,2 Milyon Dolara Satıldı!",
-          "source": "Artkolik",
-          "link": "https://www.artkolik.net/haber/prenses-diananin-ikonik-revenge-dressi-acik-artirmada-72-milyon-dolara-satildi-26201",
-          "also_in": []
-        },
-        {
-          "title": "Prenses Diana'nın ünlü \"intikam elbisesi\" 5,8 milyon dolara satıldı",
-          "source": "CGTN Türk",
-          "link": "https://www.cgtnturk.com/prenses-diananin-unlu-intikam-elbisesi-58-milyon-dolara-satildi",
-          "also_in": [
+            "Agos",
+            "Diken",
             "Evrensel",
-            "TRT Haber"
+            "Gazete Emek",
+            "Habertürk",
+            "Haberet",
+            "Dokuz8 Haber",
+            "Haber Global",
+            "Kısa Dalga",
+            "TRT Haber",
+            "Yeni Akit"
           ]
         },
         {
-          "title": "Prenses Diana'nın \"intikam elbisesi\" 5,8 milyon dolara satıldı",
-          "source": "Dünya",
-          "link": "https://www.dunya.com/dunya/prenses-diananin-intikam-elbisesi-58-milyon-dolara-satildi-haberi-850465",
+          "title": "İçişleri Bakanlığı duyurdu: Ahmet Türk ve Sofya Alağaş görevlerine iade edildi",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/10/bakanlik-duyurdu-ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk görevine iade edildi",
+          "source": "DW Haber",
+          "link": "https://www.dw.com/tr/mardin-büyükşehir-belediye-başkanı-ahmet-türk-görevine-iade-edildi/a-80192396?maca=tur-rss-tur-all-1495-rdf",
+          "also_in": [
+            "Yurtsever"
+          ]
+        },
+        {
+          "title": "İçişleri Bakanlığı duyurdu: Ahmet Türk ve Sofya Alağaş göreve iade edildi",
+          "source": "Gazete Zebra",
+          "link": "https://www.gazetezebra.com.tr/ahmet-turk-ve-sofya-alagas-goreve-iade-edildi",
           "also_in": [
             "Sputnik"
           ]
         },
         {
-          "title": "Prenses Diana'nın 'intikam elbisesi' rekor fiyata satıldı! 15 dakikada servet değerine ulaştı",
+          "title": "Ahmet Türk göreve iade edildi",
+          "source": "İstiklal",
+          "link": "https://www.istiklal.com.tr/siyaset/ahmet-turk-goreve-iade-edildi-1112944h",
+          "also_in": [
+            "NTV"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Erzurum'da Feci Kaza",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Erzurum'da meydana gelen trafik kazasında iki uzman çavuş hayatını kaybetti.",
+      "importance": 7,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Erzurum'da feci kaza: 2 uzman çavuş hayatını kaybetti",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/gundem/erzurumda-feci-kaza-2-uzman-cavus-hayatini-kaybetti-haberi-936784",
+          "also_in": [
+            "Bengütürk",
+            "Haber 7",
+            "Haber Global",
+            "OdaTV"
+          ]
+        },
+        {
+          "title": "Erzurum'da feci kaza! İki jandarma uzman çavuş hayatını kaybetti!",
           "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/magazin/prenses-diananin-intikam-elbisesi-rekor-fiyata-satildi-15-dakikada-servet-degerin-879899",
+          "link": "https://abcgazetesi.com.tr/gundem/erzurumda-feci-kaza-iki-jandarma-uzman-cavus-hayatini-kaybetti-879976",
+          "also_in": [
+            "Sözcü Gündem",
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Erzurum'da kamyonetle çarpışan otomobildeki 2 uzman çavuş öldü",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/erzurumda-kamyonetle-carpisan-otomobildeki-2-uzman-cavus-oldu-h1590120",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Acı haber Erzurum’dan geldi; 2 uzman çavuş hayatını kaybetti",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/aci-haber-erzurumdan-geldi-2-uzman-cavus-hayatini-kaybetti-video-6270754",
+          "also_in": [
+            "Haber 3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Regaip Kandili ve Maneviyat",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Türkiye genelinde Regaip Kandili dualarla idrak edilirken, Cumhurbaşkanı Erdoğan ve siyasiler taziye ve kutlama mesajları yayınladı.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Cizreliler Regaip Kandilini camilerde idrak etti",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/cizreliler-regaip-kandilini-camilerde-idrak-etti",
+          "also_in": []
+        },
+        {
+          "title": "Regaip Kandili'nde asırlık 'Epcennet' geleneği yaşatıldı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/regaip-kandilinde-asirlik-epcennet-gelenegi-yasatildi",
+          "also_in": []
+        },
+        {
+          "title": "Yozgat'ta tarihi Çapanoğlu Camii'nde Regaip Kandili dualarla idrak edildi",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/yozgatta-tarihi-capanoglu-camiinde-regaip-kandili-dualarla-idrak-edildi",
+          "also_in": []
+        },
+        {
+          "title": "Cumhurbaşkanı Erdoğan'dan Regaip Kandili mesajı",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/cumhurbaskani-erdogandan-regaip-kandili-mesaji-76177-h1590087",
+          "also_in": [
+            "TRT Haber",
+            "TGRT Haber"
+          ]
+        },
+        {
+          "title": "Devlet Bahçeli'den Regaip Kandili mesajında birlik ve kardeşlik vurgusu",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/10/devlet-bahceliden-regaip-kandili-mesaji-birlik-ve-kardeslik-vurgusu",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Rize'deki Katil Zanlısının Yakalanması",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Rize'de günlerdir aranan firari katil zanlısı Ali Apar operasyonla yakalandı.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Rize'de günlerdir aranan katil zanlısı 6 gün sonra yakalandı; kaçış anı kamerada",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/rizede-gunlerdir-aranan-katil-zanlisi-6-gun-sonra-yakalandi-kacis-ani-kamerada-video-6270736",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Rize'de firari katil zanlısı yakalandı",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/son-dakika-rize-de-firari-katil-zanlisi-yakalandi-3934024",
+          "also_in": [
+            "İstiklal"
+          ]
+        },
+        {
+          "title": "Son dakika...Rize'deki katil zanlısı Ali Apar yakalandı",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/son-dakika-rize-deki-katil-ali-apar-yakalandi-p388555",
+          "also_in": [
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Rize'de firari zanlı Ali Apar 6. günde yakalandı! Gözaltına alındı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/10/rizede-firari-zanli-ali-apar-6-gunde-yakalandi",
+          "also_in": []
+        },
+        {
+          "title": "Rize'de aranan cinayet zanlısı Ali Apar yaralı olarak yakalandı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/rizede-aranan-cinayet-zanlisi-ali-apar-yarali-olarak-yakalandi/4155043",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Teknoloji Dünyasından Ürün Lansmanları",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Xiaomi 18 serisi Türkiye'de satışa sunulurken, Huawei yeni ürünlerini İstanbul'da tanıttı.",
+      "importance": 5,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Xiaomi 18 Pro ve 18 Pro Max Türkiye Fiyatı Açıklandı",
+          "source": "İndir",
+          "link": "https://www.indir.com/haber/xiaomi-18-pro-turkiye-fiyati/",
+          "also_in": [
+            "Webtekno"
+          ]
+        },
+        {
+          "title": "Huawei'nin yeni ürünlerini İstanbul'da tanıttı: WATCH Air, WiFi Mesh X2 Pro ve Pura X Max",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/huawei-nin-yeni-urunlerini-istanbul-da-tanitti-2026--214041",
+          "also_in": []
+        },
+        {
+          "title": "Xiaomi 18 tanıtıldı: Kompakt amiral gemisi",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/xiaomi-18-fiyati-ve-ozellikleri-resmen-aciklandi--214030",
+          "also_in": []
+        },
+        {
+          "title": "Xiaomi 18 Pro ve 18 Pro Max Türkiye'de satışa çıktı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/xiaomi-18-pro-max-turkiye-fiyati-aciklandi--214008",
           "also_in": []
         }
       ]
     }
   ],
   "artwork": {
-    "title": "The Persistence of Memory",
-    "artist": "Salvador Dalí",
-    "year": "1931",
+    "title": "The Empire of Light",
+    "artist": "René Magritte",
+    "year": "1954",
     "form": "resim",
     "medium": "Oil on canvas",
-    "location": "Museum of Modern Art, New York",
-    "description": "Zamanın akışkanlığı ve ekonomik belirsizliklerin yarattığı gerçeklik algısındaki bükülmeyi simgeler. Fed faiz kararlarının piyasalarda yarattığı o tekinsiz, eriyen zaman hissini yansıtır.",
+    "location": "Royal Museums of Fine Arts of Belgium",
+    "description": "Gündüz ve gecenin bir arada var olduğu bu çalışma, siber dünyadaki aydınlık ile manevi dünyanın dinginliği arasındaki zıtlığı gözler önüne seriyor. Belirsizliğin estetik bir yansıması olarak günün ruhunu tamamlıyor.",
     "verified": true,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Persistence_of_Memory",
-    "wikipedia_extract": "The Persistence of Memory is a 1931 painting by artist Salvador Dalí regarded as his most famous, and one of the most recognizable works of Surrealism as a whole. First exhibited at the Julien Levy Gallery in 1932 and sold for $250, The Persistence of Memory was donated to the Museum of Modern Art (MoMA) in New York City two years later in 1934 by an anonymous donor, where it has remained ever since. It is widely recognized and frequently referred to in popular culture, and sometimes referred to by more descriptive titles, such as \"The Melting Clocks\", \"The Soft Watches\" or \"The Melting Watches\".",
-    "image_url": "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Empire_of_Light",
+    "wikipedia_extract": "The Empire of Light is the title of a succession of paintings by René Magritte. They depict the paradoxical image of a nocturnal landscape beneath a sunlit sky. He explored the theme in 27 paintings from the 1940s to the 1960s. The paintings were not planned as a formal series. They have never all been exhibited together and are rarely exhibited in smaller groups. The original French title, L'Empire des lumières is sometimes translated as singular, The Empire of Light,and sometimes as plural The Empire of Lights. Other translations include The Dominion of Light: making the distinction: \"an empire exists in relation to a ruler, a dominion does not necessarily require this.”",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Empire_of_Light_Belgium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Magritte"
   },
   "music": {
-    "title": "Small Memory",
-    "artists": "Jon Hopkins",
-    "album": "Insides",
-    "duration": "1:40",
-    "spotify_url": "https://open.spotify.com/track/78kPi2sLwSmILgJXz7wQxg",
-    "spotify_id": "78kPi2sLwSmILgJXz7wQxg",
-    "album_image": "https://i.scdn.co/image/ab67616d0000b273e021ba9b3cb2f941c7934c87",
-    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/78kPi2sLwSmILgJXz7wQxg\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "title": "Aheym",
+    "artists": "Bryce Dessner, Kronos Quartet",
+    "album": "Aheym",
+    "duration": "9:59",
+    "spotify_url": "https://open.spotify.com/track/5G6E55eG8tvQrwlSAee9bh",
+    "spotify_id": "5G6E55eG8tvQrwlSAee9bh",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b2734e0fc62469fd6e1203748a29",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/5G6E55eG8tvQrwlSAee9bh\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
     "preview_url": null
   },
-  "curator_statement": "Yıl sonunun bu tekinsiz eşiğinde, küresel piyasaların nabzı ile dijital dünyanın soğuk tehditleri arasında sıkışmış, zamana karşı direnen kırılgan bir gerçekliğin içindeyiz. Salvador Dalí’nin eriyen saatleri, tam da bu ekonomik belirsizliklerin ve kurumsal değişimlerin gölgesinde katılaşan zaman algımızın akışkan bir tedirginliğe dönüştüğünü fısıldıyor. Jon Hopkins’in Small Memory parçası, bu eriyen imgelerin üzerine örtülen puslu bir sessizlik gibi çökerek, teknolojik dönüşümün yarattığı o tekinsiz boşluğu ve içsel savunmasızlığımızı derinleştiriyor. Yerlilik arayışı ile siber güvenlik kaygıları arasında savrulan bugünün dünyası, tıpkı bu eserde olduğu gibi, anlamını yitiren bir sürekliliğin peşinde zihinsel bir sığınak arıyor. Zamanın hükmünün belirsizleştiği bu atmosferde, hem estetik hem de varoluşsal bir duraklamaya ihtiyaç duyuyoruz."
+  "curator_statement": "Dijital verilerin görünmez duvarlarının sarsıldığı, ekonomik yankıların ve siyasi belirsizliklerin bir sis gibi üzerimize çöktüğü bu tekinsiz günde, René Magrittein Işık İmparatorluğu tablosu tam da ruh halimizin fotoğrafını çekiyor. Gökyüzündeki aydınlık ile yeryüzündeki karanlığın imkansız buluşması, siber dünyanın soğuk ışıklarıyla manevi arayışların dinginliği arasında sıkışıp kalan modern insanın tedirginliğini somutlaştırıyor. Kronos Quartet tarafından icra edilen Aheym parçası, bu tezatlığı yaylıların gergin titreşimleriyle birleştirerek belirsizliğin içinde bir pusula arayan zihnimizin sesine dönüşüyor. Tıpkı Beşiktaşın sahada verdiği varoluş mücadelesi gibi, bizler de hem rasyonel dünyanın rakamlarıyla hem de ruhumuzun kadim derinlikleriyle baş başa kalarak dengemizi korumaya çalışıyoruz. Bu eser ve melodi, karanlığın içinden yükselen ışığın aslında bir kurtuluş değil, gerçeğin kendine has ürkütücü bir yansıması olduğunu hatırlatıyor."
 }
