@@ -1,22 +1,21 @@
 {
-  "date": "2026-12-11",
-  "date_human": "11 December 2026",
-  "generated_at": "2026-12-11T01:31:08.955152+00:00",
+  "date": "2026-12-12",
+  "date_human": "12 December 2026",
+  "generated_at": "2026-12-12T01:30:58.340517+00:00",
   "stats": {
-    "feeds_collected": 289,
-    "news_total": 4783,
-    "news_analyzed": 626,
+    "feeds_collected": 290,
+    "news_total": 4925,
+    "news_analyzed": 612,
     "clusters": 10
   },
   "mood": {
-    "description": "Siber saldırıların yarattığı teknolojik tedirginlik ile Regaip Kandili'nin manevi dinginliğinin iç içe geçtiği, ekonomik belirsizliklerin gölgesinde yoğun bir gündem yaşanıyor.",
+    "description": "Teknolojik gelişmeler ve siber güvenlik endişelerinin gölgesinde, spor derbileri ve siyasi hareketliliğin yoğunlaştığı, belirsizliklerle dolu bir atmosfer hakim.",
     "dominant_emotion": "Tedirginlik",
     "key_themes": [
-      "Siber güvenlik krizleri ve veri ihlalleri",
-      "İsrail siyasetinde Netanyahu sonrası dönem",
-      "Ekonomide faiz kararları ve enflasyon beklentileri",
-      "Yapay zeka ve savunma sanayii entegrasyonu",
-      "Beşiktaş'ın Avrupa'daki zorlu sınavı"
+      "Siber güvenlik ve büyük veri ihlalleri",
+      "Yapay zeka modellerinin yaygınlaşması ve riskleri",
+      "Spor dünyasında derbi heyecanı ve yönetim krizleri",
+      "Diplomatik görüşmeler ve bölgesel siyasi gerilimler"
     ]
   },
   "weather": {
@@ -25,530 +24,525 @@
     "longitude": 27.1287,
     "days": [
       {
-        "date": "2026-12-11",
-        "code": 63,
-        "temp_max": 15.3,
-        "temp_min": 8.5
-      },
-      {
         "date": "2026-12-12",
         "code": 61,
-        "temp_max": 16.7,
-        "temp_min": 9.7
+        "temp_max": 15.9,
+        "temp_min": 11.4
       },
       {
         "date": "2026-12-13",
-        "code": 63,
-        "temp_max": 13.3,
-        "temp_min": 2.0
+        "code": 80,
+        "temp_max": 13.8,
+        "temp_min": 0.6
       },
       {
         "date": "2026-12-14",
         "code": 3,
-        "temp_max": 10.4,
-        "temp_min": -1.1
+        "temp_max": 10.3,
+        "temp_min": -0.3
       },
       {
         "date": "2026-12-15",
-        "code": 61,
-        "temp_max": 7.5,
-        "temp_min": 1.3
+        "code": 3,
+        "temp_max": 11.4,
+        "temp_min": 1.2
       },
       {
         "date": "2026-12-16",
-        "code": 3,
-        "temp_max": 6.8,
-        "temp_min": 2.0
+        "code": 1,
+        "temp_max": 8.5,
+        "temp_min": 3.1
       },
       {
         "date": "2026-12-17",
+        "code": 1,
+        "temp_max": 7.9,
+        "temp_min": 2.0
+      },
+      {
+        "date": "2026-12-18",
         "code": 2,
-        "temp_max": 11.3,
-        "temp_min": 3.9
+        "temp_max": 11.2,
+        "temp_min": 4.5
       }
     ]
   },
   "clusters": [
     {
-      "title": "Küresel Siber Saldırı Dalgası",
+      "title": "Büyük Ölçekli Siber Saldırılar ve Veri İhlalleri",
       "meta_category": "Bilim ve Teknoloji",
-      "summary": "n0n çetesinin HSBC saldırısı, Changi Havalimanı veri ihlali ve ABD Siber Komutanlığı'na yönelik saldırı iddiaları dijital güvenlik endişelerini zirveye taşıdı.",
+      "summary": "Dünya genelinde kurumları, kamu ağlarını ve şirketleri hedef alan siber saldırılar artarken, veri sızıntıları ve güvenlik açıkları kritik boyuta ulaştı.",
       "importance": 10,
       "story_count": 5,
       "stories": [
         {
-          "title": "n0n çetesi HSBC’yi hedef aldı: 593 bin kredi başvurusu 14 Aralık’ta sızdırılabilir",
+          "title": "CrowdStrike: Çinli hackerlar yapay zekâ ajanlarıyla 60 ülkede 290 kurumu hedef aldı",
           "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/n0n-cetesi-hsbcyi-hedef-aldi-593-bin-kredi-basvurusu-14-aralikta-sizdirilabilir/",
+          "link": "https://dijitaliyidir.com/crowdstrike-cinli-hackerlar-yapay-zeka-ajanlariyla-60-ulkede-290-kurumu-hedef-aldi/",
           "also_in": []
         },
         {
-          "title": "Changi Havalimanı’na siber saldırı: 1,7 milyon yolcunun pasaport bilgileri çalındı",
+          "title": "NemesIIS saldırıları büyüyor: 3 bin sunucu etkilendi, yalnızca yama yetmiyor",
           "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/changi-havalimanina-siber-saldiri-17-milyon-yolcunun-pasaport-bilgileri-calindi/",
+          "link": "https://dijitaliyidir.com/nemesiis-saldirilari-buyuyor-3-bin-sunucu-etkilendi-yalnizca-yama-yetmiyor/",
           "also_in": []
         },
         {
-          "title": "6 ülkenin sınır sistemlerinde açık: Macron ve Altman’ın pasaport verileri ifşa oldu",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/6-ulkenin-sinir-sistemlerinde-acik-macron-ve-altmanin-pasaport-verileri-ifsa-oldu/",
+          "title": "Türkiye Diyanet Vakfı siber saldırıya uğradı: Kişisel veriler ele geçirildi",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/turkiye-diyanet-vakfi-siber-saldiriya-ugradi--214074",
           "also_in": []
         },
         {
-          "title": "ABD Siber Komutanlığının iki ağının siber saldırıya uğradığı öne sürüldü",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/dunya/abd-siber-komutanliginin-iki-aginin-siber-saldiriya-ugradigi-one-suruldu/4155017",
+          "title": "MediaMarkt Türkiye siber saldırıya uğradı, kullanıcı bilgileri çalındı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/mediamarkt-turkiye-siber-saldiriya-ugradi-bilgiler-calindi--214058",
+          "also_in": []
+        },
+        {
+          "title": "Şirketleri siber saldırılardan koruyan Deloitte'un kendi verileri çalındı",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/sirketleri-siber-saldirilardan-koruyan-deloitteun-kendi-verileri-calindi-880094",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yerli ve Küresel Yapay Zeka Gelişmeleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin 'BİLGE' adlı yapay zekasını kullanıma sunması ve küresel çapta yapay zeka ajanlarının yeteneklerinin artması, teknoloji dünyasında hem heyecan hem de endişe yaratıyor.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Yerli Yapay Zekâ \"BİLGE\": İşte Merak Edilen 5 Soru 5 Cevap",
+          "source": "CHIP Online",
+          "link": "https://www.chip.com.tr/haber/yerli-yapay-zeka-bilge-iste-merak-edilen-5-soru-5-cevap_185651.html",
+          "also_in": []
+        },
+        {
+          "title": "ChatGPT’ye GPT-6.3 Astra geldi: Videoyu doğrudan anlıyor, 24 saatten uzun çalışabiliyor",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/chatgptye-gpt-6-3-astra-geldi-videoyu-dogrudan-anliyor-24-saatten-uzun-calisabiliyor/",
+          "also_in": []
+        },
+        {
+          "title": "TÜBİTAK'ın açık kaynak yerli yapay zekası Bilge kullanıma sunuldu",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/tubitak-in-acik-kaynak-yerli-yapay-zekasi-bilge-kullanima-sunuldu--214086",
+          "also_in": []
+        },
+        {
+          "title": "Kullanıcı adına iş yapan yapay zeka ajanı Claude Duet kullanıma açıldı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/kullanici-adina-is-yapan-ai-ajani-claude-duet-kullanima-acildi--214051",
+          "also_in": []
+        },
+        {
+          "title": "Yerli ve millî yapay zekâ BİLGE kullanıma açıldı! ChatGPT'den farkı ne? Uzmanı A Haber'de bilinmeyen özelliklerini açıkladı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/11/yerli-ve-milli-yapay-zeka-bilge-kullanima-acildi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İmamoğlu İnşaat ve İBB Soruşturmaları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Ekrem İmamoğlu'nun yakın çevresi ve İBB ile bağlantılı soruşturmalarda tutuklamalar gerçekleşti, konu siyasetin ana gündem maddelerinden biri haline geldi.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Ekrem İmamoğlu'nun kuzeni Mevlüt İmamoğlu tutuklandı",
+          "source": "BBC Türkçe",
+          "link": "https://www.bbc.com/turkce/articles/cm9w92l0wvg9o?at_medium=RSS&at_campaign=rss",
           "also_in": [
+            "Aykırı",
+            "Bengütürk",
+            "Elips Haber",
+            "Dokuz8 Haber",
+            "Haberet",
+            "Haberler",
+            "İnternet Haber",
+            "İstiklal",
+            "İlke TV",
+            "Yeni Şafak",
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "İmamoğlu İnşaat soruşturması: Mevlüt İmamoğlu tutuklandı",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/imamoglu-insaat-sorusturmasi-mevlut-imamoglu-tutuklandi-603227",
+          "also_in": [
+            "Diken",
+            "Cumhuriyet",
+            "En Son Haber",
+            "Haber Global",
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "'İmamoğlu İnşaat' soruşturmasında Mevlüt İmamoğlu tutuklandı",
+          "source": "Elips Haber",
+          "link": "https://www.elipshaber.com/imamoglu-insaat-sorusturmasinda-mevlut-imamoglu-tutuklandi",
+          "also_in": [
+            "Tele2",
+            "Yeni Akit"
+          ]
+        },
+        {
+          "title": "\"İmamoğlu çıkar amaçlı suç örgütü\" soruşturmasında 11 zanlı tutuklandı",
+          "source": "Hürriyet",
+          "link": "https://www.hurriyet.com.tr/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-11-zanli-tutuklandi-43411116",
+          "also_in": [
+            "Son Mühür",
             "TRT Haber"
           ]
         },
         {
-          "title": "ABD Siber Komutanlığı'nın iki ağına siber saldırı iddiası",
-          "source": "Bloomberg HT",
-          "link": "https://www.bloomberght.com/abd-siber-komutanligi-nin-iki-agina-siber-saldiri-iddiasi-3797376",
-          "also_in": []
+          "title": "Son dakika... İBB soruşturmasında 11 tutuklama, 9 adli kontrol",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/son-dakika-ibb-sorusturmasinda-13-tutuklama-7-adli-kontrol-talebi-p388862",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
         }
       ]
     },
     {
-      "title": "İsrail'de Netanyahu Dönemi Kapandı",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "İsrail'de Netanyahu hükümetinin sona ermesiyle Gadi Eisenkot güvenoyu alarak başbakanlık koltuğuna oturdu.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "İsrail'de Eisenkot hükümeti güvenoyu aldı, 4 yıllık Netanyahu dönemi sona erdi",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/dunya/israilde-eisenkot-hukumeti-guvenoyu-aldi-4-yillik-netanyahu-donemi-sona-erdi/4155082",
-          "also_in": [
-            "Independent Türkçe"
-          ]
-        },
-        {
-          "title": "İsrail'de Netanyahu dönemi sona erdi: Eisenkot güvenoyu aldı",
-          "source": "Ekonomim",
-          "link": "https://www.ekonomim.com/dunya/israilde-netanyahu-donemi-sona-erdi-eisenkot-guvenoyu-aldi-haberi-936804",
-          "also_in": [
-            "Sözcü"
-          ]
-        },
-        {
-          "title": "Netanyahu dönemi sona erdi: İsrail'de Eisenkot hükümeti güvenoyu aldı",
-          "source": "Cumhuriyet",
-          "link": "https://www.cumhuriyet.com.tr/dunya/netanyahu-donemi-sona-erdi-israil-de-eisenkot-hukumeti-guvenoyu-aldi-2563906",
-          "also_in": [
-            "CNBC-e"
-          ]
-        },
-        {
-          "title": "İsrail'de Netanyahu dönemi sona erdi! Yeni başbakan Gadi Eisenkot oldu",
-          "source": "Haberet",
-          "link": "https://www.haberet.com/dunya/israilde-netanyahu-donemi-sona-erdi-yeni-basbakan-gadi-eisenkot-oldu-111831",
-          "also_in": [
-            "Dokuz8 Haber"
-          ]
-        },
-        {
-          "title": "Netanyahu iktidarı resmen bitti: İşte savaş suçlusunun 4 yıllık sicili",
-          "source": "Akşam",
-          "link": "https://www.aksam.com.tr/dunya/netanyahu-iktidari-resmen-bitti-iste-savas-suclusunun-4-yillik-sicili/haber-1721499",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "TCMB Faiz Kararı ve Ekonomi",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Merkez Bankası politika faizini yüzde 36'da sabit tutarken, piyasalar 2027 enflasyon hedefleri ve ekonomik büyüme verilerine odaklandı.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Merkez Bankası Yılın Son Faiz Kararını Açıkladı",
-          "source": "Onedio",
-          "link": "https://onedio.com/haber/merkez-bankasi-yilin-son-faiz-kararini-acikladi-1401615",
-          "also_in": [
-            "Artı Gerçek",
-            "Kamudan Haber",
-            "Sputnik",
-            "Tele2",
-            "Ulusal Kanal",
-            "Döviz"
-          ]
-        },
-        {
-          "title": "Merkez Bankası yılın son faiz kararını açıkladı: Politika faizi yüzde 36'da sabit tutuldu",
-          "source": "Dijital Gaste",
-          "link": "https://www.dijitalgaste.com/merkez-bankasi-yilin-son-faiz-kararini-acikladi-politika-faizi-yuzde-36da-sabit-tutuldu",
-          "also_in": [
-            "KRT TV",
-            "Serbestiyet"
-          ]
-        },
-        {
-          "title": "2026'nın son faiz kararı! Merkez Bankası frene bastı",
-          "source": "Türkiye Gazetesi",
-          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/2026nin-son-faiz-karari-merkez-bankasi-frene-basti-1834859",
-          "also_in": [
-            "Türkiye Gazetesi"
-          ]
-        },
-        {
-          "title": "TCMB faizleri sabit tuttu",
-          "source": "Bloomberg HT",
-          "link": "https://www.bloomberght.com/tcmb-faiz-3797289",
-          "also_in": []
-        },
-        {
-          "title": "Ekonomistler TCMB’nin faiz kararını yorumladı",
-          "source": "Döviz",
-          "link": "https://haber.doviz.com/gundem-haberleri/ekonomistler-tcmb-nin-faiz-kararini-yorumladi/966358",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Beşiktaş'ın Avrupa Mağlubiyeti",
+      "title": "Fenerbahçe-Trabzonspor Derbisi ve Süper Lig Gündemi",
       "meta_category": "Spor",
-      "summary": "Beşiktaş, UEFA Avrupa Ligi'nde Bayer Leverkusen deplasmanında 4-0 mağlup olarak ilk 8 şansını zora soktu.",
+      "summary": "Süper Lig'de Fenerbahçe-Trabzonspor derbisi öncesi hazırlıklar ve analizler öne çıkarken, Burak Yılmaz'ın Çorum FK'daki geleceği tartışılıyor.",
       "importance": 8,
       "story_count": 5,
       "stories": [
         {
-          "title": "Beşiktaş Almanya'da farklı kayıp: Kartal ilk 8 yolunda yara aldı",
+          "title": "Fenerbahçe - Trabzonspor Derbi Analizi",
+          "source": "Futboo",
+          "link": "https://www.futboo.com/fenerbahce-trabzonspor-derbi-analizi/93384/",
+          "also_in": [
+            "Futboo"
+          ]
+        },
+        {
+          "title": "Fenerbahçe - Trabzonspor Hangi Kanalda? Maç Saati ve Yayın Bilgisi",
+          "source": "Futboo",
+          "link": "https://www.futboo.com/fenerbahce-trabzonspor-hangi-kanalda/93380/",
+          "also_in": [
+            "Futboo"
+          ]
+        },
+        {
+          "title": "Fenerbahçe - Trabzonspor Maç Tahmini │ Trendyol Süper Lig",
+          "source": "Futboo",
+          "link": "https://www.futboo.com/fenerbahce-trabzonspor-mac-tahmini/93377/",
+          "also_in": [
+            "Futboo"
+          ]
+        },
+        {
+          "title": "Trabzonspor'da Fenerbahçe mesaisi başladı",
           "source": "NTV Spor Anasayfa",
-          "link": "https://www.ntvspor.net/futbol/galeri-bayer-leverkusen-besiktas-canli-anlatim-434562",
+          "link": "https://www.ntvspor.net/futbol/trabzonsporda-fenerbahce-mesaisi-basladi-434607",
           "also_in": [
             "NTV Spor Futbol"
           ]
         },
         {
-          "title": "Beşiktaş deplasmanda Bayer Leverkusen'e mağlup oldu! İşte maçın özeti",
+          "title": "Trabzonspor, Fenerbahçe maçının hazırlıklarına başladı!",
           "source": "A Spor",
-          "link": "https://www.aspor.com.tr/besiktas/2026/12/10/besiktas-deplasmanda-bayer-leverkusene-maglup-oldu-iste-macin-ozeti",
+          "link": "https://www.aspor.com.tr/trabzonspor/2026/12/11/trabzonspor-fenerbahce-macinin-hazirliklarina-basladi",
           "also_in": []
-        },
-        {
-          "title": "Bayer Leverkusen Beşiktaş karşısında 4 farkla kazandı! İşte maçın golleri",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/besiktas/2026/12/10/bayer-leverkusen-besiktas-karsisinda-ustunlugu-yakaladi-iste-macin-golu",
-          "also_in": []
-        },
-        {
-          "title": "Beşiktaş, Leverkusen deplasmanından golsüz ve puansız döndü",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/spor/besiktas-leverkusen-deplasmanindan-golsuz-ve-puansiz-dondu/4155191",
-          "also_in": [
-            "En Son Haber"
-          ]
-        },
-        {
-          "title": "Beşiktaş, Bayer Leverkusen deplasmanında 4-0 mağlup oldu",
-          "source": "İnternet Haber",
-          "link": "https://www.internethaber.com/besiktas-bayer-leverkusen-deplasmaninda-4-0-maglup-oldu-2471752h.htm",
-          "also_in": [
-            "Yeniçağ Gazetesi"
-          ]
         }
       ]
     },
     {
-      "title": "Yapay Zeka ve Savunma Sanayii",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Macron'un yapay zekayı 5. savaş çağı olarak tanımlaması ve Türkiye'nin insansız araç/savunma sistemlerindeki yeni hamleleri öne çıktı.",
+      "title": "Ekonomik Veriler ve Piyasalardaki Dalgalanmalar",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Borsa İstanbul'da düşüş eğilimi, şirketlerin temerrüt haberleri ve küresel piyasalardaki belirsizlikler ekonomik atmosferi şekillendiriyor.",
       "importance": 8,
       "story_count": 5,
       "stories": [
         {
-          "title": "Fransa Cumhurbaşkanı Macron: \"Yapay zeka 5. savaş çağını başlattı\"",
-          "source": "Bengütürk",
-          "link": "https://www.benguturk.com/bilim-teknoloji/fransa-cumhurbaskani-macron-yapay-zeka-5-savas-cagini-baslatti-292336h",
+          "title": "Yatırımda haftalık tablo: Borsa yüzde 1,34 düştü",
+          "source": "Diken",
+          "link": "https://www.diken.com.tr/yatirimda-haftalik-tablo-borsa-yuzde-134-dustu/?utm_source=rss&utm_medium=rss&utm_campaign=yatirimda-haftalik-tablo-borsa-yuzde-134-dustu",
           "also_in": [
-            "En Son Haber"
+            "Haber"
           ]
         },
         {
-          "title": "Macron: Yapay zeka 5. savaş çağını başlattı",
-          "source": "Evrensel",
-          "link": "https://www.evrensel.net/haber/6013426/macron-yapay-zeka-5-savas-cagini-baslatti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "also_in": [
-            "Mynet"
-          ]
-        },
-        {
-          "title": "Macron'dan çarpıcı sözler: 5. savaş çağını başlattı",
-          "source": "Türkiye Gazetesi",
-          "link": "https://www.turkiyegazetesi.com.tr/dunya/macrondan-yapay-zeka-itirafi-5-savas-cagini-baslatti-1835006",
-          "also_in": [
-            "Türkiye Gazetesi"
-          ]
-        },
-        {
-          "title": "HİSAR-O’dan Zırhlı Tanksavar Aracına: TSK’ya Yeni Takviyeler",
-          "source": "SavunmaSanayiST",
-          "link": "https://www.savunmasanayist.com/hisar-odan-zirhli-tanksavar-aracina-tskya-yeni-takviyeler/",
-          "also_in": []
-        },
-        {
-          "title": "Bayraktar: KIZILELMA Millete 1 Kuruş Yük Olmadı",
-          "source": "SavunmaSanayiST",
-          "link": "https://www.savunmasanayist.com/bayraktar-kizilelma-millete-1-kurus-yuk-olmadi/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Siyasi Göreve İadeler",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "Ahmet Türk ve Sofya Alağaş'ın görevlerine iade edilmesi, günün öne çıkan iç siyaset gelişmeleri arasında yer aldı.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Ahmet Türk ve Sofya Alağaş görevlerine iade edildi",
-          "source": "Artı Gerçek",
-          "link": "https://artigercek.com/politika/ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi-353681h",
-          "also_in": [
-            "Agos",
-            "Diken",
-            "Evrensel",
-            "Gazete Emek",
-            "Habertürk",
-            "Haberet",
-            "Dokuz8 Haber",
-            "Haber Global",
-            "Kısa Dalga",
-            "TRT Haber",
-            "Yeni Akit"
-          ]
-        },
-        {
-          "title": "İçişleri Bakanlığı duyurdu: Ahmet Türk ve Sofya Alağaş görevlerine iade edildi",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/10/bakanlik-duyurdu-ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi",
-          "also_in": [
-            "İnternet Haber"
-          ]
-        },
-        {
-          "title": "Mardin Büyükşehir Belediye Başkanı Ahmet Türk görevine iade edildi",
-          "source": "DW Haber",
-          "link": "https://www.dw.com/tr/mardin-büyükşehir-belediye-başkanı-ahmet-türk-görevine-iade-edildi/a-80192396?maca=tur-rss-tur-all-1495-rdf",
-          "also_in": [
-            "Yurtsever"
-          ]
-        },
-        {
-          "title": "İçişleri Bakanlığı duyurdu: Ahmet Türk ve Sofya Alağaş göreve iade edildi",
-          "source": "Gazete Zebra",
-          "link": "https://www.gazetezebra.com.tr/ahmet-turk-ve-sofya-alagas-goreve-iade-edildi",
-          "also_in": [
-            "Sputnik"
-          ]
-        },
-        {
-          "title": "Ahmet Türk göreve iade edildi",
-          "source": "İstiklal",
-          "link": "https://www.istiklal.com.tr/siyaset/ahmet-turk-goreve-iade-edildi-1112944h",
-          "also_in": [
-            "NTV"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Erzurum'da Feci Kaza",
-      "meta_category": "Toplum ve Yaşam",
-      "summary": "Erzurum'da meydana gelen trafik kazasında iki uzman çavuş hayatını kaybetti.",
-      "importance": 7,
-      "story_count": 4,
-      "stories": [
-        {
-          "title": "Erzurum'da feci kaza: 2 uzman çavuş hayatını kaybetti",
+          "title": "Borsa günü düşüşle tamamladı",
           "source": "Ekonomim",
-          "link": "https://www.ekonomim.com/gundem/erzurumda-feci-kaza-2-uzman-cavus-hayatini-kaybetti-haberi-936784",
+          "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-dususle-basladi-haberi-936866",
           "also_in": [
-            "Bengütürk",
-            "Haber 7",
-            "Haber Global",
-            "OdaTV"
+            "Haber 7"
           ]
         },
         {
-          "title": "Erzurum'da feci kaza! İki jandarma uzman çavuş hayatını kaybetti!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/gundem/erzurumda-feci-kaza-iki-jandarma-uzman-cavus-hayatini-kaybetti-879976",
+          "title": "Takasbank'tan kritik teminat kararı: 15 Aralık'ta devreye girecek",
+          "source": "Haber",
+          "link": "https://www.haber.com/ekonomi/takasbank-tan-kritik-teminat-karari-15-aralik-ta-devreye-girecek-36506",
           "also_in": [
-            "Sözcü Gündem",
-            "Sözcü"
+            "CNBC-e"
           ]
         },
         {
-          "title": "Erzurum'da kamyonetle çarpışan otomobildeki 2 uzman çavuş öldü",
-          "source": "En Son Haber",
-          "link": "https://www.ensonhaber.com/erzurumda-kamyonetle-carpisan-otomobildeki-2-uzman-cavus-oldu-h1590120",
-          "also_in": [
-            "İşçi Haber"
-          ]
+          "title": "Borsa günü düşüşle kapadı",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/borsa/borsa-gunu-dususle-kapadi-11-aralik-2026-h43797",
+          "also_in": []
         },
         {
-          "title": "Acı haber Erzurum’dan geldi; 2 uzman çavuş hayatını kaybetti",
-          "source": "Haber 3",
-          "link": "https://www.haber3.com/video-galeri/haber/aci-haber-erzurumdan-geldi-2-uzman-cavus-hayatini-kaybetti-video-6270754",
-          "also_in": [
-            "Haber 3"
-          ]
+          "title": "Jensen Huang'ın dönüşü Nvidia'ya yaramadı: 964 milyar dolarlık kayıp",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/sirket-haberleri/jensen-huangin-donusu-nvidiaya-yaramadi-964-milyar-dolarlik-kayip-h43814",
+          "also_in": []
         }
       ]
     },
     {
-      "title": "Regaip Kandili ve Maneviyat",
-      "meta_category": "Toplum ve Yaşam",
-      "summary": "Türkiye genelinde Regaip Kandili dualarla idrak edilirken, Cumhurbaşkanı Erdoğan ve siyasiler taziye ve kutlama mesajları yayınladı.",
-      "importance": 6,
+      "title": "ABD'de Cami Saldırıları ve Sosyal Olaylar",
+      "meta_category": "Diğer",
+      "summary": "ABD'nin çeşitli kentlerinde camilere yönelik silahlı saldırılar gerçekleşmesi, uluslararası kamuoyunda tepki ve endişe yarattı.",
+      "importance": 8,
       "story_count": 5,
       "stories": [
         {
-          "title": "Cizreliler Regaip Kandilini camilerde idrak etti",
-          "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/cizreliler-regaip-kandilini-camilerde-idrak-etti",
-          "also_in": []
-        },
-        {
-          "title": "Regaip Kandili'nde asırlık 'Epcennet' geleneği yaşatıldı",
-          "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/regaip-kandilinde-asirlik-epcennet-gelenegi-yasatildi",
-          "also_in": []
-        },
-        {
-          "title": "Yozgat'ta tarihi Çapanoğlu Camii'nde Regaip Kandili dualarla idrak edildi",
-          "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/yozgatta-tarihi-capanoglu-camiinde-regaip-kandili-dualarla-idrak-edildi",
-          "also_in": []
-        },
-        {
-          "title": "Cumhurbaşkanı Erdoğan'dan Regaip Kandili mesajı",
-          "source": "En Son Haber",
-          "link": "https://www.ensonhaber.com/cumhurbaskani-erdogandan-regaip-kandili-mesaji-76177-h1590087",
+          "title": "ABD'de İslami merkeze silahlı saldırı! Çok sayıda kişi vuruldu",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/abdde-islami-merkeze-silahli-saldiri-cok-sayida-kisi-vuruldu",
           "also_in": [
-            "TRT Haber",
+            "Independent Türkçe",
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "ABD'de camiye silahlı saldırı: 1 ölü, 1 yaralı",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/dunya/abdde-islami-merkeze-silahli-saldiri-haberi-937037",
+          "also_in": [
+            "Haber",
+            "Haberler"
+          ]
+        },
+        {
+          "title": "ABD'de cami saldırısında yeni gelişme! Saldırgan etkisiz hale getirildi, dehşet canlı yayınlandı!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/abdde-cami-saldirisinda-yeni-gelisme-saldirgan-etkisiz-hale-getirildi-dehset-canli-880112",
+          "also_in": []
+        },
+        {
+          "title": "ABD'de camiye saldırı! Milwaukee'deki olayda çok sayıda ölü ve yaralı var!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/abdde-camiye-saldiri-milwaukeedeki-olayda-cok-sayida-olu-ve-yarali-var-880102",
+          "also_in": []
+        },
+        {
+          "title": "ABD'nin Milwaukee kentinde camiye düzenlenen silahlı saldırıda 1 kişi öldü, 1 kişi yaralandı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/abdnin-milwaukee-kentinde-camiye-duzenlenen-silahli-saldirida-1-kisi-oldu-1-kisi-yaralandi/4156290",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Uluslararası Diplomasi: Suriye ve Somali Temasları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "TBMM Başkanı Numan Kurtulmuş'un Suriye temasları ve Somali'deki helikopter kazası sonrası Türkiye'nin diplomatik girişimleri öne çıktı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "TBMM Başkanı Kurtulmuş, Suriye Cumhurbaşkanı Şara ile görüştü!",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/tbmm-baskani-kurtulmus-suriye-cumhurbaskani-sara-ile-gorustu",
+          "also_in": [
+            "F5 Haber",
+            "Sözcü",
+            "Sözcü Gündem",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Somali'de askeri helikopter düştü: 13 ölü",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/dunya/somalide-askeri-helikopter-dustu-13-olu-haberi-937030",
+          "also_in": [
+            "En Son Haber",
+            "Haber 7",
+            "İşçi Haber",
             "TGRT Haber"
           ]
         },
         {
-          "title": "Devlet Bahçeli'den Regaip Kandili mesajında birlik ve kardeşlik vurgusu",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/10/devlet-bahceliden-regaip-kandili-mesaji-birlik-ve-kardeslik-vurgusu",
+          "title": "TBMM Başkanı Kurtulmuş, Suriye Devlet Başkanı Eş-Şara ile bir araya geldi",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/tbmm-baskani-kurtulmus-suriye-devlet-baskani-es-sara-ile-bir-araya-geldi-1047965.html",
+          "also_in": [
+            "Sabah"
+          ]
+        },
+        {
+          "title": "TBMM Başkanı Kurtulmuş, Şara ile görüştü",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/tbmm-baskani-kurtulmus-sara-ile-gorustu-3934338",
+          "also_in": [
+            "Halk TV"
+          ]
+        },
+        {
+          "title": "TBMM Başkanı Kurtulmuş, Suriye Cumhurbaşkanı Şara tarafından kabul edildi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/tbmm-baskani-kurtulmus-suriye-cumhurbaskani-sara-tarafindan-kabul-edildi/4156246",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Rize'deki Katil Zanlısının Yakalanması",
+      "title": "Oyun Dünyasında Büyük Duyurular",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "The Game Awards 2026 kapsamında yeni oyunlar, fragmanlar ve devam yapımları tanıtılarak oyunseverleri heyecanlandırdı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "GTA 6, Game Awards tarihinde en çok ödül alan oyun oldu",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/gta-vi-game-awards-tarihinde-en-cok-odul-alan-oyun-oldu--214065",
+          "also_in": []
+        },
+        {
+          "title": "The Game Awards 2026 kazananları açıklandı: İşte yılın oyunu!",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/the-game-awards-2026-kazananlari-aciklandi-iste-yilin-oyunu--214056",
+          "also_in": []
+        },
+        {
+          "title": "The Game Awards 2026’da Duyurulan Bütün Oyunlar ve Fragmanlar",
+          "source": "Atarita",
+          "link": "https://www.atarita.com/the-game-awards-2026-duyurulan-butun-oyunlar/",
+          "also_in": []
+        },
+        {
+          "title": "The Game Awards 2026 Tüm Duyurular: Yeni Oyunlar, Fragmanlar ve Çıkış Tarihleri",
+          "source": "FRPNET",
+          "link": "https://frpnet.net/haberler/oyun-haberleri/the-game-awards-2026-tum-duyurular-yeni-oyunlar-fragmanlar",
+          "also_in": []
+        },
+        {
+          "title": "The Game Awards 2026: Tahmin edildiği gibi bir GTA VI gecesi",
+          "source": "Bant Mag",
+          "link": "https://bantmag.com/the-game-awards-2026-gta-vi/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Savunma Sanayii Projeleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin yerli savunma sanayii ürünlerinin teslimatları ve yeni iş birlikleri ile küresel savunma ihaleleri dikkat çekiyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "MKE’den Türk Ordusu’na E-ZPT teslimatı",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/mkeden-turk-ordusuna-e-zpt-teslimati",
+          "also_in": []
+        },
+        {
+          "title": "ROKETSAN ile Vietnamlı VIETTEL Group arasında iş birliği",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/roketsan-ile-vietnamli-viettel-group-arasinda-is-birligi",
+          "also_in": []
+        },
+        {
+          "title": "Burkina Faso’da Türk Savunma Sanayii Şovu: AKINCI’dan MAM-L’ye",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/burkina-fasoda-turk-savunma-sanayii-sovu-akincidan-mam-lye/",
+          "also_in": []
+        },
+        {
+          "title": "ASELSAN’ın KILIÇ sualtı aracı seri üretimde: Otonom deniz sistemleri neden önem kazanıyor?",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/aselsanin-kilic-sualti-araci-seri-uretimde-otonom-deniz-sistemleri-neden-onem-kazaniyor-273069",
+          "also_in": []
+        },
+        {
+          "title": "Düşman radarını kör edecek Türk teknolojisi: Mini keşif İHA’sı TOGAN-M",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/dusman-radarini-kor-edecek-boyutu-kucuk-etkisi-buyuk-turk-teknolojisi-273048",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kış Şartları ve Halk Sağlığı",
       "meta_category": "Toplum ve Yaşam",
-      "summary": "Rize'de günlerdir aranan firari katil zanlısı Ali Apar operasyonla yakalandı.",
+      "summary": "Kış mevsiminin gelmesiyle birlikte artan enfeksiyonlar, buzlanmaya bağlı kazalar ve sağlık tedbirlerine dair uyarılar öne çıkıyor.",
       "importance": 6,
       "story_count": 5,
       "stories": [
         {
-          "title": "Rize'de günlerdir aranan katil zanlısı 6 gün sonra yakalandı; kaçış anı kamerada",
-          "source": "Haber 3",
-          "link": "https://www.haber3.com/video-galeri/haber/rizede-gunlerdir-aranan-katil-zanlisi-6-gun-sonra-yakalandi-kacis-ani-kamerada-video-6270736",
-          "also_in": [
-            "Haber 3"
-          ]
-        },
-        {
-          "title": "Rize'de firari katil zanlısı yakalandı",
-          "source": "Habertürk",
-          "link": "https://www.haberturk.com/gundem/son-dakika-rize-de-firari-katil-zanlisi-yakalandi-3934024",
-          "also_in": [
-            "İstiklal"
-          ]
-        },
-        {
-          "title": "Son dakika...Rize'deki katil zanlısı Ali Apar yakalandı",
-          "source": "Sözcü Gündem",
-          "link": "https://www.sozcu.com.tr/son-dakika-rize-deki-katil-ali-apar-yakalandi-p388555",
-          "also_in": [
-            "Sözcü"
-          ]
-        },
-        {
-          "title": "Rize'de firari zanlı Ali Apar 6. günde yakalandı! Gözaltına alındı",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/10/rizede-firari-zanli-ali-apar-6-gunde-yakalandi",
+          "title": "Kar yağışı ve buzlanma düşmeye bağlı kırık riskini artırıyor",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/kar-yagisi-ve-buzlanma-dusmeye-bagli-kirik-riskini-artiriyor",
           "also_in": []
         },
         {
-          "title": "Rize'de aranan cinayet zanlısı Ali Apar yaralı olarak yakalandı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/gundem/rizede-aranan-cinayet-zanlisi-ali-apar-yarali-olarak-yakalandi/4155043",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Teknoloji Dünyasından Ürün Lansmanları",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Xiaomi 18 serisi Türkiye'de satışa sunulurken, Huawei yeni ürünlerini İstanbul'da tanıttı.",
-      "importance": 5,
-      "story_count": 4,
-      "stories": [
-        {
-          "title": "Xiaomi 18 Pro ve 18 Pro Max Türkiye Fiyatı Açıklandı",
-          "source": "İndir",
-          "link": "https://www.indir.com/haber/xiaomi-18-pro-turkiye-fiyati/",
-          "also_in": [
-            "Webtekno"
-          ]
-        },
-        {
-          "title": "Huawei'nin yeni ürünlerini İstanbul'da tanıttı: WATCH Air, WiFi Mesh X2 Pro ve Pura X Max",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/huawei-nin-yeni-urunlerini-istanbul-da-tanitti-2026--214041",
+          "title": "Dr. Gözübüyük: 'Kış kapıyı çaldı, enfeksiyonlar arttı'",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/dr-gozubuyuk-kis-kapiyi-caldi-enfeksiyonlar-artti",
           "also_in": []
         },
         {
-          "title": "Xiaomi 18 tanıtıldı: Kompakt amiral gemisi",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/xiaomi-18-fiyati-ve-ozellikleri-resmen-aciklandi--214030",
+          "title": "Ağrı'da 112 ekipleri zorlu kış şartlarına hazır",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/agrida-112-ekipleri-zorlu-kis-sartlarina-hazir",
           "also_in": []
         },
         {
-          "title": "Xiaomi 18 Pro ve 18 Pro Max Türkiye'de satışa çıktı",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/xiaomi-18-pro-max-turkiye-fiyati-aciklandi--214008",
+          "title": "Uzmanı uyardı: 'Kış aylarında bağışıklığı güçlü tutmanın yolu dengeli beslenmeden geçiyor'",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/uzmani-uyardi-kis-aylarinda-bagisikligi-guclu-tutmanin-yolu-dengeli-beslenmeden-geciyor",
+          "also_in": []
+        },
+        {
+          "title": "Uzmanı uyardı: 'İdrar şikayetlerini yaşa bağlamayın'",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/uzmani-uyardi-idrar-sikayetlerini-yasa-baglamayin",
           "also_in": []
         }
       ]
     }
   ],
   "artwork": {
-    "title": "The Empire of Light",
-    "artist": "René Magritte",
-    "year": "1954",
+    "title": "Metropolis (Grosz)",
+    "artist": "George Grosz",
+    "year": "1917",
     "form": "resim",
     "medium": "Oil on canvas",
-    "location": "Royal Museums of Fine Arts of Belgium",
-    "description": "Gündüz ve gecenin bir arada var olduğu bu çalışma, siber dünyadaki aydınlık ile manevi dünyanın dinginliği arasındaki zıtlığı gözler önüne seriyor. Belirsizliğin estetik bir yansıması olarak günün ruhunu tamamlıyor.",
+    "location": "Museo Thyssen-Bornemisza, Madrid",
+    "description": "Siyasi hareketlilik, toplumsal kaos ve kentsel gerilimin iç içe geçtiği bu tablo, günümüzdeki politik çekişmelerin ve toplumsal huzursuzluğun görsel bir izdüşümü niteliğinde. Kalabalıkların içindeki yalnızlık ve endişe, bugünün derbi ve siyasi gündeminin yarattığı atmosferle örtüşüyor.",
     "verified": true,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Empire_of_Light",
-    "wikipedia_extract": "The Empire of Light is the title of a succession of paintings by René Magritte. They depict the paradoxical image of a nocturnal landscape beneath a sunlit sky. He explored the theme in 27 paintings from the 1940s to the 1960s. The paintings were not planned as a formal series. They have never all been exhibited together and are rarely exhibited in smaller groups. The original French title, L'Empire des lumières is sometimes translated as singular, The Empire of Light,and sometimes as plural The Empire of Lights. Other translations include The Dominion of Light: making the distinction: \"an empire exists in relation to a ruler, a dominion does not necessarily require this.”",
-    "image_url": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Empire_of_Light_Belgium.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Magritte"
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Metropolis_(Grosz)",
+    "wikipedia_extract": "Metropolis is an oil on canvas painting by the German artist George Grosz, executed in 1916–1917. It belongs to the collection of the Thyssen-Bornemisza Museum in Madrid.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/8/8d/George_Grosz_-_Metropolis_%281916-17%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/George_Grosz"
   },
   "music": {
-    "title": "Aheym",
-    "artists": "Bryce Dessner, Kronos Quartet",
-    "album": "Aheym",
-    "duration": "9:59",
-    "spotify_url": "https://open.spotify.com/track/5G6E55eG8tvQrwlSAee9bh",
-    "spotify_id": "5G6E55eG8tvQrwlSAee9bh",
-    "album_image": "https://i.scdn.co/image/ab67616d0000b2734e0fc62469fd6e1203748a29",
-    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/5G6E55eG8tvQrwlSAee9bh\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "title": "Start Running",
+    "artists": "The Comet Is Coming",
+    "album": "Exploding In Slow Motion: The Complete Channel The Spirits Recordings 2013-2017CE",
+    "duration": "6:32",
+    "spotify_url": "https://open.spotify.com/track/0SnnUwrnKSyK6ewip5ldyU",
+    "spotify_id": "0SnnUwrnKSyK6ewip5ldyU",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273d14ba339146d479c21eab181",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/0SnnUwrnKSyK6ewip5ldyU\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
     "preview_url": null
   },
-  "curator_statement": "Dijital verilerin görünmez duvarlarının sarsıldığı, ekonomik yankıların ve siyasi belirsizliklerin bir sis gibi üzerimize çöktüğü bu tekinsiz günde, René Magrittein Işık İmparatorluğu tablosu tam da ruh halimizin fotoğrafını çekiyor. Gökyüzündeki aydınlık ile yeryüzündeki karanlığın imkansız buluşması, siber dünyanın soğuk ışıklarıyla manevi arayışların dinginliği arasında sıkışıp kalan modern insanın tedirginliğini somutlaştırıyor. Kronos Quartet tarafından icra edilen Aheym parçası, bu tezatlığı yaylıların gergin titreşimleriyle birleştirerek belirsizliğin içinde bir pusula arayan zihnimizin sesine dönüşüyor. Tıpkı Beşiktaşın sahada verdiği varoluş mücadelesi gibi, bizler de hem rasyonel dünyanın rakamlarıyla hem de ruhumuzun kadim derinlikleriyle baş başa kalarak dengemizi korumaya çalışıyoruz. Bu eser ve melodi, karanlığın içinden yükselen ışığın aslında bir kurtuluş değil, gerçeğin kendine has ürkütücü bir yansıması olduğunu hatırlatıyor."
+  "curator_statement": "Modern yaşamın labirentinde, dijital verilerin gölgesi ve siber dünyanın tekinsiz sessizliği altında, insanlık kendi yarattığı karmaşanın içinde tedirgin bir nefes alış verişi yaşıyor. George Grosz’un Metropolis tablosundaki o keskin, parçalanmış ve mekanikleşmiş kent silüeti, bugün siyasi gerilimlerin ve kontrolsüz yapay zekanın hüküm sürdüğü belirsiz atmosferimizle sarsıcı bir biçimde örtüşüyor. The Comet Is Coming’in Start Running parçası, bu kaotik şehirleşmenin üzerine inşa edilen endişeyi sonik bir dışavurumla tamamlayarak, yarınsız bir geleceğe doğru koşan ruhumuzun huzursuz ritmini yakalıyor. Spor meydanlarının kolektif heyecanı ile diplomatik koridorların soğuk hesapları arasında sıkışan birey, artık kendi kurguladığı bu devasa makinenin dişlileri arasında kayboluyor. Bu seçki, teknolojinin parıltılı vaatleri ile siber güvenlik endişelerinin yarattığı toz duman arasında, insanın kendi gerçekliğine tutunma çabasını sanatsal bir yankı olarak önümüze seriyor."
 }

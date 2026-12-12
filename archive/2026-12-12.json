@@ -1,0 +1,548 @@
+{
+  "date": "2026-12-12",
+  "date_human": "12 December 2026",
+  "generated_at": "2026-12-12T01:30:58.340517+00:00",
+  "stats": {
+    "feeds_collected": 290,
+    "news_total": 4925,
+    "news_analyzed": 612,
+    "clusters": 10
+  },
+  "mood": {
+    "description": "Teknolojik gelişmeler ve siber güvenlik endişelerinin gölgesinde, spor derbileri ve siyasi hareketliliğin yoğunlaştığı, belirsizliklerle dolu bir atmosfer hakim.",
+    "dominant_emotion": "Tedirginlik",
+    "key_themes": [
+      "Siber güvenlik ve büyük veri ihlalleri",
+      "Yapay zeka modellerinin yaygınlaşması ve riskleri",
+      "Spor dünyasında derbi heyecanı ve yönetim krizleri",
+      "Diplomatik görüşmeler ve bölgesel siyasi gerilimler"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-12",
+        "code": 61,
+        "temp_max": 15.9,
+        "temp_min": 11.4
+      },
+      {
+        "date": "2026-12-13",
+        "code": 80,
+        "temp_max": 13.8,
+        "temp_min": 0.6
+      },
+      {
+        "date": "2026-12-14",
+        "code": 3,
+        "temp_max": 10.3,
+        "temp_min": -0.3
+      },
+      {
+        "date": "2026-12-15",
+        "code": 3,
+        "temp_max": 11.4,
+        "temp_min": 1.2
+      },
+      {
+        "date": "2026-12-16",
+        "code": 1,
+        "temp_max": 8.5,
+        "temp_min": 3.1
+      },
+      {
+        "date": "2026-12-17",
+        "code": 1,
+        "temp_max": 7.9,
+        "temp_min": 2.0
+      },
+      {
+        "date": "2026-12-18",
+        "code": 2,
+        "temp_max": 11.2,
+        "temp_min": 4.5
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Büyük Ölçekli Siber Saldırılar ve Veri İhlalleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Dünya genelinde kurumları, kamu ağlarını ve şirketleri hedef alan siber saldırılar artarken, veri sızıntıları ve güvenlik açıkları kritik boyuta ulaştı.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "CrowdStrike: Çinli hackerlar yapay zekâ ajanlarıyla 60 ülkede 290 kurumu hedef aldı",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/crowdstrike-cinli-hackerlar-yapay-zeka-ajanlariyla-60-ulkede-290-kurumu-hedef-aldi/",
+          "also_in": []
+        },
+        {
+          "title": "NemesIIS saldırıları büyüyor: 3 bin sunucu etkilendi, yalnızca yama yetmiyor",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/nemesiis-saldirilari-buyuyor-3-bin-sunucu-etkilendi-yalnizca-yama-yetmiyor/",
+          "also_in": []
+        },
+        {
+          "title": "Türkiye Diyanet Vakfı siber saldırıya uğradı: Kişisel veriler ele geçirildi",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/turkiye-diyanet-vakfi-siber-saldiriya-ugradi--214074",
+          "also_in": []
+        },
+        {
+          "title": "MediaMarkt Türkiye siber saldırıya uğradı, kullanıcı bilgileri çalındı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/mediamarkt-turkiye-siber-saldiriya-ugradi-bilgiler-calindi--214058",
+          "also_in": []
+        },
+        {
+          "title": "Şirketleri siber saldırılardan koruyan Deloitte'un kendi verileri çalındı",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/sirketleri-siber-saldirilardan-koruyan-deloitteun-kendi-verileri-calindi-880094",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yerli ve Küresel Yapay Zeka Gelişmeleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin 'BİLGE' adlı yapay zekasını kullanıma sunması ve küresel çapta yapay zeka ajanlarının yeteneklerinin artması, teknoloji dünyasında hem heyecan hem de endişe yaratıyor.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Yerli Yapay Zekâ \"BİLGE\": İşte Merak Edilen 5 Soru 5 Cevap",
+          "source": "CHIP Online",
+          "link": "https://www.chip.com.tr/haber/yerli-yapay-zeka-bilge-iste-merak-edilen-5-soru-5-cevap_185651.html",
+          "also_in": []
+        },
+        {
+          "title": "ChatGPT’ye GPT-6.3 Astra geldi: Videoyu doğrudan anlıyor, 24 saatten uzun çalışabiliyor",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/chatgptye-gpt-6-3-astra-geldi-videoyu-dogrudan-anliyor-24-saatten-uzun-calisabiliyor/",
+          "also_in": []
+        },
+        {
+          "title": "TÜBİTAK'ın açık kaynak yerli yapay zekası Bilge kullanıma sunuldu",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/tubitak-in-acik-kaynak-yerli-yapay-zekasi-bilge-kullanima-sunuldu--214086",
+          "also_in": []
+        },
+        {
+          "title": "Kullanıcı adına iş yapan yapay zeka ajanı Claude Duet kullanıma açıldı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/kullanici-adina-is-yapan-ai-ajani-claude-duet-kullanima-acildi--214051",
+          "also_in": []
+        },
+        {
+          "title": "Yerli ve millî yapay zekâ BİLGE kullanıma açıldı! ChatGPT'den farkı ne? Uzmanı A Haber'de bilinmeyen özelliklerini açıkladı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/11/yerli-ve-milli-yapay-zeka-bilge-kullanima-acildi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İmamoğlu İnşaat ve İBB Soruşturmaları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Ekrem İmamoğlu'nun yakın çevresi ve İBB ile bağlantılı soruşturmalarda tutuklamalar gerçekleşti, konu siyasetin ana gündem maddelerinden biri haline geldi.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Ekrem İmamoğlu'nun kuzeni Mevlüt İmamoğlu tutuklandı",
+          "source": "BBC Türkçe",
+          "link": "https://www.bbc.com/turkce/articles/cm9w92l0wvg9o?at_medium=RSS&at_campaign=rss",
+          "also_in": [
+            "Aykırı",
+            "Bengütürk",
+            "Elips Haber",
+            "Dokuz8 Haber",
+            "Haberet",
+            "Haberler",
+            "İnternet Haber",
+            "İstiklal",
+            "İlke TV",
+            "Yeni Şafak",
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "İmamoğlu İnşaat soruşturması: Mevlüt İmamoğlu tutuklandı",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/imamoglu-insaat-sorusturmasi-mevlut-imamoglu-tutuklandi-603227",
+          "also_in": [
+            "Diken",
+            "Cumhuriyet",
+            "En Son Haber",
+            "Haber Global",
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "'İmamoğlu İnşaat' soruşturmasında Mevlüt İmamoğlu tutuklandı",
+          "source": "Elips Haber",
+          "link": "https://www.elipshaber.com/imamoglu-insaat-sorusturmasinda-mevlut-imamoglu-tutuklandi",
+          "also_in": [
+            "Tele2",
+            "Yeni Akit"
+          ]
+        },
+        {
+          "title": "\"İmamoğlu çıkar amaçlı suç örgütü\" soruşturmasında 11 zanlı tutuklandı",
+          "source": "Hürriyet",
+          "link": "https://www.hurriyet.com.tr/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-11-zanli-tutuklandi-43411116",
+          "also_in": [
+            "Son Mühür",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Son dakika... İBB soruşturmasında 11 tutuklama, 9 adli kontrol",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/son-dakika-ibb-sorusturmasinda-13-tutuklama-7-adli-kontrol-talebi-p388862",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fenerbahçe-Trabzonspor Derbisi ve Süper Lig Gündemi",
+      "meta_category": "Spor",
+      "summary": "Süper Lig'de Fenerbahçe-Trabzonspor derbisi öncesi hazırlıklar ve analizler öne çıkarken, Burak Yılmaz'ın Çorum FK'daki geleceği tartışılıyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Fenerbahçe - Trabzonspor Derbi Analizi",
+          "source": "Futboo",
+          "link": "https://www.futboo.com/fenerbahce-trabzonspor-derbi-analizi/93384/",
+          "also_in": [
+            "Futboo"
+          ]
+        },
+        {
+          "title": "Fenerbahçe - Trabzonspor Hangi Kanalda? Maç Saati ve Yayın Bilgisi",
+          "source": "Futboo",
+          "link": "https://www.futboo.com/fenerbahce-trabzonspor-hangi-kanalda/93380/",
+          "also_in": [
+            "Futboo"
+          ]
+        },
+        {
+          "title": "Fenerbahçe - Trabzonspor Maç Tahmini │ Trendyol Süper Lig",
+          "source": "Futboo",
+          "link": "https://www.futboo.com/fenerbahce-trabzonspor-mac-tahmini/93377/",
+          "also_in": [
+            "Futboo"
+          ]
+        },
+        {
+          "title": "Trabzonspor'da Fenerbahçe mesaisi başladı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/trabzonsporda-fenerbahce-mesaisi-basladi-434607",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Trabzonspor, Fenerbahçe maçının hazırlıklarına başladı!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/trabzonspor/2026/12/11/trabzonspor-fenerbahce-macinin-hazirliklarina-basladi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Ekonomik Veriler ve Piyasalardaki Dalgalanmalar",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Borsa İstanbul'da düşüş eğilimi, şirketlerin temerrüt haberleri ve küresel piyasalardaki belirsizlikler ekonomik atmosferi şekillendiriyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Yatırımda haftalık tablo: Borsa yüzde 1,34 düştü",
+          "source": "Diken",
+          "link": "https://www.diken.com.tr/yatirimda-haftalik-tablo-borsa-yuzde-134-dustu/?utm_source=rss&utm_medium=rss&utm_campaign=yatirimda-haftalik-tablo-borsa-yuzde-134-dustu",
+          "also_in": [
+            "Haber"
+          ]
+        },
+        {
+          "title": "Borsa günü düşüşle tamamladı",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/finans/haberler/borsa/borsa-gune-dususle-basladi-haberi-936866",
+          "also_in": [
+            "Haber 7"
+          ]
+        },
+        {
+          "title": "Takasbank'tan kritik teminat kararı: 15 Aralık'ta devreye girecek",
+          "source": "Haber",
+          "link": "https://www.haber.com/ekonomi/takasbank-tan-kritik-teminat-karari-15-aralik-ta-devreye-girecek-36506",
+          "also_in": [
+            "CNBC-e"
+          ]
+        },
+        {
+          "title": "Borsa günü düşüşle kapadı",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/borsa/borsa-gunu-dususle-kapadi-11-aralik-2026-h43797",
+          "also_in": []
+        },
+        {
+          "title": "Jensen Huang'ın dönüşü Nvidia'ya yaramadı: 964 milyar dolarlık kayıp",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/sirket-haberleri/jensen-huangin-donusu-nvidiaya-yaramadi-964-milyar-dolarlik-kayip-h43814",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "ABD'de Cami Saldırıları ve Sosyal Olaylar",
+      "meta_category": "Diğer",
+      "summary": "ABD'nin çeşitli kentlerinde camilere yönelik silahlı saldırılar gerçekleşmesi, uluslararası kamuoyunda tepki ve endişe yarattı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "ABD'de İslami merkeze silahlı saldırı! Çok sayıda kişi vuruldu",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/abdde-islami-merkeze-silahli-saldiri-cok-sayida-kisi-vuruldu",
+          "also_in": [
+            "Independent Türkçe",
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "ABD'de camiye silahlı saldırı: 1 ölü, 1 yaralı",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/dunya/abdde-islami-merkeze-silahli-saldiri-haberi-937037",
+          "also_in": [
+            "Haber",
+            "Haberler"
+          ]
+        },
+        {
+          "title": "ABD'de cami saldırısında yeni gelişme! Saldırgan etkisiz hale getirildi, dehşet canlı yayınlandı!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/abdde-cami-saldirisinda-yeni-gelisme-saldirgan-etkisiz-hale-getirildi-dehset-canli-880112",
+          "also_in": []
+        },
+        {
+          "title": "ABD'de camiye saldırı! Milwaukee'deki olayda çok sayıda ölü ve yaralı var!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/abdde-camiye-saldiri-milwaukeedeki-olayda-cok-sayida-olu-ve-yarali-var-880102",
+          "also_in": []
+        },
+        {
+          "title": "ABD'nin Milwaukee kentinde camiye düzenlenen silahlı saldırıda 1 kişi öldü, 1 kişi yaralandı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/abdnin-milwaukee-kentinde-camiye-duzenlenen-silahli-saldirida-1-kisi-oldu-1-kisi-yaralandi/4156290",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Uluslararası Diplomasi: Suriye ve Somali Temasları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "TBMM Başkanı Numan Kurtulmuş'un Suriye temasları ve Somali'deki helikopter kazası sonrası Türkiye'nin diplomatik girişimleri öne çıktı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "TBMM Başkanı Kurtulmuş, Suriye Cumhurbaşkanı Şara ile görüştü!",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/tbmm-baskani-kurtulmus-suriye-cumhurbaskani-sara-ile-gorustu",
+          "also_in": [
+            "F5 Haber",
+            "Sözcü",
+            "Sözcü Gündem",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Somali'de askeri helikopter düştü: 13 ölü",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/dunya/somalide-askeri-helikopter-dustu-13-olu-haberi-937030",
+          "also_in": [
+            "En Son Haber",
+            "Haber 7",
+            "İşçi Haber",
+            "TGRT Haber"
+          ]
+        },
+        {
+          "title": "TBMM Başkanı Kurtulmuş, Suriye Devlet Başkanı Eş-Şara ile bir araya geldi",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/tbmm-baskani-kurtulmus-suriye-devlet-baskani-es-sara-ile-bir-araya-geldi-1047965.html",
+          "also_in": [
+            "Sabah"
+          ]
+        },
+        {
+          "title": "TBMM Başkanı Kurtulmuş, Şara ile görüştü",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/tbmm-baskani-kurtulmus-sara-ile-gorustu-3934338",
+          "also_in": [
+            "Halk TV"
+          ]
+        },
+        {
+          "title": "TBMM Başkanı Kurtulmuş, Suriye Cumhurbaşkanı Şara tarafından kabul edildi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/tbmm-baskani-kurtulmus-suriye-cumhurbaskani-sara-tarafindan-kabul-edildi/4156246",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Oyun Dünyasında Büyük Duyurular",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "The Game Awards 2026 kapsamında yeni oyunlar, fragmanlar ve devam yapımları tanıtılarak oyunseverleri heyecanlandırdı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "GTA 6, Game Awards tarihinde en çok ödül alan oyun oldu",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/gta-vi-game-awards-tarihinde-en-cok-odul-alan-oyun-oldu--214065",
+          "also_in": []
+        },
+        {
+          "title": "The Game Awards 2026 kazananları açıklandı: İşte yılın oyunu!",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/the-game-awards-2026-kazananlari-aciklandi-iste-yilin-oyunu--214056",
+          "also_in": []
+        },
+        {
+          "title": "The Game Awards 2026’da Duyurulan Bütün Oyunlar ve Fragmanlar",
+          "source": "Atarita",
+          "link": "https://www.atarita.com/the-game-awards-2026-duyurulan-butun-oyunlar/",
+          "also_in": []
+        },
+        {
+          "title": "The Game Awards 2026 Tüm Duyurular: Yeni Oyunlar, Fragmanlar ve Çıkış Tarihleri",
+          "source": "FRPNET",
+          "link": "https://frpnet.net/haberler/oyun-haberleri/the-game-awards-2026-tum-duyurular-yeni-oyunlar-fragmanlar",
+          "also_in": []
+        },
+        {
+          "title": "The Game Awards 2026: Tahmin edildiği gibi bir GTA VI gecesi",
+          "source": "Bant Mag",
+          "link": "https://bantmag.com/the-game-awards-2026-gta-vi/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Savunma Sanayii Projeleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin yerli savunma sanayii ürünlerinin teslimatları ve yeni iş birlikleri ile küresel savunma ihaleleri dikkat çekiyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "MKE’den Türk Ordusu’na E-ZPT teslimatı",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/mkeden-turk-ordusuna-e-zpt-teslimati",
+          "also_in": []
+        },
+        {
+          "title": "ROKETSAN ile Vietnamlı VIETTEL Group arasında iş birliği",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/roketsan-ile-vietnamli-viettel-group-arasinda-is-birligi",
+          "also_in": []
+        },
+        {
+          "title": "Burkina Faso’da Türk Savunma Sanayii Şovu: AKINCI’dan MAM-L’ye",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/burkina-fasoda-turk-savunma-sanayii-sovu-akincidan-mam-lye/",
+          "also_in": []
+        },
+        {
+          "title": "ASELSAN’ın KILIÇ sualtı aracı seri üretimde: Otonom deniz sistemleri neden önem kazanıyor?",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/aselsanin-kilic-sualti-araci-seri-uretimde-otonom-deniz-sistemleri-neden-onem-kazaniyor-273069",
+          "also_in": []
+        },
+        {
+          "title": "Düşman radarını kör edecek Türk teknolojisi: Mini keşif İHA’sı TOGAN-M",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/dusman-radarini-kor-edecek-boyutu-kucuk-etkisi-buyuk-turk-teknolojisi-273048",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kış Şartları ve Halk Sağlığı",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Kış mevsiminin gelmesiyle birlikte artan enfeksiyonlar, buzlanmaya bağlı kazalar ve sağlık tedbirlerine dair uyarılar öne çıkıyor.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Kar yağışı ve buzlanma düşmeye bağlı kırık riskini artırıyor",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/kar-yagisi-ve-buzlanma-dusmeye-bagli-kirik-riskini-artiriyor",
+          "also_in": []
+        },
+        {
+          "title": "Dr. Gözübüyük: 'Kış kapıyı çaldı, enfeksiyonlar arttı'",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/dr-gozubuyuk-kis-kapiyi-caldi-enfeksiyonlar-artti",
+          "also_in": []
+        },
+        {
+          "title": "Ağrı'da 112 ekipleri zorlu kış şartlarına hazır",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/agrida-112-ekipleri-zorlu-kis-sartlarina-hazir",
+          "also_in": []
+        },
+        {
+          "title": "Uzmanı uyardı: 'Kış aylarında bağışıklığı güçlü tutmanın yolu dengeli beslenmeden geçiyor'",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/uzmani-uyardi-kis-aylarinda-bagisikligi-guclu-tutmanin-yolu-dengeli-beslenmeden-geciyor",
+          "also_in": []
+        },
+        {
+          "title": "Uzmanı uyardı: 'İdrar şikayetlerini yaşa bağlamayın'",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/uzmani-uyardi-idrar-sikayetlerini-yasa-baglamayin",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "Metropolis (Grosz)",
+    "artist": "George Grosz",
+    "year": "1917",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "Museo Thyssen-Bornemisza, Madrid",
+    "description": "Siyasi hareketlilik, toplumsal kaos ve kentsel gerilimin iç içe geçtiği bu tablo, günümüzdeki politik çekişmelerin ve toplumsal huzursuzluğun görsel bir izdüşümü niteliğinde. Kalabalıkların içindeki yalnızlık ve endişe, bugünün derbi ve siyasi gündeminin yarattığı atmosferle örtüşüyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Metropolis_(Grosz)",
+    "wikipedia_extract": "Metropolis is an oil on canvas painting by the German artist George Grosz, executed in 1916–1917. It belongs to the collection of the Thyssen-Bornemisza Museum in Madrid.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/8/8d/George_Grosz_-_Metropolis_%281916-17%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/George_Grosz"
+  },
+  "music": {
+    "title": "Start Running",
+    "artists": "The Comet Is Coming",
+    "album": "Exploding In Slow Motion: The Complete Channel The Spirits Recordings 2013-2017CE",
+    "duration": "6:32",
+    "spotify_url": "https://open.spotify.com/track/0SnnUwrnKSyK6ewip5ldyU",
+    "spotify_id": "0SnnUwrnKSyK6ewip5ldyU",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273d14ba339146d479c21eab181",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/0SnnUwrnKSyK6ewip5ldyU\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Modern yaşamın labirentinde, dijital verilerin gölgesi ve siber dünyanın tekinsiz sessizliği altında, insanlık kendi yarattığı karmaşanın içinde tedirgin bir nefes alış verişi yaşıyor. George Grosz’un Metropolis tablosundaki o keskin, parçalanmış ve mekanikleşmiş kent silüeti, bugün siyasi gerilimlerin ve kontrolsüz yapay zekanın hüküm sürdüğü belirsiz atmosferimizle sarsıcı bir biçimde örtüşüyor. The Comet Is Coming’in Start Running parçası, bu kaotik şehirleşmenin üzerine inşa edilen endişeyi sonik bir dışavurumla tamamlayarak, yarınsız bir geleceğe doğru koşan ruhumuzun huzursuz ritmini yakalıyor. Spor meydanlarının kolektif heyecanı ile diplomatik koridorların soğuk hesapları arasında sıkışan birey, artık kendi kurguladığı bu devasa makinenin dişlileri arasında kayboluyor. Bu seçki, teknolojinin parıltılı vaatleri ile siber güvenlik endişelerinin yarattığı toz duman arasında, insanın kendi gerçekliğine tutunma çabasını sanatsal bir yankı olarak önümüze seriyor."
+}
