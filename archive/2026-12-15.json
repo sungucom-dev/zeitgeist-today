@@ -1,0 +1,517 @@
+{
+  "date": "2026-12-15",
+  "date_human": "15 December 2026",
+  "generated_at": "2026-12-15T01:31:14.371900+00:00",
+  "stats": {
+    "feeds_collected": 288,
+    "news_total": 4948,
+    "news_analyzed": 623,
+    "clusters": 10
+  },
+  "mood": {
+    "description": "Türkiye ve dünya gündeminin G20 zirvesi ve dış politika gelişmeleriyle hareketlendiği, teknolojik devrimlerin ve kayıpların hüzünle birleştiği yoğun bir gün.",
+    "dominant_emotion": "Yoğun",
+    "key_themes": [
+      "G20 Zirvesi ve Küresel Diplomasi",
+      "Yapay Zeka ve Teknolojik Atılımlar",
+      "İş Dünyası Kayıpları",
+      "Süper Lig ve Transfer Gündemi",
+      "Ekonomik Reformlar ve Asgari Ücret"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-15",
+        "code": 45,
+        "temp_max": 12.4,
+        "temp_min": -0.3
+      },
+      {
+        "date": "2026-12-16",
+        "code": 1,
+        "temp_max": 11.2,
+        "temp_min": 1.8
+      },
+      {
+        "date": "2026-12-17",
+        "code": 0,
+        "temp_max": 13.8,
+        "temp_min": 0.2
+      },
+      {
+        "date": "2026-12-18",
+        "code": 45,
+        "temp_max": 15.9,
+        "temp_min": 3.2
+      },
+      {
+        "date": "2026-12-19",
+        "code": 3,
+        "temp_max": 16.9,
+        "temp_min": 3.3
+      },
+      {
+        "date": "2026-12-20",
+        "code": 3,
+        "temp_max": 17.0,
+        "temp_min": 12.3
+      },
+      {
+        "date": "2026-12-21",
+        "code": 3,
+        "temp_max": 17.2,
+        "temp_min": 12.1
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "G20 Zirvesi ve Erdoğan-Trump Görüşmesi",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "G20 Liderler Zirvesi'nde Cumhurbaşkanı Erdoğan ve ABD Başkanı Trump'ın F-35 ve S-400 konularını ele aldığı kritik bir görüşme gerçekleşti.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "İletişim Başkanlığından Cumhurbaşkanı Erdoğan ile ABD Başkanı Trump'ın görüşmesine ilişkin açıklama",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskanligindan-cumhurbaskani-erdogan-ile-abd-baskani-trumpin-gorusmesine-iliskin-aciklama/4159191",
+          "also_in": [
+            "Yeni Şafak"
+          ]
+        },
+        {
+          "title": "Cumhurbaşkanı Erdoğan, ABD Başkanı Trump ile görüştü!",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/cumhurbaskani-erdogan-abd-baskani-trump-ile-gorustu-5",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Dünyanın gözü G20 Zirvesi'nde! Cumhurbaşkanı Erdoğan ile Trump görüşmesi sona erdi: F-35 konusunda anlaştık diyebiliriz",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/miami-g-20-zirvesi-14-aralik-2026-p389609",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "ABD Başkanı Trump: Türkiye ile F-35 konusunda bir anlaşmaya vardık diyebiliriz",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/abd-baskani-trump-turkiye-ile-f-35-konusunda-bir-anlasmaya-vardik-diyebiliriz/4159045",
+          "also_in": []
+        },
+        {
+          "title": "Miami'de Başkan Erdoğan - Trump zirvesi! Görüşme sona erdi \"Türkiye ile F-35'te anlaştık\"",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/15/g20-liderler-zirvesinde-baskan-erdogan-trump-gorusmesi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İş Dünyasının Acı Kaybı: Abdullah Kiğılı",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Türk iş dünyasının önde gelen isimlerinden Abdullah Kiğılı'nın vefatı geniş yankı uyandırdı ve iş dünyası tarafından büyük bir üzüntüyle karşılandı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Ünlü İş İnsanı Abdullah Kiğılı Hayatını Kaybetti",
+          "source": "Onedio",
+          "link": "https://onedio.com/haber/abdullah-kigili-hayatini-kaybetti-1402554",
+          "also_in": [
+            "Serbestiyet",
+            "Yurt Gazetesi"
+          ]
+        },
+        {
+          "title": "Abdullah Kiğılı son yolculuğuna uğurlandı",
+          "source": "AjansSpor",
+          "link": "https://ajansspor.com/haber/abdullah-kigili-son-yolculuguna-ugurlandi-740735",
+          "also_in": [
+            "Haberet",
+            "Türkiye Gazetesi",
+            "TRT Haber",
+            "CNBC-e"
+          ]
+        },
+        {
+          "title": "İş insanı Abdullah Kiğılı hayatını kaybetti",
+          "source": "Artı Gerçek",
+          "link": "https://artigercek.com/yasam/is-insani-abdullah-kigili-hayatini-kaybetti-353793h",
+          "also_in": [
+            "Hürriyet",
+            "BHA",
+            "Korkusuz",
+            "Sputnik",
+            "Tele1"
+          ]
+        },
+        {
+          "title": "İş insanı Abdullah Kiğılı son yolculuğuna uğurlandı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/14/is-insani-abdullah-kigili-hayatini-kaybetti",
+          "also_in": [
+            "Haber 3",
+            "Habertürk",
+            "Dokuz8 Haber",
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "Abdullah Kiğılı'ya Veda: Bir Marka Değil, Güven, Dostluk ve Değerler Mirası Bıraktı",
+          "source": "İşin Detayı İş Dünyası",
+          "link": "https://www.isindetayi.com/abdullah-kigiliya-veda-bir-marka-degil-guven-dostluk-ve-degerler-mirasi-birakti",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka Teknolojilerinde Devrimsel Gelişmeler",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "OpenAI'ın Skydive özelliği, yeni yapay zeka modelleri ve siber güvenlik alanındaki gelişmeler teknoloji dünyasını şekillendiriyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "ChatGPT, bilgisayarı insanlardan hızlı kullanacak: Devrimsel Skydive özelliği tanıtıldı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/chatgpt-bilgisayari-insanlardan-hizli-kullanacak-skydive--214199",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "GameAnything adlı yapay zekâ, istediğiniz her konuda oyun üretebiliyor",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/yapay-zeka-istediginiz-oyunu-sizin-icin-gelistirip-test-ediyor--214174",
+          "also_in": [
+            "Haber"
+          ]
+        },
+        {
+          "title": "HappyWan (Wan 4.0), AI ile video üretiminde çıtayı yükseltti: Tek seferde 45 saniye",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/happywan-wan-4-0-ai-ile-video-uretiminde-citayi-yukseltti--214180",
+          "also_in": []
+        },
+        {
+          "title": "ChatGPT artık Mac’i sesle kullanıyor: OpenAI’ın Skydive özelliği nasıl çalışıyor?",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/chatgpt-artik-maci-sesle-kullaniyor-openaiin-skydive-ozelligi-nasil-calisiyor/",
+          "also_in": []
+        },
+        {
+          "title": "Anthropic CEO’su Amodei: Yapay zeka insan hızında ilerlemeli",
+          "source": "10Haber",
+          "link": "https://10haber.net/bilim-teknoloji/anthropic-ceosu-amodei-yapay-zeka-insan-hizinda-ilerlemeli-764444/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Ekonomik Göstergeler ve Asgari Ücret Süreci",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Asgari ücret belirleme süreci devam ederken, borsa verileri ve küresel ekonomik beklentiler dikkatle takip ediliyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Asgari ücrette ikinci toplantı bugün: İşte masadaki senaryolar",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/asgari-ucrette-ikinci-toplanti-bugun-iste-masadaki-senaryolar-p389660",
+          "also_in": [
+            "Sözcü Ekonomi"
+          ]
+        },
+        {
+          "title": "Veriler masaya yatırılacak! Asgari ücrette ikinci randevu bugün",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/veriler-masaya-yatirilacak-asgari-ucrette-ikinci-randevu-bugun-1835843",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "Bakanlık duyurdu: Asgari ücret maratonunda kritik toplantı yarın yapılacak",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/bakanlik-duyurdu-asgari-ucret-maratonunda-kritik-toplanti-yarin-yapilacak-h44016",
+          "also_in": []
+        },
+        {
+          "title": "Borsa günü yükselişle kapadı",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-14-aralik-2026-h43950",
+          "also_in": []
+        },
+        {
+          "title": "Emekli aylıklarında ilave iyileştirmede sona doğru: İşte önerilen formüller",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/emekli-ayliklarinda-ilave-iyilestirmede-sona-dogru-iste-onerilen-formuller-g43905",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Süper Lig'de Beşiktaş Galibiyeti ve Transfer Hareketliliği",
+      "meta_category": "Spor",
+      "summary": "Beşiktaş'ın Gaziantep deplasmanındaki galibiyeti ve ligdeki transfer dedikoduları spor gündeminin merkezinde yer alıyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Süper yedek Oh 4 dakikada işi değiştirdi: Beşiktaş Gaziantep'te 3 puanı kaptı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-gaziantep-fk-besiktas-canli-anlatim-434796",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Beşiktaş derin bir \"Oh\" çekti!",
+          "source": "Duhuliye",
+          "link": "https://www.duhuliye.com/futbol/besiktas-derin-bir-oh-cekti-64072",
+          "also_in": [
+            "Habertürk"
+          ]
+        },
+        {
+          "title": "Beşiktaş deplasmanda Gaziantep FK'yı 3 golle mağlup etti! Kartal 70'ten sonra 'Oh' dedi",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/besiktas/2026/12/14/besiktas-deplasmanda-gaziantep-fkyi-3-golle-maglup-etti-kartal-70ten-sonra-oh-dedi",
+          "also_in": []
+        },
+        {
+          "title": "Beşiktaş'ın stoper listesinde sürpriz isim: Federico Gatti",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/besiktas/2026/12/14/besiktasin-stoper-listesinde-surpriz-isim-federico-gatti",
+          "also_in": []
+        },
+        {
+          "title": "Demir eli Oh büktü",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/spor/demir-eli-oh-buktu/haber-1722454",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Rusya-Ukrayna Savaşında Ateşkes Arayışları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Rusya ve Ukrayna arasında ateşkes ihtimalleri ve diplomasi trafiği yoğunlaşırken, uluslararası toplumdan çağrılar yükseliyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Rusya ve Ukrayna 3 günlük ateşkes için anlaştı",
+          "source": "CNN Türk",
+          "link": "https://www.cnnturk.com/video/dunya/rusya-ve-ukrayna-3-gunluk-ateskes-icin-anlasti-3506998",
+          "also_in": [
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "Putin’den G20 Zirvesi’nde nükleer savaş mesajı: Kazananı olmaz",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/putinden-g20-zirvesinde-nukleer-savas-mesaji-kazanani-olmaz-2472114h.htm",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Rusya'dan Ukrayna'da ateşkes kararı! Tarih verildi",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/dunya/rusyadan-ukrayna-karari-ateskes-icin-tarih-verildi-1835763",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "Zelenskiy, Noel ve yılbaşı tatillerinde Ukrayna'da ateşkes için hazır olduklarını bildirdi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/zelenskiy-noel-ve-yilbasi-tatillerinde-ukraynada-ateskes-icin-hazir-olduklarini-bildirdi-/4159135",
+          "also_in": []
+        },
+        {
+          "title": "İtalya Başbakanı Meloni, Rusya'yı \"kalıcı ateşkesi kabul etmeye ve masaya oturmaya\" çağırdı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/italya-basbakani-meloni-rusyayi-kalici-ateskesi-kabul-etmeye-ve-masaya-oturmaya-cagirdi/4158912",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yılbaşı Öncesi Operasyonlar: Sahte İçki ve Güvenlik",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Yılbaşı öncesinde 29 ilde düzenlenen operasyonlarla çok miktarda kaçak içki ele geçirildi ve güvenlik önlemleri artırıldı.",
+      "importance": 6,
+      "story_count": 3,
+      "stories": [
+        {
+          "title": "29 ilde sahte içki operasyonu",
+          "source": "CNN Türk",
+          "link": "https://www.cnnturk.com/video/turkiye/29-ilde-sahte-icki-operasyonu-3506984",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "29 ilde yılbaşı katliamı önlendi: 46,6 bin litre kaçak içki bulundu",
+          "source": "10Haber",
+          "link": "https://10haber.net/gundem/29-ilde-yilbasi-katliami-onlendi-466-bin-litre-kacak-icki-bulundu-764465/",
+          "also_in": []
+        },
+        {
+          "title": "Yılbaşı öncesi 29 ilde sahte içki operasyonu",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/yilbasi-oncesi-29-ilde-sahte-icki-operasyonu/968265",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Teknoloji Devi Boeing'de İşten Çıkarmalar",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Havacılık sektöründeki küçülme kapsamında Boeing'in Washington'da yüzlerce çalışanını işten çıkaracağı açıklandı.",
+      "importance": 6,
+      "story_count": 3,
+      "stories": [
+        {
+          "title": "Boeing, Washington eyaletinde 835 kişiyi işten çıkaracak",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/boeing-washington-eyaletinde-835-kisiyi-isten-cikaracak/4159017",
+          "also_in": [
+            "En Son Haber",
+            "Evrensel"
+          ]
+        },
+        {
+          "title": "Dev uçak üreticisi yeni yılda yüzlerce kişiyi işten çıkaracak",
+          "source": "Halk TV",
+          "link": "https://halktv.com.tr/dunya/dev-ucak-ureticisi-yeni-yilda-yuzlerce-kisiyi-isten-cikaracak-1064607h",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Havacılık devinde küçülme: Boeing 835 çalışanını işten çıkaracak",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/havacilik-devinde-kuculme-boeing-835-calisanini-isten-cikaracak/290738",
+          "also_in": [
+            "CNBC-e"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Yeni Nesil Sinema ve Dizi Uyarlamaları",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Yüzüklerin Efendisi: Gollum fragmanı ve çeşitli platformlardaki yeni dizi uyarlamaları izleyicilerle buluştu.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Orta Dünya’ya Dönüş Başladı: \"The Lord of the Rings: The Hunt for Gollum\"un İlk Fragmanı Yayınlandı!",
+          "source": "Beyaz Perde",
+          "link": "https://www.beyazperde.com/haberler/filmler/haberler-1000237205/",
+          "also_in": []
+        },
+        {
+          "title": "Netflix’in Yeni Philip K. Dick Uyarlaması \"The Future Is Ours\", \"Dune\"un En Karanlık Uyarısıyla Yola Çıkıyor!",
+          "source": "Beyaz Perde",
+          "link": "https://www.beyazperde.com/haberler/diziler/haberler-1000237061/",
+          "also_in": []
+        },
+        {
+          "title": "HBO’nun \"Harry Potter\" Dizisi Film Serisinin Bile Ötesine Geçti: 330 Çocuk İçin Gerçek Bir Okul",
+          "source": "Beyaz Perde",
+          "link": "https://www.beyazperde.com/haberler/diziler/haberler-1000237058/",
+          "also_in": []
+        },
+        {
+          "title": "The Lord of the Rings: The Hunt for Gollum İlk Fragmanı Yayınlandı",
+          "source": "FRPNET",
+          "link": "https://frpnet.net/haberler/sinema-haberleri/the-hunt-for-gollum-ilk-fragman-andy-serkis-gandalf-aragorn",
+          "also_in": []
+        },
+        {
+          "title": "The Lord of the Rings: The Hunt for Gollum Fragmanı Yayınlandı",
+          "source": "Merlin'in Kazanı",
+          "link": "https://www.merlininkazani.com/the-lord-of-the-rings-the-hunt-for-gollum-fragmani-yayinlandi-sinema-265080",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Sağlıkta Yenilikler ve Uyarılar",
+      "meta_category": "Sağlık",
+      "summary": "Kanser taramaları, robotik cerrahi uygulamaları ve kış aylarında sağlık risklerine dair uzman uyarıları öne çıkıyor.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Uzmanından uyarı: 'Obezite hem kadında hem erkekte gebelik şansını azaltıyor'",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/uzmanindan-uyari-obezite-hem-kadinda-hem-erkekte-gebelik-sansini-azaltiyor",
+          "also_in": []
+        },
+        {
+          "title": "Düzce'de kanser taraması çağrısı",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/duzcede-kanser-taramasi-cagrisi",
+          "also_in": []
+        },
+        {
+          "title": "Fluoresan teknikle beyin tümöründe gizli kalan kırıntılar bile artık ışıldıyor",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/fluoresan-teknikle-beyin-tumorunde-gizli-kalan-kirintilar-bile-artik-isildiyor",
+          "also_in": []
+        },
+        {
+          "title": "İyileştim derken yeniden hastalanıyorsanız dikkat",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/iyilestim-derken-yeniden-hastalaniyorsaniz-dikkat",
+          "also_in": []
+        },
+        {
+          "title": "Soğuk hava cildi vuruyor: Egzama ve kurdeşen riski artıyor",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/soguk-hava-cildi-vuruyor-egzama-ve-kurdesen-riski-artiyor",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Last Supper (Leonardo)",
+    "artist": "Leonardo da Vinci",
+    "year": "1495-1498",
+    "form": "resim",
+    "medium": "Tempera on gesso, pitch and mastic",
+    "location": "Santa Maria delle Grazie, Milan",
+    "description": "Liderler arasındaki kritik müzakereleri ve masadaki yoğun atmosferi, tarihin en ikonik toplu karar alma anı üzerinden bir metafor olarak sunuyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)",
+    "wikipedia_extract": "The Last Supper is a mural painting by the Italian High Renaissance artist Leonardo da Vinci, dated to c. 1495–1498, housed in the refectory of the Convent of Santa Maria delle Grazie in Milan, Italy. The painting represents the scene of the Last Supper of Jesus with the Twelve Apostles, as it is told in the Gospel of John – specifically the moment after Jesus announces that one of his apostles will betray him. Its handling of space, mastery of perspective, treatment of motion and complex display of human emotion has made it one of the Western world's most recognizable paintings and among Leonardo's most celebrated works. Some commentators consider it pivotal in inaugurating the transition into what is now termed the High Renaissance.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg/3840px-The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci"
+  },
+  "music": {
+    "title": "The Rip",
+    "artists": "Portishead",
+    "album": "Third",
+    "duration": "4:30",
+    "spotify_url": "https://open.spotify.com/track/5KX2DSPC6aCA0pdDidTmBC",
+    "spotify_id": "5KX2DSPC6aCA0pdDidTmBC",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b2732529c50c11cb07f6f9e3ab29",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/5KX2DSPC6aCA0pdDidTmBC\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Küresel diplomasinin koridorlarında yankılanan G20 zirvesi ve teknolojik devrimlerin yarattığı belirsizlik, bugün insanlığı Leonardo’nun Son Akşam Yemeği tablosundaki o tekinsiz sessizliğe sürüklüyor. İsa’nın sofrasındaki ifşa anının gerilimi, modern dünyanın ekonomik reformlar ve kayıplar arasında sıkışmış kırılganlığıyla iç içe geçiyor; sanki masadaki her bir figür, yapay zekanın soğuk ışığında kendi kaderini yeniden yazıyor. Portishead’in The Rip parçası, bu tablonun zamansız melankolisiyle birleşerek, büyük değişimlerin eşiğinde savrulan ruhlarımıza distopik bir ağıt yakıyor. Transferlerin ve rakamların gürültüsü dindiğinde, geriye sadece insanlığın tarih boyunca taşıdığı o ortak hüzün ve yaklaşan büyük kırılmanın ağırlığı kalıyor. Sanatın kutsal sofrasından yükselen bu ses, değişen dünyanın hem en görkemli tanığı hem de son vedası gibi yankılanıyor."
+}
