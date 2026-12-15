@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-14",
+  "date_human": "14 December 2026",
+  "generated_at": "2026-12-15T16:16:30.358435+00:00",
+  "stats": {
+    "feeds_collected": 290,
+    "news_total": 5026,
+    "news_analyzed": 616,
+    "clusters": 6
+  },
+  "mood": {
+    "description": "Türkiye'nin uluslararası arenada stratejik kazanımlar elde ettiği, teknolojik atılımların ve savunma sanayi diplomasisinin öne çıktığı, hareketli ve beklenti dolu bir gün.",
+    "dominant_emotion": "Beklenti",
+    "key_themes": [
+      "F-35 ve savunma iş birliği diplomasisi",
+      "Yasa dışı bahis ve siber suç operasyonları",
+      "Yapay zeka ve oyun dünyasındaki devrimsel gelişmeler",
+      "Ekonomik dengeler ve asgari ücret beklentileri"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-15",
+        "code": 45,
+        "temp_max": 12.1,
+        "temp_min": -0.3
+      },
+      {
+        "date": "2026-12-16",
+        "code": 1,
+        "temp_max": 11.6,
+        "temp_min": 1.0
+      },
+      {
+        "date": "2026-12-17",
+        "code": 0,
+        "temp_max": 13.7,
+        "temp_min": 0.0
+      },
+      {
+        "date": "2026-12-18",
+        "code": 3,
+        "temp_max": 16.3,
+        "temp_min": 4.1
+      },
+      {
+        "date": "2026-12-19",
+        "code": 3,
+        "temp_max": 17.0,
+        "temp_min": 4.5
+      },
+      {
+        "date": "2026-12-20",
+        "code": 3,
+        "temp_max": 18.0,
+        "temp_min": 12.0
+      },
+      {
+        "date": "2026-12-21",
+        "code": 2,
+        "temp_max": 18.6,
+        "temp_min": 14.1
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Türkiye ve ABD Arasında F-35 ve F-16 Diplomasisi",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Cumhurbaşkanı Erdoğan ve Başkan Trump arasındaki temaslar neticesinde, Türkiye'nin F-35 ve F-16 savaş uçaklarının teslimat sürecinin hızlandırılması konusunda anlaşmaya varıldı.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Trump'tan F-35 açıklaması: Türkiye ile anlaşmaya vardık diyebiliriz",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/trump-acikladi-turkiye-s-400-lerden-vazgeciyor-f-35-ler-geliyor--214207",
+          "also_in": []
+        },
+        {
+          "title": "Trump, Türkiye'ye F-35 ve F-16 savaş uçaklarının \"hızlı bir şekilde\" teslim edileceğini söyledi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/trump-turkiyeye-f-35-ve-f-16-savas-ucaklarinin-hizli-bir-sekilde-teslim-edilecegini-soyledi/4160145",
+          "also_in": [
+            "Haberler"
+          ]
+        },
+        {
+          "title": "Erdoğan'dan Miami'de kritik görüşmeler: Trump ve Ford CEO'suyla bir araya geldi",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/erdogan-dan-miami-de-kritik-gorusmeler-trump-ve-ford-ceo-suyla-bir-araya-geldi-p389860",
+          "also_in": [
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Trump'tan Türkiye'ye F-16 ve F-35 mesajı! \"En kısa sürede teslim edeceğiz\"",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/15/trumptan-turkiyeye-f-16-ve-f-35-mesaji-en-kisa-surede-teslim-edecegiz",
+          "also_in": []
+        },
+        {
+          "title": "Trump: Türkiye'ye F-35 satışı konusunda anlaşmaya vardık",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/trump-turkiye-ye-f-35-satisi-konusunda-anlasmaya-vardik-3797695",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yasa Dışı Bahis ve Suç Örgütlerine Büyük Operasyon",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Türkiye genelinde 66 ilde eş zamanlı düzenlenen yasa dışı bahis ve suç örgütü operasyonlarında 1000'den fazla kişi gözaltına alındı, milyarlarca liralık işlem hacmi tespit edildi.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Adalet Bakanı Akın Gürlek duyurdu! 66 ilde yasa dışı bahis operasyonu",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/haberler/2026/12/15/adalet-bakani-akin-gurlek-duyurdu-66-ilde-yasa-disi-bahis-operasyonu",
+          "also_in": []
+        },
+        {
+          "title": "İstanbul merkezli 12 ilde yasa dışı bahis operasyonu: 9 tutuklama",
+          "source": "Haber 7",
+          "link": "https://www.haber7.com/guncel/haber/3685128-istanbul-merkezli-12-ilde-yasa-disi-bahis-operasyonu-9-tutuklama",
+          "also_in": [
+            "Karar",
+            "Yeni Şafak"
+          ]
+        },
+        {
+          "title": "66 ilde yasa dışı bahis ağına darbe: 77 milyar 200 milyon TL işlem hacmi tespit edildi!",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/gundem/66-ilde-yasa-disi-bahis-agina-darbe-77-milyar-200-milyon-tl-islem-hacmi-tespit-edildi-111962",
+          "also_in": [
+            "Yeni Şafak"
+          ]
+        },
+        {
+          "title": "Yasa dışı bahse büyük darbe! 66 ilde 1012 şüpheli yakalandı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/15/yasa-disi-bahse-buyuk-darbe-66-ilde-1012-supheli-yakalandi",
+          "also_in": []
+        },
+        {
+          "title": "İstanbul'da yasa dışı bahis operasyonu: 138 şüpheli gözaltına alındı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/15/istanbulda-yasa-disi-bahis-operasyonunda-138-gozalti",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka Destekli Teknoloji ve Oyun Devrimi",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Yapay zekanın oyun geliştirme süreçlerini hızlandırması, yeni nesil işlemciler ve Apple/Samsung'un yapay zeka entegreli güncellemeleri teknoloji dünyasına damgasını vurdu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "ChatGPT, bilgisayarı insanlardan hızlı kullanacak: Devrimsel Skydive özelliği tanıtıldı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/chatgpt-bilgisayari-insanlardan-hizli-kullanacak-skydive--214199",
+          "also_in": []
+        },
+        {
+          "title": "Epic Games COO’su: Yapay zekâ GTA 6 benzeri oyunu birkaç ayda yapabilir",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/epic-games-coosu-yapay-zeka-gta-6-benzeri-oyunu-birkac-ayda-yapabilir/",
+          "also_in": []
+        },
+        {
+          "title": "Epic Games Yöneticisi: Yapay Zekâ GTA 6 Gibi Bir Oyunu Birkaç Ayda Yapabilir",
+          "source": "Atarita",
+          "link": "https://www.atarita.com/epic-games-coo-yapay-zeka-gta-6/",
+          "also_in": []
+        },
+        {
+          "title": "GPT-6.3 Astra İki Komutla 45 Dakikada Korku Oyunu Yaptı: Hollow Wake",
+          "source": "Merlin'in Kazanı",
+          "link": "https://www.merlininkazani.com/gpt-6-3-astra-iki-komutla-45-dakikada-korku-oyunu-yapti-hollow-wake-haber-265095",
+          "also_in": []
+        },
+        {
+          "title": "Epic Games'e Göre Yapay Zekayla GTA 6 Ölçeğinde Oyun Yapılabilir",
+          "source": "Merlin'in Kazanı",
+          "link": "https://www.merlininkazani.com/epic-games-e-gore-yapay-zekayla-gta-6-olceginde-oyun-yapilabilir-haber-265094",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Ekonomik Göstergeler ve Asgari Ücret Süreci",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Asgari ücret belirleme çalışmaları devam ederken, borsa verileri, enflasyon beklentileri ve Türkiye'nin savunma sanayi yatırımları ekonominin ana gündem maddeleri oldu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Asgari ücrette ikinci toplantı sona erdi",
+          "source": "BHA",
+          "link": "https://www.bha.net.tr/gundem-ekonomi/asgari-ucrette-ikinci-toplanti-sona-erdi/471719",
+          "also_in": [
+            "KRT TV",
+            "Tele1",
+            "Bloomberg HT",
+            "Sözcü Ekonomi"
+          ]
+        },
+        {
+          "title": "ABD'de üretici enflasyonu beklentilerin altında kaldı",
+          "source": "Dünya",
+          "link": "https://www.dunya.com/ekonomi/abdde-uretici-enflasyonu-beklentilerin-altinda-kaldi-haberi-851084",
+          "also_in": [
+            "Karar"
+          ]
+        },
+        {
+          "title": "DİSK Genel Başkanı Çerkezoğlu: Asgari ücret yoksulluk sınırının yarısından az olamaz",
+          "source": "Dokuz8 Haber",
+          "link": "https://dokuz8haber.net/disk-genel-baskani-cerkezoglu-asgari-ucret-yoksulluk-sinirinin-yarisindan-az-olamaz",
+          "also_in": [
+            "Karar"
+          ]
+        },
+        {
+          "title": "Asgari ücrette ikinci toplantı sona erdi! AK Parti kulislerinde konuşulan zam oranı belli oldu",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/ekonomi/asgari-ucrette-ikinci-toplanti-sona-erdi-ak-parti-kulislerinde-konusulan-zam-oran-880537",
+          "also_in": []
+        },
+        {
+          "title": "Erdoğan: Türkiye ekonomisi 25 çeyrektir büyümesini sürdürüyor",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/erdogan-turkiye-ekonomisi-25-ceyrektir-buyumesini-surduruyor-3797687",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Turkuvaz Medya Spor Zirvesi ve Transfer Gündemi",
+      "meta_category": "Spor",
+      "summary": "Spor dünyasının önde gelen isimleri Turkuvaz Medya Spor Zirvesi'nde buluşurken, Galatasaray'da Osimhen'in geleceği ve Fenerbahçe'nin transfer hedefleri gündem oldu.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Ve Dursun Özbek, Victor Osimhen'i resmen açıkladı",
+          "source": "NTV Spor Futbol",
+          "link": "https://www.ntvspor.net/futbol/galeri-ve-dursun-ozbek-victor-osimheni-resmen-acikladi-434834",
+          "also_in": [
+            "NTV Spor Anasayfa"
+          ]
+        },
+        {
+          "title": "Osimhen transfer olacak mı? Turkuvaz Medya Spor Zirvesi'nde açıkladı!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/galatasaray/2026/12/15/osimhen-transfer-olacak-mi-turkuvaz-medya-spor-zirvesinde-acikladi",
+          "also_in": []
+        },
+        {
+          "title": "Adalı'dan Vlahovic iddialarına yanıt! Dursun Özbek Turkuvaz Medya Spor Zirvesi'nde duyurdu",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/besiktas/2026/12/15/adalidan-vlahovic-iddialarina-yanit-dursun-ozbek-turkuvaz-medya-spor-zirvesinde-duyurdu",
+          "also_in": []
+        },
+        {
+          "title": "Türk sporunun nabzı Turkuvaz Medya Spor Zirvesi'nde attı! Fotomaç Yılın En İyileri Ödülleri sahiplerini buldu",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/haberler/2026/12/15/turk-sporunun-nabzi-turkuvaz-medya-spor-zirvesinde-atti-fotomac-yilin-en-iyileri-odulleri-sahiplerini-buldu",
+          "also_in": []
+        },
+        {
+          "title": "Turkuvaz Medya Spor Zirvesi'nde ödüller sahiplerini buldu",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/spor/turkuvaz-medya-spor-zirvesinde-oduller-sahiplerini-buldu/4160026",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kültür, Sanat ve Edebiyat Dünyasından Yansımalar",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Film festivalleri, edebiyat soruşturmaları ve kültürel mirasın korunması üzerine etkinlikler, Türkiye'nin sanat takvimini şekillendirdi.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Sanat mirası iki kıtada yaşatılacak: Türkiye'nin fikir insanları Süheyl Ünver için Medipol'de buluştu",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/sanat-mirasi-iki-kitada-yasatilacak-turkiyenin-fikir-insanlari-suheyl-unver-icin-medipolde-bulustu",
+          "also_in": [
+            "dikGAZETE"
+          ]
+        },
+        {
+          "title": "Malatya Kültür Merkezi'nin açılışını yapan Bakan Ersoy: '3 yılda yaraları sardık şehirleri inşa ettik'",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/malatya-kultur-merkezinin-acilisini-yapan-bakan-ersoy-3-yilda-yaralari-sardik-sehirleri-insa-ettik",
+          "also_in": []
+        },
+        {
+          "title": "2026 Yılı Edebiyat Soruşturması | Şeyda Başer Eroğlu",
+          "source": "Edebiyat Haber",
+          "link": "https://www.edebiyathaber.net/2026-yili-edebiyat-sorusturmasi-seyda-baser-eroglu/",
+          "also_in": []
+        },
+        {
+          "title": "THTM Edebiyat İnisiyatifi Sevgi Soysal’ı anıyor",
+          "source": "Edebiyat Haber",
+          "link": "https://www.edebiyathaber.net/thtm-edebiyat-inisiyatifi-sevgi-soysali-aniyor/",
+          "also_in": []
+        },
+        {
+          "title": "Konya'da \"Hazreti Mevlana'dan Menkıbeler, Minyatür Sergisi\" sanatseverlerle buluştu",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/kultur/konyada-hazreti-mevlanadan-menkibeler-minyatur-sergisi-sanatseverlerle-bulustu/4159979",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Lovers (Magritte)",
+    "artist": "René Magritte",
+    "year": "1928",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "Museum of Modern Art, New York",
+    "description": "Yüzlerin kapalı olması, uluslararası diplomasi ve savunma sanayi müzakerelerinin arkasında yatan gizemli beklentiyi ve stratejik perdenin ardındaki gerçekleri simgeliyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Lovers_(Magritte)",
+    "wikipedia_extract": "The Lovers is a surrealist painting by René Magritte, made in Paris in 1928. It is the first in a series of four variations, depicting two people kissing passionately with each of their faces covered in a white cloth. The barrier of fabric transforms an act of passion, such as a kiss, into an act of frustration, representing the lovers who cannot be together. Currently, it is located in the MoMA of New York City, as a part of Richard S. Zeisler's collection.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/59/Ren%C3%A9_Magritte_-_The_Lovers_%28Les_Amants%29_1928.jpg/3840px-Ren%C3%A9_Magritte_-_The_Lovers_%28Les_Amants%29_1928.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Magritte"
+  },
+  "music": {
+    "title": "The Model - 2009 Remaster",
+    "artists": "Kraftwerk",
+    "album": "The Man-Machine (2009 Remaster)",
+    "duration": "3:40",
+    "spotify_url": "https://open.spotify.com/track/1FL9DHDSED6lxNMDJUJQvB",
+    "spotify_id": "1FL9DHDSED6lxNMDJUJQvB",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273e4c3295cd6464ed5bc0f6c2c",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/1FL9DHDSED6lxNMDJUJQvB\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Bugünün ruhu, stratejik hamlelerin ve dijital dönüşümün yarattığı o tekinsiz beklentiyle, tıpkı Magritte’in örtülü figürleri gibi yüzünü gizleyen bir geleceğe bakıyor. Kraftwerk’in mekanik ritmi, siber dünyanın soğuk kesinliğiyle birleşerek, teknoloji ve diplomasinin birbirine dolanan karmaşık ağlarını modern bir tınıyla yansıtıyor. Savunma sanayindeki büyük atılımlar ve ekonomik dengelerin yarattığı o bitmek bilmez bekleyiş, The Lovers II eserindeki kumaşın arkasında saklı kalan tutku gibi, hem yakın hem de ulaşılamaz bir gerilimi temsil ediyor. Bir yanda insan doğasının karmaşası, diğer yanda dijitalleşen dünyanın kusursuz ve soğuk yüzü, bugün bizleri bir arada tutan o belirsiz ama kararlı geleceği inşa ediyor. Bu atmosferde hem bir mahremiyetin perdelenmesine hem de yeni bir çağın mekanik uyanışına tanıklık ediyoruz."
+}
