@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-13",
+  "date_human": "13 December 2026",
+  "generated_at": "2026-12-15T16:14:44.876956+00:00",
+  "stats": {
+    "feeds_collected": 289,
+    "news_total": 5037,
+    "news_analyzed": 616,
+    "clusters": 8
+  },
+  "mood": {
+    "description": "Türkiye'nin diplomatik başarılar ve savunma sanayii atılımlarıyla hareketlendiği, teknolojik gelişmelerin ve popüler kültürün heyecanla takip edildiği, ancak ekonomik belirsizliklerin ve toplumsal güvenlik operasyonlarının gölgesinde geçen yoğun bir gün.",
+    "dominant_emotion": "Beklenti",
+    "key_themes": [
+      "Türkiye-ABD savunma ve havacılık ilişkilerinde yeni dönem",
+      "Yapay zeka devriminin iş dünyası ve günlük yaşama etkileri",
+      "Yasa dışı bahis ve suç örgütlerine yönelik geniş çaplı operasyonlar",
+      "Ekonomik piyasalarda belirsizlik ve yatırım beklentileri"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-15",
+        "code": 45,
+        "temp_max": 12.1,
+        "temp_min": -0.3
+      },
+      {
+        "date": "2026-12-16",
+        "code": 1,
+        "temp_max": 11.6,
+        "temp_min": 1.0
+      },
+      {
+        "date": "2026-12-17",
+        "code": 0,
+        "temp_max": 13.7,
+        "temp_min": 0.0
+      },
+      {
+        "date": "2026-12-18",
+        "code": 3,
+        "temp_max": 16.3,
+        "temp_min": 4.1
+      },
+      {
+        "date": "2026-12-19",
+        "code": 3,
+        "temp_max": 17.0,
+        "temp_min": 4.5
+      },
+      {
+        "date": "2026-12-20",
+        "code": 3,
+        "temp_max": 18.0,
+        "temp_min": 12.0
+      },
+      {
+        "date": "2026-12-21",
+        "code": 2,
+        "temp_max": 18.6,
+        "temp_min": 14.1
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Türkiye-ABD Savunma İş Birliği ve F-35 Süreci",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "ABD Başkanı Trump ile Cumhurbaşkanı Erdoğan arasındaki görüşmeler sonucunda Türkiye'nin F-35 ve F-16 programlarına dönüşünün hızlandığı ve savunma iş birliğinin güçlendiği açıklandı.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Trump'tan F-35 açıklaması: Türkiye ile anlaşmaya vardık diyebiliriz",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/trump-acikladi-turkiye-s-400-lerden-vazgeciyor-f-35-ler-geliyor--214207",
+          "also_in": []
+        },
+        {
+          "title": "Trump, Türkiye'ye F-35 ve F-16 savaş uçaklarının \"hızlı bir şekilde\" teslim edileceğini söyledi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/trump-turkiyeye-f-35-ve-f-16-savas-ucaklarinin-hizli-bir-sekilde-teslim-edilecegini-soyledi/4160145",
+          "also_in": [
+            "Haberler"
+          ]
+        },
+        {
+          "title": "Zengezur Koridoru imza töreninde Trump'tan 'F-35'ler teslime hazır' mesajı",
+          "source": "BBC Türkçe",
+          "link": "https://www.bbc.com/turkce/articles/c62e89w8xwz2o?at_medium=RSS&at_campaign=rss",
+          "also_in": [
+            "Haberler"
+          ]
+        },
+        {
+          "title": "Trump: F-35’ler ve F-16’lar gönderime hazır!",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/trump-f-35ler-ve-f-16lar-gonderime-hazir",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Erdoğan-Trump anlaştı: Türkiye F-35 programına dönüyor, S-400'ler gidiyor",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/erdogan-trump-anlasti-turkiye-f-35-programina-donuyor-s-400ler-gidiyor-273307",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yasa Dışı Bahis ve Suç Örgütlerine Dev Operasyon",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Türkiye genelinde 66 ilde eş zamanlı düzenlenen operasyonlarda yasa dışı bahis ve suç örgütleriyle bağlantılı binin üzerinde şüpheli yakalandı ve milyarlarca liralık işlem hacmi deşifre edildi.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Adalet Bakanı Akın Gürlek duyurdu! 66 ilde yasa dışı bahis operasyonu",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/haberler/2026/12/15/adalet-bakani-akin-gurlek-duyurdu-66-ilde-yasa-disi-bahis-operasyonu",
+          "also_in": []
+        },
+        {
+          "title": "İstanbul merkezli 12 ilde yasa dışı bahis operasyonu: 9 tutuklama",
+          "source": "Haber 7",
+          "link": "https://www.haber7.com/guncel/haber/3685128-istanbul-merkezli-12-ilde-yasa-disi-bahis-operasyonu-9-tutuklama",
+          "also_in": [
+            "Karar",
+            "Yeni Şafak"
+          ]
+        },
+        {
+          "title": "66 ilde yasa dışı bahis ağına darbe: 77 milyar 200 milyon TL işlem hacmi tespit edildi!",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/gundem/66-ilde-yasa-disi-bahis-agina-darbe-77-milyar-200-milyon-tl-islem-hacmi-tespit-edildi-111962",
+          "also_in": [
+            "Yeni Şafak"
+          ]
+        },
+        {
+          "title": "Yasa dışı bahse büyük darbe! 66 ilde 1012 şüpheli yakalandı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/15/yasa-disi-bahse-buyuk-darbe-66-ilde-1012-supheli-yakalandi",
+          "also_in": []
+        },
+        {
+          "title": "İstanbul'da yasa dışı bahis operasyonu: 138 şüpheli gözaltına alındı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/15/istanbulda-yasa-disi-bahis-operasyonunda-138-gozalti",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka Teknolojilerinde Hızlı Gelişim",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "OpenAI'ın Skydive özelliği, Apple'ın yeni yapay zeka entegrasyonları ve yapay zeka ile oyun geliştirme süreçleri gibi gelişmeler, teknolojinin her alanda hızla dönüştüğünü gösteriyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "ChatGPT, bilgisayarı insanlardan hızlı kullanacak: Devrimsel Skydive özelliği tanıtıldı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/chatgpt-bilgisayari-insanlardan-hizli-kullanacak-skydive--214199",
+          "also_in": []
+        },
+        {
+          "title": "iOS 27.3 yayınlandı: Türkçe Siri AI sonunda geldi",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/ios-27-3-guncellemesi-yayinlandi-turkce-siri-ai-geldi--214196",
+          "also_in": []
+        },
+        {
+          "title": "ChatGPT’de Sohbet ve Çalışma birleşti: Codex ile ortak kullanım hakkı geliyor",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/chatgptde-sohbet-ve-calisma-birlesti-codex-ile-ortak-kullanim-hakki-geliyor/",
+          "also_in": []
+        },
+        {
+          "title": "ChatGPT artık Mac’i sesle kullanıyor: OpenAI’ın Skydive özelliği nasıl çalışıyor?",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/chatgpt-artik-maci-sesle-kullaniyor-openaiin-skydive-ozelligi-nasil-calisiyor/",
+          "also_in": []
+        },
+        {
+          "title": "OpenAI yeni yapay zeka arayüzünü duyurdu: Bilgisayarı sesli ve yazılı komutla kontrol ediyor",
+          "source": "10Haber",
+          "link": "https://10haber.net/bilim-teknoloji/openai-yeni-yapay-zeka-arayuzunu-duyurdu-bilgisayari-sesli-ve-yazili-komutla-kontrol-ediyor-764689/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Ekonomi ve Finans Piyasalarında Hareketlilik",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Borsa İstanbul'daki yükseliş, altın ve kripto paralardaki dalgalanmalar ve küresel enflasyon verileri piyasaların odağında yer alıyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Borsa günü yükselişle tamamladı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4160144",
+          "also_in": [
+            "GZT",
+            "Haber 7",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "ABD'de üretici enflasyonu beklentilerin altında kaldı",
+          "source": "Dünya",
+          "link": "https://www.dunya.com/ekonomi/abdde-uretici-enflasyonu-beklentilerin-altinda-kaldi-haberi-851084",
+          "also_in": [
+            "Karar"
+          ]
+        },
+        {
+          "title": "BIST 100 endeksi günü yüzde 0,08 kazançla 10.896,56 puandan tamamladı",
+          "source": "Haberler",
+          "link": "https://www.haberler.com/ekonomi/bist-100-endeksi-gunu-yuzde-0-08-kazancla-10-896-20528751-haberi/",
+          "also_in": [
+            "Haberler"
+          ]
+        },
+        {
+          "title": "Borsa günü yükselişle tamamladı... BIST 100 10.896 puana yükseldi",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/dunya/borsa-gunu-yukselisle-tamamladi-bist-100-10896-puana-yukseldi/haber-1722755",
+          "also_in": []
+        },
+        {
+          "title": "Borsa günü yükselişle kapadı",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-15-aralik-2026-h44048",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kültür, Sanat ve Film Dünyasında Yeni Yapımlar",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Yüzüklerin Efendisi: Gollum’un Peşinde fragmanı ve Avengers: Doomsday gibi büyük yapımların yarattığı heyecan, sinema dünyasının gündemini belirliyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "The Lord of The Rings: The Hunt for Gollum/ Yüzüklerin Efendisi: Gollum’un Peşinde ilk fragman",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/the-hunt-for-gollum-icin-ilk-fragman--214200",
+          "also_in": []
+        },
+        {
+          "title": "Avengers: Doomsday ve Dune 3 birlikte rekora koşuyor: İki günde 1 milyar dolar!",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/avengers-doomsday-ve-dune-3-birlikte-rekora-kosuyor--214190",
+          "also_in": []
+        },
+        {
+          "title": "Orta Dünya’ya Dönüş Başladı: \"The Lord of the Rings: The Hunt for Gollum\"un İlk Fragmanı Yayınlandı!",
+          "source": "Beyaz Perde",
+          "link": "https://www.beyazperde.com/haberler/filmler/haberler-1000237205/",
+          "also_in": []
+        },
+        {
+          "title": "Dunesday Yaklaşıyor: Sinema Salonları Avengers ve Dune Yoğunluğuna Hazırlanıyor",
+          "source": "FRPNET",
+          "link": "https://frpnet.net/haberler/sinema-haberleri/dunesday-sinema-salonlari-avengers-doomsday-dune-3-yogunluk",
+          "also_in": []
+        },
+        {
+          "title": "The Hunt for Gollum fragmanı yayımlandı: Jamie Dornan’ın Aragorn’u ilk kez göründü, film 17 Aralık 2027’de sinemalarda",
+          "source": "Geekyapar",
+          "link": "https://geekyapar.com/the-hunt-for-gollum-fragmani-jamie-dornanin-aragornu/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Spor Dünyasında Transfer ve Ödül Gündemi",
+      "meta_category": "Spor",
+      "summary": "Turkuvaz Medya Spor Zirvesi ve ödül törenleri düzenlenirken, Galatasaray ve Fenerbahçe'nin transfer iddiaları ile Arda Güler'in yükselen piyasa değeri öne çıkıyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Ve Osimhen sessizliğini çok sert bozdu! Transfer haberleri için söyledikleri olay",
+          "source": "NTV Spor Futbol",
+          "link": "https://www.ntvspor.net/futbol/galeri-ve-osimhen-sessizligini-cok-sert-bozdu-transfer-haberleri-icin-soyledikleri-olay-434838",
+          "also_in": [
+            "NTV Spor Anasayfa"
+          ]
+        },
+        {
+          "title": "Arda Güler yeni piyasa değeriyle tüm rekorları paramparça etti! Kariyer zirvesini yaşıyor",
+          "source": "NTV Spor Futbol",
+          "link": "https://www.ntvspor.net/futbol/galeri-arda-guler-yeni-piyasa-degeriyle-tum-rekorlari-paramparca-etti-kariyer-zirvesini-yasiyor-434833",
+          "also_in": [
+            "NTV Spor Anasayfa"
+          ]
+        },
+        {
+          "title": "Dursun Özbek, Turkuvaz Medya Spor Zirvesi'nde açıklamalarda bulundu: Cumhurbaşkanımıza teşekkür ediyorum!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/futbol/2026/12/15/dursun-ozbek-turkuvaz-medya-spor-zirvesinde-aciklamalarda-bulundu-cumhurbaskanimiza-tesekkur-ediyorum",
+          "also_in": []
+        },
+        {
+          "title": "Türk sporunun nabzı Turkuvaz Medya Spor Zirvesi'nde attı! Fotomaç Yılın En İyileri Ödülleri sahiplerini buldu",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/haberler/2026/12/15/turk-sporunun-nabzi-turkuvaz-medya-spor-zirvesinde-atti-fotomac-yilin-en-iyileri-odulleri-sahiplerini-buldu",
+          "also_in": []
+        },
+        {
+          "title": "Turkuvaz Medya Spor Zirvesi'nde ödüller sahiplerini buldu",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/spor/turkuvaz-medya-spor-zirvesinde-oduller-sahiplerini-buldu/4160026",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İstanbul'da Altyapı ve Doğal Afet Uyarıları",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "İstanbul'da beklenen fırtına uyarısı, trafik yoğunluğu ve altyapı çalışmaları şehir yaşamını zorlayan temel başlıklar oldu.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "İstanbul trafik yoğunluğu yüzde 89’a ulaştı",
+          "source": "Bengütürk",
+          "link": "https://www.benguturk.com/yasam/istanbul-trafik-yogunlugu-yuzde-89a-ulasti-292901h",
+          "also_in": [
+            "dikGAZETE",
+            "En Son Haber",
+            "GZT"
+          ]
+        },
+        {
+          "title": "İstanbul Valiliği'nden Fırtına Uyarısı",
+          "source": "Haber",
+          "link": "https://www.haber.com/gundem/istanbul-valiliginden-firtina-uyarisi-37056",
+          "also_in": [
+            "TRT Haber",
+            "Yeni Şafak",
+            "Döviz"
+          ]
+        },
+        {
+          "title": "İstanbul'da trafik yoğunluğu yüzde 89'a ulaştı",
+          "source": "Haber 7",
+          "link": "https://www.haber7.com/guncel/haber/3685173-istanbulda-trafik-yogunlugu-yuzde-89a-ulasti",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "İstanbul Valiliği uyardı! Marmara'ya akşam saatlerinde fırtına geliyor!",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/istanbul-valiligi-uyardi-marmara-ya-aksam-saatlerinde-firtina-geliyor-3935119",
+          "also_in": [
+            "Tele1"
+          ]
+        },
+        {
+          "title": "İstanbul'da 8 saatlik su kesintisi! Sebebi depreme hazırlık",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/15/istanbulda-8-saatlik-su-kesintisi-sebebi-depreme-hazirlik",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Sağlıkta Güncel Gelişmeler ve Uyarılar",
+      "meta_category": "Sağlık",
+      "summary": "Grip ve Kovid-19 vakalarındaki artışa dikkat çekilirken, hastane yatırımları ve ilk yardım eğitimleri gibi sağlık politikaları devam ediyor.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Grip ve Kovid-19 vakalarında korkutan artış! Acillere akın var",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/15/grip-ve-kovid-19-vakalarinda-korkutan-artis-acillere-akin-var",
+          "also_in": []
+        },
+        {
+          "title": "Soğuk hava kalp krizi riskini artırıyor",
+          "source": "10Haber",
+          "link": "https://10haber.net/saglik/soguk-hava-kalp-krizi-riskini-artiriyor-764697/",
+          "also_in": []
+        },
+        {
+          "title": "Şırnak 500 yataklı hastanesinde sona doğru: İnşaat yüzde 92'ye ulaştı",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/sirnak-500-yatakli-hastanesinde-sona-dogru-insaat-yuzde-92ye-ulasti",
+          "also_in": []
+        },
+        {
+          "title": "7. Dönem Acil Bakım Hemşireliği Sertifikasyon Programı Tamamlandı",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/7-donem-acil-bakim-hemsireligi-sertifikasyon-programi-tamamlandi",
+          "also_in": []
+        },
+        {
+          "title": "Doç. Dr. Yüce: 'Çocuklarda tip 1 diyabetin 4 önemli belirtisi'",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/doc-dr-yuce-cocuklarda-tip-1-diyabetin-4-onemli-belirtisi",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Milkmaid (Vermeer)",
+    "artist": "Johannes Vermeer",
+    "year": "1658",
+    "form": "resim",
+    "medium": "",
+    "location": "",
+    "description": "Johannes Vermeerin başyapıtı Sütçü Kadın, gündelik yaşamın sadeliğini ve emeğin kutsallığını ustalıkla işleyen zamansız bir dinginlik timsalidir. Günümüz Türkiye’sinin teknolojik atılımlar ve diplomatik hareketlilikle dolu bu yoğun temposu, tıpkı eserdeki kadının işine odaklanmış vakur duruşu gibi, belirsizliklerin ortasında bile üretmenin ve sorumluluk almanın önemini hatırlatıyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Milkmaid_(Vermeer)",
+    "wikipedia_extract": "The Milkmaid, sometimes called The Kitchen Maid, is an oil-on-canvas painting of a \"milkmaid\", in fact, a domestic kitchen maid, by the Dutch artist Johannes Vermeer. It is in the Rijksmuseum in Amsterdam, the Netherlands, which regards it as \"unquestionably one of the museum's finest attractions\".",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png/3840px-Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Johannes_Vermeer"
+  },
+  "music": {
+    "title": "Koyaanisqatsi",
+    "artists": "Philip Glass",
+    "album": "Koyaanisqatsi",
+    "duration": "3:29",
+    "spotify_url": "https://open.spotify.com/track/7kz5wYuP7kULlvZ9xfsI59",
+    "spotify_id": "7kz5wYuP7kULlvZ9xfsI59",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273e483871760c2d905c966ce07",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/7kz5wYuP7kULlvZ9xfsI59\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Bugünün karmaşık atmosferi, Vermeer’in Sütçü Kadın tablosundaki o sükunet dolu anın, Philip Glass’ın makineleşmiş ve gerilimli tınılarıyla çarpıştığı bir arafta asılı kalıyor. Bir yanda savunma sanayiinin görkemli yükselişi ve yapay zekanın baş döndürücü hızıyla şekillenen teknolojik bir gelecek beklentisi varken, diğer yanda operasyonların gölgesi ve ekonomik belirsizliklerin yarattığı tekinsiz bir sessizlik hakim. Vermeer’in tuvalindeki sütçü kadının o ağırbaşlı, zamansız sadeliği, günümüzün kaotik hızında kaybolan insani emeği ve durağanlığı temsil ederken; arka planda yankılanan Koyaanisqatsi’nin döngüsel ritimleri, dengesini yitirmiş bir dünyanın teknolojik çarklarını simgeliyor. Bu tezatlık, güvenlik ve belirsizlik arasında gidip gelen toplumsal ruh halimizin, aslında kendi dengesini arayan modern bir ritüel olduğunu bizlere hatırlatıyor. Bugün, geçmişin mutfağındaki o huzurlu anla, geleceğin tekinsiz ve yüksek tempolu beklentisi arasında sıkışmış, nefesini tutmuş bir halde yarını bekliyoruz."
+}
