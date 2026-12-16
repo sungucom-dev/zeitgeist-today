@@ -1,0 +1,536 @@
+{
+  "date": "2026-12-16",
+  "date_human": "16 December 2026",
+  "generated_at": "2026-12-16T01:31:04.585889+00:00",
+  "stats": {
+    "feeds_collected": 288,
+    "news_total": 4970,
+    "news_analyzed": 615,
+    "clusters": 10
+  },
+  "mood": {
+    "description": "Türkiye'nin yoğun diplomasi trafiği ve savunma sanayiindeki teknolojik atılımlarıyla hareketli, ekonomik belirsizliklerin ise toplumsal gündemle harmanlandığı bir gün.",
+    "dominant_emotion": "Tedbirli",
+    "key_themes": [
+      "Savunma sanayiinde yerli ve milli atılımlar",
+      "G20 zirvesi ve küresel diplomasi",
+      "Ekonomik düzenlemeler ve piyasa hareketliliği",
+      "Yapay zeka ve teknoloji dünyasındaki hızlı değişimler",
+      "Yasa dışı bahis ve suç örgütlerine yönelik operasyonlar"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-16",
+        "code": 1,
+        "temp_max": 11.1,
+        "temp_min": 1.2
+      },
+      {
+        "date": "2026-12-17",
+        "code": 0,
+        "temp_max": 13.6,
+        "temp_min": 0.0
+      },
+      {
+        "date": "2026-12-18",
+        "code": 45,
+        "temp_max": 16.1,
+        "temp_min": 3.9
+      },
+      {
+        "date": "2026-12-19",
+        "code": 3,
+        "temp_max": 16.8,
+        "temp_min": 3.3
+      },
+      {
+        "date": "2026-12-20",
+        "code": 3,
+        "temp_max": 16.9,
+        "temp_min": 12.5
+      },
+      {
+        "date": "2026-12-21",
+        "code": 2,
+        "temp_max": 18.6,
+        "temp_min": 14.1
+      },
+      {
+        "date": "2026-12-22",
+        "code": 3,
+        "temp_max": 18.5,
+        "temp_min": 14.9
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "G20 Zirvesi ve Küresel Diplomasi",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Cumhurbaşkanı Erdoğan'ın G20 Zirvesi'ndeki temasları, Trump ile gerçekleşen görüşmeler ve Türkiye'nin savunma sanayiindeki iş birlikleri ön planda.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Cumhurbaşkanı Erdoğan, G20 Liderler Zirvesi'nin ardından ABD'den ayrıldı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesinin-ardindan-abdden-ayrildi/4160631",
+          "also_in": [
+            "CGTN Türk",
+            "Haber 7"
+          ]
+        },
+        {
+          "title": "Cumhurbaşkanı Erdoğan'dan G20 Liderler Zirvesi'nde yoğun diplomasi trafiği",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-g20-liderler-zirvesinde-yogun-diplomasi-trafigi/4160651",
+          "also_in": [
+            "CGTN Türk"
+          ]
+        },
+        {
+          "title": "G20'de diplomasi trafiği! Cumhurbaşkanı Erdoğan peş peşe liderlerle görüştü",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-dan-g20-de-diplomasi-trafigi-cumhurbaskani-p389944",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Bakan Bayraktar ile Trump arasında sürpriz görüşme",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/bakan-bayraktar-ile-trump-arasinda-surpriz-gorusme-p389941",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "ABD Başkanı Donald Trump'tan dünya liderlerinin önünde Başkan Erdoğan'a övgü dolu sözler",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/15/trumptan-g20-aksam-yemeginde-baskan-erdogana-ovgu",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yerli Savunma Sistemlerinde Tarihi Başarı: SİPER",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "SİPER Ürün-2 hava savunma sisteminin ilk dikey atışında hedefini başarıyla imha etmesi savunma çevrelerinde yankı uyandırdı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "SİPER Ürün-2 ilk dikey atışında hedefini imha etti",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/siper-urun-2-ilk-dikey-atisinda-hedefini-imha-etti",
+          "also_in": [
+            "Dünya",
+            "Bengütürk",
+            "En Son Haber",
+            "Sözcü",
+            "Sözcü Gündem",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "'SİPER Ürün 2' ilk dikey atışta hedefi imha etti",
+          "source": "Haber",
+          "link": "https://www.haber.com/gundem/siper-urun-2-ilk-dikey-atista-hedefi-imha-etti-37106",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "SİPER Ürün-2'den tarihi başarı! İlk dikey atışta hedefini imha etti",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/savunma/siper-urun-2den-tarihi-basari-ilk-dikey-atista-hedefini-imha-etti-111984",
+          "also_in": [
+            "Sanayi Gazetesi"
+          ]
+        },
+        {
+          "title": "SİPER 2'den tarihi başarı! Havada hedef değiştirdi tam isabetle vurdu",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/15/siper-2den-tarihi-basari-havada-hedef-degistirdi-tam-isabetle-vurdu",
+          "also_in": []
+        },
+        {
+          "title": "SİPER Ürün-2’den bir ilk daha",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/siper-urun-2den-bir-ilk-daha",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yasa Dışı Bahis ve Suç Örgütlerine Operasyonlar",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Türkiye genelinde 66 ilde gerçekleştirilen yasa dışı bahis ve suç örgütü operasyonlarında binden fazla şüpheli yakalandı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Adalet Bakanı Akın Gürlek duyurdu! 66 ilde yasa dışı bahis operasyonu",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/haberler/2026/12/15/adalet-bakani-akin-gurlek-duyurdu-66-ilde-yasa-disi-bahis-operasyonu",
+          "also_in": []
+        },
+        {
+          "title": "25 ilde 'Gölge Ağ-5' operasyonu: 32 tutuklama",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/25-ilde-golge-ag-5-operasyonu-32-tutuklama-h1591498",
+          "also_in": [
+            "Habertürk"
+          ]
+        },
+        {
+          "title": "Yasa dışı bahse büyük darbe! 66 ilde 1012 şüpheli yakalandı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/15/yasa-disi-bahse-buyuk-darbe-66-ilde-1012-supheli-yakalandi",
+          "also_in": []
+        },
+        {
+          "title": "İstanbul'da yasa dışı bahis operasyonu: 138 şüpheli gözaltına alındı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/15/istanbulda-yasa-disi-bahis-operasyonunda-138-gozalti",
+          "also_in": []
+        },
+        {
+          "title": "Yeni nesil silahlı suç örgütlerine İstanbul merkezli operasyon: 6'sı çocuk 17 şüpheli yakalandı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/15/istanbul-merkezli-7-ilde-yeni-nesil-suc-orgutu-operasyonu",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Ekonomik Düzenlemeler ve Akaryakıt ÖTV Kararları",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Akaryakıtta ÖTV tutarlarının yeniden belirlenmesi ve TCMB'nin zorunlu karşılık kararları piyasaların ana gündem maddeleri oldu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Akaryakıtta ÖTV tutarları yeniden belirlendi",
+          "source": "CNN Türk",
+          "link": "https://www.cnnturk.com/ekonomi/akaryakitta-otv-tutarlari-yeniden-belirlendi-3507638",
+          "also_in": [
+            "Haberler",
+            "Bloomberg HT"
+          ]
+        },
+        {
+          "title": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi/4160561",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Akaryakıtta ÖTV tutarlarının yeniden belirlenmesi hakkında karar Resmi Gazete’de",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/akaryakitta-otv-tutarlari-yeniden-belirlendi-h1591509",
+          "also_in": [
+            "Haberler"
+          ]
+        },
+        {
+          "title": "TCMB'den kredi ve KMH için 28 Ocak 2028 kararı",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/tcmbden-kredi-ve-kmh-icin-28-ocak-2028-karari-p389956",
+          "also_in": [
+            "Sözcü Ekonomi"
+          ]
+        },
+        {
+          "title": "Akaryakıtta ÖTV tutarları yeniden belirlendi: Benzin ve motorinde yeni dönem",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/akaryakitta-otv-tutarlari-yeniden-belirlendi-benzin-ve-motorinde-yeni-donem-h44122",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka Dünyasında Gelişmeler ve Krizler",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Yapay zeka sistemlerine yönelik siber saldırılar, etik tartışmaları ve büyük teknoloji şirketlerinin yeni entegrasyon süreçleri devam ediyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "AI Günlükleri: Yapay zekâ dünyasında bu hafta (15 Aralık 2026)",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/yapay-zeka-dunyasinda-bu-hafta-15-aralik-2026--214229",
+          "also_in": [
+            "Haber"
+          ]
+        },
+        {
+          "title": "Yapay zekâ hacker ajanları Tetris’e takıldı: Saldırı süresi neredeyse üç katına çıktı",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/yapay-zeka-hacker-ajanlari-tetrise-takildi-saldiri-suresi-neredeyse-uc-katina-cikti/",
+          "also_in": []
+        },
+        {
+          "title": "AB, yapay zekâyla işten çıkarmayı yasaklamak istiyor: Kararı insan verecek",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/ab-yapay-zekayla-isten-cikarmayi-yasaklamak-istiyor-karari-insan-verecek/",
+          "also_in": []
+        },
+        {
+          "title": "Yapay zekâ saldırı aracı ARTEX’le NASA’ya sızıldı: 1.000’den fazla kopyası dolaşımda",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/yapay-zeka-saldiri-araci-artexle-nasaya-sizildi-1-000den-fazla-kopyasi-dolasimda/",
+          "also_in": []
+        },
+        {
+          "title": "WhatsApp’ta yapay zekâ yasağı başladı: İngiltere Meta’yı geri adım atmaya zorladı",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/whatsappta-yapay-zeka-yasagi-basladi-ingiltere-metayi-geri-adim-atmaya-zorladi/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Spor Dünyasında Zirve ve Transfer Hareketliliği",
+      "meta_category": "Spor",
+      "summary": "Turkuvaz Medya Spor Zirvesi'nde yılın en iyileri ödüllendirilirken, Süper Lig takımlarının transfer çalışmaları ve Avrupa kupası hazırlıkları yoğunlaştı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "A Milli Takım Teknik Direktörü Sergen Yalçın, Türk Futboluna Üstün Hizmet Ödülü'nün sahibi oldu",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/milli-takim/2026/12/15/a-milli-takim-teknik-direktoru-sergen-yalcin-turk-futboluna-ustun-hizmet-odulunun-sahibi-oldu",
+          "also_in": []
+        },
+        {
+          "title": "Türk sporunun nabzı Turkuvaz Medya Spor Zirvesi'nde attı! Fotomaç Yılın En İyileri Ödülleri sahiplerini buldu",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/haberler/2026/12/15/turk-sporunun-nabzi-turkuvaz-medya-spor-zirvesinde-atti-fotomac-yilin-en-iyileri-odulleri-sahiplerini-buldu",
+          "also_in": []
+        },
+        {
+          "title": "Fenerbahçe'ye süper orta saha! Transferi Ederson bitirecek",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/fenerbahce/2026/12/15/fenerbahceye-super-orta-saha-transferi-ederson-bitirecek",
+          "also_in": []
+        },
+        {
+          "title": "FENERBAHÇE TRANSFER HABERİ: Dünya devleri Archie Brown için geldi! Derbiyi bizzat takip ettiler",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/fenerbahce/2026/12/15/fenerbahce-transfer-haberi-dunya-devleri-archie-brown-icin-geldi-derbiyi-bizzat-takip-ettiler",
+          "also_in": []
+        },
+        {
+          "title": "Yıldız futbolcuya transfer tavsiyesi! \"Galatasaray'a git\"",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/galatasaray/2026/12/15/yildiz-futbolcuya-transfer-tavsiyesi-galatasaraya-git",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kültür, Sanat ve Edebiyat Etkinlikleri",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Ali Kapısı Kültür ve Cemevi'nin açılışı ve sanat dünyasından edebiyat söyleşileri ile yeni film festivalleri öne çıkıyor.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "BAKAN ERSOY, ALİ KAPISI KÜLTÜR VE CEMEVİ’NİN AÇILIŞINI GERÇEKLEŞTİRDİ",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/bakan-ersoy-ali-kapisi-kultur-ve-cemevinin-acilisini-gerceklestirdi",
+          "also_in": [
+            "Beyaz Gazete"
+          ]
+        },
+        {
+          "title": "Yaşar Kemal’in ‘Yılanı Öldürseler’ romanının 50. yılı Türkan Şoray’la anıldı",
+          "source": "Edebiyat Haber",
+          "link": "https://www.edebiyathaber.net/yasar-kemalin-yilani-oldurseler-romaninin-50-yili-turkan-sorayla-anildi/",
+          "also_in": []
+        },
+        {
+          "title": "2. Trabzon Altın Taka Film festivali başladı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/2-trabzon-altin-taka-film-festivali-basladi",
+          "also_in": []
+        },
+        {
+          "title": "Malatya'da yeniden inşa edilen Ali Kapısı Kültür ve Cemevi törenle açıldı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/malatyada-yeniden-insa-edilen-ali-kapisi-kultur-ve-cemevi-torenle-acildi",
+          "also_in": []
+        },
+        {
+          "title": "Malatya'da 290 milyon liralık kültür merkezi açıldı: Deprem sonrası 15 eser ihya edildi",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/15/malatya-kultur-merkezi-290-milyon-liraya-acildi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kış Koşulları ve Eğitimde Kar Tatili",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Türkiye'nin farklı bölgelerinde yoğun kar yağışı nedeniyle birçok ilçede eğitime ara verildi.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Konya'nın 4 ilçesinde eğitime kar engeli",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/konyanin-4-ilcesinde-egitime-kar-engeli/haber-1722803",
+          "also_in": [
+            "CNN Türk",
+            "Cumhuriyet",
+            "Doğru Haber",
+            "GZT",
+            "Habertürk"
+          ]
+        },
+        {
+          "title": "Konya'da eğitime kar engeli! 4 ilçede okullar tatil edildi",
+          "source": "Elips Haber",
+          "link": "https://www.elipshaber.com/konyada-egitime-kar-engeli-4-ilcede-okullar-tatil-edildi",
+          "also_in": [
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "Son Dakika... İki ilde eğitime kar tatili",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/son-dakika-iki-ilde-egitime-kar-tatili-p389968",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Konya'nın 8 ilçesinde kar tatili",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/konyanin-8-ilcesinde-kar-tatili-p389963",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Konya'nın 8 ilçesinde eğitime ara verildi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/konyanin-8-ilcesinde-egitime-ara-verildi/4160450",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Sağlık ve Tıp Dünyasından Gelişmeler",
+      "meta_category": "Sağlık",
+      "summary": "Kanser taramalarındaki yeni teknolojiler ve sağlık hizmetlerinin yaygınlaştırılmasına dair yerel çalışmalar dikkat çekiyor.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Kanser tarama testine ilk onay: Tek kan örneğiyle 50 kanser türünü tarayabilecek",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/kanser-tarama-testine-ilk-onay-tek-kan-ornegiyle-50-kanser-turunu-tarayabilecek-h44112",
+          "also_in": []
+        },
+        {
+          "title": "Cizre'nin sağlık karnesi masaya yatırıldı",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/cizrenin-saglik-karnesi-masaya-yatirildi",
+          "also_in": []
+        },
+        {
+          "title": "Mersin Üniversitesi Hastanesinde klinik araştırmalar tek çatı altında toplanıyor",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/mersin-universitesi-hastanesinde-klinik-arastirmalar-tek-cati-altinda-toplaniyor",
+          "also_in": []
+        },
+        {
+          "title": "Mobil kanser tarama tırı Kaynaşlı'da hizmet verecek",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/mobil-kanser-tarama-tiri-kaynaslida-hizmet-verecek",
+          "also_in": []
+        },
+        {
+          "title": "Doç. Dr. Yüce: 'Çocuklarda tip 1 diyabetin 4 önemli belirtisi'",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/doc-dr-yuce-cocuklarda-tip-1-diyabetin-4-onemli-belirtisi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Sinema ve Dizi Dünyasından Yeni Projeler",
+      "meta_category": "Magazin ve Eğlence",
+      "summary": "Yüzüklerin Efendisi, Narnia ve The Walking Dead gibi yapımlardan yeni fragmanlar ve yayın tarihleri açıklandı.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Greta Gerwig İmzalı \"Narnia: Büyücünün Yeğeni\"nden Yeni Fragman ve Afiş Yayınlandı!",
+          "source": "Beyaz Perde",
+          "link": "https://www.beyazperde.com/haberler/filmler/haberler-1000237392/",
+          "also_in": []
+        },
+        {
+          "title": "AMC'nin Efsane Dizisi \"The Walking Dead\"in Evreni Üç Yeni Diziyle Genişliyor",
+          "source": "Beyaz Perde",
+          "link": "https://www.beyazperde.com/haberler/diziler/haberler-1000237369/",
+          "also_in": []
+        },
+        {
+          "title": "Gişede Yeni Bir Çarpışma! \"The Lord of the Rings: The Hunt for Gollum\" ve \"Avengers: Secret Wars\" Aynı Gün Vizyona Giriyor",
+          "source": "Beyaz Perde",
+          "link": "https://www.beyazperde.com/haberler/filmler/haberler-1000237336/",
+          "also_in": []
+        },
+        {
+          "title": "The Hunt for Gollum fragmanı yayımlandı: Jamie Dornan’ın Aragorn’u ilk kez göründü, film 17 Aralık 2027’de sinemalarda",
+          "source": "Geekyapar",
+          "link": "https://geekyapar.com/the-hunt-for-gollum-fragmani-jamie-dornanin-aragornu/",
+          "also_in": []
+        },
+        {
+          "title": "Narnia: The Magician’s Nephew Yeni Fragmanı Yayınlandı: Aslan’ın Sesi İlk Kez Duyuldu",
+          "source": "FRPNET",
+          "link": "https://frpnet.net/haberler/sinema-haberleri/narnia-the-magicians-nephew-yeni-fragman-aslan-sesi",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "Metropolis (Grosz)",
+    "artist": "George Grosz",
+    "year": "1916",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "Museo Thyssen-Bornemisza",
+    "description": "Modern şehir hayatının kaotik yapısı, suç örgütlerine karşı yürütülen operasyonlar ve toplumsal karmaşanın yoğunlaştığı bugünle görsel bir paralellik kuruyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Metropolis_(Grosz)",
+    "wikipedia_extract": "Metropolis is an oil on canvas painting by the German artist George Grosz, executed in 1916–1917. It belongs to the collection of the Thyssen-Bornemisza Museum in Madrid.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/8/8d/George_Grosz_-_Metropolis_%281916-17%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/George_Grosz"
+  },
+  "music": {
+    "title": "East Breeze",
+    "artists": "Okay Temiz",
+    "album": "Drummer Of Two Worlds",
+    "duration": "4:37",
+    "spotify_url": "https://open.spotify.com/track/0BPWMlFybkG4JR0jgu4m9N",
+    "spotify_id": "0BPWMlFybkG4JR0jgu4m9N",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b2735847a4ff913f71fd030a7474",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/0BPWMlFybkG4JR0jgu4m9N\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Bugünün atmosferi, savunma sanayiindeki teknolojik kararlılığın ve küresel diplomasi masalarındaki hesaplı hareketliliğin gölgesinde, derin bir tedbir duygusuyla örülüyor. George Grosz’un Metropolis tablosundaki kaotik şehirleşme ve endüstriyel soğukluk, bugün içinden geçtiğimiz ekonomik belirsizlikler ile toplumsal düzen arayışının ürkütücü bir aynası gibi karşımızda duruyor. Okay Temiz’in East Breeze eseri, bu tabloyu tamamlayan ritmik bir tekinsizlikle, diplomatik trafiğin ve operasyonel titizliğin içindeki o gerilimli analitik zihniyeti yansıtıyor. Modern dünyanın çarkları arasında sıkışan bireyin temkinli duruşu, sanatın tuvalinde bir şehir silüetiyle, müziğin tınısında ise iki dünya arasındaki o ince çizgide hayat buluyor. Bu süreçte hem teknolojik yükselişin hem de toplumsal temizliğin yarattığı karmaşa, aslında hepimizi daha dikkatli adımlar atmaya zorlayan bir denge arayışına sürüklüyor."
+}
