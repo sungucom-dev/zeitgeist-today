@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-18",
+  "date_human": "18 December 2026",
+  "generated_at": "2026-12-18T01:31:24.517383+00:00",
+  "stats": {
+    "feeds_collected": 290,
+    "news_total": 5001,
+    "news_analyzed": 626,
+    "clusters": 10
+  },
+  "mood": {
+    "description": "Türkiye, uluslararası diplomasideki gerilimler ve ekonomik düzenlemelerin gölgesinde, bilimsel keşifler ve kültürel etkinliklerle hareketli bir gün geçiriyor. Toplumsal olaylar ve spor dünyasındaki rekabet, gündemin merkezinde yer alıyor.",
+    "dominant_emotion": "Tedirginlik",
+    "key_themes": [
+      "Ekonomik düzenlemeler ve borç yapılandırmaları",
+      "Siber güvenlik ve dijitalleşme krizleri",
+      "Uluslararası diplomatik gerilimler",
+      "Kültürel ve bilimsel keşiflerin yükselişi"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-18",
+        "code": 3,
+        "temp_max": 16.4,
+        "temp_min": 2.7
+      },
+      {
+        "date": "2026-12-19",
+        "code": 3,
+        "temp_max": 17.5,
+        "temp_min": 3.7
+      },
+      {
+        "date": "2026-12-20",
+        "code": 3,
+        "temp_max": 18.0,
+        "temp_min": 10.5
+      },
+      {
+        "date": "2026-12-21",
+        "code": 3,
+        "temp_max": 19.2,
+        "temp_min": 10.6
+      },
+      {
+        "date": "2026-12-22",
+        "code": 61,
+        "temp_max": 16.5,
+        "temp_min": 14.4
+      },
+      {
+        "date": "2026-12-23",
+        "code": 3,
+        "temp_max": 17.8,
+        "temp_min": 13.3
+      },
+      {
+        "date": "2026-12-24",
+        "code": 3,
+        "temp_max": 18.4,
+        "temp_min": 12.7
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Ekonomik Düzenlemeler ve Borç Yapılandırmaları",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "BDDK ve TCMB tarafından kredi kartı ve borç yapılandırmalarına yönelik yeni düzenlemeler yapılırken, mevduat sigorta limitleri yükseltildi.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Sigortaya tabi mevduat ve katılım fonu tutarı yükseltildi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/ekonomi/sigortaya-tabi-mevduat-ve-katilim-fonu-tutari-yukseltildi/4163277",
+          "also_in": [
+            "En Son Haber",
+            "Habertürk",
+            "Haberler",
+            "İşçi Haber",
+            "Türkgün"
+          ]
+        },
+        {
+          "title": "Milyonlarca kişiyi ilgilendiren karar: Borcunu ödeyemeyenlere yeni imkan",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/ekonomi/milyonlarca-kisiyi-ilgilendiren-karar-borcunu-odeyemeyenlere-yeni-imkan/291634",
+          "also_in": [
+            "Sözcü",
+            "Sözcü Ekonomi"
+          ]
+        },
+        {
+          "title": "Kredi kartı ve ihtiyaç kredisi borçlularına yönelik yeni düzenleme!",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "BDDK'den kredi kartı ve ihtiyaç kredisi borçlarının yapılandırılmasına yönelik düzenleme",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/ekonomi/bddkden-kredi-karti-ve-ihtiyac-kredisi-borclarinin-yapilandirilmasina-yonelik-duzenleme/4163260",
+          "also_in": []
+        },
+        {
+          "title": "TCMB'den kredi kartı azami faiz oranları, finansal tüketici ve ticari müşterilere uygulanan ücretlere ilişkin düzenleme",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/ekonomi/tcmbden-kredi-karti-azami-faiz-oranlari-finansal-tuketici-ve-ticari-musterilere-uygulanan-ucretlere-iliskin-duzenleme/4163257",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Siber Güvenlik ve Dijital Saldırılar",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Hostelworld, Cisco ve ABD Dışişleri Bakanlığı gibi kurumlar siber saldırılara uğrarken, yapay zeka güvenliği konusunda kritik uyarılar yapıldı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Hostelworld’e siber saldırı: Rezervasyon bilgileri çalındı, WhatsApp’tan sahte ödeme mesajı geliyor",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/hostelworlde-siber-saldiri-rezervasyon-bilgileri-calindi-whatsapptan-sahte-odeme-mesaji-geliyor/",
+          "also_in": []
+        },
+        {
+          "title": "Mercor’da kriz büyüyor: Anthropic de siber saldırı sonrası çalışmayı askıya aldı",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/mercorda-kriz-buyuyor-anthropic-de-siber-saldiri-sonrasi-calismayi-askiya-aldi/",
+          "also_in": []
+        },
+        {
+          "title": "Azure kesintisinin nedeni belli oldu: Microsoft’un kendi güvenlik taraması",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/azure-kesintisinin-nedeni-belli-oldu-microsoftun-kendi-guvenlik-taramasi/",
+          "also_in": []
+        },
+        {
+          "title": "Cisco'nun güvenlik duvarlarında kritik açık bulundu, alarma geçildi",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/cisco-nun-guvenlik-duvarlarinda-kritik-acik-bulundu--214308",
+          "also_in": []
+        },
+        {
+          "title": "ABD Dışişleri Bakanlığında siber güvenlik alarmı! Sistemler geçici olarak kapatıldı!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/dunya/abd-disisleri-bakanliginda-siber-guvenlik-alarmi-sistemler-gecici-olarak-kapatildi-880829",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "ABD ve Trump Gündemi: Epstein Dosyaları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "ABD Senatosu, Trump'ın vetosuna rağmen Epstein dosyalarının açıklanmasını zorunlu kılan yasayı onayladı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Trump'ın veto ettiği Epstein yasa tasarısı, Senatoda da vetoyu aşan çoğunlukla kabul edilerek yasalaştı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/trumpin-veto-ettigi-epstein-yasa-tasarisi-senatoda-da-vetoyu-asan-cogunlukla-kabul-edilerek-yasalasti/4163164",
+          "also_in": [
+            "Hürriyet",
+            "Independent Türkçe",
+            "Mynet"
+          ]
+        },
+        {
+          "title": "Trump'tan Epstein dosyalarının açıklanmasına ret",
+          "source": "DW Haber",
+          "link": "https://www.dw.com/tr/trump-tan-epstein-dosyalarının-açıklanmasına-ret/a-80247266?maca=tur-rss-tur-all-1495-rdf",
+          "also_in": [
+            "Kısa Dalga"
+          ]
+        },
+        {
+          "title": "ABD Senatosu, Trump’ın daha fazla Epstein belgesinin yayımlanmasına yönelik vetosunu aştı",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/abd-senatosu-trump-in-daha-fazla-epstein-belgesinin-yayimlanmasina-yonelik-vetosunu-asti-1051502.html",
+          "also_in": [
+            "Haberler"
+          ]
+        },
+        {
+          "title": "ABD Temsilciler Meclisi’nden ezici çoğunlukla Trump’ın Epstein dosyalarına ilişkin vetosunu iptal kararı",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/abd-temsilciler-meclisi-nden-ezici-cogunlukla-trump-in-epstein-dosyalarina-iliskin-vetosunu-iptal-karari-1051451.html",
+          "also_in": [
+            "Yeni Akit"
+          ]
+        },
+        {
+          "title": "Trump'ın vetosu aşıldı: Epstein dosyalarının açıklanmasını zorunlu kılan yasa yürürlüğe girdi",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/dunya/trumpin-vetosu-asildi-epstein-dosyalarinin-aciklanmasini-zorunlu-kilan-yasa-yururluge-girdi/291620",
+          "also_in": [
+            "Yeniçağ Gazetesi"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Trabzonspor’un Avrupa Macerası ve Konferans Ligi",
+      "meta_category": "Spor",
+      "summary": "Trabzonspor, Kızılyıldız'a mağlup olmasına rağmen UEFA Konferans Ligi'nde son 16 turuna yükseldi.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Trabzonspor Kızılyıldız'a mağlup olsa da son 16 biletini aldı!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/trabzonspor/2026/12/17/trabzonspor-kizilyildiza-maglup-olsa-da-son-16-biletini-aldi",
+          "also_in": []
+        },
+        {
+          "title": "Trabzonspor Belgrad'da öne geçtiği maçta Kızılyıldız'a mağlup! İşte maçın golleri",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/trabzonspor/2026/12/17/trabzonspor-belgradda-one-gectigi-macta-kizilyildiza-maglup-iste-macin-golleri",
+          "also_in": []
+        },
+        {
+          "title": "Trabzonspor UEFA Konferans Ligi'nde son 16 turuna yükseldi",
+          "source": "Elips Haber",
+          "link": "https://www.elipshaber.com/trabzonspor-uefa-konferans-liginde-son-16-turuna-yukseldi",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Trabzonspor, Konferans Ligi'nde son 16 turuna yükseldi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/spor/trabzonspor-konferans-liginde-son-16-turuna-yukseldi-/4163274",
+          "also_in": []
+        },
+        {
+          "title": "İşte Konferans Ligi'nde gecenin sonuçları...",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/spor/iste-konferans-liginde-gecenin-sonuclari/haber-1723472",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İran-ABD Gerilimi ve Hürmüz Boğazı",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Hürmüz Boğazı'nda artan gerilim ve İran'ın ABD'ye yönelik sert ültimatomları uluslararası gündemi meşgul ediyor.",
+      "importance": 8,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "İranlı komutan: Hürmüz Boğazı'ndan günlük gemi geçişi 130-140'tan 2-3'e geriledi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/iranli-komutan-hurmuz-bogazindan-gunluk-gemi-gecisi-130-140tan-2-3e-geriledi/4163165",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "İran Devrim Muhafızları: Hürmüz Boğazı’nda bugün mayına çarpan petrol tankeri sayısı 4'e çıktı",
+          "source": "Bengütürk",
+          "link": "https://www.benguturk.com/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-bugun-mayina-carpan-petrol-tankeri-293202h",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "İran ordusu: Hürmüz Boğazı'nda ABD'ye ait MQM-170 tipi İHA düşürüldü",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6014379/iran-ordusu-hurmuz-bogazi-nda-abd-ye-ait-mqm-170-tipi-iha-dusuruldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Tahran'dan ABD'ye 7 maddelik ültimatom! \"Yaptırımlar arttıkça şartlarımız ağırlaşacak\"",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/dunya/tahrandan-abdye-7-maddelik-ultimatom-yaptirimlar-arttikca-sartlarimiz-agirlasacak/haber-1723458",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İstanbul'da Öğrenci Abonman İndirimi",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "İstanbul'da aylık öğrenci abonman ücreti 653 liradan 200 liraya düşürüldü.",
+      "importance": 8,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "İstanbul'da aylık öğrenci abonman ücreti 200 liraya düşürüldü",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/istanbulda-aylik-ogrenci-abonman-ucreti-200-liraya-dusuruldu",
+          "also_in": [
+            "Cumhuriyet",
+            "Haberet",
+            "Hürriyet",
+            "CNBC-e"
+          ]
+        },
+        {
+          "title": "İstanbul'da öğrenci abonman ücretine indirim! 653 liradan 200 liraya düşürüldü",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/17/istanbulda-ogrenci-abonman-ucretine-indirim-653-liradan-200-liraya-dusuruldu",
+          "also_in": [
+            "GZT",
+            "Karar"
+          ]
+        },
+        {
+          "title": "İstanbul'da aylık öğrenci abonman ücreti 200 lira oldu",
+          "source": "Dünya",
+          "link": "https://www.dunya.com/ekonomi/istanbulda-aylik-ogrenci-abonman-ucreti-200-lira-oldu-haberi-851409",
+          "also_in": [
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "İstanbul'da öğrenci abonmanlarında indirim",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/istanbul-da-ogrenci-abonmanlarinda-indirim-p390535",
+          "also_in": [
+            "Sözcü"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Şeb-i Arus ve Kültürel Etkinlikler",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Mevlana'nın 753. Vuslat Yıl Dönümü nedeniyle ülke genelinde anma törenleri ve Şeb-i Arus etkinlikleri düzenlendi.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Mevlana Müzesi'nde Şeb-i Arus yoğunluğu",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/mevlana-muzesinde-seb-i-arus-yogunlugu",
+          "also_in": [
+            "İşin Detayı"
+          ]
+        },
+        {
+          "title": "753. Vuslat Yıl Dönümü Anma Törenleri Şeb-i Arus programı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/753-vuslat-yil-donumu-anma-torenleri-seb-i-arus-programi",
+          "also_in": []
+        },
+        {
+          "title": "Cumhurbaşkanı Erdoğan'dan \"Hazreti Mevlana'nın 753. Vuslat Yıl Dönümü\" mesajı",
+          "source": "Bengütürk",
+          "link": "https://www.benguturk.com/gundem/cumhurbaskani-erdogandan-hazreti-mevlananin-753-vuslat-yil-donumu-mesaji-293193h",
+          "also_in": [
+            "Hürriyet",
+            "Independent Türkçe",
+            "Haber 7",
+            "Haber Global",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Bakan Ersoy’dan Şeb-i Arûs’ta Gazze mesajı: Gazze’de çocukların ölümüne sessiz kalan kalpler insanlık tarihinin vicdanını yaralamaktadır",
+          "source": "Hürriyet",
+          "link": "https://www.hurriyet.com.tr/gundem/bakan-ersoydan-seb-i-arusta-gazze-mesaji-gazzede-cocuklarin-olumune-sessiz-kalan-kalpler-insanlik-tarihinin-vicdanini-yaralamaktadir-43417983",
+          "also_in": [
+            "TGRT Haber",
+            "Ulusal Kanal"
+          ]
+        },
+        {
+          "title": "Başkan Erdoğan'dan Şebiarus mesajı: Tüm insanlığa umut verdi",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/17/baskan-erdogandan-sebiarus-mesaji-tum-insanliga-umut-verdi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Türkiye Turizmde Dünya Dördüncüsü",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Türkiye, 2025 yılında 62 milyon turist ağırlayarak dünya genelinde dördüncü sıraya yerleşti.",
+      "importance": 7,
+      "story_count": 3,
+      "stories": [
+        {
+          "title": "Türkiye, 2025'te 62 milyon uluslararası turist ağırlayarak dünya dördüncüsü oldu",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/turkiye-2025te-62-milyon-uluslararasi-turist-agirlayarak-dunya-dorduncusu-oldu",
+          "also_in": [
+            "Independent Türkçe"
+          ]
+        },
+        {
+          "title": "BİRLEŞMİŞ MİLLETLER DÜNYA TURİZM ÖRGÜTÜ TESCİLLEDİ! TÜRKİYE DÜNYA DÖRDÜNCÜSÜ",
+          "source": "Beyaz Gazete",
+          "link": "https://beyazgazete.com/haber/2026/12/17/birlesmis-milletler-dunya-turizm-orgutu-tescilledi-turkiye-dunya-dorduncusu-7177726.html",
+          "also_in": [
+            "Haber 7"
+          ]
+        },
+        {
+          "title": "Türkiye turizmde dünya dördüncüsü oldu: 62 milyon turist ağırlayarak devleri geride bıraktı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/17/turkiye-2025-yilinda-62-milyon-turist-agirlayarak-dunya-dorduncusu-oldu",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Sunucu Okan Karacan Gözaltısı",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Sunucu Okan Karacan, tehdit suçlamasıyla İstanbul'da gözaltına alındı.",
+      "importance": 6,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Sunucu Okan Karacan gözaltına alındı",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/turkiye/sunucu-okan-karacan-gozaltina-alindi-2565857",
+          "also_in": [
+            "Ekonomim",
+            "Haberler",
+            "Halk TV",
+            "NTV",
+            "Haber Global",
+            "Sözcü Gündem",
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Sunucu Okan Karaca gözaltına alındı",
+          "source": "Aykırı",
+          "link": "https://www.aykiri.com.tr/medya/sunucu-okan-karaca-gozaltina-alindi/400242",
+          "also_in": [
+            "Yeni Şafak"
+          ]
+        },
+        {
+          "title": "Sunucu Okan Karacan, \"tehdit\" suçlamasıyla Şişli'de gözaltına alındı",
+          "source": "F5 Haber",
+          "link": "https://www.f5haber.com/gundem/sunucu-okan-karacan-tehdit-suclamasiyla-sislide-gozaltina-alindi-7008275",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Okan Karacan gözaltına alındı",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/okan-karacan-gozaltina-alindi-3935839",
+          "also_in": [
+            "OdaTV"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bilimsel Keşifler ve Arkeoloji",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Kadıköy'de 1.800 yıllık sikke bulunması ve Babil destanının kayıp parçalarının keşfi gibi önemli bilimsel gelişmeler yaşandı.",
+      "importance": 6,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Kadıköy’de 1.800 Yıllık Nadir Septimius Severus Sikkesi Bulundu",
+          "source": "Arkeofili",
+          "link": "https://arkeofili.com/kadikoyde-1-800-yillik-nadir-septimius-severus-sikkesi-bulundu/",
+          "also_in": []
+        },
+        {
+          "title": "57.000 Yıllık Kesik İzleri Bir Neandertal Ritüeli Olabilir",
+          "source": "Arkeofili",
+          "link": "https://arkeofili.com/57-000-yillik-kesik-izleri-bir-neandertal-ritueli-olabilir/",
+          "also_in": []
+        },
+        {
+          "title": "Babil’in İlyada’sı Sayılan Destanın Kayıp Dizeleri Bulundu",
+          "source": "Arkeofili",
+          "link": "https://arkeofili.com/babilin-ilyadasi-sayilan-destanin-kayip-dizeleri-bulundu/",
+          "also_in": []
+        },
+        {
+          "title": "Bennu Asteroidinden Getirilen Örneklerde Yaşamın Enerji Kaynağının Yapı Taşları Bulundu",
+          "source": "Kayıp Rıhtım",
+          "link": "https://kayiprihtim.com/haber/bennu-asteroidi-yasamin-enerji-kaynagi/",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Scream",
+    "artist": "Edvard Munch",
+    "year": "1893",
+    "form": "resim",
+    "medium": "Oil, tempera, pastel and crayon on cardboard",
+    "location": "National Gallery, Oslo",
+    "description": "Siber güvenlik krizleri ve dijital dünyadaki belirsizliklerin yarattığı varoluşsal kaygı, Munch'un bu ikonik eserindeki derin tedirginlik ve yalnızlık temasıyla örtüşüyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Scream",
+    "wikipedia_extract": "The Scream is an image first created by the Norwegian artist Edvard Munch in 1893, and later repeated by him in different versions. The agonized face in the painting has become one of the most iconic images in art, seen as representing a profound experience of existential dread related to the human condition. Munch's work, including The Scream, had a formative influence on the Expressionist movement.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Edvard_Munch"
+  },
+  "music": {
+    "title": "tokyo",
+    "artists": "Niko Rubio",
+    "album": "tokyo",
+    "duration": "3:26",
+    "spotify_url": "https://open.spotify.com/track/4dIYdBeZRIG0m1YDcbQRUO",
+    "spotify_id": "4dIYdBeZRIG0m1YDcbQRUO",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273e95b8dd89f0a9e52bfe39f96",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/4dIYdBeZRIG0m1YDcbQRUO\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Bugünün Türkiye semalarında yankılanan ekonomik belirsizlikler ve diplomatik gerilimlerin yarattığı tedirginlik, Edvard Munch’un Çığlık eserindeki o varoluşsal sarsıntıyla tam bir uyum içinde birleşiyor. Dijital dünyanın getirdiği siber tehditler ve toplumsal kaosun gölgesinde, Niko Rubio’nun Tokyo parçası bu huzursuzluğu distopik bir ritimle tamamlayarak modern insanın içsel çöküşünü modern bir ses manzarasına dönüştürüyor. Sanatın ve müziğin bu karanlık kesişim noktası, bilimsel keşiflerin ışığı ile toplumsal kaygıların ağır yükü arasında sıkışıp kalmış bir toplumun sessiz çığlığını yansıtıyor. Belirsizliğin kol gezdiği bu günde, ruhumuzdaki gerginlik tuvaldeki o tanıdık yüzle bütünleşirken, dijitalleşmenin soğuk nefesi kulaklarımızda yankılanmaya devam ediyor. Dünya ekseni etrafında dönerken bizler, hem büyük bir yıkımın eşiğinde hem de yeni bir keşfin arifesinde, kendi sessizliğimizde kaybolan o figürün izlerini sürüyoruz."
+}
