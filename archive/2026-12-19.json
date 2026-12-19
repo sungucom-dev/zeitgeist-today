@@ -1,0 +1,414 @@
+{
+  "date": "2026-12-19",
+  "date_human": "19 December 2026",
+  "generated_at": "2026-12-19T01:30:53.797990+00:00",
+  "stats": {
+    "feeds_collected": 287,
+    "news_total": 4830,
+    "news_analyzed": 624,
+    "clusters": 7
+  },
+  "mood": {
+    "description": "Türkiye, yoğun bir diplomatik trafik, siber saldırı haberleri ve bütçe görüşmeleriyle dolu, teknolojik dönüşümün hem umut hem de güvenlik endişeleri yarattığı hareketli bir gün geçiriyor.",
+    "dominant_emotion": "Tedirginlik",
+    "key_themes": [
+      "Yapay zeka güvenliği ve siber saldırılar",
+      "Ekonomik 2027 projeksiyonları ve bütçe düzenlemeleri",
+      "Savunma sanayii başarıları ve diplomatik gerilimler",
+      "Spor dünyasında yasa dışı bahis ve şike tartışmaları"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-19",
+        "code": 3,
+        "temp_max": 16.2,
+        "temp_min": 3.3
+      },
+      {
+        "date": "2026-12-20",
+        "code": 3,
+        "temp_max": 17.8,
+        "temp_min": 10.5
+      },
+      {
+        "date": "2026-12-21",
+        "code": 3,
+        "temp_max": 18.5,
+        "temp_min": 11.6
+      },
+      {
+        "date": "2026-12-22",
+        "code": 61,
+        "temp_max": 17.2,
+        "temp_min": 13.9
+      },
+      {
+        "date": "2026-12-23",
+        "code": 61,
+        "temp_max": 18.8,
+        "temp_min": 11.4
+      },
+      {
+        "date": "2026-12-24",
+        "code": 3,
+        "temp_max": 18.4,
+        "temp_min": 12.0
+      },
+      {
+        "date": "2026-12-25",
+        "code": 61,
+        "temp_max": 17.1,
+        "temp_min": 12.3
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "2027 Ekonomik Yol Haritası ve Bütçe",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Türkiye'nin 2027 bütçesinin kabulü ve Merkez Bankası'nın yeni dönem para politikası hedefleri piyasaların odak noktası oldu.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/merkez-bankasi-2027-yili-para-politikasi-ve-yol-haritasini-acikladi",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "TBMM Genel Kurulunda 2027 yılı bütçesinin maddelerinin görüşmeleri tamamlandı",
+          "source": "Bengütürk",
+          "link": "https://www.benguturk.com/gundem/tbmm-genel-kurulunda-2027-yili-butcesinin-maddelerinin-gorusmeleri-tamamlandi-293336h",
+          "also_in": [
+            "Türkgün"
+          ]
+        },
+        {
+          "title": "TBMM’de, 2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi’nin tüm maddeleri kabul edildi",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/turkiye/tbmm-de-2027-yili-merkezi-yonetim-butce-kanunu-teklifi-nin-tum-maddeleri-kabul-edildi-2566215",
+          "also_in": [
+            "Ekonomim"
+          ]
+        },
+        {
+          "title": "TCMB'nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5, PPK 8 kez toplanacak",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/ekonomi/tcmbnin-2027-yol-haritasi-belli-oldu-enflasyon-hedefi-yuzde-5-ppk-8-kez-toplanacak-haberi-938488",
+          "also_in": [
+            "CNBC-e"
+          ]
+        },
+        {
+          "title": "TBMM'de 2027 bütçesinin tüm maddeleri kabul edildi: Sırada kesin hesap teklifi var!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/ekonomi/tbmmde-2027-butcesinin-tum-maddeleri-kabul-edildi-sirada-kesin-hesap-teklifi-var-880888",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Siber Güvenlik Riskleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Yapay zeka destekli siber saldırıların artışı ve sektörün önde gelen isimlerinin yapay zeka risklerine yönelik 'Çernobil' benzeri uyarıları öne çıkıyor.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Google DeepMind araştırmacısı istifa etti: “Yapay zekâ Çernobil’i” riski uyarısı",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/google-deepmind-arastirmacisi-istifa-etti-yapay-zeka-cernobili-riski-uyarisi/",
+          "also_in": []
+        },
+        {
+          "title": "Siber saldırılarda rekor dalga: Arkasında yapay zekâ aracı Artex var",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/siber-saldirilarda-rekor-dalga-arkasinda-yapay-zeka-araci-artex-var/",
+          "also_in": []
+        },
+        {
+          "title": "Salesforce uyardı: Yapay zekâ destekli veri hırsızlığı girişimleri 12 kat arttı",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/salesforce-uyardi-yapay-zeka-destekli-veri-hirsizligi-girisimleri-12-kat-artti/",
+          "also_in": []
+        },
+        {
+          "title": "Google'ın öncü araştırmacısı istifa etti: 'Yapay Zeka Çernobili' uyarısı",
+          "source": "Diken",
+          "link": "https://www.diken.com.tr/googlein-oncu-arastirmacisi-istifa-etti-yapay-zeka-cernobili-uyarisi/?utm_source=rss&utm_medium=rss&utm_campaign=googlein-oncu-arastirmacisi-istifa-etti-yapay-zeka-cernobili-uyarisi",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Şerit gibi kıyılmış Epstein belgeleri yapay zekayla birleştirildi",
+          "source": "10Haber",
+          "link": "https://10haber.net/populer/serit-gibi-kiyilmis-epstein-belgeleri-yapay-zekayla-birlestirildi-765724/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Sporda Yasa Dışı Bahis ve Şike Soruşturmaları",
+      "meta_category": "Spor",
+      "summary": "Futbol camiasında yasa dışı bahis ve şaibeli maç iddiaları üzerine başlatılan geniş kapsamlı gözaltılar ve TFF'ye yönelik operasyonlar.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Futbolda bahis depremi TFF'ye sıçradı! Şaibeli maçlar iptal olur mu? 700 milyon TL'lik şüphe",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/futbolda-bahis-depremi-tffye-sicradi-saibeli-maclar-iptal-olur-mu-700-milyon-tllik-suphe/291901",
+          "also_in": [
+            "Sözcü",
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "TFF yöneticisi Tahir Ediz Kıray yasa dışı bahis soruşturmasında gözaltına alındı",
+          "source": "BHA",
+          "link": "https://www.bha.net.tr/gundem-spor/tff-yoneticisi-tahir-ediz-kiray-yasa-disi-bahis-sorusturmasinda-gozaltina-alindi/472004",
+          "also_in": [
+            "Dokuz8 Haber",
+            "Ulusal Kanal"
+          ]
+        },
+        {
+          "title": "Yasin Kol soruşturmasında para transferi detayı ortaya çıktı! Maçlardan bir veya iki önce yapılmış",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/yasin-kol-sorusturmasinda-para-transferi-detayi-ortaya-cikti-maclardan-bir-veya-iki-once-yapilmis-p390822",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Hakemler dosyasında 6 gözaltı! Yasin Kol hakkında müstehcen görüntü ve şantaj iddiası",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/18/yasin-kol-ile-baglantisi-tespit-edilen-iki-eski-futbolcuya-gozalti",
+          "also_in": []
+        },
+        {
+          "title": "TFF yöneticisi Tahir Ediz Kıray'a gözaltı: Yasa dışı bahis soruşturmasında 700 milyon TL detayı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/18/tff-yoneticisi-tahir-ediz-kiray-gozaltinda",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Savunma Sanayiinde Rekorlar ve Diplomasi",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Bayraktar TB2'nin 1,5 milyon uçuş saati rekoru ve Türkiye'nin S-400 ve Eurofighter süreçlerine dair diplomatik açıklamaları.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Bayraktar TB2 gökyüzünde 1,5 milyon uçuş saatini aştı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/bayraktar-tb2-gokyuzunde-1-5-milyon-ucus-saatini-asti--214396",
+          "also_in": [
+            "Haber"
+          ]
+        },
+        {
+          "title": "Bayraktar TB2 SİHA 1.5 milyon uçuş saatini aştı",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/bayraktar-tb2-siha-1-5-milyon-ucus-saatini-asti-1052118.html",
+          "also_in": [
+            "GZT",
+            "Haberet"
+          ]
+        },
+        {
+          "title": "Bayraktar TB2 1,5 milyon uçuş saatini aştı",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/bayraktar-tb2-15-milyon-ucus-saatini-asti-haberi-938482",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "Bayraktar TB2 SİHA'dan tarihi başarı! 1,5 milyon saat gökyüzünde",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/18/bayraktar-tb2-sihadan-tarihi-basari-15-milyon-saat-gokyuzunde",
+          "also_in": []
+        },
+        {
+          "title": "Yaşar Güler'den S-400 kararıyla ilgili net mesaj: Türkiye elinden çıkarmak istiyor!",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/yasar-gulerden-s-400-karariyla-ilgili-net-mesaj-turkiye-elinden-cikarmak-istiyor-273628",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Made in EU Düzenlemesi ve Ticaret Krizi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "AB'nin yeni ticaret kriterlerine Türkiye'nin itirazları ve diplomatik görüşmeler üzerinden yürütülen lobi faaliyetleri.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "AB'de Made in EU görüşmeleri askıya alındı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/ab-de-made-in-eu-gorusmeleri-askiya-alindi--214386",
+          "also_in": [
+            "Dünya",
+            "Yeni Asır Gazetesi"
+          ]
+        },
+        {
+          "title": "Bakan Bolat'tan 'Made in EU' uyarısı: Avrupa'da 250 bin istihdam kaybolabilir",
+          "source": "Teknolojioku",
+          "link": "https://www.teknolojioku.com/otomobil/bakan-bolattan-made-in-eu-uyarisi-avrupada-250-bin-istihdam-kaybolabilir-6b25917d2437f506210e52c2",
+          "also_in": [
+            "F5 Haber"
+          ]
+        },
+        {
+          "title": "AB üyesi ülkeler \"Made in EU\" kriterlerini içeren düzenlemede anlaşamadı",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/dunya/ab-uyesi-ulkeler-made-in-eu-kriterlerini-iceren-duzenlemede-anlasamadi-112083",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Ticaret Bakanlığı: “Made in EU” düzenlemesi henüz yasalaşmadı",
+          "source": "BHA",
+          "link": "https://www.bha.net.tr/gundem/ticaret-bakanligi-made-in-eu-duzenlemesi-henuz-yasalasmadi/472007",
+          "also_in": [
+            "Bloomberg HT"
+          ]
+        },
+        {
+          "title": "AB'de \"Made in EU\" çıkmazı! Ankara'nın diplomasi hamlesi dengeleri değiştirdi",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/18/abde-made-in-eu-muzakereleri-tikandi-turkiyeyi-yakindan-ilgilendiriyor",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Sağlıkta Mevsimsel Hastalıklar ve Uyarılar",
+      "meta_category": "Sağlık",
+      "summary": "Grip ve 'Süper K' varyantı gibi hastalıkların artışı, uzmanların maske ve hijyen konusundaki uyarıları.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Türkiye'de grip vakaları patladı! Süper-K Varyantı Nedir?",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/turkiyede-grip-vakalari-patladi-super-k-varyanti-nedir/291895",
+          "also_in": [
+            "Sözcü",
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Nezle, grip ve Covid'i nasıl ayırt edebiliriz?",
+          "source": "BBC Türkçe",
+          "link": "https://www.bbc.com/turkce/articles/cgq4jeepvwqo?at_medium=RSS&at_campaign=rss",
+          "also_in": [
+            "Açık Gazete"
+          ]
+        },
+        {
+          "title": "Kışın gribe karşı ıhlamur yeterli kalmıyor",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/kisin-gribe-karsi-ihlamur-yeterli-kalmiyor",
+          "also_in": []
+        },
+        {
+          "title": "''Süper K' varyantında iyileşme sonrası yükselen ateş zatürre belirtisi olabilir'",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/super-k-varyantinda-iyilesme-sonrasi-yukselen-ates-zaturre-belirtisi-olabilir",
+          "also_in": []
+        },
+        {
+          "title": "Uzmanı uyardı: 'Toplu alanlarda maske kullanın'",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/uzmani-uyardi-toplu-alanlarda-maske-kullanin",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kültür, Sanat ve Edebiyat Etkinlikleri",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Kitap fuarları, sergiler ve edebiyat soruşturmaları ile Türkiye genelinde devam eden kültürel faaliyetler.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "'9. Isparta Kitap Fuarı' kapılarını açtı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/9-isparta-kitap-fuari-kapilarini-acti",
+          "also_in": [
+            "dikGAZETE"
+          ]
+        },
+        {
+          "title": "Erzurum'da 500 yıllık gelenek: '1001 Hatim' başladı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/erzurumda-500-yillik-gelenek-1001-hatim-basladi",
+          "also_in": [
+            "Haber 7"
+          ]
+        },
+        {
+          "title": "Mevsimlik edebiyat dergisi Öykür’ün kış sayısı çıktı.",
+          "source": "Edebiyat Burada",
+          "link": "https://edebiyatburada.com/mevsimlik-edebiyat-dergisi-oykurun-kis-sayisi-cikti/",
+          "also_in": []
+        },
+        {
+          "title": "2026 Yılı Edebiyat Soruşturması | Hakan R Temiz",
+          "source": "Edebiyat Haber",
+          "link": "https://www.edebiyathaber.net/2026-yili-edebiyat-sorusturmasi-hakan-r-temiz/",
+          "also_in": []
+        },
+        {
+          "title": "2026 Eskişehir Yılı'nda kültür ve sanatla dolu bir yıl",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/2026-eskisehir-yilinda-kultur-ve-sanatla-dolu-bir-yil",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "Conservation-restoration of The Gross Clinic",
+    "artist": "Thomas Eakins",
+    "year": "1875",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "Philadelphia Museum of Art",
+    "description": "Sağlık krizleri ve cerrahi hassasiyet temaları, bu eserdeki soğukkanlı bilimsel yaklaşım ve operasyon atmosferiyle paralellik gösteriyor. İnsanın teknoloji ve bilgi karşısındaki savunmasızlığını vurguluyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Conservation-restoration_of_The_Gross_Clinic",
+    "wikipedia_extract": "The Gross Clinic, an 1875 oil-on-canvas painting by the American painter Thomas Eakins, has received conservation-restoration treatments throughout the 20th and 21st centuries. These treatments are a testament to the changing methodologies undertaken in the field of paintings conservation.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/EakinsTheGrossClinic.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Thomas_Eakins"
+  },
+  "music": {
+    "title": "Everything In Its Right Place",
+    "artists": "Radiohead",
+    "album": "Kid A",
+    "duration": "4:11",
+    "spotify_url": "https://open.spotify.com/track/2kRFrWaLWiKq48YYVdGcm8",
+    "spotify_id": "2kRFrWaLWiKq48YYVdGcm8",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b2736c7112082b63beefffe40151",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/2kRFrWaLWiKq48YYVdGcm8\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Bugünün atmosferi, Thomas Eakinsin The Gross Clinic eserindeki cerrahi müdahalenin soğukkanlılığı ile Radioheadin dijital bir boşlukta yankılanan tekinsiz melodileri arasında, belirsiz bir arafta asılı kalıyor. Diplomatik gerilimlerin ve siber saldırıların yarattığı tedirginlik, tıpkı Eakinsin tuvalinde ışığın neşterin keskinliğine odaklanması gibi, toplumun geleceğe dair kaygılarını çıplak bir ışık altında görünür kılıyor. Teknolojik dönüşümün sunduğu vaatler, bütçe projeksiyonlarının soğuk rasyonelliği ile çatışırken, yaşamlarımız tıpkı bir restorasyon süreci gibi sürekli müdahale gören kırılgan bir tuvale dönüşüyor. Everything In Its Right Place parçasının mekanik döngüleri, günün karmaşık haber akışını bir tür dijital diseksiyon masasına yatırarak, kontrol etmeye çalıştığımız düzenin aslında ne kadar tekinsiz bir zemine oturduğunu hatırlatıyor. Bugünün ruhu, savunma sanayii ve ekonomik endişeler arasında, her şeyin yerli yerinde durduğuna dair o sahte güven duygusunu sarsan sessiz bir alarm sesinden ibaret."
+}

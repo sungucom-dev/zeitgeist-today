@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-18",
-  "date_human": "18 December 2026",
-  "generated_at": "2026-12-18T01:31:24.517383+00:00",
+  "date": "2026-12-19",
+  "date_human": "19 December 2026",
+  "generated_at": "2026-12-19T01:30:53.797990+00:00",
   "stats": {
-    "feeds_collected": 290,
-    "news_total": 5001,
-    "news_analyzed": 626,
-    "clusters": 10
+    "feeds_collected": 287,
+    "news_total": 4830,
+    "news_analyzed": 624,
+    "clusters": 7
   },
   "mood": {
-    "description": "Türkiye, uluslararası diplomasideki gerilimler ve ekonomik düzenlemelerin gölgesinde, bilimsel keşifler ve kültürel etkinliklerle hareketli bir gün geçiriyor. Toplumsal olaylar ve spor dünyasındaki rekabet, gündemin merkezinde yer alıyor.",
+    "description": "Türkiye, yoğun bir diplomatik trafik, siber saldırı haberleri ve bütçe görüşmeleriyle dolu, teknolojik dönüşümün hem umut hem de güvenlik endişeleri yarattığı hareketli bir gün geçiriyor.",
     "dominant_emotion": "Tedirginlik",
     "key_themes": [
-      "Ekonomik düzenlemeler ve borç yapılandırmaları",
-      "Siber güvenlik ve dijitalleşme krizleri",
-      "Uluslararası diplomatik gerilimler",
-      "Kültürel ve bilimsel keşiflerin yükselişi"
+      "Yapay zeka güvenliği ve siber saldırılar",
+      "Ekonomik 2027 projeksiyonları ve bütçe düzenlemeleri",
+      "Savunma sanayii başarıları ve diplomatik gerilimler",
+      "Spor dünyasında yasa dışı bahis ve şike tartışmaları"
     ]
   },
   "weather": {
@@ -24,501 +24,391 @@
     "longitude": 27.1287,
     "days": [
       {
-        "date": "2026-12-18",
-        "code": 3,
-        "temp_max": 16.4,
-        "temp_min": 2.7
-      },
-      {
         "date": "2026-12-19",
         "code": 3,
-        "temp_max": 17.5,
-        "temp_min": 3.7
+        "temp_max": 16.2,
+        "temp_min": 3.3
       },
       {
         "date": "2026-12-20",
         "code": 3,
-        "temp_max": 18.0,
+        "temp_max": 17.8,
         "temp_min": 10.5
       },
       {
         "date": "2026-12-21",
         "code": 3,
-        "temp_max": 19.2,
-        "temp_min": 10.6
+        "temp_max": 18.5,
+        "temp_min": 11.6
       },
       {
         "date": "2026-12-22",
         "code": 61,
-        "temp_max": 16.5,
-        "temp_min": 14.4
+        "temp_max": 17.2,
+        "temp_min": 13.9
       },
       {
         "date": "2026-12-23",
-        "code": 3,
-        "temp_max": 17.8,
-        "temp_min": 13.3
+        "code": 61,
+        "temp_max": 18.8,
+        "temp_min": 11.4
       },
       {
         "date": "2026-12-24",
         "code": 3,
         "temp_max": 18.4,
-        "temp_min": 12.7
+        "temp_min": 12.0
+      },
+      {
+        "date": "2026-12-25",
+        "code": 61,
+        "temp_max": 17.1,
+        "temp_min": 12.3
       }
     ]
   },
   "clusters": [
     {
-      "title": "Ekonomik Düzenlemeler ve Borç Yapılandırmaları",
+      "title": "2027 Ekonomik Yol Haritası ve Bütçe",
       "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "BDDK ve TCMB tarafından kredi kartı ve borç yapılandırmalarına yönelik yeni düzenlemeler yapılırken, mevduat sigorta limitleri yükseltildi.",
-      "importance": 9,
+      "summary": "Türkiye'nin 2027 bütçesinin kabulü ve Merkez Bankası'nın yeni dönem para politikası hedefleri piyasaların odak noktası oldu.",
+      "importance": 10,
       "story_count": 5,
       "stories": [
         {
-          "title": "Sigortaya tabi mevduat ve katılım fonu tutarı yükseltildi",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/ekonomi/sigortaya-tabi-mevduat-ve-katilim-fonu-tutari-yukseltildi/4163277",
+          "title": "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/merkez-bankasi-2027-yili-para-politikasi-ve-yol-haritasini-acikladi",
           "also_in": [
-            "En Son Haber",
-            "Habertürk",
-            "Haberler",
-            "İşçi Haber",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "TBMM Genel Kurulunda 2027 yılı bütçesinin maddelerinin görüşmeleri tamamlandı",
+          "source": "Bengütürk",
+          "link": "https://www.benguturk.com/gundem/tbmm-genel-kurulunda-2027-yili-butcesinin-maddelerinin-gorusmeleri-tamamlandi-293336h",
+          "also_in": [
             "Türkgün"
           ]
         },
         {
-          "title": "Milyonlarca kişiyi ilgilendiren karar: Borcunu ödeyemeyenlere yeni imkan",
-          "source": "İşçi Haber",
-          "link": "https://www.iscihaber.net/ekonomi/milyonlarca-kisiyi-ilgilendiren-karar-borcunu-odeyemeyenlere-yeni-imkan/291634",
+          "title": "TBMM’de, 2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi’nin tüm maddeleri kabul edildi",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/turkiye/tbmm-de-2027-yili-merkezi-yonetim-butce-kanunu-teklifi-nin-tum-maddeleri-kabul-edildi-2566215",
           "also_in": [
-            "Sözcü",
-            "Sözcü Ekonomi"
+            "Ekonomim"
           ]
         },
         {
-          "title": "Kredi kartı ve ihtiyaç kredisi borçlularına yönelik yeni düzenleme!",
-          "source": "Doğru Haber",
-          "link": "https://dogruhaber.com.tr/kredi-karti-ve-ihtiyac-kredisi-borclularina-yonelik-yeni-duzenleme",
+          "title": "TCMB'nin 2027 yol haritası belli oldu: Enflasyon hedefi yüzde 5, PPK 8 kez toplanacak",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/ekonomi/tcmbnin-2027-yol-haritasi-belli-oldu-enflasyon-hedefi-yuzde-5-ppk-8-kez-toplanacak-haberi-938488",
           "also_in": [
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "BDDK'den kredi kartı ve ihtiyaç kredisi borçlarının yapılandırılmasına yönelik düzenleme",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/ekonomi/bddkden-kredi-karti-ve-ihtiyac-kredisi-borclarinin-yapilandirilmasina-yonelik-duzenleme/4163260",
-          "also_in": []
-        },
-        {
-          "title": "TCMB'den kredi kartı azami faiz oranları, finansal tüketici ve ticari müşterilere uygulanan ücretlere ilişkin düzenleme",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/ekonomi/tcmbden-kredi-karti-azami-faiz-oranlari-finansal-tuketici-ve-ticari-musterilere-uygulanan-ucretlere-iliskin-duzenleme/4163257",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Siber Güvenlik ve Dijital Saldırılar",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Hostelworld, Cisco ve ABD Dışişleri Bakanlığı gibi kurumlar siber saldırılara uğrarken, yapay zeka güvenliği konusunda kritik uyarılar yapıldı.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Hostelworld’e siber saldırı: Rezervasyon bilgileri çalındı, WhatsApp’tan sahte ödeme mesajı geliyor",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/hostelworlde-siber-saldiri-rezervasyon-bilgileri-calindi-whatsapptan-sahte-odeme-mesaji-geliyor/",
-          "also_in": []
-        },
-        {
-          "title": "Mercor’da kriz büyüyor: Anthropic de siber saldırı sonrası çalışmayı askıya aldı",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/mercorda-kriz-buyuyor-anthropic-de-siber-saldiri-sonrasi-calismayi-askiya-aldi/",
-          "also_in": []
-        },
-        {
-          "title": "Azure kesintisinin nedeni belli oldu: Microsoft’un kendi güvenlik taraması",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/azure-kesintisinin-nedeni-belli-oldu-microsoftun-kendi-guvenlik-taramasi/",
-          "also_in": []
-        },
-        {
-          "title": "Cisco'nun güvenlik duvarlarında kritik açık bulundu, alarma geçildi",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/cisco-nun-guvenlik-duvarlarinda-kritik-acik-bulundu--214308",
-          "also_in": []
-        },
-        {
-          "title": "ABD Dışişleri Bakanlığında siber güvenlik alarmı! Sistemler geçici olarak kapatıldı!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/dunya/abd-disisleri-bakanliginda-siber-guvenlik-alarmi-sistemler-gecici-olarak-kapatildi-880829",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "ABD ve Trump Gündemi: Epstein Dosyaları",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "ABD Senatosu, Trump'ın vetosuna rağmen Epstein dosyalarının açıklanmasını zorunlu kılan yasayı onayladı.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Trump'ın veto ettiği Epstein yasa tasarısı, Senatoda da vetoyu aşan çoğunlukla kabul edilerek yasalaştı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/dunya/trumpin-veto-ettigi-epstein-yasa-tasarisi-senatoda-da-vetoyu-asan-cogunlukla-kabul-edilerek-yasalasti/4163164",
-          "also_in": [
-            "Hürriyet",
-            "Independent Türkçe",
-            "Mynet"
-          ]
-        },
-        {
-          "title": "Trump'tan Epstein dosyalarının açıklanmasına ret",
-          "source": "DW Haber",
-          "link": "https://www.dw.com/tr/trump-tan-epstein-dosyalarının-açıklanmasına-ret/a-80247266?maca=tur-rss-tur-all-1495-rdf",
-          "also_in": [
-            "Kısa Dalga"
-          ]
-        },
-        {
-          "title": "ABD Senatosu, Trump’ın daha fazla Epstein belgesinin yayımlanmasına yönelik vetosunu aştı",
-          "source": "dikGAZETE",
-          "link": "https://www.dikgazete.com/haber/abd-senatosu-trump-in-daha-fazla-epstein-belgesinin-yayimlanmasina-yonelik-vetosunu-asti-1051502.html",
-          "also_in": [
-            "Haberler"
-          ]
-        },
-        {
-          "title": "ABD Temsilciler Meclisi’nden ezici çoğunlukla Trump’ın Epstein dosyalarına ilişkin vetosunu iptal kararı",
-          "source": "dikGAZETE",
-          "link": "https://www.dikgazete.com/haber/abd-temsilciler-meclisi-nden-ezici-cogunlukla-trump-in-epstein-dosyalarina-iliskin-vetosunu-iptal-karari-1051451.html",
-          "also_in": [
-            "Yeni Akit"
-          ]
-        },
-        {
-          "title": "Trump'ın vetosu aşıldı: Epstein dosyalarının açıklanmasını zorunlu kılan yasa yürürlüğe girdi",
-          "source": "İşçi Haber",
-          "link": "https://www.iscihaber.net/dunya/trumpin-vetosu-asildi-epstein-dosyalarinin-aciklanmasini-zorunlu-kilan-yasa-yururluge-girdi/291620",
-          "also_in": [
-            "Yeniçağ Gazetesi"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Trabzonspor’un Avrupa Macerası ve Konferans Ligi",
-      "meta_category": "Spor",
-      "summary": "Trabzonspor, Kızılyıldız'a mağlup olmasına rağmen UEFA Konferans Ligi'nde son 16 turuna yükseldi.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Trabzonspor Kızılyıldız'a mağlup olsa da son 16 biletini aldı!",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/trabzonspor/2026/12/17/trabzonspor-kizilyildiza-maglup-olsa-da-son-16-biletini-aldi",
-          "also_in": []
-        },
-        {
-          "title": "Trabzonspor Belgrad'da öne geçtiği maçta Kızılyıldız'a mağlup! İşte maçın golleri",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/trabzonspor/2026/12/17/trabzonspor-belgradda-one-gectigi-macta-kizilyildiza-maglup-iste-macin-golleri",
-          "also_in": []
-        },
-        {
-          "title": "Trabzonspor UEFA Konferans Ligi'nde son 16 turuna yükseldi",
-          "source": "Elips Haber",
-          "link": "https://www.elipshaber.com/trabzonspor-uefa-konferans-liginde-son-16-turuna-yukseldi",
-          "also_in": [
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "Trabzonspor, Konferans Ligi'nde son 16 turuna yükseldi",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/spor/trabzonspor-konferans-liginde-son-16-turuna-yukseldi-/4163274",
-          "also_in": []
-        },
-        {
-          "title": "İşte Konferans Ligi'nde gecenin sonuçları...",
-          "source": "Akşam",
-          "link": "https://www.aksam.com.tr/spor/iste-konferans-liginde-gecenin-sonuclari/haber-1723472",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "İran-ABD Gerilimi ve Hürmüz Boğazı",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "Hürmüz Boğazı'nda artan gerilim ve İran'ın ABD'ye yönelik sert ültimatomları uluslararası gündemi meşgul ediyor.",
-      "importance": 8,
-      "story_count": 4,
-      "stories": [
-        {
-          "title": "İranlı komutan: Hürmüz Boğazı'ndan günlük gemi geçişi 130-140'tan 2-3'e geriledi",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/dunya/iranli-komutan-hurmuz-bogazindan-gunluk-gemi-gecisi-130-140tan-2-3e-geriledi/4163165",
-          "also_in": [
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "İran Devrim Muhafızları: Hürmüz Boğazı’nda bugün mayına çarpan petrol tankeri sayısı 4'e çıktı",
-          "source": "Bengütürk",
-          "link": "https://www.benguturk.com/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-bugun-mayina-carpan-petrol-tankeri-293202h",
-          "also_in": [
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "İran ordusu: Hürmüz Boğazı'nda ABD'ye ait MQM-170 tipi İHA düşürüldü",
-          "source": "Evrensel",
-          "link": "https://www.evrensel.net/haber/6014379/iran-ordusu-hurmuz-bogazi-nda-abd-ye-ait-mqm-170-tipi-iha-dusuruldu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "also_in": [
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "Tahran'dan ABD'ye 7 maddelik ültimatom! \"Yaptırımlar arttıkça şartlarımız ağırlaşacak\"",
-          "source": "Akşam",
-          "link": "https://www.aksam.com.tr/dunya/tahrandan-abdye-7-maddelik-ultimatom-yaptirimlar-arttikca-sartlarimiz-agirlasacak/haber-1723458",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "İstanbul'da Öğrenci Abonman İndirimi",
-      "meta_category": "Toplum ve Yaşam",
-      "summary": "İstanbul'da aylık öğrenci abonman ücreti 653 liradan 200 liraya düşürüldü.",
-      "importance": 8,
-      "story_count": 4,
-      "stories": [
-        {
-          "title": "İstanbul'da aylık öğrenci abonman ücreti 200 liraya düşürüldü",
-          "source": "CGTN Türk",
-          "link": "https://www.cgtnturk.com/istanbulda-aylik-ogrenci-abonman-ucreti-200-liraya-dusuruldu",
-          "also_in": [
-            "Cumhuriyet",
-            "Haberet",
-            "Hürriyet",
             "CNBC-e"
           ]
         },
         {
-          "title": "İstanbul'da öğrenci abonman ücretine indirim! 653 liradan 200 liraya düşürüldü",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/17/istanbulda-ogrenci-abonman-ucretine-indirim-653-liradan-200-liraya-dusuruldu",
-          "also_in": [
-            "GZT",
-            "Karar"
-          ]
-        },
-        {
-          "title": "İstanbul'da aylık öğrenci abonman ücreti 200 lira oldu",
-          "source": "Dünya",
-          "link": "https://www.dunya.com/ekonomi/istanbulda-aylik-ogrenci-abonman-ucreti-200-lira-oldu-haberi-851409",
-          "also_in": [
-            "Haber Global"
-          ]
-        },
-        {
-          "title": "İstanbul'da öğrenci abonmanlarında indirim",
-          "source": "Sözcü Gündem",
-          "link": "https://www.sozcu.com.tr/istanbul-da-ogrenci-abonmanlarinda-indirim-p390535",
-          "also_in": [
-            "Sözcü"
-          ]
+          "title": "TBMM'de 2027 bütçesinin tüm maddeleri kabul edildi: Sırada kesin hesap teklifi var!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/ekonomi/tbmmde-2027-butcesinin-tum-maddeleri-kabul-edildi-sirada-kesin-hesap-teklifi-var-880888",
+          "also_in": []
         }
       ]
     },
     {
-      "title": "Şeb-i Arus ve Kültürel Etkinlikler",
-      "meta_category": "Kültür, Sanat ve Düşünce",
-      "summary": "Mevlana'nın 753. Vuslat Yıl Dönümü nedeniyle ülke genelinde anma törenleri ve Şeb-i Arus etkinlikleri düzenlendi.",
-      "importance": 7,
+      "title": "Yapay Zeka ve Siber Güvenlik Riskleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Yapay zeka destekli siber saldırıların artışı ve sektörün önde gelen isimlerinin yapay zeka risklerine yönelik 'Çernobil' benzeri uyarıları öne çıkıyor.",
+      "importance": 9,
       "story_count": 5,
       "stories": [
         {
-          "title": "Mevlana Müzesi'nde Şeb-i Arus yoğunluğu",
-          "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/mevlana-muzesinde-seb-i-arus-yogunlugu",
-          "also_in": [
-            "İşin Detayı"
-          ]
-        },
-        {
-          "title": "753. Vuslat Yıl Dönümü Anma Törenleri Şeb-i Arus programı",
-          "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/753-vuslat-yil-donumu-anma-torenleri-seb-i-arus-programi",
+          "title": "Google DeepMind araştırmacısı istifa etti: “Yapay zekâ Çernobil’i” riski uyarısı",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/google-deepmind-arastirmacisi-istifa-etti-yapay-zeka-cernobili-riski-uyarisi/",
           "also_in": []
         },
         {
-          "title": "Cumhurbaşkanı Erdoğan'dan \"Hazreti Mevlana'nın 753. Vuslat Yıl Dönümü\" mesajı",
-          "source": "Bengütürk",
-          "link": "https://www.benguturk.com/gundem/cumhurbaskani-erdogandan-hazreti-mevlananin-753-vuslat-yil-donumu-mesaji-293193h",
-          "also_in": [
-            "Hürriyet",
-            "Independent Türkçe",
-            "Haber 7",
-            "Haber Global",
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "Bakan Ersoy’dan Şeb-i Arûs’ta Gazze mesajı: Gazze’de çocukların ölümüne sessiz kalan kalpler insanlık tarihinin vicdanını yaralamaktadır",
-          "source": "Hürriyet",
-          "link": "https://www.hurriyet.com.tr/gundem/bakan-ersoydan-seb-i-arusta-gazze-mesaji-gazzede-cocuklarin-olumune-sessiz-kalan-kalpler-insanlik-tarihinin-vicdanini-yaralamaktadir-43417983",
-          "also_in": [
-            "TGRT Haber",
-            "Ulusal Kanal"
-          ]
-        },
-        {
-          "title": "Başkan Erdoğan'dan Şebiarus mesajı: Tüm insanlığa umut verdi",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/17/baskan-erdogandan-sebiarus-mesaji-tum-insanliga-umut-verdi",
+          "title": "Siber saldırılarda rekor dalga: Arkasında yapay zekâ aracı Artex var",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/siber-saldirilarda-rekor-dalga-arkasinda-yapay-zeka-araci-artex-var/",
           "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Türkiye Turizmde Dünya Dördüncüsü",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Türkiye, 2025 yılında 62 milyon turist ağırlayarak dünya genelinde dördüncü sıraya yerleşti.",
-      "importance": 7,
-      "story_count": 3,
-      "stories": [
-        {
-          "title": "Türkiye, 2025'te 62 milyon uluslararası turist ağırlayarak dünya dördüncüsü oldu",
-          "source": "CGTN Türk",
-          "link": "https://www.cgtnturk.com/turkiye-2025te-62-milyon-uluslararasi-turist-agirlayarak-dunya-dorduncusu-oldu",
-          "also_in": [
-            "Independent Türkçe"
-          ]
         },
         {
-          "title": "BİRLEŞMİŞ MİLLETLER DÜNYA TURİZM ÖRGÜTÜ TESCİLLEDİ! TÜRKİYE DÜNYA DÖRDÜNCÜSÜ",
-          "source": "Beyaz Gazete",
-          "link": "https://beyazgazete.com/haber/2026/12/17/birlesmis-milletler-dunya-turizm-orgutu-tescilledi-turkiye-dunya-dorduncusu-7177726.html",
-          "also_in": [
-            "Haber 7"
-          ]
-        },
-        {
-          "title": "Türkiye turizmde dünya dördüncüsü oldu: 62 milyon turist ağırlayarak devleri geride bıraktı",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/17/turkiye-2025-yilinda-62-milyon-turist-agirlayarak-dunya-dorduncusu-oldu",
+          "title": "Salesforce uyardı: Yapay zekâ destekli veri hırsızlığı girişimleri 12 kat arttı",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/salesforce-uyardi-yapay-zeka-destekli-veri-hirsizligi-girisimleri-12-kat-artti/",
           "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Sunucu Okan Karacan Gözaltısı",
-      "meta_category": "Toplum ve Yaşam",
-      "summary": "Sunucu Okan Karacan, tehdit suçlamasıyla İstanbul'da gözaltına alındı.",
-      "importance": 6,
-      "story_count": 4,
-      "stories": [
-        {
-          "title": "Sunucu Okan Karacan gözaltına alındı",
-          "source": "Cumhuriyet",
-          "link": "https://www.cumhuriyet.com.tr/turkiye/sunucu-okan-karacan-gozaltina-alindi-2565857",
-          "also_in": [
-            "Ekonomim",
-            "Haberler",
-            "Halk TV",
-            "NTV",
-            "Haber Global",
-            "Sözcü Gündem",
-            "Sözcü"
-          ]
         },
         {
-          "title": "Sunucu Okan Karaca gözaltına alındı",
-          "source": "Aykırı",
-          "link": "https://www.aykiri.com.tr/medya/sunucu-okan-karaca-gozaltina-alindi/400242",
-          "also_in": [
-            "Yeni Şafak"
-          ]
-        },
-        {
-          "title": "Sunucu Okan Karacan, \"tehdit\" suçlamasıyla Şişli'de gözaltına alındı",
-          "source": "F5 Haber",
-          "link": "https://www.f5haber.com/gundem/sunucu-okan-karacan-tehdit-suclamasiyla-sislide-gozaltina-alindi-7008275",
+          "title": "Google'ın öncü araştırmacısı istifa etti: 'Yapay Zeka Çernobili' uyarısı",
+          "source": "Diken",
+          "link": "https://www.diken.com.tr/googlein-oncu-arastirmacisi-istifa-etti-yapay-zeka-cernobili-uyarisi/?utm_source=rss&utm_medium=rss&utm_campaign=googlein-oncu-arastirmacisi-istifa-etti-yapay-zeka-cernobili-uyarisi",
           "also_in": [
             "İşçi Haber"
           ]
         },
         {
-          "title": "Okan Karacan gözaltına alındı",
-          "source": "Habertürk",
-          "link": "https://www.haberturk.com/gundem/okan-karacan-gozaltina-alindi-3935839",
-          "also_in": [
-            "OdaTV"
-          ]
+          "title": "Şerit gibi kıyılmış Epstein belgeleri yapay zekayla birleştirildi",
+          "source": "10Haber",
+          "link": "https://10haber.net/populer/serit-gibi-kiyilmis-epstein-belgeleri-yapay-zekayla-birlestirildi-765724/",
+          "also_in": []
         }
       ]
     },
     {
-      "title": "Bilimsel Keşifler ve Arkeoloji",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Kadıköy'de 1.800 yıllık sikke bulunması ve Babil destanının kayıp parçalarının keşfi gibi önemli bilimsel gelişmeler yaşandı.",
-      "importance": 6,
-      "story_count": 4,
+      "title": "Sporda Yasa Dışı Bahis ve Şike Soruşturmaları",
+      "meta_category": "Spor",
+      "summary": "Futbol camiasında yasa dışı bahis ve şaibeli maç iddiaları üzerine başlatılan geniş kapsamlı gözaltılar ve TFF'ye yönelik operasyonlar.",
+      "importance": 9,
+      "story_count": 5,
       "stories": [
         {
-          "title": "Kadıköy’de 1.800 Yıllık Nadir Septimius Severus Sikkesi Bulundu",
-          "source": "Arkeofili",
-          "link": "https://arkeofili.com/kadikoyde-1-800-yillik-nadir-septimius-severus-sikkesi-bulundu/",
+          "title": "Futbolda bahis depremi TFF'ye sıçradı! Şaibeli maçlar iptal olur mu? 700 milyon TL'lik şüphe",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/futbolda-bahis-depremi-tffye-sicradi-saibeli-maclar-iptal-olur-mu-700-milyon-tllik-suphe/291901",
+          "also_in": [
+            "Sözcü",
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "TFF yöneticisi Tahir Ediz Kıray yasa dışı bahis soruşturmasında gözaltına alındı",
+          "source": "BHA",
+          "link": "https://www.bha.net.tr/gundem-spor/tff-yoneticisi-tahir-ediz-kiray-yasa-disi-bahis-sorusturmasinda-gozaltina-alindi/472004",
+          "also_in": [
+            "Dokuz8 Haber",
+            "Ulusal Kanal"
+          ]
+        },
+        {
+          "title": "Yasin Kol soruşturmasında para transferi detayı ortaya çıktı! Maçlardan bir veya iki önce yapılmış",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/yasin-kol-sorusturmasinda-para-transferi-detayi-ortaya-cikti-maclardan-bir-veya-iki-once-yapilmis-p390822",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Hakemler dosyasında 6 gözaltı! Yasin Kol hakkında müstehcen görüntü ve şantaj iddiası",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/18/yasin-kol-ile-baglantisi-tespit-edilen-iki-eski-futbolcuya-gozalti",
           "also_in": []
         },
         {
-          "title": "57.000 Yıllık Kesik İzleri Bir Neandertal Ritüeli Olabilir",
-          "source": "Arkeofili",
-          "link": "https://arkeofili.com/57-000-yillik-kesik-izleri-bir-neandertal-ritueli-olabilir/",
+          "title": "TFF yöneticisi Tahir Ediz Kıray'a gözaltı: Yasa dışı bahis soruşturmasında 700 milyon TL detayı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/18/tff-yoneticisi-tahir-ediz-kiray-gozaltinda",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Savunma Sanayiinde Rekorlar ve Diplomasi",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Bayraktar TB2'nin 1,5 milyon uçuş saati rekoru ve Türkiye'nin S-400 ve Eurofighter süreçlerine dair diplomatik açıklamaları.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Bayraktar TB2 gökyüzünde 1,5 milyon uçuş saatini aştı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/bayraktar-tb2-gokyuzunde-1-5-milyon-ucus-saatini-asti--214396",
+          "also_in": [
+            "Haber"
+          ]
+        },
+        {
+          "title": "Bayraktar TB2 SİHA 1.5 milyon uçuş saatini aştı",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/bayraktar-tb2-siha-1-5-milyon-ucus-saatini-asti-1052118.html",
+          "also_in": [
+            "GZT",
+            "Haberet"
+          ]
+        },
+        {
+          "title": "Bayraktar TB2 1,5 milyon uçuş saatini aştı",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/sektorler/savunma-sanayi/bayraktar-tb2-15-milyon-ucus-saatini-asti-haberi-938482",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "Bayraktar TB2 SİHA'dan tarihi başarı! 1,5 milyon saat gökyüzünde",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/18/bayraktar-tb2-sihadan-tarihi-basari-15-milyon-saat-gokyuzunde",
           "also_in": []
         },
         {
-          "title": "Babil’in İlyada’sı Sayılan Destanın Kayıp Dizeleri Bulundu",
-          "source": "Arkeofili",
-          "link": "https://arkeofili.com/babilin-ilyadasi-sayilan-destanin-kayip-dizeleri-bulundu/",
+          "title": "Yaşar Güler'den S-400 kararıyla ilgili net mesaj: Türkiye elinden çıkarmak istiyor!",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/yasar-gulerden-s-400-karariyla-ilgili-net-mesaj-turkiye-elinden-cikarmak-istiyor-273628",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Made in EU Düzenlemesi ve Ticaret Krizi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "AB'nin yeni ticaret kriterlerine Türkiye'nin itirazları ve diplomatik görüşmeler üzerinden yürütülen lobi faaliyetleri.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "AB'de Made in EU görüşmeleri askıya alındı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/ab-de-made-in-eu-gorusmeleri-askiya-alindi--214386",
+          "also_in": [
+            "Dünya",
+            "Yeni Asır Gazetesi"
+          ]
+        },
+        {
+          "title": "Bakan Bolat'tan 'Made in EU' uyarısı: Avrupa'da 250 bin istihdam kaybolabilir",
+          "source": "Teknolojioku",
+          "link": "https://www.teknolojioku.com/otomobil/bakan-bolattan-made-in-eu-uyarisi-avrupada-250-bin-istihdam-kaybolabilir-6b25917d2437f506210e52c2",
+          "also_in": [
+            "F5 Haber"
+          ]
+        },
+        {
+          "title": "AB üyesi ülkeler \"Made in EU\" kriterlerini içeren düzenlemede anlaşamadı",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/dunya/ab-uyesi-ulkeler-made-in-eu-kriterlerini-iceren-duzenlemede-anlasamadi-112083",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Ticaret Bakanlığı: “Made in EU” düzenlemesi henüz yasalaşmadı",
+          "source": "BHA",
+          "link": "https://www.bha.net.tr/gundem/ticaret-bakanligi-made-in-eu-duzenlemesi-henuz-yasalasmadi/472007",
+          "also_in": [
+            "Bloomberg HT"
+          ]
+        },
+        {
+          "title": "AB'de \"Made in EU\" çıkmazı! Ankara'nın diplomasi hamlesi dengeleri değiştirdi",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/18/abde-made-in-eu-muzakereleri-tikandi-turkiyeyi-yakindan-ilgilendiriyor",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Sağlıkta Mevsimsel Hastalıklar ve Uyarılar",
+      "meta_category": "Sağlık",
+      "summary": "Grip ve 'Süper K' varyantı gibi hastalıkların artışı, uzmanların maske ve hijyen konusundaki uyarıları.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Türkiye'de grip vakaları patladı! Süper-K Varyantı Nedir?",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/turkiyede-grip-vakalari-patladi-super-k-varyanti-nedir/291895",
+          "also_in": [
+            "Sözcü",
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Nezle, grip ve Covid'i nasıl ayırt edebiliriz?",
+          "source": "BBC Türkçe",
+          "link": "https://www.bbc.com/turkce/articles/cgq4jeepvwqo?at_medium=RSS&at_campaign=rss",
+          "also_in": [
+            "Açık Gazete"
+          ]
+        },
+        {
+          "title": "Kışın gribe karşı ıhlamur yeterli kalmıyor",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/kisin-gribe-karsi-ihlamur-yeterli-kalmiyor",
           "also_in": []
         },
         {
-          "title": "Bennu Asteroidinden Getirilen Örneklerde Yaşamın Enerji Kaynağının Yapı Taşları Bulundu",
-          "source": "Kayıp Rıhtım",
-          "link": "https://kayiprihtim.com/haber/bennu-asteroidi-yasamin-enerji-kaynagi/",
+          "title": "''Süper K' varyantında iyileşme sonrası yükselen ateş zatürre belirtisi olabilir'",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/super-k-varyantinda-iyilesme-sonrasi-yukselen-ates-zaturre-belirtisi-olabilir",
+          "also_in": []
+        },
+        {
+          "title": "Uzmanı uyardı: 'Toplu alanlarda maske kullanın'",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/uzmani-uyardi-toplu-alanlarda-maske-kullanin",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kültür, Sanat ve Edebiyat Etkinlikleri",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Kitap fuarları, sergiler ve edebiyat soruşturmaları ile Türkiye genelinde devam eden kültürel faaliyetler.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "'9. Isparta Kitap Fuarı' kapılarını açtı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/9-isparta-kitap-fuari-kapilarini-acti",
+          "also_in": [
+            "dikGAZETE"
+          ]
+        },
+        {
+          "title": "Erzurum'da 500 yıllık gelenek: '1001 Hatim' başladı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/erzurumda-500-yillik-gelenek-1001-hatim-basladi",
+          "also_in": [
+            "Haber 7"
+          ]
+        },
+        {
+          "title": "Mevsimlik edebiyat dergisi Öykür’ün kış sayısı çıktı.",
+          "source": "Edebiyat Burada",
+          "link": "https://edebiyatburada.com/mevsimlik-edebiyat-dergisi-oykurun-kis-sayisi-cikti/",
+          "also_in": []
+        },
+        {
+          "title": "2026 Yılı Edebiyat Soruşturması | Hakan R Temiz",
+          "source": "Edebiyat Haber",
+          "link": "https://www.edebiyathaber.net/2026-yili-edebiyat-sorusturmasi-hakan-r-temiz/",
+          "also_in": []
+        },
+        {
+          "title": "2026 Eskişehir Yılı'nda kültür ve sanatla dolu bir yıl",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/2026-eskisehir-yilinda-kultur-ve-sanatla-dolu-bir-yil",
           "also_in": []
         }
       ]
     }
   ],
   "artwork": {
-    "title": "The Scream",
-    "artist": "Edvard Munch",
-    "year": "1893",
+    "title": "Conservation-restoration of The Gross Clinic",
+    "artist": "Thomas Eakins",
+    "year": "1875",
     "form": "resim",
-    "medium": "Oil, tempera, pastel and crayon on cardboard",
-    "location": "National Gallery, Oslo",
-    "description": "Siber güvenlik krizleri ve dijital dünyadaki belirsizliklerin yarattığı varoluşsal kaygı, Munch'un bu ikonik eserindeki derin tedirginlik ve yalnızlık temasıyla örtüşüyor.",
+    "medium": "Oil on canvas",
+    "location": "Philadelphia Museum of Art",
+    "description": "Sağlık krizleri ve cerrahi hassasiyet temaları, bu eserdeki soğukkanlı bilimsel yaklaşım ve operasyon atmosferiyle paralellik gösteriyor. İnsanın teknoloji ve bilgi karşısındaki savunmasızlığını vurguluyor.",
     "verified": true,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Scream",
-    "wikipedia_extract": "The Scream is an image first created by the Norwegian artist Edvard Munch in 1893, and later repeated by him in different versions. The agonized face in the painting has become one of the most iconic images in art, seen as representing a profound experience of existential dread related to the human condition. Munch's work, including The Scream, had a formative influence on the Expressionist movement.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Edvard_Munch"
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Conservation-restoration_of_The_Gross_Clinic",
+    "wikipedia_extract": "The Gross Clinic, an 1875 oil-on-canvas painting by the American painter Thomas Eakins, has received conservation-restoration treatments throughout the 20th and 21st centuries. These treatments are a testament to the changing methodologies undertaken in the field of paintings conservation.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/EakinsTheGrossClinic.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Thomas_Eakins"
   },
   "music": {
-    "title": "tokyo",
-    "artists": "Niko Rubio",
-    "album": "tokyo",
-    "duration": "3:26",
-    "spotify_url": "https://open.spotify.com/track/4dIYdBeZRIG0m1YDcbQRUO",
-    "spotify_id": "4dIYdBeZRIG0m1YDcbQRUO",
-    "album_image": "https://i.scdn.co/image/ab67616d0000b273e95b8dd89f0a9e52bfe39f96",
-    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/4dIYdBeZRIG0m1YDcbQRUO\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "title": "Everything In Its Right Place",
+    "artists": "Radiohead",
+    "album": "Kid A",
+    "duration": "4:11",
+    "spotify_url": "https://open.spotify.com/track/2kRFrWaLWiKq48YYVdGcm8",
+    "spotify_id": "2kRFrWaLWiKq48YYVdGcm8",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b2736c7112082b63beefffe40151",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/2kRFrWaLWiKq48YYVdGcm8\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
     "preview_url": null
   },
-  "curator_statement": "Bugünün Türkiye semalarında yankılanan ekonomik belirsizlikler ve diplomatik gerilimlerin yarattığı tedirginlik, Edvard Munch’un Çığlık eserindeki o varoluşsal sarsıntıyla tam bir uyum içinde birleşiyor. Dijital dünyanın getirdiği siber tehditler ve toplumsal kaosun gölgesinde, Niko Rubio’nun Tokyo parçası bu huzursuzluğu distopik bir ritimle tamamlayarak modern insanın içsel çöküşünü modern bir ses manzarasına dönüştürüyor. Sanatın ve müziğin bu karanlık kesişim noktası, bilimsel keşiflerin ışığı ile toplumsal kaygıların ağır yükü arasında sıkışıp kalmış bir toplumun sessiz çığlığını yansıtıyor. Belirsizliğin kol gezdiği bu günde, ruhumuzdaki gerginlik tuvaldeki o tanıdık yüzle bütünleşirken, dijitalleşmenin soğuk nefesi kulaklarımızda yankılanmaya devam ediyor. Dünya ekseni etrafında dönerken bizler, hem büyük bir yıkımın eşiğinde hem de yeni bir keşfin arifesinde, kendi sessizliğimizde kaybolan o figürün izlerini sürüyoruz."
+  "curator_statement": "Bugünün atmosferi, Thomas Eakinsin The Gross Clinic eserindeki cerrahi müdahalenin soğukkanlılığı ile Radioheadin dijital bir boşlukta yankılanan tekinsiz melodileri arasında, belirsiz bir arafta asılı kalıyor. Diplomatik gerilimlerin ve siber saldırıların yarattığı tedirginlik, tıpkı Eakinsin tuvalinde ışığın neşterin keskinliğine odaklanması gibi, toplumun geleceğe dair kaygılarını çıplak bir ışık altında görünür kılıyor. Teknolojik dönüşümün sunduğu vaatler, bütçe projeksiyonlarının soğuk rasyonelliği ile çatışırken, yaşamlarımız tıpkı bir restorasyon süreci gibi sürekli müdahale gören kırılgan bir tuvale dönüşüyor. Everything In Its Right Place parçasının mekanik döngüleri, günün karmaşık haber akışını bir tür dijital diseksiyon masasına yatırarak, kontrol etmeye çalıştığımız düzenin aslında ne kadar tekinsiz bir zemine oturduğunu hatırlatıyor. Bugünün ruhu, savunma sanayii ve ekonomik endişeler arasında, her şeyin yerli yerinde durduğuna dair o sahte güven duygusunu sarsan sessiz bir alarm sesinden ibaret."
 }
