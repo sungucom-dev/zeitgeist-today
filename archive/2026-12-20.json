@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-20",
+  "date_human": "20 December 2026",
+  "generated_at": "2026-12-20T01:30:42.805434+00:00",
+  "stats": {
+    "feeds_collected": 288,
+    "news_total": 4267,
+    "news_analyzed": 618,
+    "clusters": 8
+  },
+  "mood": {
+    "description": "Doğal afetlerin yarattığı endişe ile teknolojik gelişmelerin ve spor dünyasının hareketliliğinin birbirine karıştığı yoğun bir gün.",
+    "dominant_emotion": "Tedirginlik",
+    "key_themes": [
+      "Van depremi ve sismik hareketlilik",
+      "Yapay zeka ve savunma sanayii entegrasyonu",
+      "Süper Lig'de puan kayıpları ve transfer hareketliliği",
+      "Siber güvenlik ve kişisel verilerin korunması"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-20",
+        "code": 3,
+        "temp_max": 18.3,
+        "temp_min": 11.8
+      },
+      {
+        "date": "2026-12-21",
+        "code": 3,
+        "temp_max": 18.7,
+        "temp_min": 11.7
+      },
+      {
+        "date": "2026-12-22",
+        "code": 61,
+        "temp_max": 16.8,
+        "temp_min": 12.0
+      },
+      {
+        "date": "2026-12-23",
+        "code": 3,
+        "temp_max": 18.5,
+        "temp_min": 8.5
+      },
+      {
+        "date": "2026-12-24",
+        "code": 3,
+        "temp_max": 19.3,
+        "temp_min": 9.0
+      },
+      {
+        "date": "2026-12-25",
+        "code": 3,
+        "temp_max": 18.2,
+        "temp_min": 11.7
+      },
+      {
+        "date": "2026-12-26",
+        "code": 80,
+        "temp_max": 13.1,
+        "temp_min": 8.6
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Van'da 5.7 Büyüklüğünde Deprem",
+      "meta_category": "Doğa, Çevre ve İklim",
+      "summary": "Van Muradiye merkezli 5.7 büyüklüğünde bir deprem meydana geldi; sarsıntı çevre illerde de hissedildi ve panik yarattı.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Van'da 5,7 büyüklüğünde deprem",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/vanda-5-7-buyuklugunde-deprem/4164844",
+          "also_in": [
+            "Aydınlık",
+            "Doğru Haber",
+            "Elips Haber",
+            "Evrensel",
+            "Haber 7",
+            "Haber Global",
+            "İstiklal",
+            "OdaTV",
+            "NTV",
+            "Karar",
+            "soL Haber",
+            "TRT Haber",
+            "Yeni Şafak"
+          ]
+        },
+        {
+          "title": "Son dakika... Van'da 5.7 büyüklüğünde deprem!",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-van-da-5-7-buyuklugunde-deprem-2566482",
+          "also_in": [
+            "Dünya",
+            "En Son Haber",
+            "Hürriyet"
+          ]
+        },
+        {
+          "title": "Van’daki deprem Iğdır’da hissedildi, Valilikten açıklama geldi",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/van-daki-deprem-igdir-da-hissedildi-valilikten-aciklama-geldi-1052606.html",
+          "also_in": [
+            "Haberport"
+          ]
+        },
+        {
+          "title": "Van Muradiye'de 5.7 büyüklüğünde deprem",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/son-dakika-van-da-57-buyuklugunde-deprem-3936351",
+          "also_in": [
+            "Haberport"
+          ]
+        },
+        {
+          "title": "Van Muradiye’de 5,7 büyüklüğünde deprem meydana geldi",
+          "source": "Haberport",
+          "link": "https://www.haberport.com/haber/van-muradiyede-57-buyuklugunde-deprem-meydana-geldi/91265",
+          "also_in": [
+            "Serbestiyet"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Süper Lig'de Puan Kayıpları",
+      "meta_category": "Spor",
+      "summary": "Galatasaray'ın Alanyaspor ile berabere kalması ve diğer karşılaşmalardaki puan kayıpları Süper Lig'de haftanın ana gündemi oldu.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Galatasaray evinde Corendon Alanyaspor ile berabere kaldı! Aslan 3 puanı 89'da kaçırdı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/galatasaray/2026/12/19/galatasaray-evinde-corendon-alanyaspor-ile-berabere-kaldi",
+          "also_in": []
+        },
+        {
+          "title": "Başakşehir ile Erzurumspor FK berabere kaldı! İstanbul'da kazanan çıkmadı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/basaksehir/2026/12/19/basaksehir-ile-erzurumspor-fk-berabere-kaldi-istanbulda-kazanan-cikmadi",
+          "also_in": []
+        },
+        {
+          "title": "Galatasaray, RAMS Park’ta Alanyaspor’la yenişemedi",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/galatasaray-rams-park-ta-alanyaspor-la-yenisemedi-1052558.html",
+          "also_in": [
+            "dikGAZETE"
+          ]
+        },
+        {
+          "title": "Başakşehir ile Erzurumspor FK puanları paylaştı: 1-1",
+          "source": "F5 Haber",
+          "link": "https://www.f5haber.com/spor/basaksehir-ile-erzurumspor-fk-puanlari-paylasti-1-1-7008793",
+          "also_in": [
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "Galatasaray, konuk ettiği Corendon Alanyaspor karşısında son dakikada 2 puan kaybetti",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/spor/galatasaray-konuk-ettigi-corendon-alanyaspor-karsisinda-son-dakikada-2-puan-kaybetti/4164728",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Savunma Sanayiinde Yerli Teknoloji Başarıları",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "TOLUN-F ve SİPER gibi yerli mühimmat ve savunma sistemlerinin başarılı test atışları gerçekleştirildi.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "F-16’dan TOLUN F Dörtlü Salvo Atışı Gerçekleştirildi",
+          "source": "C4 Defence",
+          "link": "https://www.c4defence.com/tr/tolun-f-dortlu-salvo-atisi/",
+          "also_in": []
+        },
+        {
+          "title": "ASELSAN TOLUN-F’den Tek Atışta 4 Vuruş",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/aselsan-tolun-fden-tek-atista-4-vurus/",
+          "also_in": []
+        },
+        {
+          "title": "TOLUN F, F-16’dan Dörtlü Salvo Atışında Hedefleri Vurdu",
+          "source": "Mavi Savunma",
+          "link": "https://www.mavisavunma.com/tolun-f-f-16dan-dortlu-salvo-atisinda-hedefleri-vurdu/",
+          "also_in": []
+        },
+        {
+          "title": "SİPER Blok 1 seri üretimde, Blok 2 üretime hazırlanıyor; Blok A ile balistik füze savunması hedefleniyor",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/siper-blok-1-seri-uretimde-blok-2-uretime-hazirlaniyor-blok-a-ile-balistik-fuze-savunmasi-hedefleniyor-273655",
+          "also_in": []
+        },
+        {
+          "title": "ASELSAN'dan TOLUN F ile başarılı test: Tek sortide dört hedef vuruldu",
+          "source": "Foreks",
+          "link": "https://www.foreks.com/haber/detay/6b2634385623134edb2df4a3/PICNEWS/tr/aselsan-dan-tolun-f-ile-basarili-test-tek-sortide-dort-hedef-vuruldu-19-12-26/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Veri Güvenliği Tartışmaları",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Meta, Google ve Anthropic gibi şirketlerin yapay zeka modellerindeki güvenlik açıkları, reklam verisi kullanımı ve etik tartışmaları yoğunlaştı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Meta, Muse ile kullanıcı sohbetlerini reklam verisine dönüştürüyor",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/meta-muse-yapay-zeka-ajanini-reklam-stratejisine-dahil-ediyor--214413",
+          "also_in": []
+        },
+        {
+          "title": "App Store’daki sahte Meta Muse uygulamaları, 2FA’ya rağmen Facebook hesaplarını ele geçirdi",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/app-storedaki-sahte-meta-muse-uygulamalari-2faya-ragmen-facebook-hesaplarini-ele-gecirdi/",
+          "also_in": []
+        },
+        {
+          "title": "OpenAI, Google ve Anthropic’ten 6 ayda 24 güvenlik uzmanı ayrıldı",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/openai-google-ve-anthropicten-6-ayda-24-guvenlik-uzmani-ayrildi/",
+          "also_in": []
+        },
+        {
+          "title": "Meta, Muse ile yapılan görüşmeleri kişiselleştirilmiş Facebook ve Instagram reklamları için kullanmak istiyor",
+          "source": "LOG",
+          "link": "https://www.log.com.tr/meta-muse-ile-yapilan-gorusmeleri-kisisellestirilmis-facebook-ve-instagram-reklamlari-icin-kullanmak-istiyor/",
+          "also_in": []
+        },
+        {
+          "title": "OpenAI araştırmacıları, yapay zeka ajanlarının aldığı kararları anlamakta zorlanıyor",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/openai-arastirmacilari-yapay-zeka-ajanlarinin-aldigi-kararlari-anlamakta-zorlaniyor/4164723",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "MHP'de Kurultay Tarihi Netleşti",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "MHP lideri Devlet Bahçeli, olağan büyük kongrenin 7 Şubat tarihinde yapılacağını duyurdu.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Bahçeli açıkladı: MHP Kongresi 7 Şubat’ta yapılacak",
+          "source": "10Haber",
+          "link": "https://10haber.net/siyaset/bahceli-acikladi-mhp-kongresi-7-subatta-yapilacak-766034/",
+          "also_in": [
+            "Hürriyet",
+            "Sputnik"
+          ]
+        },
+        {
+          "title": "MHP'de kurultay tarihi belli oldu",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/mhp-de-kurultay-tarihi-belli-oldu-p391970",
+          "also_in": [
+            "TRT Haber",
+            "Veryansın TV"
+          ]
+        },
+        {
+          "title": "MHP lider Devlet Bahçeli duyurdu: Olağan büyük kongre 7 Şubat'ta yapılacak",
+          "source": "F5 Haber",
+          "link": "https://www.f5haber.com/siyaset/mhp-lider-devlet-bahceli-duyurdu-olagan-buyuk-kongre-7-subatta-yapilacak-7008711",
+          "also_in": [
+            "Mynet"
+          ]
+        },
+        {
+          "title": "MHP Lideri Bahçeli’den Kurultay açıklaması",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/son-dakika-haber-mhp-lideri-devlet-bahceliden-kurultay-aciklamasi-3936227",
+          "also_in": [
+            "Tele1"
+          ]
+        },
+        {
+          "title": "MHP'de büyük kongre tarihi belli oldu: 7 Şubat 2027",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/19/mhpde-buyuk-kongre-tarihi-belli-oldu-7-subat-2027",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kırmızı Bültenle Aranan Suç Örgütü Lideri Yakalandı",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Kırmızı bültenle aranan suç örgütü lideri Lider Camgöz, Arjantin'de yakalanarak Türkiye'ye getirildi.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Kırmızı bültenle aranan suç örgütü yöneticisi Lider Camgöz Türkiye'ye getirildi",
+          "source": "Karar",
+          "link": "https://www.karar.com/guncel-haberler/kirmizi-bultenle-aranan-suc-orgutu-yoneticisi-lider-camgoz-turkiyeye-2091388",
+          "also_in": [
+            "Türkgün",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Lider Camgöz Arjantin'de yakalandı: Türkiye'ye getiriliyor",
+          "source": "Diken",
+          "link": "https://www.diken.com.tr/lider-camgoz-arjantinde-yakalandi-turkiyeye-getiriliyor/?utm_source=rss&utm_medium=rss&utm_campaign=lider-camgoz-arjantinde-yakalandi-turkiyeye-getiriliyor",
+          "also_in": [
+            "Mynet"
+          ]
+        },
+        {
+          "title": "Kırmızı bültenle aranıyordu! Camgöz Türkiye'ye getirildi",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/kirmizi-bultenle-araniyordu-camgoz-turkiye-ye-getirildi-p392065",
+          "also_in": [
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Lider Camgöz kimdir, nereli, neden aranıyordu? Arjantin'den Türkiye'ye getirildi",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/lider-camgoz-kimdir-nereli-neden-araniyordu-arjantin-den-turkiye-ye-getirildi-p392006",
+          "also_in": [
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Kırmızı bültenle aranıyordu! Suç örgütü elebaşı lideri Arjantin'de yakalandı",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/kirmizi-bultenle-araniyordu-suc-orgutu-elebasi-lideri-arjantinde-yakalandi/haber-1723882",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yasa Dışı Bahis Operasyonları",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Türkiye genelinde 70 ilde eş zamanlı olarak düzenlenen operasyonlarda yüzlerce şüpheli yasa dışı bahis ve kumar suçlamasıyla tutuklandı.",
+      "importance": 7,
+      "story_count": 3,
+      "stories": [
+        {
+          "title": "70 ilde dev yasa dışı bahis ve kumar operasyonu: 781 şüpheli tutuklandı",
+          "source": "Bengütürk",
+          "link": "https://www.benguturk.com/gundem/70-ilde-dev-yasa-disi-bahis-ve-kumar-operasyonu-781-supheli-tutuklandi-293389h",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "70 ilde yasa dışı bahis ve kumar operasyonu: 781 şüpheli tutuklandı",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/70-ilde-yasa-disi-bahis-ve-kumar-operasyonu-781-supheli-tutuklandi/291978",
+          "also_in": [
+            "Kısa Dalga"
+          ]
+        },
+        {
+          "title": "900 milyon liralık zehir servetine kilit: 11 ilde 98 kişilik şebeke çökertildi!",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/19/mugla-merkezli-11-ilde-uyusturucu-operasyonu-98-gozalti-900-milyon-tlye-el-konuldu",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Eğlence Dünyasında Büyük Yapımlar",
+      "meta_category": "Magazin ve Eğlence",
+      "summary": "Avengers: Doomsday'in gişe rekorları kırması ve Halo/Warcraft uyarlamalarının duyurulması eğlence sektörünün öne çıkan gelişmeleri oldu.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "\"Avengers: Doomsday\" Gişede Tarih Yazdı: 180 Milyon Dolarla Açılış Günü Rekoru Kırdı!",
+          "source": "Beyaz Perde",
+          "link": "https://www.beyazperde.com/haberler/filmler/haberler-1000238098/",
+          "also_in": []
+        },
+        {
+          "title": "Halo’nun İlk Sinema Filmi ve Warcraft Dizisi Resmen Duyuruldu",
+          "source": "Atarita",
+          "link": "https://www.atarita.com/halo-filmi-warcraft-dizisi-skydance/",
+          "also_in": []
+        },
+        {
+          "title": "Xbox ve Skydance, Halo Filmi ve Warcraft Dizisi Geliştiriyor",
+          "source": "FRPNET",
+          "link": "https://frpnet.net/haberler/sinema-haberleri/halo-filmi-warcraft-dizisi-xbox-skydance",
+          "also_in": []
+        },
+        {
+          "title": "XBOX ve Skydance, Halo ve Warcraft Uyarlamaları Hazırlıyorlar",
+          "source": "Merlin'in Kazanı",
+          "link": "https://www.merlininkazani.com/xbox-ve-skydance-halo-ve-warcraft-uyarlamalari-hazirliyorlar-sinema-265196",
+          "also_in": []
+        },
+        {
+          "title": "Avengers: Doomsday rekorla başladı",
+          "source": "10Haber",
+          "link": "https://10haber.net/kultur-sanat/avengers-doomsday-rekorla-basladi-766133/",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Destruction of Pompeii and Herculaneum",
+    "artist": "John Martin",
+    "year": "1822",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "Tate Britain",
+    "description": "Van'da yaşanan depremin yarattığı sarsıcı etkiyi ve doğanın öngörülemez yıkıcı gücünü, tarihsel bir felaket tasviriyle sembolize ediyor. Tedirginliğin ve çaresizliğin büyüklüğünü epik bir dille yansıtıyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Destruction_of_Pompeii_and_Herculaneum",
+    "wikipedia_extract": "The Destruction of Pompeii and Herculaneum is a large 1822 painting of the eruption of Mount Vesuvius in 79 AD by English artist John Martin. It follows the pattern set by his previous successful painting, Belshazzar's Feast, which was another depiction of a dramatic scene from history delivered from an esoteric point of view. The work appeared to be lost from the Tate Gallery storerooms soon after it was damaged by the 1928 Thames flood. However, it was rediscovered in 1973 and subsequently restored in 2011.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Destruction_of_Pompeii_and_Herculaneum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/John_Martin"
+  },
+  "music": {
+    "title": "Twisted Transistor",
+    "artists": "Korn",
+    "album": "See You On the Other Side",
+    "duration": "3:08",
+    "spotify_url": "https://open.spotify.com/track/05NpeTQWnzXS1d8ZqL4YFZ",
+    "spotify_id": "05NpeTQWnzXS1d8ZqL4YFZ",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b27374c1560b64750a1774495144",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/05NpeTQWnzXS1d8ZqL4YFZ\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Zamanın ruhu, sismik sarsıntıların belirsizliğiyle dijital çağın mekanik uğultusu arasında sıkışmış, tekinsiz bir tedirginlik içinde akıyor. John Martin’in lavlar altında kalan uygarlıkları resmeden kaotik fırça darbeleri, doğanın yıkıcı gücü karşısında insanın savunmasızlığını hatırlatırken, Korn’un endüstriyel tınıları bu kadim yıkımın modern bir siber yansımaya dönüştüğünü fısıldıyor. Bugün, toprağın altında biriken gerilim ile algoritmaların soğuk hesapları, stadyumlardaki skor telaşıyla birleşerek bizi kontrol edemediğimiz bir hızın içine sürüklüyor. Kişisel verilerimiz ve güvenliğimiz, Vezüv’ün külleri gibi belirsizliğin sisli perdesine bürünürken, insanlık hem geçmişin felaketlerini hem de geleceğin mekanik tehditlerini aynı gergin ruh haliyle göğüslüyor. Bu kaotik senfoni, aslında varoluşumuzun kırılganlığını ve dijital çağın yarattığı o tuhaf, huzursuz yalnızlığı çarpıcı bir dürüstlükle gözler önüne seriyor."
+}
