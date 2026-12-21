@@ -1,0 +1,522 @@
+{
+  "date": "2026-12-21",
+  "date_human": "21 December 2026",
+  "generated_at": "2026-12-21T01:30:46.509056+00:00",
+  "stats": {
+    "feeds_collected": 287,
+    "news_total": 4035,
+    "news_analyzed": 608,
+    "clusters": 10
+  },
+  "mood": {
+    "description": "2026'nın son günlerine yaklaşırken, hem bütçe onayının getirdiği kurumsal bir ciddiyet hem de deprem ve ekonomik belirsizliklerin yarattığı temkinli ve tedirgin bir bekleyiş hakim.",
+    "dominant_emotion": "Tedirginlik",
+    "key_themes": [
+      "2027 Bütçesi ve Ekonomik Reformlar",
+      "Teknoloji Dünyasında Yapay Zeka ve Etik Tartışmalar",
+      "Doğal Afetler ve Güvenlik Kaygıları",
+      "Süper Lig'de Şampiyonluk Yarışı"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-21",
+        "code": 3,
+        "temp_max": 18.9,
+        "temp_min": 9.2
+      },
+      {
+        "date": "2026-12-22",
+        "code": 80,
+        "temp_max": 17.1,
+        "temp_min": 14.0
+      },
+      {
+        "date": "2026-12-23",
+        "code": 80,
+        "temp_max": 18.6,
+        "temp_min": 8.9
+      },
+      {
+        "date": "2026-12-24",
+        "code": 3,
+        "temp_max": 19.2,
+        "temp_min": 8.6
+      },
+      {
+        "date": "2026-12-25",
+        "code": 80,
+        "temp_max": 16.2,
+        "temp_min": 12.8
+      },
+      {
+        "date": "2026-12-26",
+        "code": 61,
+        "temp_max": 15.0,
+        "temp_min": 11.0
+      },
+      {
+        "date": "2026-12-27",
+        "code": 61,
+        "temp_max": 13.6,
+        "temp_min": 10.3
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "2027 Merkezi Yönetim Bütçesi Kabul Edildi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "TBMM Genel Kurulu'nda 2027 yılı bütçesi kabul edildi; emekli maaşlarına iyileştirme ve refah payı mesajları öne çıktı.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "2027 yılı bütçesi TBMM Genel Kurulu'nda kabul edildi",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/21/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi",
+          "also_in": [
+            "Aydınlık",
+            "CNN Türk",
+            "Bengütürk",
+            "Haberler",
+            "Hürriyet",
+            "Sabah",
+            "NTV",
+            "TRT Haber",
+            "Türkgün",
+            "Yeni Asır Gazetesi"
+          ]
+        },
+        {
+          "title": "2027 Yılı Merkezi Yönetim Bütçesi TBMM'de kabul edildi",
+          "source": "Dünya",
+          "link": "https://www.dunya.com/gundem/2027-yili-merkezi-yonetim-butcesi-tbmmde-kabul-edildi-haberi-851671",
+          "also_in": [
+            "Haber",
+            "CNBC-e"
+          ]
+        },
+        {
+          "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi kabul edildi",
+          "source": "Haber Global",
+          "link": "https://haberglobal.com/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-teklifi-kabul-edildi-559065",
+          "also_in": [
+            "Sputnik"
+          ]
+        },
+        {
+          "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi TBMM Genel Kurulu'nda kabul edildi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/2027-yili-merkezi-yonetim-butce-kanunu-teklifi-tbmm-genel-kurulunda-kabul-edildi/4165438",
+          "also_in": []
+        },
+        {
+          "title": "Meclis'te bütçe maratonu tamamlandı! 2027 bütçesi kabul edildi",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/mecliste-butce-maratonu-tamamlandi-2027-butcesi-kabul-edildi/haber-1724111",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Van ve Malatya Depremleri",
+      "meta_category": "Doğa, Çevre ve İklim",
+      "summary": "Van'da 5,7 ve Malatya'da 4,2 büyüklüğündeki depremler bölgede hareketliliğe ve artçı sarsıntılara neden oldu.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Malatya'da 4,2 büyüklüğünde deprem",
+          "source": "Diken",
+          "link": "https://www.diken.com.tr/malatyada-42-buyuklugunde-deprem-2/?utm_source=rss&utm_medium=rss&utm_campaign=malatyada-42-buyuklugunde-deprem-2",
+          "also_in": [
+            "Gerçek Gündem",
+            "Haber 7",
+            "Haberet",
+            "Haber Global",
+            "İstiklal",
+            "Kısa Dalga",
+            "Sputnik",
+            "NTV",
+            "TRT Haber",
+            "Veryansın TV"
+          ]
+        },
+        {
+          "title": "Bakan Kurum: Van'daki depremde 36 bağımsız bölüm hasar aldı",
+          "source": "Haber Global",
+          "link": "https://haberglobal.com/gundem/bakan-kurum-vandaki-depremde-36-bagimsiz-bolum-hasar-aldi-559022",
+          "also_in": [
+            "İnternet Haber",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Van'daki 5,7 büyüklüğündeki depremin ardından 248 artçı sarsıntı kaydedildi",
+          "source": "CNN Türk",
+          "link": "https://www.cnnturk.com/yerel-haberler/ankara/vandaki-5-7-buyuklugundeki-depremin-ardindan-248-artci-sarsinti-kaydedildi-3509865",
+          "also_in": [
+            "En Son Haber"
+          ]
+        },
+        {
+          "title": "AFAD 5,7'lik Van Depremi'nde son durumu açıkladı",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/afad-van-daki-depremin-ardindan-yapilan-calismalarin-bilancosunu-acikladi-p392279",
+          "also_in": [
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Van'daki depremin ardından AFAD bilançosunu açıkladı: 248 artçı sarsıntı",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/vandaki-depremin-ardindan-afad-bilancosunu-acikladi-248-artci-sarsinti-881055",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kadın Cinayetleri ve Asayiş Olayları",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Türkiye genelinde artan şiddet olayları ve kadın cinayetleri toplumda büyük infial yarattı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "22 gün önce evlenme teklif ettiği 19 yaşındaki İrem’i katletti",
+          "source": "10Haber",
+          "link": "https://10haber.net/gundem/22-gun-once-evlenme-teklif-ettigi-19-yasindaki-iremi-katletti-sozcu-gazetesi-766327/",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Şırnak'ta kan donduran kadın cinayeti! Önce silahla vurdu ardından aracıyla ezip geçti!",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/sirnakta-kan-donduran-kadin-cinayeti-once-silahla-vurdu-ardindan-araciyla-ezip-gecti-video-6271358",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Afyonkarahisar'da korkunç olay! Öfkeli kayınpeder damadını öldürdü",
+          "source": "Haber 7",
+          "link": "https://www.haber7.com/3sayfa/haber/3686613-afyonkarahisarda-korkunc-olay-ofkeli-kayinpeder-damadini-oldurdu",
+          "also_in": [
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "22 gün önce evlilik teklif etmişti. 19 yaşındaki İrem'i silahla öldürdü",
+          "source": "Haber",
+          "link": "https://www.haber.com/gundem/22-gun-once-evlilik-teklif-etmisti-19-yasindaki-irem-i-silahla-oldurdu-37629",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "Baba-kıza evlerinin önünde silahlı saldırı: Ayşe hayatını kaybetti, baba ağır yaralı",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/aksaraya-da-baba-kiza-silahli-saldiri-p392249",
+          "also_in": [
+            "Sözcü"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Süper Lig'de Haftanın Maçları",
+      "meta_category": "Spor",
+      "summary": "Beşiktaş'ın Çaykur Rizespor galibiyeti ve ligdeki diğer önemli karşılaşmalar futbol gündemini belirledi.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "SÜPER LİG | Beşiktaş - Rizespor maçı ne zaman, saat kaçta, hangi kanalda? (İlk 11)",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-super-lig-besiktas-rizespor-maci-ne-zaman-saat-kacta-hangi-kanalda-muhtemel-11-435107",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Beşiktaş evinde Çaykur Rizespor'u 3 golle geçti! Kartal araya galibiyetle girdi",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/besiktas/2026/12/20/besiktas-evinde-caykur-rizesporu-3-golle-gecti-kartal-araya-galibiyetle-girdi",
+          "also_in": []
+        },
+        {
+          "title": "Beşiktaş, Çaykur Rizespor'u 3-0 mağlup etti",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6014800/besiktas-caykur-rizespor-u-3-0-maglup-etti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "also_in": [
+            "Karar"
+          ]
+        },
+        {
+          "title": "Beşiktaş zirve yolunda fırsatı kaçırmadı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/spor/besiktas-zirve-yolunda-firsati-kacirmadi-/4165360",
+          "also_in": []
+        },
+        {
+          "title": "Beşiktaş, sahasından 3 puanla ayrıldı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/spor/besiktas-sahasindan-3-puanla-ayrildi/4165326",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Hürmüz Boğazı'nda Tanker Saldırıları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırılar bölgedeki jeopolitik gerilimi tırmandırdı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan bir gemi alev aldı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-bir-gemi-alev-aldi/4165331",
+          "also_in": [
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-604528",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Irak kara sularında petrol tankerine İHA saldırısı",
+          "source": "Dünya",
+          "link": "https://www.dunya.com/dunya/irak-kara-sularinda-petrol-tankerine-iha-saldirisi-haberi-851643",
+          "also_in": [
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "Hürmüz Boğazı'nda iki petrol tankeri mayına çarptı: İran'dan sert uyarı",
+          "source": "Foreks",
+          "link": "https://www.foreks.com/haber/detay/6b284fb902cc4f6e734a609c/PICNEWS/tr/hurmuz-bogazi-nda-iki-petrol-tankeri-mayina-carpti-iran-dan-sert-uyari-21-12-26/",
+          "also_in": []
+        },
+        {
+          "title": "İran duyurdu: Hürmüz Boğazı'nda iki petrol tankeri mayına çarptı",
+          "source": "Foreks",
+          "link": "https://www.foreks.com/haber/detay/6b2816aa5623134edb2df7ff/PICNEWS/tr/iran-duyurdu-hurmuz-bogazi-nda-iki-petrol-tankeri-mayina-carpti-20-12-26/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Teknoloji Dünyasındaki Gelişmeler",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Yapay zeka modellerinin güvenlik riskleri, işten çıkarmalar ve yeni nesil cihaz lansmanları teknoloji dünyasını sarstı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Teknolojide işten çıkarmalar 2026’da 165 bini aştı: 2023’ten beri en yüksek seviye",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/teknolojide-isten-cikarmalar-2026da-165-bini-asti-2023ten-beri-en-yuksek-seviye/",
+          "also_in": []
+        },
+        {
+          "title": "Yapay zekâ destekli siber saldırılar 4 ayda 91 kat arttı: CEO’lar kâğıda döndü",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/yapay-zeka-destekli-siber-saldirilar-4-ayda-91-kat-artti-ceolar-kagida-dondu/",
+          "also_in": []
+        },
+        {
+          "title": "Gemini telefon ekranınızdaki özel bilgileri okuyabiliyor mu? Testte 9 ekrandan 5’i açığa çıktı",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/gemini-telefon-ekraninizdaki-ozel-bilgileri-okuyabiliyor-mu-testte-9-ekrandan-5i-aciga-cikti/",
+          "also_in": []
+        },
+        {
+          "title": "Bankaları hackleyen yapay zekâ aracı Artex’in yaratıcısı belli oldu: Çinli araştırmacı Puhua Li",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/bankalari-hackleyen-yapay-zeka-araci-artexin-yaraticisi-belli-oldu-cinli-arastirmaci-puhua-li/",
+          "also_in": []
+        },
+        {
+          "title": "Google, Gemini Çocuk Gizliliği Davasında FTC ile 1 Milyar Dolarlık Tarihi Uzlaşmaya Gidiyor",
+          "source": "Donanım Günlüğü",
+          "link": "https://donanimgunlugu.com/google-gemini-cocuk-gizliligi-davasinda-ftc-ile-1-milyar-dolarlik-tarihi-uzlasmaya-gidiyor-443248",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Hibrit İtkili Füze Teknolojisi",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin geliştirdiği hibrit itkili füze F1, savunma sanayiinde yeni bir dönemi başlatıyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Türkiye'den dünyada bir ilk: Hibrit itkili F1 füzesi",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/turkiye-den-dunyada-bir-ilk-hibrit-itkili-f1-fuzesi--214448",
+          "also_in": []
+        },
+        {
+          "title": "Dünyanın ilk hibrit itkili füze sistemi F1",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/savunma/dunyanin-ilk-hibrit-itkili-fuze-sistemi-f1-112142",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Dünyanın ilk hibrit itkili füze sistemi F1'in uçuşlu testleri sürüyor!",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/20/dunyanin-ilk-hibrit-itkili-fuze-sistemi-f1in-ucuslu-testleri-suruyor",
+          "also_in": []
+        },
+        {
+          "title": "Türkiye’den Dünyanın İlk Hibrit İtkili Füze Sistemi: F1",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/turkiyeden-dunyanin-ilk-hibrit-itkili-fuze-sistemi-f1",
+          "also_in": []
+        },
+        {
+          "title": "Savunmada hibrit dönemi: F1 füzesi testten geçiyor",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/savunmada-hibrit-donemi-hibrit-f1-fuzesi-testten-geciyor-273693",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Hepsiburada'nın Nasdaq Kararı",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Hepsiburada, Nasdaq borsasından çekilme kararı alarak küresel piyasalardaki varlığını yeniden yapılandırıyor.",
+      "importance": 7,
+      "story_count": 2,
+      "stories": [
+        {
+          "title": "Hepsiburada Nasdaq borsasından çıkma kararı aldı",
+          "source": "10Haber",
+          "link": "https://10haber.net/ekonomi/hepsiburada-nasdaq-borsasindan-cikma-karari-aldi-766389/",
+          "also_in": [
+            "Diken"
+          ]
+        },
+        {
+          "title": "Hepsiburada Nasdaq'tan ayrılıyor: İşlemlerin 7 Ocak'ta sona ermesi bekleniyor",
+          "source": "Foreks",
+          "link": "https://www.foreks.com/haber/detay/6b27d90402cc4f6e734a5fe6/PICNEWS/tr/hepsiburada-nasdaq-tan-ayriliyor-islemlerin-7-ocak-ta-sona-ermesi-bekleniyor-20-12-26/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Otomotiv Sektöründe 'Made in EU' Tartışması",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "AB'nin yeni düzenlemesine karşı Türk otomotiv sektörü temsilcileri koordinasyon ve tepki mesajları verdi.",
+      "importance": 6,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Otomotiv sektöründen AB'nin 'Made in EU' düzenlemesine karşı ortak açıklama",
+          "source": "Foreks",
+          "link": "https://www.foreks.com/haber/detay/6b27e0fe5623134edb2df77b/PICNEWS/tr/otomotiv-sektorunden-ab-nin-made-in-eu-duzenlemesine-karsi-ortak-aciklama-20-12-26/",
+          "also_in": []
+        },
+        {
+          "title": "Türkiye Avrupa’dan Dışlanıyor mu? Made in EU Kararı & Borsa İstanbul",
+          "source": "Investing Genel",
+          "link": "https://tr.investing.com/analysis/turkiye-avrupadan-dslanyor-mu-made-in-eu-karar--borsa-istanbul-200507654",
+          "also_in": []
+        },
+        {
+          "title": "Türk otomotiv sektöründen Made in EU açıklaması",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/turk-otomotiv-sektorunden-made-in-eu-aciklamasi/971613",
+          "also_in": []
+        },
+        {
+          "title": "Otomotiv sektöründen 'Made in Europe' için koordinasyon mesajı",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/otomotiv-sektorunden-made-in-europe-icin-koordinasyon-mesaji-3798325",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Avengers ve Marvel Evreni Gişe Başarıları",
+      "meta_category": "Magazin ve Eğlence",
+      "summary": "Avengers: Doomsday filminin gişe rekorları kırması ve Marvel evrenine dair yeni projeler sinema dünyasını hareketlendirdi.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Avengers: Doomsday kötü yorumlara rağmen gişede rekorla açılış yaptı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/avengers-doomsday-kotu-yorumlara-ragmen-rekorla-acilis-yapti--214451",
+          "also_in": []
+        },
+        {
+          "title": "Avengers: Doomsday gişe rekoru kırdı, Spider-Man'i geçti!",
+          "source": "PC Hocası",
+          "link": "https://pchocasi.com.tr/avengers-doomsday-gise-rekoru-kirdi-spider-mani-gecti/",
+          "also_in": []
+        },
+        {
+          "title": "Avengers: Doomsday Brand New Day'i Ezip Geçti",
+          "source": "Merlin'in Kazanı",
+          "link": "https://www.merlininkazani.com/avengers-doomsday-brand-new-day-i-ezip-gecti-sinema-265227",
+          "also_in": []
+        },
+        {
+          "title": "Spider-Man'in rekoru tarihe karıştı",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/spider-man-in-rekoru-tarihe-karisti/971571",
+          "also_in": []
+        },
+        {
+          "title": "Hollywood'da tarihi gişe hasılatı: İki film pandemi öncesine götürdü",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/hollywood-da-tarihi-gise-hasilati-iki-film-pandemi-oncesine-goturdu-3798329",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Death of General Wolfe",
+    "artist": "Benjamin West",
+    "year": "1770",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "National Gallery of Canada",
+    "description": "Deprem bölgesi ve asayiş sorunları gibi kamusal yas süreçleri, tarihteki bu epik ve hüznü merkezine alan anıt-resimle anlam kazanıyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Death_of_General_Wolfe",
+    "wikipedia_extract": "The Death of General Wolfe is a 1770 painting by Anglo-American artist Benjamin West, commemorating the 1759 Battle of Quebec, where General James Wolfe died at the moment of victory. The painting, containing vivid suggestions of martyrdom, broke a standard rule of historical portraiture by featuring individuals who had not been present at the scene and dressed in modern, instead of classical, costumes. The painting has become one of the best-known images in 18th-century art.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Benjamin_West_005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Benjamin_West"
+  },
+  "music": {
+    "title": "Street Spirit (Fade Out)",
+    "artists": "Radiohead",
+    "album": "The Bends",
+    "duration": "4:13",
+    "spotify_url": "https://open.spotify.com/track/2QwObYJWyJTiozvs0RI7CF",
+    "spotify_id": "2QwObYJWyJTiozvs0RI7CF",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b2739293c743fa542094336c5e12",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/2QwObYJWyJTiozvs0RI7CF\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "2026 yılının son demlerinde, kurumsal ciddiyetin soğuk duvarları ile ekonomik belirsizliğin yarattığı o tekinsiz bekleyiş arasında sıkışıp kalmış durumdayız. Benjamin West in The Death of General Wolfe tablosu, zaferin hemen ardından gelen o kaçınılmaz bedeli ve şehadetin o ağır, kutsal sessizliğini adeta bugünkü tedirginliğimize bir ayna tutarak hatırlatıyor. Radiohead in Street Spirit parçası bu tabloyla birleştiğinde, geleceğe dair reformların ve etik tartışmaların gölgesinde, her an dağılabilecek bir güvenlik algısının melankolik yankısını zihinlerimize kazıyor. Tıpkı genel komutanın zafer anındaki son bakışı gibi, bizler de hem şampiyonluk yarışlarının heyecanına hem de doğal afetlerin sarsıcı hatırasına tutunarak belirsiz bir 2027 ye doğru ağır adımlarla yürüyoruz. Bu seçki, tarihin trajik bir ihtişamla donduğu o noktada, modern insanın kırılganlığını ve değişimin getirdiği tekinsiz huzursuzluğu sanatsal bir sükunetle birleştiriyor."
+}
