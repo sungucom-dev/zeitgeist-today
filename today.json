@@ -1,21 +1,22 @@
 {
-  "date": "2026-12-21",
-  "date_human": "21 December 2026",
-  "generated_at": "2026-12-21T01:30:46.509056+00:00",
+  "date": "2026-12-22",
+  "date_human": "22 December 2026",
+  "generated_at": "2026-12-22T01:31:04.780933+00:00",
   "stats": {
-    "feeds_collected": 287,
-    "news_total": 4035,
-    "news_analyzed": 608,
+    "feeds_collected": 288,
+    "news_total": 4951,
+    "news_analyzed": 623,
     "clusters": 10
   },
   "mood": {
-    "description": "2026'nın son günlerine yaklaşırken, hem bütçe onayının getirdiği kurumsal bir ciddiyet hem de deprem ve ekonomik belirsizliklerin yarattığı temkinli ve tedirgin bir bekleyiş hakim.",
-    "dominant_emotion": "Tedirginlik",
+    "description": "Türkiye, Van'daki depremin yarattığı endişe ve toplumsal üzüntü ile asgari ücret ve ekonomi odaklı yoğun bir gündem arasında gidip geliyor. Teknolojik gelişmelerin getirdiği heyecan, yerel siyasi ve hukuki tartışmalarla dengeleniyor.",
+    "dominant_emotion": "Endişe",
     "key_themes": [
-      "2027 Bütçesi ve Ekonomik Reformlar",
-      "Teknoloji Dünyasında Yapay Zeka ve Etik Tartışmalar",
-      "Doğal Afetler ve Güvenlik Kaygıları",
-      "Süper Lig'de Şampiyonluk Yarışı"
+      "Ekonomik belirsizlik ve asgari ücret tartışmaları",
+      "Van depremi ve afet yönetimi",
+      "Yapay zeka teknolojilerindeki etik ve güvenlik sorunları",
+      "Süper Lig'de yaşanan saha olayları ve hukuki süreçler",
+      "Jeopolitik gerilimler ve bölgesel savunma hamleleri"
     ]
   },
   "weather": {
@@ -24,499 +25,523 @@
     "longitude": 27.1287,
     "days": [
       {
-        "date": "2026-12-21",
-        "code": 3,
-        "temp_max": 18.9,
-        "temp_min": 9.2
-      },
-      {
         "date": "2026-12-22",
         "code": 80,
-        "temp_max": 17.1,
-        "temp_min": 14.0
+        "temp_max": 17.3,
+        "temp_min": 13.8
       },
       {
         "date": "2026-12-23",
         "code": 80,
-        "temp_max": 18.6,
-        "temp_min": 8.9
+        "temp_max": 18.4,
+        "temp_min": 11.3
       },
       {
         "date": "2026-12-24",
         "code": 3,
-        "temp_max": 19.2,
-        "temp_min": 8.6
+        "temp_max": 19.1,
+        "temp_min": 9.4
       },
       {
         "date": "2026-12-25",
         "code": 80,
-        "temp_max": 16.2,
-        "temp_min": 12.8
+        "temp_max": 17.6,
+        "temp_min": 10.5
       },
       {
         "date": "2026-12-26",
-        "code": 61,
-        "temp_max": 15.0,
-        "temp_min": 11.0
+        "code": 3,
+        "temp_max": 16.8,
+        "temp_min": 10.3
       },
       {
         "date": "2026-12-27",
+        "code": 3,
+        "temp_max": 14.7,
+        "temp_min": 9.5
+      },
+      {
+        "date": "2026-12-28",
         "code": 61,
-        "temp_max": 13.6,
-        "temp_min": 10.3
+        "temp_max": 13.8,
+        "temp_min": 10.0
       }
     ]
   },
   "clusters": [
     {
-      "title": "2027 Merkezi Yönetim Bütçesi Kabul Edildi",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "TBMM Genel Kurulu'nda 2027 yılı bütçesi kabul edildi; emekli maaşlarına iyileştirme ve refah payı mesajları öne çıktı.",
+      "title": "Van'daki 5.4 Büyüklüğündeki Deprem",
+      "meta_category": "Doğa, Çevre ve İklim",
+      "summary": "Van'ın Muradiye ilçesinde meydana gelen 5.4 büyüklüğündeki deprem çevre illerde de hissedildi, okullar tatil edildi ve arama kurtarma çalışmaları başlatıldı.",
       "importance": 10,
       "story_count": 5,
       "stories": [
         {
-          "title": "2027 yılı bütçesi TBMM Genel Kurulu'nda kabul edildi",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/21/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi",
-          "also_in": [
-            "Aydınlık",
-            "CNN Türk",
-            "Bengütürk",
-            "Haberler",
-            "Hürriyet",
-            "Sabah",
-            "NTV",
-            "TRT Haber",
-            "Türkgün",
-            "Yeni Asır Gazetesi"
-          ]
-        },
-        {
-          "title": "2027 Yılı Merkezi Yönetim Bütçesi TBMM'de kabul edildi",
-          "source": "Dünya",
-          "link": "https://www.dunya.com/gundem/2027-yili-merkezi-yonetim-butcesi-tbmmde-kabul-edildi-haberi-851671",
-          "also_in": [
-            "Haber",
-            "CNBC-e"
-          ]
-        },
-        {
-          "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi kabul edildi",
-          "source": "Haber Global",
-          "link": "https://haberglobal.com/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-teklifi-kabul-edildi-559065",
-          "also_in": [
-            "Sputnik"
-          ]
-        },
-        {
-          "title": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Teklifi TBMM Genel Kurulu'nda kabul edildi",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/gundem/2027-yili-merkezi-yonetim-butce-kanunu-teklifi-tbmm-genel-kurulunda-kabul-edildi/4165438",
-          "also_in": []
-        },
-        {
-          "title": "Meclis'te bütçe maratonu tamamlandı! 2027 bütçesi kabul edildi",
-          "source": "Akşam",
-          "link": "https://www.aksam.com.tr/guncel/mecliste-butce-maratonu-tamamlandi-2027-butcesi-kabul-edildi/haber-1724111",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Van ve Malatya Depremleri",
-      "meta_category": "Doğa, Çevre ve İklim",
-      "summary": "Van'da 5,7 ve Malatya'da 4,2 büyüklüğündeki depremler bölgede hareketliliğe ve artçı sarsıntılara neden oldu.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Malatya'da 4,2 büyüklüğünde deprem",
+          "title": "Van'da 5,4 büyüklüğünde deprem",
           "source": "Diken",
-          "link": "https://www.diken.com.tr/malatyada-42-buyuklugunde-deprem-2/?utm_source=rss&utm_medium=rss&utm_campaign=malatyada-42-buyuklugunde-deprem-2",
+          "link": "https://www.diken.com.tr/vanda-54-buyuklugunde-deprem/?utm_source=rss&utm_medium=rss&utm_campaign=vanda-54-buyuklugunde-deprem",
           "also_in": [
-            "Gerçek Gündem",
-            "Haber 7",
+            "Diyanet Haber",
+            "F5 Haber",
             "Haberet",
+            "Dokuz8 Haber",
             "Haber Global",
-            "İstiklal",
-            "Kısa Dalga",
-            "Sputnik",
             "NTV",
-            "TRT Haber",
-            "Veryansın TV"
-          ]
-        },
-        {
-          "title": "Bakan Kurum: Van'daki depremde 36 bağımsız bölüm hasar aldı",
-          "source": "Haber Global",
-          "link": "https://haberglobal.com/gundem/bakan-kurum-vandaki-depremde-36-bagimsiz-bolum-hasar-aldi-559022",
-          "also_in": [
-            "İnternet Haber",
             "TRT Haber"
           ]
         },
         {
-          "title": "Van'daki 5,7 büyüklüğündeki depremin ardından 248 artçı sarsıntı kaydedildi",
-          "source": "CNN Türk",
-          "link": "https://www.cnnturk.com/yerel-haberler/ankara/vandaki-5-7-buyuklugundeki-depremin-ardindan-248-artci-sarsinti-kaydedildi-3509865",
+          "title": "Van Muradiye'de 5,4 büyüklüğünde deprem!",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/son-dakika-van-ve-cevre-illerde-hissedilen-bir-deprem-meydana-geldi-3936692",
           "also_in": [
-            "En Son Haber"
+            "Tele1"
           ]
         },
         {
-          "title": "AFAD 5,7'lik Van Depremi'nde son durumu açıkladı",
+          "title": "Van'ın Muradiye İlçesinde 5.4 Büyüklüğünde Deprem",
+          "source": "Haber",
+          "link": "https://www.haber.com/3-sayfa/vanin-muradiye-ilcesinde-54-buyuklugunde-deprem-37725",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "Van'daki 5,4'lük depremin ardından uzmanlardan kritik değerlendirmeler: Öncü mü, artçı mı?",
           "source": "Sözcü Gündem",
-          "link": "https://www.sozcu.com.tr/afad-van-daki-depremin-ardindan-yapilan-calismalarin-bilancosunu-acikladi-p392279",
+          "link": "https://www.sozcu.com.tr/van-deprem-sonrasi-uzman-degerlendirmeleri-sozcu-tv-p392508",
           "also_in": [
             "Sözcü"
           ]
         },
         {
-          "title": "Van'daki depremin ardından AFAD bilançosunu açıkladı: 248 artçı sarsıntı",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/gundem/vandaki-depremin-ardindan-afad-bilancosunu-acikladi-248-artci-sarsinti-881055",
-          "also_in": []
+          "title": "Van'da 5,4 büyüklüğünde deprem! Beş ilde hissedildi; 7 bağımsız bölüm yıkıldı, okullar tatil edildi",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/son-dakika-van-da-korkutan-deprem-p392494",
+          "also_in": [
+            "Sözcü"
+          ]
         }
       ]
     },
     {
-      "title": "Kadın Cinayetleri ve Asayiş Olayları",
+      "title": "Konya'da Bina Çökmesi",
       "meta_category": "Toplum ve Yaşam",
-      "summary": "Türkiye genelinde artan şiddet olayları ve kadın cinayetleri toplumda büyük infial yarattı.",
+      "summary": "Konya'da 6 katlı bir binanın kısmen çökmesi sonucu arama kurtarma çalışmaları başlatıldı, 1 kişi hayatını kaybetti ve soruşturma açıldı.",
       "importance": 9,
       "story_count": 5,
       "stories": [
         {
-          "title": "22 gün önce evlenme teklif ettiği 19 yaşındaki İrem’i katletti",
-          "source": "10Haber",
-          "link": "https://10haber.net/gundem/22-gun-once-evlenme-teklif-ettigi-19-yasindaki-iremi-katletti-sozcu-gazetesi-766327/",
+          "title": "Konya'da 6 katlı bina çöktü: 1 kişi hayatını kaybetti",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6014978/konya-da-6-katli-bina-coktu-1-kisi-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "also_in": [
-            "Sözcü Gündem"
+            "Son Mühür",
+            "TürkInform",
+            "Yeni Asır Gazetesi"
           ]
         },
         {
-          "title": "Şırnak'ta kan donduran kadın cinayeti! Önce silahla vurdu ardından aracıyla ezip geçti!",
-          "source": "Haber 3",
-          "link": "https://www.haber3.com/video-galeri/haber/sirnakta-kan-donduran-kadin-cinayeti-once-silahla-vurdu-ardindan-araciyla-ezip-gecti-video-6271358",
+          "title": "Konya'da 5 katlı bina çöktü: Arama kurtarma çalışması başlatıldı",
+          "source": "Artı Gerçek",
+          "link": "https://artigercek.com/guncel/konyada-5-katli-bina-coktu-arama-kurtarma-calismasi-baslatildi-354098h",
           "also_in": [
-            "Haber 3"
+            "Dokuz8 Haber"
           ]
         },
         {
-          "title": "Afyonkarahisar'da korkunç olay! Öfkeli kayınpeder damadını öldürdü",
-          "source": "Haber 7",
-          "link": "https://www.haber7.com/3sayfa/haber/3686613-afyonkarahisarda-korkunc-olay-ofkeli-kayinpeder-damadini-oldurdu",
+          "title": "Konya’da 6 katlı bina çöktü: Bölgeye çok sayıda ekip sevk edildi",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/konyada-6-katli-bina-coktu-bolgeye-cok-sayida-ekip-sevk-edildi-video-galerisi-2472887.htm",
           "also_in": [
-            "Haber Global"
+            "İnternet Haber"
           ]
         },
         {
-          "title": "22 gün önce evlilik teklif etmişti. 19 yaşındaki İrem'i silahla öldürdü",
-          "source": "Haber",
-          "link": "https://www.haber.com/gundem/22-gun-once-evlilik-teklif-etmisti-19-yasindaki-irem-i-silahla-oldurdu-37629",
+          "title": "Konya'da 5 katlı bina çöktü: Arama kurtarma çalışmaları sürüyor",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/konyada-5-katli-bina-coktu-arama-kurtarma-calismalari-suruyor/292559",
           "also_in": [
-            "NTV"
+            "Ulusal Kanal"
           ]
         },
         {
-          "title": "Baba-kıza evlerinin önünde silahlı saldırı: Ayşe hayatını kaybetti, baba ağır yaralı",
-          "source": "Sözcü Gündem",
-          "link": "https://www.sozcu.com.tr/aksaraya-da-baba-kiza-silahli-saldiri-p392249",
-          "also_in": [
-            "Sözcü"
-          ]
+          "title": "Konya'da çöken binadan kötü haber: 1 kişinin cansız bedenine ulaşıldı",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/konyada-5-katli-bina-coktu-ekipler-olay-yerine-sevk-edildi/haber-1724341",
+          "also_in": []
         }
       ]
     },
     {
-      "title": "Süper Lig'de Haftanın Maçları",
+      "title": "Ekonomi ve Asgari Ücret Gündemi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Asgari ücret ve emekli maaşlarına yapılacak zamlar, 2027 beklentileri ve enflasyonist baskılar ekonomi haberlerinin odağında.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Asgari Ücrette Sürpriz Formül: Zam Hesabı Değişiyor: Evli ve Çocuklu Asgari Ücretliye Ek Destek Önerisi",
+          "source": "Onedio",
+          "link": "https://onedio.com/haber/isa-karakas-evli-ve-cocuklu-asgari-ucretli-icin-formulu-acikladi-zamla-birlikte-prim-indirimi-1404088",
+          "also_in": []
+        },
+        {
+          "title": "MTV Zammında Yüzde 21 Sınırı Bekleniyor: Gözler Cumhurbaşkanı Erdoğan&apos;ın İmzasında",
+          "source": "Onedio",
+          "link": "https://onedio.com/haber/mtv-zamminda-yuzde-21-siniri-bekleniyor-gozler-cumhurbaskani-erdogan-in-imzasinda-1404091",
+          "also_in": []
+        },
+        {
+          "title": "Asgari ücret toplantı tarihi... Asgari ücret toplantısı ne zaman? Yeni asgari ücret 40 bin TL olur mu?",
+          "source": "GZT",
+          "link": "https://www.gzt.com/gundem/asgari-ucret-toplanti-tarihi-asgari-ucret-toplantisi-ne-zaman-yeni-asgari-ucret-40-bin-tl-olur-mu-4291707",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Uzman isim beklediği rakamları açıkladı! Emekli ve asgari ücretliye zam hesabı",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/asgari-ucret-ve-emekli-maasi-2027-de-ne-kadar-olacak-p392518",
+          "also_in": [
+            "Sözcü Ekonomi"
+          ]
+        },
+        {
+          "title": "Bakan Işıkhan ve Türk-İş'ten asgari ücret açıklaması",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/bakan-isikhan-ve-turk-is-ten-asgari-ucret-aciklamasi-3798379",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İBB Yolsuzluk Davası ve İmamoğlu",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "İBB'ye yönelik yolsuzluk davasında mütalaa açıklandı ve Ekrem İmamoğlu için hapis cezası talep edildi.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "İmamoğlu’ndan 'casusluk davası' öncesi mesaj: 'Tutukluluk derhal sona ermeli'",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/siyaset/imamoglu-ndan-casusluk-davasi-oncesi-mesaj-tutukluluk-derhal-sona-ermeli-2567025",
+          "also_in": [
+            "Dokuz8 Haber",
+            "İlke TV"
+          ]
+        },
+        {
+          "title": "İBB yolsuzluk davasında mütalaa verildi",
+          "source": "Aykırı",
+          "link": "https://www.aykiri.com.tr/siyaset/ibb-yolsuzluk-davasinda-mutalaa-verildi/400253",
+          "also_in": [
+            "Dünya",
+            "Habertürk"
+          ]
+        },
+        {
+          "title": "İBB'ye yönelik yolsuzluk davasında mütalaa açıklandı!",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi",
+          "also_in": [
+            "Haber 7"
+          ]
+        },
+        {
+          "title": "İBB davasında mütalaa açıklandı: İmamoğlu hakkında istenen ceza belli oldu",
+          "source": "GZT",
+          "link": "https://www.gzt.com/gundem/ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi-kritik-tarih-belli-oldu-4291696",
+          "also_in": [
+            "Mynet"
+          ]
+        },
+        {
+          "title": "İBB davasında savcılık mütalaasını sundu! Ekrem İmamoğlu için 2 bin 520 yıla kadar hapis talebi!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/ibb-davasinda-savcilik-mutalaasini-sundu-ekrem-imamoglu-icin-2-bin-520-yila-kadar-881169",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "TFF ve MHK Soruşturmaları",
       "meta_category": "Spor",
-      "summary": "Beşiktaş'ın Çaykur Rizespor galibiyeti ve ligdeki diğer önemli karşılaşmalar futbol gündemini belirledi.",
+      "summary": "TFF yönetimi ve hakemler dosyası kapsamında yapılan operasyonlarda tutuklamalar yaşandı, futbolda hukuki ve idari krizler derinleşti.",
       "importance": 8,
       "story_count": 5,
       "stories": [
         {
-          "title": "SÜPER LİG | Beşiktaş - Rizespor maçı ne zaman, saat kaçta, hangi kanalda? (İlk 11)",
+          "title": "\"Hakemler dosyası\" soruşturmasında 2 zanlı tutuklandı",
           "source": "NTV Spor Anasayfa",
-          "link": "https://www.ntvspor.net/futbol/galeri-super-lig-besiktas-rizespor-maci-ne-zaman-saat-kacta-hangi-kanalda-muhtemel-11-435107",
+          "link": "https://www.ntvspor.net/futbol/galeri-hakemler-dosyasi-sorusturmasinda-2-zanli-tutuklandi-435198",
           "also_in": [
-            "NTV Spor Futbol"
+            "NTV Spor Futbol",
+            "Anadolu Ajansı",
+            "En Son Haber",
+            "Habertürk"
           ]
         },
         {
-          "title": "Beşiktaş evinde Çaykur Rizespor'u 3 golle geçti! Kartal araya galibiyetle girdi",
+          "title": "Yasa dışı bahis soruşturmasında TFF yönetim kurulu üyesi Tahir Ediz Kıray tutuklandı",
           "source": "A Spor",
-          "link": "https://www.aspor.com.tr/besiktas/2026/12/20/besiktas-evinde-caykur-rizesporu-3-golle-gecti-kartal-araya-galibiyetle-girdi",
-          "also_in": []
-        },
-        {
-          "title": "Beşiktaş, Çaykur Rizespor'u 3-0 mağlup etti",
-          "source": "Evrensel",
-          "link": "https://www.evrensel.net/haber/6014800/besiktas-caykur-rizespor-u-3-0-maglup-etti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "link": "https://www.aspor.com.tr/haberler/2026/12/21/yasa-disi-bahis-sorusturmasinda-tff-yonetim-kurulu-uyesi-tahir-ediz-kiray-tutuklandi",
           "also_in": [
             "Karar"
           ]
         },
         {
-          "title": "Beşiktaş zirve yolunda fırsatı kaçırmadı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/spor/besiktas-zirve-yolunda-firsati-kacirmadi-/4165360",
-          "also_in": []
+          "title": "TFF yöneticisi Tahir Ediz Kıray tutuklandı",
+          "source": "Bengütürk",
+          "link": "https://www.benguturk.com/spor/tff-yoneticisi-tahir-ediz-kiray-tutuklandi-293613h",
+          "also_in": [
+            "dikGAZETE",
+            "Son Mühür",
+            "TürkInform"
+          ]
         },
         {
-          "title": "Beşiktaş, sahasından 3 puanla ayrıldı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/spor/besiktas-sahasindan-3-puanla-ayrildi/4165326",
-          "also_in": []
+          "title": "'Hakemler dosyası' soruşturmasında 2 kişi tutuklandı!",
+          "source": "Elips Haber",
+          "link": "https://www.elipshaber.com/hakemler-dosyasi-sorusturmasinda-2-kisi-tutuklandi",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "MHK soruşturmasında TFF yöneticisi Tahir Ediz Kıray dahil 3 tutuklama",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/mhk-sorusturmasi-yeni-gelisme-21-aralik-2026-p392541",
+          "also_in": [
+            "Sözcü"
+          ]
         }
       ]
     },
     {
-      "title": "Hürmüz Boğazı'nda Tanker Saldırıları",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "Hürmüz Boğazı'nda petrol tankerlerine yönelik saldırılar bölgedeki jeopolitik gerilimi tırmandırdı.",
+      "title": "AB 'Made in EU' Düzenlemesi Tepkisi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Cumhurbaşkanı Erdoğan'ın AB'nin 'Made in Europe' düzenlemesine yönelik eleştirileri ve olası ticari yaptırım uyarıları dış politikada öne çıktı.",
       "importance": 8,
       "story_count": 5,
       "stories": [
         {
-          "title": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan bir gemi alev aldı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-bir-gemi-alev-aldi/4165331",
+          "title": "AB’de ‘Made in Europe’ ve otomotiv emisyon düzenlemeleri 2027’ye kaldı",
+          "source": "10Haber",
+          "link": "https://10haber.net/ekonomi/abde-made-in-europe-ve-otomotiv-emisyon-duzenlemeleri-2027ye-kaldi-766659/",
           "also_in": [
+            "Haber",
+            "Haberet"
+          ]
+        },
+        {
+          "title": "Cumhurbaşkanı Erdoğan: 'Made in Europe düzenlemesi siyasidir'",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/cumhurbaskani-erdogan-made-in-europe-duzenlemesi-siyasidir-604673",
+          "also_in": [
+            "F5 Haber",
+            "NTV"
+          ]
+        },
+        {
+          "title": "Cumhurbaşkanı Erdoğan'dan AB'ye 'Made in EU' tepkisi",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/son-dakika-cumhurbaskani-erdogan-konusuyor-3936744",
+          "also_in": [
+            "Sözcü Gündem",
             "Sözcü"
           ]
         },
         {
-          "title": "Hürmüz Boğazı'nda 2 petrol tankerinde patlama meydana geldi",
-          "source": "Aydınlık",
-          "link": "https://www.aydinlik.com.tr/haber/hurmuz-bogazinda-2-petrol-tankerinde-patlama-meydana-geldi-604528",
+          "title": "AB ülkeleri 'Made in EU'da anlaşamadı",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/ab-ulkeleri-made-in-eu-da-anlasamadi-p392438",
           "also_in": [
-            "TRT Haber"
+            "Radikal",
+            "Tele1"
           ]
         },
         {
-          "title": "Irak kara sularında petrol tankerine İHA saldırısı",
-          "source": "Dünya",
-          "link": "https://www.dunya.com/dunya/irak-kara-sularinda-petrol-tankerine-iha-saldirisi-haberi-851643",
-          "also_in": [
-            "Yeniçağ Gazetesi"
-          ]
-        },
-        {
-          "title": "Hürmüz Boğazı'nda iki petrol tankeri mayına çarptı: İran'dan sert uyarı",
-          "source": "Foreks",
-          "link": "https://www.foreks.com/haber/detay/6b284fb902cc4f6e734a609c/PICNEWS/tr/hurmuz-bogazi-nda-iki-petrol-tankeri-mayina-carpti-iran-dan-sert-uyari-21-12-26/",
-          "also_in": []
-        },
-        {
-          "title": "İran duyurdu: Hürmüz Boğazı'nda iki petrol tankeri mayına çarptı",
-          "source": "Foreks",
-          "link": "https://www.foreks.com/haber/detay/6b2816aa5623134edb2df7ff/PICNEWS/tr/iran-duyurdu-hurmuz-bogazi-nda-iki-petrol-tankeri-mayina-carpti-20-12-26/",
+          "title": "Erdoğan'dan AB'ye 'Made in EU' uyarısı: \"Tasarı yasalaşırsa Türkiye karşılık verecek\"",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/erdogandan-abye-made-in-eu-uyarisi-tasari-yasalasirsa-turkiye-karsilik-verecek-881150",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Yapay Zeka ve Teknoloji Dünyasındaki Gelişmeler",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Yapay zeka modellerinin güvenlik riskleri, işten çıkarmalar ve yeni nesil cihaz lansmanları teknoloji dünyasını sarstı.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Teknolojide işten çıkarmalar 2026’da 165 bini aştı: 2023’ten beri en yüksek seviye",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/teknolojide-isten-cikarmalar-2026da-165-bini-asti-2023ten-beri-en-yuksek-seviye/",
-          "also_in": []
-        },
-        {
-          "title": "Yapay zekâ destekli siber saldırılar 4 ayda 91 kat arttı: CEO’lar kâğıda döndü",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/yapay-zeka-destekli-siber-saldirilar-4-ayda-91-kat-artti-ceolar-kagida-dondu/",
-          "also_in": []
-        },
-        {
-          "title": "Gemini telefon ekranınızdaki özel bilgileri okuyabiliyor mu? Testte 9 ekrandan 5’i açığa çıktı",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/gemini-telefon-ekraninizdaki-ozel-bilgileri-okuyabiliyor-mu-testte-9-ekrandan-5i-aciga-cikti/",
-          "also_in": []
-        },
-        {
-          "title": "Bankaları hackleyen yapay zekâ aracı Artex’in yaratıcısı belli oldu: Çinli araştırmacı Puhua Li",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/bankalari-hackleyen-yapay-zeka-araci-artexin-yaraticisi-belli-oldu-cinli-arastirmaci-puhua-li/",
-          "also_in": []
-        },
-        {
-          "title": "Google, Gemini Çocuk Gizliliği Davasında FTC ile 1 Milyar Dolarlık Tarihi Uzlaşmaya Gidiyor",
-          "source": "Donanım Günlüğü",
-          "link": "https://donanimgunlugu.com/google-gemini-cocuk-gizliligi-davasinda-ftc-ile-1-milyar-dolarlik-tarihi-uzlasmaya-gidiyor-443248",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Hibrit İtkili Füze Teknolojisi",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Türkiye'nin geliştirdiği hibrit itkili füze F1, savunma sanayiinde yeni bir dönemi başlatıyor.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Türkiye'den dünyada bir ilk: Hibrit itkili F1 füzesi",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/turkiye-den-dunyada-bir-ilk-hibrit-itkili-f1-fuzesi--214448",
-          "also_in": []
-        },
-        {
-          "title": "Dünyanın ilk hibrit itkili füze sistemi F1",
-          "source": "Haberet",
-          "link": "https://www.haberet.com/savunma/dunyanin-ilk-hibrit-itkili-fuze-sistemi-f1-112142",
-          "also_in": [
-            "TRT Haber"
-          ]
-        },
-        {
-          "title": "Dünyanın ilk hibrit itkili füze sistemi F1'in uçuşlu testleri sürüyor!",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/20/dunyanin-ilk-hibrit-itkili-fuze-sistemi-f1in-ucuslu-testleri-suruyor",
-          "also_in": []
-        },
-        {
-          "title": "Türkiye’den Dünyanın İlk Hibrit İtkili Füze Sistemi: F1",
-          "source": "DefenceTurk",
-          "link": "https://www.defenceturk.net/turkiyeden-dunyanin-ilk-hibrit-itkili-fuze-sistemi-f1",
-          "also_in": []
-        },
-        {
-          "title": "Savunmada hibrit dönemi: F1 füzesi testten geçiyor",
-          "source": "Sanayi Gazetesi",
-          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/savunmada-hibrit-donemi-hibrit-f1-fuzesi-testten-geciyor-273693",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Hepsiburada'nın Nasdaq Kararı",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Hepsiburada, Nasdaq borsasından çekilme kararı alarak küresel piyasalardaki varlığını yeniden yapılandırıyor.",
-      "importance": 7,
+      "title": "Hrant Dink Cinayeti ve Yeni Soruşturmalar",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Hrant Dink cinayeti davasında ikinci tetikçi şüphesiyle yeni bir soruşturma başlatıldı.",
+      "importance": 8,
       "story_count": 2,
       "stories": [
         {
-          "title": "Hepsiburada Nasdaq borsasından çıkma kararı aldı",
-          "source": "10Haber",
-          "link": "https://10haber.net/ekonomi/hepsiburada-nasdaq-borsasindan-cikma-karari-aldi-766389/",
+          "title": "Hrant Dink cinayetinde yeni soruşturma: İkinci tetikçi şüphesi araştırılacak",
+          "source": "Açık Gazete",
+          "link": "https://acikgazete.com/turkiye/hrant-dink-cinayetinde-yeni-sorusturma-ikinci-tetikci-suphesi-arastirilacak/",
           "also_in": [
-            "Diken"
+            "Serbestiyet",
+            "Veryansın TV"
           ]
         },
         {
-          "title": "Hepsiburada Nasdaq'tan ayrılıyor: İşlemlerin 7 Ocak'ta sona ermesi bekleniyor",
-          "source": "Foreks",
-          "link": "https://www.foreks.com/haber/detay/6b27d90402cc4f6e734a5fe6/PICNEWS/tr/hepsiburada-nasdaq-tan-ayriliyor-islemlerin-7-ocak-ta-sona-ermesi-bekleniyor-20-12-26/",
-          "also_in": []
+          "title": "Hrant Dink cinayetinde yeni soruşturma: İkinci tetikçi ihtimali araştırılacak",
+          "source": "Aykırı",
+          "link": "https://www.aykiri.com.tr/gundem-haberleri/hrant-dink-cinayetinde-yeni-sorusturma-ikinci-tetikci-ihtimali-arastirilacak/400251",
+          "also_in": [
+            "Kısa Dalga"
+          ]
         }
       ]
     },
     {
-      "title": "Otomotiv Sektöründe 'Made in EU' Tartışması",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "AB'nin yeni düzenlemesine karşı Türk otomotiv sektörü temsilcileri koordinasyon ve tepki mesajları verdi.",
-      "importance": 6,
-      "story_count": 4,
-      "stories": [
-        {
-          "title": "Otomotiv sektöründen AB'nin 'Made in EU' düzenlemesine karşı ortak açıklama",
-          "source": "Foreks",
-          "link": "https://www.foreks.com/haber/detay/6b27e0fe5623134edb2df77b/PICNEWS/tr/otomotiv-sektorunden-ab-nin-made-in-eu-duzenlemesine-karsi-ortak-aciklama-20-12-26/",
-          "also_in": []
-        },
-        {
-          "title": "Türkiye Avrupa’dan Dışlanıyor mu? Made in EU Kararı & Borsa İstanbul",
-          "source": "Investing Genel",
-          "link": "https://tr.investing.com/analysis/turkiye-avrupadan-dslanyor-mu-made-in-eu-karar--borsa-istanbul-200507654",
-          "also_in": []
-        },
-        {
-          "title": "Türk otomotiv sektöründen Made in EU açıklaması",
-          "source": "Döviz",
-          "link": "https://haber.doviz.com/gundem-haberleri/turk-otomotiv-sektorunden-made-in-eu-aciklamasi/971613",
-          "also_in": []
-        },
-        {
-          "title": "Otomotiv sektöründen 'Made in Europe' için koordinasyon mesajı",
-          "source": "Bloomberg HT",
-          "link": "https://www.bloomberght.com/otomotiv-sektorunden-made-in-europe-icin-koordinasyon-mesaji-3798325",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Avengers ve Marvel Evreni Gişe Başarıları",
-      "meta_category": "Magazin ve Eğlence",
-      "summary": "Avengers: Doomsday filminin gişe rekorları kırması ve Marvel evrenine dair yeni projeler sinema dünyasını hareketlendirdi.",
-      "importance": 5,
+      "title": "Yapay Zeka Teknolojileri ve Etik Tartışmaları",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Anthropic ve OpenAI'ın yeni modelleri tanıtılırken, yapay zekanın etik riskleri, iş gücü üzerindeki etkisi ve enerji tüketimi tartışılıyor.",
+      "importance": 7,
       "story_count": 5,
       "stories": [
         {
-          "title": "Avengers: Doomsday kötü yorumlara rağmen gişede rekorla açılış yaptı",
+          "title": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı",
+          "source": "Webrazzi",
+          "link": "https://webrazzi.com/2026/12/21/anthropic-claude-opus-56-ve-sonnet-56-modellerini-tanitti/",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "OpenAI’ın ajanları görevi bırakıp şiir yazdı, düğün kurdu: Deney durduruldu",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/openaiin-ajanlari-gorevi-birakip-siir-yazdi-dugun-kurdu-deney-durduruldu/",
+          "also_in": []
+        },
+        {
+          "title": "Microsoft CEO'su: Yapay zeka, kalıcı “siber güvenlik vergisine” neden olabilir",
           "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/avengers-doomsday-kotu-yorumlara-ragmen-rekorla-acilis-yapti--214451",
+          "link": "https://www.donanimhaber.com/microsoft-ceo-su-yapay-zeka-yeni-bir-kalici-vergi-getirebilir--214471",
           "also_in": []
         },
         {
-          "title": "Avengers: Doomsday gişe rekoru kırdı, Spider-Man'i geçti!",
-          "source": "PC Hocası",
-          "link": "https://pchocasi.com.tr/avengers-doomsday-gise-rekoru-kirdi-spider-mani-gecti/",
+          "title": "Anthropic’in Yapay Zeka Ajanları Kendi Bürokrasilerini Kurdu! Bir Günde Binlerce Kez İzin İstediler",
+          "source": "Donanım Günlüğü",
+          "link": "https://donanimgunlugu.com/anthropicin-yapay-zeka-ajanlari-kendi-2-443353",
           "also_in": []
         },
         {
-          "title": "Avengers: Doomsday Brand New Day'i Ezip Geçti",
-          "source": "Merlin'in Kazanı",
-          "link": "https://www.merlininkazani.com/avengers-doomsday-brand-new-day-i-ezip-gecti-sinema-265227",
+          "title": "OpenAI&apos;da Onlarca Yapay Zeka Ajanı Düğün Yaptı, Şiirlerinden &apos;Kız&apos; Model Eğitti: Deney Durduruldu",
+          "source": "Onedio",
+          "link": "https://onedio.com/haber/openai-da-onlarca-yapay-zeka-ajani-dugun-yapti-siirlerinden-kiz-model-egitti-deney-durduruldu-1404087",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Savunma Sanayii Yerlileşme Hamleleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin yerli motor, füze (SUNGUR) ve İHA projelerinde önemli adımlar atılıyor, dışa bağımlılığı azaltma hedefleri öne çıkıyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Yerli motorlu GÖKBEY için geri sayım",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/yerli-motorlu-gokbey-icin-geri-sayim",
           "also_in": []
         },
         {
-          "title": "Spider-Man'in rekoru tarihe karıştı",
-          "source": "Döviz",
-          "link": "https://haber.doviz.com/gundem-haberleri/spider-man-in-rekoru-tarihe-karisti/971571",
+          "title": "Türkiye’den Slovakya’ya SUNGUR tedariki",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/turkiyeden-slovakyaya-sungur-tedariki",
           "also_in": []
         },
         {
-          "title": "Hollywood'da tarihi gişe hasılatı: İki film pandemi öncesine götürdü",
-          "source": "Bloomberg HT",
-          "link": "https://www.bloomberght.com/hollywood-da-tarihi-gise-hasilati-iki-film-pandemi-oncesine-goturdu-3798329",
+          "title": "Slovakya Polonya Yerine Türkiye’yi Seçti: SUNGUR MANPADS",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/slovakya-polonya-yerine-turkiyeyi-secti-sungur-manpads/",
+          "also_in": []
+        },
+        {
+          "title": "Envanterdeki KIZILELMA Sayısı 5’e Ulaşıyor",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/envanterdeki-kizilelma-sayisi-5e-ulasiyor/",
+          "also_in": []
+        },
+        {
+          "title": "Dünyanın İlk Hibrit İtkili Füzesi: F1’in Testleri Sürüyor",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/dunyanin-ilk-hibrit-itkili-fuzesi-f1in-testleri-suruyor/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Trabzonspor-Kocaelispor Maçı ve Olaylar",
+      "meta_category": "Spor",
+      "summary": "Trabzonspor ile Kocaelispor arasındaki maçın saha içi olayları, VAR tartışmaları ve taraftar mesajları gündem oldu.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Trabzonspor'a zirve yarışında büyük şok! 90+5'te yıkıldı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-trabzonspora-zirve-yarisinda-buyuk-sok-905te-yikildi-435191",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Akyazı'da şok gece! Kocaelispor 90+5'te galip geldi",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/21/akyazida-sok-gece-kocaelispor-905te-galip-geldi",
+          "also_in": []
+        },
+        {
+          "title": "Trabzonspor’dan Kocaelispor maçında Filistin mesajlı forma",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/trabzonspor/2026/12/21/trabzonspordan-kocaelispor-maci-oncesi-filistin-mesajli-forma",
+          "also_in": []
+        },
+        {
+          "title": "Trabzonspor-Kocaelispor maçının VAR görevlendirmeleri açıklandı!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/trabzonspor/2026/12/21/trabzonspor-kocaelispor-macinin-var-gorevlendirmeleri-aciklandi",
+          "also_in": []
+        },
+        {
+          "title": "Kocaelispor deplasmanda Trabzonspor'u yendi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/spor/kocaelispor-deplasmanda-trabzonsporu-yendi/4166433",
           "also_in": []
         }
       ]
     }
   ],
   "artwork": {
-    "title": "The Death of General Wolfe",
-    "artist": "Benjamin West",
-    "year": "1770",
+    "title": "The Wounded Angel",
+    "artist": "Hugo Simberg",
+    "year": "1903",
     "form": "resim",
     "medium": "Oil on canvas",
-    "location": "National Gallery of Canada",
-    "description": "Deprem bölgesi ve asayiş sorunları gibi kamusal yas süreçleri, tarihteki bu epik ve hüznü merkezine alan anıt-resimle anlam kazanıyor.",
+    "location": "Ateneum",
+    "description": "Toplumsal travmalar ve hüzünlü günlerin ardından gelen iyileşme arzusunu; fiziksel ve ruhsal yaralar almış bir toplumun figürü üzerinden sembolize ediyor.",
     "verified": true,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Death_of_General_Wolfe",
-    "wikipedia_extract": "The Death of General Wolfe is a 1770 painting by Anglo-American artist Benjamin West, commemorating the 1759 Battle of Quebec, where General James Wolfe died at the moment of victory. The painting, containing vivid suggestions of martyrdom, broke a standard rule of historical portraiture by featuring individuals who had not been present at the scene and dressed in modern, instead of classical, costumes. The painting has become one of the best-known images in 18th-century art.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Benjamin_West_005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Benjamin_West"
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Wounded_Angel",
+    "wikipedia_extract": "The Wounded Angel is a painting by Finnish symbolist painter Hugo Simberg. It is one of the most recognizable of Simberg's works, and was voted Finland's \"national painting\" in a vote held by the Ateneum art museum in 2006. In a similar 2013 vote held by medal and coin vendor Suomen Moneta, it was voted second most important.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/The_Wounded_Angel_-_Hugo_Simberg.jpg/3840px-The_Wounded_Angel_-_Hugo_Simberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Hugo_Simberg"
   },
   "music": {
-    "title": "Street Spirit (Fade Out)",
-    "artists": "Radiohead",
-    "album": "The Bends",
-    "duration": "4:13",
-    "spotify_url": "https://open.spotify.com/track/2QwObYJWyJTiozvs0RI7CF",
-    "spotify_id": "2QwObYJWyJTiozvs0RI7CF",
-    "album_image": "https://i.scdn.co/image/ab67616d0000b2739293c743fa542094336c5e12",
-    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/2QwObYJWyJTiozvs0RI7CF\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "title": "Holocene",
+    "artists": "Bon Iver",
+    "album": "Bon Iver, Bon Iver",
+    "duration": "5:36",
+    "spotify_url": "https://open.spotify.com/track/35KiiILklye1JRRctaLUb4",
+    "spotify_id": "35KiiILklye1JRRctaLUb4",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b2734b6b1547455bbecb9f6bba64",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/35KiiILklye1JRRctaLUb4\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
     "preview_url": null
   },
-  "curator_statement": "2026 yılının son demlerinde, kurumsal ciddiyetin soğuk duvarları ile ekonomik belirsizliğin yarattığı o tekinsiz bekleyiş arasında sıkışıp kalmış durumdayız. Benjamin West in The Death of General Wolfe tablosu, zaferin hemen ardından gelen o kaçınılmaz bedeli ve şehadetin o ağır, kutsal sessizliğini adeta bugünkü tedirginliğimize bir ayna tutarak hatırlatıyor. Radiohead in Street Spirit parçası bu tabloyla birleştiğinde, geleceğe dair reformların ve etik tartışmaların gölgesinde, her an dağılabilecek bir güvenlik algısının melankolik yankısını zihinlerimize kazıyor. Tıpkı genel komutanın zafer anındaki son bakışı gibi, bizler de hem şampiyonluk yarışlarının heyecanına hem de doğal afetlerin sarsıcı hatırasına tutunarak belirsiz bir 2027 ye doğru ağır adımlarla yürüyoruz. Bu seçki, tarihin trajik bir ihtişamla donduğu o noktada, modern insanın kırılganlığını ve değişimin getirdiği tekinsiz huzursuzluğu sanatsal bir sükunetle birleştiriyor."
+  "curator_statement": "Bugün üzerimize çöken toplumsal endişe, Van’dan yükselen sızıyla ekonomik belirsizliklerin soğuk nefesini birleştirerek ruhumuzu bir belirsizlik iklimine hapsediyor. Hugo Simberg’in Yaralı Melek tablosundaki o hüzünlü ve taşınması zor sessizlik, tam da bu günlerde sahada yaşanan öfkeden teknolojik dünyanın etik boşluklarına kadar uzanan sancılı arayışlarımızı simgeliyor. Bon Iver’in Holocene parçasındaki kırılgan tınılar, melekleri taşıyan figürlerin ağır adımlarına eşlik ederek, hepimizin içindeki o yaralanmış umudu şefkatle sarmalıyor. Hayatın karmaşası ve jeopolitik kırılmalar arasında savrulurken, bu eser ve melodi bize acının paylaşıldıkça hafiflediğini, kırılganlığımızın aslında insan kalabilmenin tek yolu olduğunu hatırlatıyor. İçinde bulunduğumuz bu buhranlı süreç, belki de sadece meleklerin kanadındaki o mahzun güzelliği yeniden görmeyi öğrenmemiz için bir davettir."
 }

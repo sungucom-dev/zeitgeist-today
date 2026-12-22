@@ -1,0 +1,547 @@
+{
+  "date": "2026-12-22",
+  "date_human": "22 December 2026",
+  "generated_at": "2026-12-22T01:31:04.780933+00:00",
+  "stats": {
+    "feeds_collected": 288,
+    "news_total": 4951,
+    "news_analyzed": 623,
+    "clusters": 10
+  },
+  "mood": {
+    "description": "Türkiye, Van'daki depremin yarattığı endişe ve toplumsal üzüntü ile asgari ücret ve ekonomi odaklı yoğun bir gündem arasında gidip geliyor. Teknolojik gelişmelerin getirdiği heyecan, yerel siyasi ve hukuki tartışmalarla dengeleniyor.",
+    "dominant_emotion": "Endişe",
+    "key_themes": [
+      "Ekonomik belirsizlik ve asgari ücret tartışmaları",
+      "Van depremi ve afet yönetimi",
+      "Yapay zeka teknolojilerindeki etik ve güvenlik sorunları",
+      "Süper Lig'de yaşanan saha olayları ve hukuki süreçler",
+      "Jeopolitik gerilimler ve bölgesel savunma hamleleri"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-22",
+        "code": 80,
+        "temp_max": 17.3,
+        "temp_min": 13.8
+      },
+      {
+        "date": "2026-12-23",
+        "code": 80,
+        "temp_max": 18.4,
+        "temp_min": 11.3
+      },
+      {
+        "date": "2026-12-24",
+        "code": 3,
+        "temp_max": 19.1,
+        "temp_min": 9.4
+      },
+      {
+        "date": "2026-12-25",
+        "code": 80,
+        "temp_max": 17.6,
+        "temp_min": 10.5
+      },
+      {
+        "date": "2026-12-26",
+        "code": 3,
+        "temp_max": 16.8,
+        "temp_min": 10.3
+      },
+      {
+        "date": "2026-12-27",
+        "code": 3,
+        "temp_max": 14.7,
+        "temp_min": 9.5
+      },
+      {
+        "date": "2026-12-28",
+        "code": 61,
+        "temp_max": 13.8,
+        "temp_min": 10.0
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Van'daki 5.4 Büyüklüğündeki Deprem",
+      "meta_category": "Doğa, Çevre ve İklim",
+      "summary": "Van'ın Muradiye ilçesinde meydana gelen 5.4 büyüklüğündeki deprem çevre illerde de hissedildi, okullar tatil edildi ve arama kurtarma çalışmaları başlatıldı.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Van'da 5,4 büyüklüğünde deprem",
+          "source": "Diken",
+          "link": "https://www.diken.com.tr/vanda-54-buyuklugunde-deprem/?utm_source=rss&utm_medium=rss&utm_campaign=vanda-54-buyuklugunde-deprem",
+          "also_in": [
+            "Diyanet Haber",
+            "F5 Haber",
+            "Haberet",
+            "Dokuz8 Haber",
+            "Haber Global",
+            "NTV",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Van Muradiye'de 5,4 büyüklüğünde deprem!",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/son-dakika-van-ve-cevre-illerde-hissedilen-bir-deprem-meydana-geldi-3936692",
+          "also_in": [
+            "Tele1"
+          ]
+        },
+        {
+          "title": "Van'ın Muradiye İlçesinde 5.4 Büyüklüğünde Deprem",
+          "source": "Haber",
+          "link": "https://www.haber.com/3-sayfa/vanin-muradiye-ilcesinde-54-buyuklugunde-deprem-37725",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "Van'daki 5,4'lük depremin ardından uzmanlardan kritik değerlendirmeler: Öncü mü, artçı mı?",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/van-deprem-sonrasi-uzman-degerlendirmeleri-sozcu-tv-p392508",
+          "also_in": [
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Van'da 5,4 büyüklüğünde deprem! Beş ilde hissedildi; 7 bağımsız bölüm yıkıldı, okullar tatil edildi",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/son-dakika-van-da-korkutan-deprem-p392494",
+          "also_in": [
+            "Sözcü"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Konya'da Bina Çökmesi",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Konya'da 6 katlı bir binanın kısmen çökmesi sonucu arama kurtarma çalışmaları başlatıldı, 1 kişi hayatını kaybetti ve soruşturma açıldı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Konya'da 6 katlı bina çöktü: 1 kişi hayatını kaybetti",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6014978/konya-da-6-katli-bina-coktu-1-kisi-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "also_in": [
+            "Son Mühür",
+            "TürkInform",
+            "Yeni Asır Gazetesi"
+          ]
+        },
+        {
+          "title": "Konya'da 5 katlı bina çöktü: Arama kurtarma çalışması başlatıldı",
+          "source": "Artı Gerçek",
+          "link": "https://artigercek.com/guncel/konyada-5-katli-bina-coktu-arama-kurtarma-calismasi-baslatildi-354098h",
+          "also_in": [
+            "Dokuz8 Haber"
+          ]
+        },
+        {
+          "title": "Konya’da 6 katlı bina çöktü: Bölgeye çok sayıda ekip sevk edildi",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/konyada-6-katli-bina-coktu-bolgeye-cok-sayida-ekip-sevk-edildi-video-galerisi-2472887.htm",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "Konya'da 5 katlı bina çöktü: Arama kurtarma çalışmaları sürüyor",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/gundem/konyada-5-katli-bina-coktu-arama-kurtarma-calismalari-suruyor/292559",
+          "also_in": [
+            "Ulusal Kanal"
+          ]
+        },
+        {
+          "title": "Konya'da çöken binadan kötü haber: 1 kişinin cansız bedenine ulaşıldı",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/konyada-5-katli-bina-coktu-ekipler-olay-yerine-sevk-edildi/haber-1724341",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Ekonomi ve Asgari Ücret Gündemi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Asgari ücret ve emekli maaşlarına yapılacak zamlar, 2027 beklentileri ve enflasyonist baskılar ekonomi haberlerinin odağında.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Asgari Ücrette Sürpriz Formül: Zam Hesabı Değişiyor: Evli ve Çocuklu Asgari Ücretliye Ek Destek Önerisi",
+          "source": "Onedio",
+          "link": "https://onedio.com/haber/isa-karakas-evli-ve-cocuklu-asgari-ucretli-icin-formulu-acikladi-zamla-birlikte-prim-indirimi-1404088",
+          "also_in": []
+        },
+        {
+          "title": "MTV Zammında Yüzde 21 Sınırı Bekleniyor: Gözler Cumhurbaşkanı Erdoğan&apos;ın İmzasında",
+          "source": "Onedio",
+          "link": "https://onedio.com/haber/mtv-zamminda-yuzde-21-siniri-bekleniyor-gozler-cumhurbaskani-erdogan-in-imzasinda-1404091",
+          "also_in": []
+        },
+        {
+          "title": "Asgari ücret toplantı tarihi... Asgari ücret toplantısı ne zaman? Yeni asgari ücret 40 bin TL olur mu?",
+          "source": "GZT",
+          "link": "https://www.gzt.com/gundem/asgari-ucret-toplanti-tarihi-asgari-ucret-toplantisi-ne-zaman-yeni-asgari-ucret-40-bin-tl-olur-mu-4291707",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Uzman isim beklediği rakamları açıkladı! Emekli ve asgari ücretliye zam hesabı",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/asgari-ucret-ve-emekli-maasi-2027-de-ne-kadar-olacak-p392518",
+          "also_in": [
+            "Sözcü Ekonomi"
+          ]
+        },
+        {
+          "title": "Bakan Işıkhan ve Türk-İş'ten asgari ücret açıklaması",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/bakan-isikhan-ve-turk-is-ten-asgari-ucret-aciklamasi-3798379",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İBB Yolsuzluk Davası ve İmamoğlu",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "İBB'ye yönelik yolsuzluk davasında mütalaa açıklandı ve Ekrem İmamoğlu için hapis cezası talep edildi.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "İmamoğlu’ndan 'casusluk davası' öncesi mesaj: 'Tutukluluk derhal sona ermeli'",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/siyaset/imamoglu-ndan-casusluk-davasi-oncesi-mesaj-tutukluluk-derhal-sona-ermeli-2567025",
+          "also_in": [
+            "Dokuz8 Haber",
+            "İlke TV"
+          ]
+        },
+        {
+          "title": "İBB yolsuzluk davasında mütalaa verildi",
+          "source": "Aykırı",
+          "link": "https://www.aykiri.com.tr/siyaset/ibb-yolsuzluk-davasinda-mutalaa-verildi/400253",
+          "also_in": [
+            "Dünya",
+            "Habertürk"
+          ]
+        },
+        {
+          "title": "İBB'ye yönelik yolsuzluk davasında mütalaa açıklandı!",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi",
+          "also_in": [
+            "Haber 7"
+          ]
+        },
+        {
+          "title": "İBB davasında mütalaa açıklandı: İmamoğlu hakkında istenen ceza belli oldu",
+          "source": "GZT",
+          "link": "https://www.gzt.com/gundem/ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi-kritik-tarih-belli-oldu-4291696",
+          "also_in": [
+            "Mynet"
+          ]
+        },
+        {
+          "title": "İBB davasında savcılık mütalaasını sundu! Ekrem İmamoğlu için 2 bin 520 yıla kadar hapis talebi!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/ibb-davasinda-savcilik-mutalaasini-sundu-ekrem-imamoglu-icin-2-bin-520-yila-kadar-881169",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "TFF ve MHK Soruşturmaları",
+      "meta_category": "Spor",
+      "summary": "TFF yönetimi ve hakemler dosyası kapsamında yapılan operasyonlarda tutuklamalar yaşandı, futbolda hukuki ve idari krizler derinleşti.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "\"Hakemler dosyası\" soruşturmasında 2 zanlı tutuklandı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-hakemler-dosyasi-sorusturmasinda-2-zanli-tutuklandi-435198",
+          "also_in": [
+            "NTV Spor Futbol",
+            "Anadolu Ajansı",
+            "En Son Haber",
+            "Habertürk"
+          ]
+        },
+        {
+          "title": "Yasa dışı bahis soruşturmasında TFF yönetim kurulu üyesi Tahir Ediz Kıray tutuklandı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/haberler/2026/12/21/yasa-disi-bahis-sorusturmasinda-tff-yonetim-kurulu-uyesi-tahir-ediz-kiray-tutuklandi",
+          "also_in": [
+            "Karar"
+          ]
+        },
+        {
+          "title": "TFF yöneticisi Tahir Ediz Kıray tutuklandı",
+          "source": "Bengütürk",
+          "link": "https://www.benguturk.com/spor/tff-yoneticisi-tahir-ediz-kiray-tutuklandi-293613h",
+          "also_in": [
+            "dikGAZETE",
+            "Son Mühür",
+            "TürkInform"
+          ]
+        },
+        {
+          "title": "'Hakemler dosyası' soruşturmasında 2 kişi tutuklandı!",
+          "source": "Elips Haber",
+          "link": "https://www.elipshaber.com/hakemler-dosyasi-sorusturmasinda-2-kisi-tutuklandi",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "MHK soruşturmasında TFF yöneticisi Tahir Ediz Kıray dahil 3 tutuklama",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/mhk-sorusturmasi-yeni-gelisme-21-aralik-2026-p392541",
+          "also_in": [
+            "Sözcü"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AB 'Made in EU' Düzenlemesi Tepkisi",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Cumhurbaşkanı Erdoğan'ın AB'nin 'Made in Europe' düzenlemesine yönelik eleştirileri ve olası ticari yaptırım uyarıları dış politikada öne çıktı.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "AB’de ‘Made in Europe’ ve otomotiv emisyon düzenlemeleri 2027’ye kaldı",
+          "source": "10Haber",
+          "link": "https://10haber.net/ekonomi/abde-made-in-europe-ve-otomotiv-emisyon-duzenlemeleri-2027ye-kaldi-766659/",
+          "also_in": [
+            "Haber",
+            "Haberet"
+          ]
+        },
+        {
+          "title": "Cumhurbaşkanı Erdoğan: 'Made in Europe düzenlemesi siyasidir'",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/cumhurbaskani-erdogan-made-in-europe-duzenlemesi-siyasidir-604673",
+          "also_in": [
+            "F5 Haber",
+            "NTV"
+          ]
+        },
+        {
+          "title": "Cumhurbaşkanı Erdoğan'dan AB'ye 'Made in EU' tepkisi",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/son-dakika-cumhurbaskani-erdogan-konusuyor-3936744",
+          "also_in": [
+            "Sözcü Gündem",
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "AB ülkeleri 'Made in EU'da anlaşamadı",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/ab-ulkeleri-made-in-eu-da-anlasamadi-p392438",
+          "also_in": [
+            "Radikal",
+            "Tele1"
+          ]
+        },
+        {
+          "title": "Erdoğan'dan AB'ye 'Made in EU' uyarısı: \"Tasarı yasalaşırsa Türkiye karşılık verecek\"",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/erdogandan-abye-made-in-eu-uyarisi-tasari-yasalasirsa-turkiye-karsilik-verecek-881150",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Hrant Dink Cinayeti ve Yeni Soruşturmalar",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Hrant Dink cinayeti davasında ikinci tetikçi şüphesiyle yeni bir soruşturma başlatıldı.",
+      "importance": 8,
+      "story_count": 2,
+      "stories": [
+        {
+          "title": "Hrant Dink cinayetinde yeni soruşturma: İkinci tetikçi şüphesi araştırılacak",
+          "source": "Açık Gazete",
+          "link": "https://acikgazete.com/turkiye/hrant-dink-cinayetinde-yeni-sorusturma-ikinci-tetikci-suphesi-arastirilacak/",
+          "also_in": [
+            "Serbestiyet",
+            "Veryansın TV"
+          ]
+        },
+        {
+          "title": "Hrant Dink cinayetinde yeni soruşturma: İkinci tetikçi ihtimali araştırılacak",
+          "source": "Aykırı",
+          "link": "https://www.aykiri.com.tr/gundem-haberleri/hrant-dink-cinayetinde-yeni-sorusturma-ikinci-tetikci-ihtimali-arastirilacak/400251",
+          "also_in": [
+            "Kısa Dalga"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka Teknolojileri ve Etik Tartışmaları",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Anthropic ve OpenAI'ın yeni modelleri tanıtılırken, yapay zekanın etik riskleri, iş gücü üzerindeki etkisi ve enerji tüketimi tartışılıyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı",
+          "source": "Webrazzi",
+          "link": "https://webrazzi.com/2026/12/21/anthropic-claude-opus-56-ve-sonnet-56-modellerini-tanitti/",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "OpenAI’ın ajanları görevi bırakıp şiir yazdı, düğün kurdu: Deney durduruldu",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/openaiin-ajanlari-gorevi-birakip-siir-yazdi-dugun-kurdu-deney-durduruldu/",
+          "also_in": []
+        },
+        {
+          "title": "Microsoft CEO'su: Yapay zeka, kalıcı “siber güvenlik vergisine” neden olabilir",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/microsoft-ceo-su-yapay-zeka-yeni-bir-kalici-vergi-getirebilir--214471",
+          "also_in": []
+        },
+        {
+          "title": "Anthropic’in Yapay Zeka Ajanları Kendi Bürokrasilerini Kurdu! Bir Günde Binlerce Kez İzin İstediler",
+          "source": "Donanım Günlüğü",
+          "link": "https://donanimgunlugu.com/anthropicin-yapay-zeka-ajanlari-kendi-2-443353",
+          "also_in": []
+        },
+        {
+          "title": "OpenAI&apos;da Onlarca Yapay Zeka Ajanı Düğün Yaptı, Şiirlerinden &apos;Kız&apos; Model Eğitti: Deney Durduruldu",
+          "source": "Onedio",
+          "link": "https://onedio.com/haber/openai-da-onlarca-yapay-zeka-ajani-dugun-yapti-siirlerinden-kiz-model-egitti-deney-durduruldu-1404087",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Savunma Sanayii Yerlileşme Hamleleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin yerli motor, füze (SUNGUR) ve İHA projelerinde önemli adımlar atılıyor, dışa bağımlılığı azaltma hedefleri öne çıkıyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Yerli motorlu GÖKBEY için geri sayım",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/yerli-motorlu-gokbey-icin-geri-sayim",
+          "also_in": []
+        },
+        {
+          "title": "Türkiye’den Slovakya’ya SUNGUR tedariki",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/turkiyeden-slovakyaya-sungur-tedariki",
+          "also_in": []
+        },
+        {
+          "title": "Slovakya Polonya Yerine Türkiye’yi Seçti: SUNGUR MANPADS",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/slovakya-polonya-yerine-turkiyeyi-secti-sungur-manpads/",
+          "also_in": []
+        },
+        {
+          "title": "Envanterdeki KIZILELMA Sayısı 5’e Ulaşıyor",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/envanterdeki-kizilelma-sayisi-5e-ulasiyor/",
+          "also_in": []
+        },
+        {
+          "title": "Dünyanın İlk Hibrit İtkili Füzesi: F1’in Testleri Sürüyor",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/dunyanin-ilk-hibrit-itkili-fuzesi-f1in-testleri-suruyor/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Trabzonspor-Kocaelispor Maçı ve Olaylar",
+      "meta_category": "Spor",
+      "summary": "Trabzonspor ile Kocaelispor arasındaki maçın saha içi olayları, VAR tartışmaları ve taraftar mesajları gündem oldu.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Trabzonspor'a zirve yarışında büyük şok! 90+5'te yıkıldı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-trabzonspora-zirve-yarisinda-buyuk-sok-905te-yikildi-435191",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Akyazı'da şok gece! Kocaelispor 90+5'te galip geldi",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/21/akyazida-sok-gece-kocaelispor-905te-galip-geldi",
+          "also_in": []
+        },
+        {
+          "title": "Trabzonspor’dan Kocaelispor maçında Filistin mesajlı forma",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/trabzonspor/2026/12/21/trabzonspordan-kocaelispor-maci-oncesi-filistin-mesajli-forma",
+          "also_in": []
+        },
+        {
+          "title": "Trabzonspor-Kocaelispor maçının VAR görevlendirmeleri açıklandı!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/trabzonspor/2026/12/21/trabzonspor-kocaelispor-macinin-var-gorevlendirmeleri-aciklandi",
+          "also_in": []
+        },
+        {
+          "title": "Kocaelispor deplasmanda Trabzonspor'u yendi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/spor/kocaelispor-deplasmanda-trabzonsporu-yendi/4166433",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Wounded Angel",
+    "artist": "Hugo Simberg",
+    "year": "1903",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "Ateneum",
+    "description": "Toplumsal travmalar ve hüzünlü günlerin ardından gelen iyileşme arzusunu; fiziksel ve ruhsal yaralar almış bir toplumun figürü üzerinden sembolize ediyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Wounded_Angel",
+    "wikipedia_extract": "The Wounded Angel is a painting by Finnish symbolist painter Hugo Simberg. It is one of the most recognizable of Simberg's works, and was voted Finland's \"national painting\" in a vote held by the Ateneum art museum in 2006. In a similar 2013 vote held by medal and coin vendor Suomen Moneta, it was voted second most important.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/The_Wounded_Angel_-_Hugo_Simberg.jpg/3840px-The_Wounded_Angel_-_Hugo_Simberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Hugo_Simberg"
+  },
+  "music": {
+    "title": "Holocene",
+    "artists": "Bon Iver",
+    "album": "Bon Iver, Bon Iver",
+    "duration": "5:36",
+    "spotify_url": "https://open.spotify.com/track/35KiiILklye1JRRctaLUb4",
+    "spotify_id": "35KiiILklye1JRRctaLUb4",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b2734b6b1547455bbecb9f6bba64",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/35KiiILklye1JRRctaLUb4\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Bugün üzerimize çöken toplumsal endişe, Van’dan yükselen sızıyla ekonomik belirsizliklerin soğuk nefesini birleştirerek ruhumuzu bir belirsizlik iklimine hapsediyor. Hugo Simberg’in Yaralı Melek tablosundaki o hüzünlü ve taşınması zor sessizlik, tam da bu günlerde sahada yaşanan öfkeden teknolojik dünyanın etik boşluklarına kadar uzanan sancılı arayışlarımızı simgeliyor. Bon Iver’in Holocene parçasındaki kırılgan tınılar, melekleri taşıyan figürlerin ağır adımlarına eşlik ederek, hepimizin içindeki o yaralanmış umudu şefkatle sarmalıyor. Hayatın karmaşası ve jeopolitik kırılmalar arasında savrulurken, bu eser ve melodi bize acının paylaşıldıkça hafiflediğini, kırılganlığımızın aslında insan kalabilmenin tek yolu olduğunu hatırlatıyor. İçinde bulunduğumuz bu buhranlı süreç, belki de sadece meleklerin kanadındaki o mahzun güzelliği yeniden görmeyi öğrenmemiz için bir davettir."
+}
