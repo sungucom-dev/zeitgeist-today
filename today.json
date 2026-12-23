@@ -1,22 +1,21 @@
 {
-  "date": "2026-12-22",
-  "date_human": "22 December 2026",
-  "generated_at": "2026-12-22T01:31:04.780933+00:00",
+  "date": "2026-12-23",
+  "date_human": "23 December 2026",
+  "generated_at": "2026-12-23T01:30:46.259297+00:00",
   "stats": {
-    "feeds_collected": 288,
-    "news_total": 4951,
-    "news_analyzed": 623,
-    "clusters": 10
+    "feeds_collected": 286,
+    "news_total": 5060,
+    "news_analyzed": 630,
+    "clusters": 7
   },
   "mood": {
-    "description": "Türkiye, Van'daki depremin yarattığı endişe ve toplumsal üzüntü ile asgari ücret ve ekonomi odaklı yoğun bir gündem arasında gidip geliyor. Teknolojik gelişmelerin getirdiği heyecan, yerel siyasi ve hukuki tartışmalarla dengeleniyor.",
-    "dominant_emotion": "Endişe",
+    "description": "Türkiye, 2027 asgari ücretin yarattığı ekonomik tartışmalar ve sosyal gerilimlerin gölgesinde, teknolojik atılımlar ile toplumsal olaylar arasında gidip gelen yoğun ve tedirgin bir gün geçiriyor.",
+    "dominant_emotion": "Belirsizlik",
     "key_themes": [
-      "Ekonomik belirsizlik ve asgari ücret tartışmaları",
-      "Van depremi ve afet yönetimi",
-      "Yapay zeka teknolojilerindeki etik ve güvenlik sorunları",
-      "Süper Lig'de yaşanan saha olayları ve hukuki süreçler",
-      "Jeopolitik gerilimler ve bölgesel savunma hamleleri"
+      "2027 Asgari Ücret ve Ekonomik Yansımalar",
+      "Yapay Zeka Teknolojilerindeki Hızlı Gelişim ve Riskler",
+      "Savunma Sanayi ve Yerli Üretim Hamleleri",
+      "Siyasi Gerilimler ve Toplumsal Güvenlik"
     ]
   },
   "weather": {
@@ -25,523 +24,398 @@
     "longitude": 27.1287,
     "days": [
       {
-        "date": "2026-12-22",
-        "code": 80,
-        "temp_max": 17.3,
-        "temp_min": 13.8
-      },
-      {
         "date": "2026-12-23",
-        "code": 80,
-        "temp_max": 18.4,
-        "temp_min": 11.3
+        "code": 3,
+        "temp_max": 18.8,
+        "temp_min": 10.1
       },
       {
         "date": "2026-12-24",
         "code": 3,
-        "temp_max": 19.1,
-        "temp_min": 9.4
+        "temp_max": 18.4,
+        "temp_min": 9.7
       },
       {
         "date": "2026-12-25",
-        "code": 80,
-        "temp_max": 17.6,
-        "temp_min": 10.5
+        "code": 95,
+        "temp_max": 15.6,
+        "temp_min": 11.2
       },
       {
         "date": "2026-12-26",
         "code": 3,
-        "temp_max": 16.8,
-        "temp_min": 10.3
+        "temp_max": 16.2,
+        "temp_min": 7.8
       },
       {
         "date": "2026-12-27",
-        "code": 3,
-        "temp_max": 14.7,
-        "temp_min": 9.5
+        "code": 63,
+        "temp_max": 12.8,
+        "temp_min": 10.6
       },
       {
         "date": "2026-12-28",
-        "code": 61,
-        "temp_max": 13.8,
-        "temp_min": 10.0
+        "code": 3,
+        "temp_max": 13.1,
+        "temp_min": 8.7
+      },
+      {
+        "date": "2026-12-29",
+        "code": 2,
+        "temp_max": 11.4,
+        "temp_min": 6.8
       }
     ]
   },
   "clusters": [
     {
-      "title": "Van'daki 5.4 Büyüklüğündeki Deprem",
-      "meta_category": "Doğa, Çevre ve İklim",
-      "summary": "Van'ın Muradiye ilçesinde meydana gelen 5.4 büyüklüğündeki deprem çevre illerde de hissedildi, okullar tatil edildi ve arama kurtarma çalışmaları başlatıldı.",
+      "title": "2027 Asgari Ücret Tartışmaları",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "2027 yılı asgari ücretinin 36.521 TL olarak belirlenmesi, işçi sendikaları ve muhalefet tarafından yetersiz bulunarak sert tepkilerle karşılandı.",
       "importance": 10,
       "story_count": 5,
       "stories": [
         {
-          "title": "Van'da 5,4 büyüklüğünde deprem",
-          "source": "Diken",
-          "link": "https://www.diken.com.tr/vanda-54-buyuklugunde-deprem/?utm_source=rss&utm_medium=rss&utm_campaign=vanda-54-buyuklugunde-deprem",
+          "title": "2027 asgari ücret belli oldu: Net 36.521 TL",
+          "source": "ShiftDelete",
+          "link": "https://shiftdelete.net/2027-asgari-ucret-belli-oldu",
           "also_in": [
-            "Diyanet Haber",
-            "F5 Haber",
-            "Haberet",
-            "Dokuz8 Haber",
-            "Haber Global",
-            "NTV",
-            "TRT Haber"
+            "CGTN Türk"
           ]
         },
         {
-          "title": "Van Muradiye'de 5,4 büyüklüğünde deprem!",
-          "source": "Habertürk",
-          "link": "https://www.haberturk.com/gundem/son-dakika-van-ve-cevre-illerde-hissedilen-bir-deprem-meydana-geldi-3936692",
+          "title": "Asgari Ücret 36.521 TL Oldu",
+          "source": "Ajans Kamu",
+          "link": "https://www.ajanskamu.net/ekonomi-1/asgari-ucret-36-521-tl-h226061.html",
           "also_in": [
-            "Tele1"
+            "Bengütürk"
           ]
         },
         {
-          "title": "Van'ın Muradiye İlçesinde 5.4 Büyüklüğünde Deprem",
-          "source": "Haber",
-          "link": "https://www.haber.com/3-sayfa/vanin-muradiye-ilcesinde-54-buyuklugunde-deprem-37725",
+          "title": "Asgari ücret 36 bin 521 lira oldu, açlık sınırının 3 bin lira altında kaldı",
+          "source": "Açık Gazete",
+          "link": "https://acikgazete.com/turkiye/asgari-ucret-36-bin-521-lira-oldu-aclik-sinirinin-3-bin-lira-altinda-kaldi/",
           "also_in": [
-            "BHA"
+            "Evrensel"
           ]
         },
         {
-          "title": "Van'daki 5,4'lük depremin ardından uzmanlardan kritik değerlendirmeler: Öncü mü, artçı mı?",
-          "source": "Sözcü Gündem",
-          "link": "https://www.sozcu.com.tr/van-deprem-sonrasi-uzman-degerlendirmeleri-sozcu-tv-p392508",
-          "also_in": [
-            "Sözcü"
-          ]
-        },
-        {
-          "title": "Van'da 5,4 büyüklüğünde deprem! Beş ilde hissedildi; 7 bağımsız bölüm yıkıldı, okullar tatil edildi",
-          "source": "Sözcü Gündem",
-          "link": "https://www.sozcu.com.tr/son-dakika-van-da-korkutan-deprem-p392494",
-          "also_in": [
-            "Sözcü"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Konya'da Bina Çökmesi",
-      "meta_category": "Toplum ve Yaşam",
-      "summary": "Konya'da 6 katlı bir binanın kısmen çökmesi sonucu arama kurtarma çalışmaları başlatıldı, 1 kişi hayatını kaybetti ve soruşturma açıldı.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Konya'da 6 katlı bina çöktü: 1 kişi hayatını kaybetti",
+          "title": "Özgür Özel’den asgari ücret tepkisi: Milletin cebinden alırken yüzde 44, cebine koyarken yüzde 30",
           "source": "Evrensel",
-          "link": "https://www.evrensel.net/haber/6014978/konya-da-6-katli-bina-coktu-1-kisi-hayatini-kaybetti?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "also_in": [
-            "Son Mühür",
-            "TürkInform",
-            "Yeni Asır Gazetesi"
-          ]
-        },
-        {
-          "title": "Konya'da 5 katlı bina çöktü: Arama kurtarma çalışması başlatıldı",
-          "source": "Artı Gerçek",
-          "link": "https://artigercek.com/guncel/konyada-5-katli-bina-coktu-arama-kurtarma-calismasi-baslatildi-354098h",
+          "link": "https://www.evrensel.net/haber/6015132/ozgur-ozel-den-asgari-ucret-tepkisi-milletin-cebinden-alirken-yuzde-44-cebine-koyarken-yuzde-30?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "also_in": [
             "Dokuz8 Haber"
           ]
         },
         {
-          "title": "Konya’da 6 katlı bina çöktü: Bölgeye çok sayıda ekip sevk edildi",
-          "source": "İnternet Haber",
-          "link": "https://www.internethaber.com/konyada-6-katli-bina-coktu-bolgeye-cok-sayida-ekip-sevk-edildi-video-galerisi-2472887.htm",
-          "also_in": [
-            "İnternet Haber"
-          ]
-        },
-        {
-          "title": "Konya'da 5 katlı bina çöktü: Arama kurtarma çalışmaları sürüyor",
-          "source": "İşçi Haber",
-          "link": "https://www.iscihaber.net/gundem/konyada-5-katli-bina-coktu-arama-kurtarma-calismalari-suruyor/292559",
-          "also_in": [
-            "Ulusal Kanal"
-          ]
-        },
-        {
-          "title": "Konya'da çöken binadan kötü haber: 1 kişinin cansız bedenine ulaşıldı",
-          "source": "Akşam",
-          "link": "https://www.aksam.com.tr/guncel/konyada-5-katli-bina-coktu-ekipler-olay-yerine-sevk-edildi/haber-1724341",
+          "title": "2027 asgari ücret 36 bin 521 lira oldu",
+          "source": "Savunma Sanayi Gazetesi",
+          "link": "https://savunmasanayigazetesi.com.tr/2027-asgari-ucret-36-bin-521-lira-oldu/359663/",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Ekonomi ve Asgari Ücret Gündemi",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Asgari ücret ve emekli maaşlarına yapılacak zamlar, 2027 beklentileri ve enflasyonist baskılar ekonomi haberlerinin odağında.",
+      "title": "Savunma Sanayinde Yerli Atılımlar",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin envanterine giren KIZILELMA sayısı 5'e yükselirken, savunma sanayii projelerinde 2027 hedefleri hız kazandı.",
       "importance": 9,
       "story_count": 5,
       "stories": [
         {
-          "title": "Asgari Ücrette Sürpriz Formül: Zam Hesabı Değişiyor: Evli ve Çocuklu Asgari Ücretliye Ek Destek Önerisi",
-          "source": "Onedio",
-          "link": "https://onedio.com/haber/isa-karakas-evli-ve-cocuklu-asgari-ucretli-icin-formulu-acikladi-zamla-birlikte-prim-indirimi-1404088",
-          "also_in": []
-        },
-        {
-          "title": "MTV Zammında Yüzde 21 Sınırı Bekleniyor: Gözler Cumhurbaşkanı Erdoğan&apos;ın İmzasında",
-          "source": "Onedio",
-          "link": "https://onedio.com/haber/mtv-zamminda-yuzde-21-siniri-bekleniyor-gozler-cumhurbaskani-erdogan-in-imzasinda-1404091",
-          "also_in": []
-        },
-        {
-          "title": "Asgari ücret toplantı tarihi... Asgari ücret toplantısı ne zaman? Yeni asgari ücret 40 bin TL olur mu?",
-          "source": "GZT",
-          "link": "https://www.gzt.com/gundem/asgari-ucret-toplanti-tarihi-asgari-ucret-toplantisi-ne-zaman-yeni-asgari-ucret-40-bin-tl-olur-mu-4291707",
+          "title": "KIZILELMA sayısı 5'e yükseldi",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/ekonomi/kabul-testlerini-tamamlayan-iki-kizilelma-daha-guvenlik-guclerine-teslim-edildi-3937067",
           "also_in": [
-            "İşçi Haber"
+            "OdaTV"
           ]
         },
         {
-          "title": "Uzman isim beklediği rakamları açıkladı! Emekli ve asgari ücretliye zam hesabı",
-          "source": "Sözcü",
-          "link": "https://www.sozcu.com.tr/asgari-ucret-ve-emekli-maasi-2027-de-ne-kadar-olacak-p392518",
+          "title": "TSK'ya teslim edilen KIZILELMA sayısı 5'e yükseldi",
+          "source": "Haber",
+          "link": "https://www.haber.com/gundem/tsk-ya-teslim-edilen-kizilelma-sayisi-5-e-yukseldi-37845",
           "also_in": [
-            "Sözcü Ekonomi"
+            "NTV"
           ]
         },
         {
-          "title": "Bakan Işıkhan ve Türk-İş'ten asgari ücret açıklaması",
-          "source": "Bloomberg HT",
-          "link": "https://www.bloomberght.com/bakan-isikhan-ve-turk-is-ten-asgari-ucret-aciklamasi-3798379",
+          "title": "Selçuk Bayraktar resmen duyurdu: 5'e yükseldi",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/iki-kizilelma-daha-envantere-girdi-selcuk-bayraktar-gorev-basinda-1837685",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "KIZILELMA filosu büyüyor!",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/kizilelma-filosu-buyuyor",
+          "also_in": []
+        },
+        {
+          "title": "Görgün: Envanterdeki KIZILELMA sayısı 5’e yükseldi",
+          "source": "Savunma Sanayi Gazetesi",
+          "link": "https://savunmasanayigazetesi.com.tr/gorgun-envanterdeki-kizilelma-sayisi-5e-yukseldi/359669/",
           "also_in": []
         }
       ]
     },
     {
-      "title": "İBB Yolsuzluk Davası ve İmamoğlu",
+      "title": "Uluslararası Krizler",
       "meta_category": "Politika ve Diplomasi",
-      "summary": "İBB'ye yönelik yolsuzluk davasında mütalaa açıklandı ve Ekrem İmamoğlu için hapis cezası talep edildi.",
+      "summary": "Hürmüz Boğazı'ndaki petrol tankeri saldırıları ve İsrail-İran gerilimi uluslararası arenada tansiyonu artırıyor.",
       "importance": 9,
       "story_count": 5,
       "stories": [
         {
-          "title": "İmamoğlu’ndan 'casusluk davası' öncesi mesaj: 'Tutukluluk derhal sona ermeli'",
-          "source": "Cumhuriyet",
-          "link": "https://www.cumhuriyet.com.tr/siyaset/imamoglu-ndan-casusluk-davasi-oncesi-mesaj-tutukluluk-derhal-sona-ermeli-2567025",
+          "title": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi/4167854",
           "also_in": [
-            "Dokuz8 Haber",
-            "İlke TV"
+            "Cumhuriyet",
+            "GZT",
+            "İstiklal",
+            "TRT Haber"
           ]
         },
         {
-          "title": "İBB yolsuzluk davasında mütalaa verildi",
-          "source": "Aykırı",
-          "link": "https://www.aykiri.com.tr/siyaset/ibb-yolsuzluk-davasinda-mutalaa-verildi/400253",
-          "also_in": [
-            "Dünya",
-            "Habertürk"
-          ]
-        },
-        {
-          "title": "İBB'ye yönelik yolsuzluk davasında mütalaa açıklandı!",
-          "source": "Doğru Haber",
-          "link": "https://dogruhaber.com.tr/ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi",
-          "also_in": [
-            "Haber 7"
-          ]
-        },
-        {
-          "title": "İBB davasında mütalaa açıklandı: İmamoğlu hakkında istenen ceza belli oldu",
-          "source": "GZT",
-          "link": "https://www.gzt.com/gundem/ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi-kritik-tarih-belli-oldu-4291696",
-          "also_in": [
-            "Mynet"
-          ]
-        },
-        {
-          "title": "İBB davasında savcılık mütalaasını sundu! Ekrem İmamoğlu için 2 bin 520 yıla kadar hapis talebi!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/gundem/ibb-davasinda-savcilik-mutalaasini-sundu-ekrem-imamoglu-icin-2-bin-520-yila-kadar-881169",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "TFF ve MHK Soruşturmaları",
-      "meta_category": "Spor",
-      "summary": "TFF yönetimi ve hakemler dosyası kapsamında yapılan operasyonlarda tutuklamalar yaşandı, futbolda hukuki ve idari krizler derinleşti.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "\"Hakemler dosyası\" soruşturmasında 2 zanlı tutuklandı",
-          "source": "NTV Spor Anasayfa",
-          "link": "https://www.ntvspor.net/futbol/galeri-hakemler-dosyasi-sorusturmasinda-2-zanli-tutuklandi-435198",
-          "also_in": [
-            "NTV Spor Futbol",
-            "Anadolu Ajansı",
-            "En Son Haber",
-            "Habertürk"
-          ]
-        },
-        {
-          "title": "Yasa dışı bahis soruşturmasında TFF yönetim kurulu üyesi Tahir Ediz Kıray tutuklandı",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/haberler/2026/12/21/yasa-disi-bahis-sorusturmasinda-tff-yonetim-kurulu-uyesi-tahir-ediz-kiray-tutuklandi",
-          "also_in": [
-            "Karar"
-          ]
-        },
-        {
-          "title": "TFF yöneticisi Tahir Ediz Kıray tutuklandı",
-          "source": "Bengütürk",
-          "link": "https://www.benguturk.com/spor/tff-yoneticisi-tahir-ediz-kiray-tutuklandi-293613h",
-          "also_in": [
-            "dikGAZETE",
-            "Son Mühür",
-            "TürkInform"
-          ]
-        },
-        {
-          "title": "'Hakemler dosyası' soruşturmasında 2 kişi tutuklandı!",
-          "source": "Elips Haber",
-          "link": "https://www.elipshaber.com/hakemler-dosyasi-sorusturmasinda-2-kisi-tutuklandi",
+          "title": "İran: ABD’nin Irak’taki saldırısına güçlü şekilde karşılık verilecek",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/iran-abdnin-iraktaki-saldirisina-guclu-sekilde-karsilik-verilecek",
           "also_in": [
             "TRT Haber"
           ]
         },
         {
-          "title": "MHK soruşturmasında TFF yöneticisi Tahir Ediz Kıray dahil 3 tutuklama",
-          "source": "Sözcü Gündem",
-          "link": "https://www.sozcu.com.tr/mhk-sorusturmasi-yeni-gelisme-21-aralik-2026-p392541",
-          "also_in": [
-            "Sözcü"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "AB 'Made in EU' Düzenlemesi Tepkisi",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Cumhurbaşkanı Erdoğan'ın AB'nin 'Made in Europe' düzenlemesine yönelik eleştirileri ve olası ticari yaptırım uyarıları dış politikada öne çıktı.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "AB’de ‘Made in Europe’ ve otomotiv emisyon düzenlemeleri 2027’ye kaldı",
-          "source": "10Haber",
-          "link": "https://10haber.net/ekonomi/abde-made-in-europe-ve-otomotiv-emisyon-duzenlemeleri-2027ye-kaldi-766659/",
-          "also_in": [
-            "Haber",
-            "Haberet"
-          ]
+          "title": "CENTCOM: İran'a uygulanan ablukayı ihlal etmeye çalışan Panama bayraklı ticari gemi etkisiz hale getirildi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/centcom-irana-uygulanan-ablukayi-ihlal-etmeye-calisan-panama-bayrakli-ticari-gemi-etkisiz-hale-getirildi/4167940",
+          "also_in": []
         },
         {
-          "title": "Cumhurbaşkanı Erdoğan: 'Made in Europe düzenlemesi siyasidir'",
-          "source": "Aydınlık",
-          "link": "https://www.aydinlik.com.tr/haber/cumhurbaskani-erdogan-made-in-europe-duzenlemesi-siyasidir-604673",
-          "also_in": [
-            "F5 Haber",
-            "NTV"
-          ]
+          "title": "Katar, LNG tankerinin Basra Körfezi'nde vurulduğunu açıkladı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/katar-lng-tankerinin-basra-korfezinde-vuruldugunu-acikladi/4167815",
+          "also_in": []
         },
         {
-          "title": "Cumhurbaşkanı Erdoğan'dan AB'ye 'Made in EU' tepkisi",
-          "source": "Habertürk",
-          "link": "https://www.haberturk.com/gundem/son-dakika-cumhurbaskani-erdogan-konusuyor-3936744",
-          "also_in": [
-            "Sözcü Gündem",
-            "Sözcü"
-          ]
-        },
-        {
-          "title": "AB ülkeleri 'Made in EU'da anlaşamadı",
-          "source": "Sözcü Gündem",
-          "link": "https://www.sozcu.com.tr/ab-ulkeleri-made-in-eu-da-anlasamadi-p392438",
-          "also_in": [
-            "Radikal",
-            "Tele1"
-          ]
-        },
-        {
-          "title": "Erdoğan'dan AB'ye 'Made in EU' uyarısı: \"Tasarı yasalaşırsa Türkiye karşılık verecek\"",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/gundem/erdogandan-abye-made-in-eu-uyarisi-tasari-yasalasirsa-turkiye-karsilik-verecek-881150",
+          "title": "İran: ABD'nin Irak'taki saldırısına güçlü karşılık vereceğiz",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/iran-abd-nin-irak-taki-saldirisina-guclu-karsilik-verecegiz-3798550",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Hrant Dink Cinayeti ve Yeni Soruşturmalar",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "Hrant Dink cinayeti davasında ikinci tetikçi şüphesiyle yeni bir soruşturma başlatıldı.",
-      "importance": 8,
-      "story_count": 2,
-      "stories": [
-        {
-          "title": "Hrant Dink cinayetinde yeni soruşturma: İkinci tetikçi şüphesi araştırılacak",
-          "source": "Açık Gazete",
-          "link": "https://acikgazete.com/turkiye/hrant-dink-cinayetinde-yeni-sorusturma-ikinci-tetikci-suphesi-arastirilacak/",
-          "also_in": [
-            "Serbestiyet",
-            "Veryansın TV"
-          ]
-        },
-        {
-          "title": "Hrant Dink cinayetinde yeni soruşturma: İkinci tetikçi ihtimali araştırılacak",
-          "source": "Aykırı",
-          "link": "https://www.aykiri.com.tr/gundem-haberleri/hrant-dink-cinayetinde-yeni-sorusturma-ikinci-tetikci-ihtimali-arastirilacak/400251",
-          "also_in": [
-            "Kısa Dalga"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Yapay Zeka Teknolojileri ve Etik Tartışmaları",
+      "title": "Yapay Zeka ve Teknoloji Dünyası",
       "meta_category": "Bilim ve Teknoloji",
-      "summary": "Anthropic ve OpenAI'ın yeni modelleri tanıtılırken, yapay zekanın etik riskleri, iş gücü üzerindeki etkisi ve enerji tüketimi tartışılıyor.",
-      "importance": 7,
+      "summary": "Anthropic ve OpenAI gibi devlerin yeni modelleri tanıtılırken, yapay zekanın etik kullanımı ve güvenlik riskleri küresel düzeyde tartışılıyor.",
+      "importance": 8,
       "story_count": 5,
       "stories": [
         {
           "title": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı",
-          "source": "Webrazzi",
-          "link": "https://webrazzi.com/2026/12/21/anthropic-claude-opus-56-ve-sonnet-56-modellerini-tanitti/",
+          "source": "Campaign Türkiye",
+          "link": "https://www.campaigntr.com/haberler/anthropic-claude-opus-5-6-ve-sonnet-5-6-modellerini-tanitti/",
           "also_in": [
-            "İşçi Haber"
+            "Upcorn"
           ]
         },
         {
-          "title": "OpenAI’ın ajanları görevi bırakıp şiir yazdı, düğün kurdu: Deney durduruldu",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/openaiin-ajanlari-gorevi-birakip-siir-yazdi-dugun-kurdu-deney-durduruldu/",
-          "also_in": []
-        },
-        {
-          "title": "Microsoft CEO'su: Yapay zeka, kalıcı “siber güvenlik vergisine” neden olabilir",
+          "title": "Claude Opus 5.6 ve Sonnet 5.6 tanıtıldı: Tatsız detaylar var",
           "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/microsoft-ceo-su-yapay-zeka-yeni-bir-kalici-vergi-getirebilir--214471",
+          "link": "https://www.donanimhaber.com/claude-opus-5-6-ve-sonnet-5-6-tanitildi-tatsiz-detaylar-var--214501",
           "also_in": []
         },
         {
-          "title": "Anthropic’in Yapay Zeka Ajanları Kendi Bürokrasilerini Kurdu! Bir Günde Binlerce Kez İzin İstediler",
-          "source": "Donanım Günlüğü",
-          "link": "https://donanimgunlugu.com/anthropicin-yapay-zeka-ajanlari-kendi-2-443353",
+          "title": "OpenAI, Voyager ile en gelişmiş yapay zekalarını şirketlere açtı: GPT-Ada tanıtıldı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/openai-voyager-ile-en-gelismis-yapay-zekalarini-sirketlere-acti--214496",
           "also_in": []
         },
         {
-          "title": "OpenAI&apos;da Onlarca Yapay Zeka Ajanı Düğün Yaptı, Şiirlerinden &apos;Kız&apos; Model Eğitti: Deney Durduruldu",
-          "source": "Onedio",
-          "link": "https://onedio.com/haber/openai-da-onlarca-yapay-zeka-ajani-dugun-yapti-siirlerinden-kiz-model-egitti-deney-durduruldu-1404087",
+          "title": "OpenAI, yeni üst düzey siber güvenlik modeli GPT-6.2 Cyber’ı duyurdu",
+          "source": "LOG",
+          "link": "https://www.log.com.tr/openai-yeni-ust-duzey-siber-guvenlik-modeli-gpt-6-2-cyberi-duyurdu/",
           "also_in": []
+        },
+        {
+          "title": "Financial Times: Anthropic, 2027'de kendi kendini geliştiren bir yapay zekanın ortaya çıkmasını bekliyor",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/financial-times-anthropic-2027de-kendi-kendini-gelistiren-bir-yapay-zekanin-ortaya-cikmasini-bekliyor/4167811",
+          "also_in": [
+            "TRT Haber"
+          ]
         }
       ]
     },
     {
-      "title": "Savunma Sanayii Yerlileşme Hamleleri",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Türkiye'nin yerli motor, füze (SUNGUR) ve İHA projelerinde önemli adımlar atılıyor, dışa bağımlılığı azaltma hedefleri öne çıkıyor.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Yerli motorlu GÖKBEY için geri sayım",
-          "source": "DefenceTurk",
-          "link": "https://www.defenceturk.net/yerli-motorlu-gokbey-icin-geri-sayim",
-          "also_in": []
-        },
-        {
-          "title": "Türkiye’den Slovakya’ya SUNGUR tedariki",
-          "source": "DefenceTurk",
-          "link": "https://www.defenceturk.net/turkiyeden-slovakyaya-sungur-tedariki",
-          "also_in": []
-        },
-        {
-          "title": "Slovakya Polonya Yerine Türkiye’yi Seçti: SUNGUR MANPADS",
-          "source": "SavunmaSanayiST",
-          "link": "https://www.savunmasanayist.com/slovakya-polonya-yerine-turkiyeyi-secti-sungur-manpads/",
-          "also_in": []
-        },
-        {
-          "title": "Envanterdeki KIZILELMA Sayısı 5’e Ulaşıyor",
-          "source": "SavunmaSanayiST",
-          "link": "https://www.savunmasanayist.com/envanterdeki-kizilelma-sayisi-5e-ulasiyor/",
-          "also_in": []
-        },
-        {
-          "title": "Dünyanın İlk Hibrit İtkili Füzesi: F1’in Testleri Sürüyor",
-          "source": "SavunmaSanayiST",
-          "link": "https://www.savunmasanayist.com/dunyanin-ilk-hibrit-itkili-fuzesi-f1in-testleri-suruyor/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Trabzonspor-Kocaelispor Maçı ve Olaylar",
+      "title": "Spor ve Transfer Gündemi",
       "meta_category": "Spor",
-      "summary": "Trabzonspor ile Kocaelispor arasındaki maçın saha içi olayları, VAR tartışmaları ve taraftar mesajları gündem oldu.",
+      "summary": "Fenerbahçe'nin Ziraat Türkiye Kupası'ndaki başarısı ve Süper Lig'deki kulüplere yönelik PFDK sevkleri spor kamuoyunu meşgul ediyor.",
       "importance": 7,
       "story_count": 5,
       "stories": [
         {
-          "title": "Trabzonspor'a zirve yarışında büyük şok! 90+5'te yıkıldı",
+          "title": "Fenerbahçe, Erzincanspor'u 6 golle geçti: Dorgeles Nene'nin gecesi",
           "source": "NTV Spor Anasayfa",
-          "link": "https://www.ntvspor.net/futbol/galeri-trabzonspora-zirve-yarisinda-buyuk-sok-905te-yikildi-435191",
+          "link": "https://www.ntvspor.net/futbol/galeri-fenerbahce-erzincansporu-6-golle-gecti-dorgeles-nenenin-gecesi-435238",
           "also_in": [
             "NTV Spor Futbol"
           ]
         },
         {
-          "title": "Akyazı'da şok gece! Kocaelispor 90+5'te galip geldi",
+          "title": "Süper Lig'den 6 kulüp PFDK'ye sevk edildi",
+          "source": "Fotospor",
+          "link": "https://www.fotospor.com.tr/spor-toto-super-lig/super-ligden-6-kulup-pfdkye-sevk-edildi-719912",
+          "also_in": [
+            "Doğru Haber"
+          ]
+        },
+        {
+          "title": "Fenerbahçe'den Ziraat Türkiye Kupası'nda yarım düzine gol! Kanarya son 16'da",
           "source": "A Spor",
-          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/21/akyazida-sok-gece-kocaelispor-905te-galip-geldi",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/22/fenerbahceden-ziraat-turkiye-kupasinda-yarim-duzine-gol-kanarya-son-16da",
           "also_in": []
         },
         {
-          "title": "Trabzonspor’dan Kocaelispor maçında Filistin mesajlı forma",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/trabzonspor/2026/12/21/trabzonspordan-kocaelispor-maci-oncesi-filistin-mesajli-forma",
+          "title": "Süper Lig'den 6 kulüp PFDK'ya sevk edildi",
+          "source": "Bengütürk",
+          "link": "https://www.benguturk.com/spor/super-ligden-6-kulup-pfdkya-sevk-edildi-293730h",
+          "also_in": [
+            "Gerçek Gündem",
+            "Habertürk",
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "Vay be tam 6 gol!",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/yazarlar/vay-be-tam-6-gol/haber-1724608",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yargı ve Güvenlik Operasyonları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "DHKP/C operasyonları, Cem Küçük ve Tahir Sarıkaya'nın tahliyesi gibi hukuk ve güvenlik eksenli gelişmeler dikkat çekiyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Cem Küçük ve Tahir Sarıkaya Tahliye Edildi",
+          "source": "Onedio",
+          "link": "https://onedio.com/haber/cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-1404506",
+          "also_in": [
+            "A Haber",
+            "10Haber",
+            "Fayn",
+            "Gazete Zebra",
+            "KRT TV",
+            "Kısa Dalga",
+            "Mynet",
+            "Sözcü Gündem",
+            "Tele1",
+            "Tele2"
+          ]
+        },
+        {
+          "title": "İstanbul'da DHKP/C operasyonu: LAV silahları ve el bombaları ele geçirildi",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/istanbulda-dhkpc-operasyonu-lav-silahlari-ve-el-bombalari-ele-gecirildi-h1593561",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "Gazeteciler Cem Küçük ve Tahir Sarıkaya tahliye edildi",
+          "source": "Hürriyet",
+          "link": "https://www.hurriyet.com.tr/gundem/gazeteciler-cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-43422743",
+          "also_in": [
+            "Ulusal Kanal"
+          ]
+        },
+        {
+          "title": "İstanbul'da DHKP/C'ye operasyon! Silah ve mühimmat ele geçirildi: 16 gözaltı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/22/istanbulda-dhkpc-operasyonu-el-bombalari-ele-gecirildi-gozaltilar-var",
           "also_in": []
         },
         {
-          "title": "Trabzonspor-Kocaelispor maçının VAR görevlendirmeleri açıklandı!",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/trabzonspor/2026/12/21/trabzonspor-kocaelispor-macinin-var-gorevlendirmeleri-aciklandi",
+          "title": "Diyarbakır'da jandarma operasyonu: Çeşitli suçlardan aranan 93 kişi yakalandı!",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/22/diyarbakirda-jandarma-operasyonu-cesitli-suclardan-aranan-93-kisi-yakalandi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kültür, Sanat ve Edebiyat Etkinlikleri",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Bursa Çocuk ve Gençlik Tiyatroları Festivali'nin başlaması ve çeşitli edebiyat ödüllerinin sahiplerini bulması kültür dünyasında öne çıkıyor.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "29. Uluslararası Bursa Çocuk ve Gençlik Tiyatroları Festivali başladı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/29-uluslararasi-bursa-cocuk-ve-genclik-tiyatrolari-festivali-basladi",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Lorenzo Quinn’in “HUMAN-Kind” Adlı Sergisi AWC Contemporary Gallery’de Ziyarete Açıldı",
+          "source": "Artkolik",
+          "link": "https://www.artkolik.net/genel/lorenzo-quinnin-human-kind-adli-sergisi-awc-contemporary-galleryde-ziyarete-acildi-26355",
           "also_in": []
         },
         {
-          "title": "Kocaelispor deplasmanda Trabzonspor'u yendi",
+          "title": "'Moliere Efendi' Manisalı sanatseverlerden büyük beğeni aldı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/moliere-efendi-manisali-sanatseverlerden-buyuk-begeni-aldi",
+          "also_in": []
+        },
+        {
+          "title": "Kültür ve Sanat Büyük Ödülleri sahiplerini buldu: Edebiyat ödülü Sibel Eraslan'a",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/kultur-ve-sanat-buyuk-odulleri-sahiplerini-buldu-edebiyat-odulu-sibel-eraslana/haber-1724601",
+          "also_in": []
+        },
+        {
+          "title": "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası İstanbul'da yapıldı",
           "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/spor/kocaelispor-deplasmanda-trabzonsporu-yendi/4166433",
+          "link": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi/4167850",
           "also_in": []
         }
       ]
     }
   ],
   "artwork": {
-    "title": "The Wounded Angel",
-    "artist": "Hugo Simberg",
-    "year": "1903",
+    "title": "American Gothic",
+    "artist": "Grant Wood",
+    "year": "1930",
     "form": "resim",
-    "medium": "Oil on canvas",
-    "location": "Ateneum",
-    "description": "Toplumsal travmalar ve hüzünlü günlerin ardından gelen iyileşme arzusunu; fiziksel ve ruhsal yaralar almış bir toplumun figürü üzerinden sembolize ediyor.",
+    "medium": "Oil on beaverboard",
+    "location": "Art Institute of Chicago",
+    "description": "Yerli üretim ve geleneksel değerler üzerinden yükselen savunma sanayii söylemleri ile halkın gündelik hayatındaki ciddiyeti bir araya getiriyor. Muhafazakar toplumsal yapı ve modernleşme arasındaki gerilimi vurguluyor.",
     "verified": true,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Wounded_Angel",
-    "wikipedia_extract": "The Wounded Angel is a painting by Finnish symbolist painter Hugo Simberg. It is one of the most recognizable of Simberg's works, and was voted Finland's \"national painting\" in a vote held by the Ateneum art museum in 2006. In a similar 2013 vote held by medal and coin vendor Suomen Moneta, it was voted second most important.",
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/The_Wounded_Angel_-_Hugo_Simberg.jpg/3840px-The_Wounded_Angel_-_Hugo_Simberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Hugo_Simberg"
+    "wikipedia_url": "https://en.wikipedia.org/wiki/American_Gothic",
+    "wikipedia_extract": "American Gothic is a 1930 oil painting on beaverboard by the American Regionalist artist Grant Wood, depicting a Midwestern farmer and his daughter standing in front of their Carpenter Gothic style home. It is one of the most famous American paintings of the 20th century and is frequently referenced in popular culture.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Grant_Wood_-_American_Gothic_%281930%29.jpg/3840px-Grant_Wood_-_American_Gothic_%281930%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Grant_Wood"
   },
   "music": {
-    "title": "Holocene",
-    "artists": "Bon Iver",
-    "album": "Bon Iver, Bon Iver",
-    "duration": "5:36",
-    "spotify_url": "https://open.spotify.com/track/35KiiILklye1JRRctaLUb4",
-    "spotify_id": "35KiiILklye1JRRctaLUb4",
-    "album_image": "https://i.scdn.co/image/ab67616d0000b2734b6b1547455bbecb9f6bba64",
-    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/35KiiILklye1JRRctaLUb4\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "title": "The Great Gig in the Sky",
+    "artists": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "duration": "4:44",
+    "spotify_url": "https://open.spotify.com/track/2TjdnqlpwOjhijHCwHCP2d",
+    "spotify_id": "2TjdnqlpwOjhijHCwHCP2d",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273db216ca805faf5fe35df4ee6",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/2TjdnqlpwOjhijHCwHCP2d\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
     "preview_url": null
   },
-  "curator_statement": "Bugün üzerimize çöken toplumsal endişe, Van’dan yükselen sızıyla ekonomik belirsizliklerin soğuk nefesini birleştirerek ruhumuzu bir belirsizlik iklimine hapsediyor. Hugo Simberg’in Yaralı Melek tablosundaki o hüzünlü ve taşınması zor sessizlik, tam da bu günlerde sahada yaşanan öfkeden teknolojik dünyanın etik boşluklarına kadar uzanan sancılı arayışlarımızı simgeliyor. Bon Iver’in Holocene parçasındaki kırılgan tınılar, melekleri taşıyan figürlerin ağır adımlarına eşlik ederek, hepimizin içindeki o yaralanmış umudu şefkatle sarmalıyor. Hayatın karmaşası ve jeopolitik kırılmalar arasında savrulurken, bu eser ve melodi bize acının paylaşıldıkça hafiflediğini, kırılganlığımızın aslında insan kalabilmenin tek yolu olduğunu hatırlatıyor. İçinde bulunduğumuz bu buhranlı süreç, belki de sadece meleklerin kanadındaki o mahzun güzelliği yeniden görmeyi öğrenmemiz için bir davettir."
+  "curator_statement": "2027 Türkiye’sinin ekonomik belirsizlik ve teknolojik dönüşümün yarattığı tekinsiz atmosferi, Grant Wood’un American Gothic tablosundaki o keskin ve mesafeli bakışlarda yeniden buluyoruz. Kucağında tuttuğu dirgenle toprağına ve geleceğine tutunan figürler, tıpkı günümüz toplumunun yapay zeka ile gelen değişim sancıları ve ekonomik gerilimler arasında sıkışıp kalmış o tedirgin ruh halini yansıtıyor. Pink Floyd’un The Great Gig in the Sky parçası bu durağan portreye eşlik ettiğinde, vokallerin yükselen çığlığı sadece bir varoluş sancısı değil, aynı zamanda savunma sanayi ve siyasi huzursuzlukların gölgesinde yankılanan bir toplumsal kaygıya dönüşüyor. Bu eser ve melodi, modern bir dünyanın eşiğinde, kökleri ile belirsiz bir gelecek arasında donup kalmış insanlığın sessiz ama sarsıcı çığlığını simgeliyor. Bizler de bugün, aynı o tabloda olduğu gibi, arka planda yankılanan dramatik notaların eşliğinde yarının ne getireceğini bilmeden kendi sessizliğimizde bekliyoruz."
 }

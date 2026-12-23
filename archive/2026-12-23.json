@@ -1,0 +1,421 @@
+{
+  "date": "2026-12-23",
+  "date_human": "23 December 2026",
+  "generated_at": "2026-12-23T01:30:46.259297+00:00",
+  "stats": {
+    "feeds_collected": 286,
+    "news_total": 5060,
+    "news_analyzed": 630,
+    "clusters": 7
+  },
+  "mood": {
+    "description": "Türkiye, 2027 asgari ücretin yarattığı ekonomik tartışmalar ve sosyal gerilimlerin gölgesinde, teknolojik atılımlar ile toplumsal olaylar arasında gidip gelen yoğun ve tedirgin bir gün geçiriyor.",
+    "dominant_emotion": "Belirsizlik",
+    "key_themes": [
+      "2027 Asgari Ücret ve Ekonomik Yansımalar",
+      "Yapay Zeka Teknolojilerindeki Hızlı Gelişim ve Riskler",
+      "Savunma Sanayi ve Yerli Üretim Hamleleri",
+      "Siyasi Gerilimler ve Toplumsal Güvenlik"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-23",
+        "code": 3,
+        "temp_max": 18.8,
+        "temp_min": 10.1
+      },
+      {
+        "date": "2026-12-24",
+        "code": 3,
+        "temp_max": 18.4,
+        "temp_min": 9.7
+      },
+      {
+        "date": "2026-12-25",
+        "code": 95,
+        "temp_max": 15.6,
+        "temp_min": 11.2
+      },
+      {
+        "date": "2026-12-26",
+        "code": 3,
+        "temp_max": 16.2,
+        "temp_min": 7.8
+      },
+      {
+        "date": "2026-12-27",
+        "code": 63,
+        "temp_max": 12.8,
+        "temp_min": 10.6
+      },
+      {
+        "date": "2026-12-28",
+        "code": 3,
+        "temp_max": 13.1,
+        "temp_min": 8.7
+      },
+      {
+        "date": "2026-12-29",
+        "code": 2,
+        "temp_max": 11.4,
+        "temp_min": 6.8
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "2027 Asgari Ücret Tartışmaları",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "2027 yılı asgari ücretinin 36.521 TL olarak belirlenmesi, işçi sendikaları ve muhalefet tarafından yetersiz bulunarak sert tepkilerle karşılandı.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "2027 asgari ücret belli oldu: Net 36.521 TL",
+          "source": "ShiftDelete",
+          "link": "https://shiftdelete.net/2027-asgari-ucret-belli-oldu",
+          "also_in": [
+            "CGTN Türk"
+          ]
+        },
+        {
+          "title": "Asgari Ücret 36.521 TL Oldu",
+          "source": "Ajans Kamu",
+          "link": "https://www.ajanskamu.net/ekonomi-1/asgari-ucret-36-521-tl-h226061.html",
+          "also_in": [
+            "Bengütürk"
+          ]
+        },
+        {
+          "title": "Asgari ücret 36 bin 521 lira oldu, açlık sınırının 3 bin lira altında kaldı",
+          "source": "Açık Gazete",
+          "link": "https://acikgazete.com/turkiye/asgari-ucret-36-bin-521-lira-oldu-aclik-sinirinin-3-bin-lira-altinda-kaldi/",
+          "also_in": [
+            "Evrensel"
+          ]
+        },
+        {
+          "title": "Özgür Özel’den asgari ücret tepkisi: Milletin cebinden alırken yüzde 44, cebine koyarken yüzde 30",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6015132/ozgur-ozel-den-asgari-ucret-tepkisi-milletin-cebinden-alirken-yuzde-44-cebine-koyarken-yuzde-30?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "also_in": [
+            "Dokuz8 Haber"
+          ]
+        },
+        {
+          "title": "2027 asgari ücret 36 bin 521 lira oldu",
+          "source": "Savunma Sanayi Gazetesi",
+          "link": "https://savunmasanayigazetesi.com.tr/2027-asgari-ucret-36-bin-521-lira-oldu/359663/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Savunma Sanayinde Yerli Atılımlar",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin envanterine giren KIZILELMA sayısı 5'e yükselirken, savunma sanayii projelerinde 2027 hedefleri hız kazandı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "KIZILELMA sayısı 5'e yükseldi",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/ekonomi/kabul-testlerini-tamamlayan-iki-kizilelma-daha-guvenlik-guclerine-teslim-edildi-3937067",
+          "also_in": [
+            "OdaTV"
+          ]
+        },
+        {
+          "title": "TSK'ya teslim edilen KIZILELMA sayısı 5'e yükseldi",
+          "source": "Haber",
+          "link": "https://www.haber.com/gundem/tsk-ya-teslim-edilen-kizilelma-sayisi-5-e-yukseldi-37845",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "Selçuk Bayraktar resmen duyurdu: 5'e yükseldi",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/iki-kizilelma-daha-envantere-girdi-selcuk-bayraktar-gorev-basinda-1837685",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "KIZILELMA filosu büyüyor!",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/kizilelma-filosu-buyuyor",
+          "also_in": []
+        },
+        {
+          "title": "Görgün: Envanterdeki KIZILELMA sayısı 5’e yükseldi",
+          "source": "Savunma Sanayi Gazetesi",
+          "link": "https://savunmasanayigazetesi.com.tr/gorgun-envanterdeki-kizilelma-sayisi-5e-yukseldi/359669/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Uluslararası Krizler",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Hürmüz Boğazı'ndaki petrol tankeri saldırıları ve İsrail-İran gerilimi uluslararası arenada tansiyonu artırıyor.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi/4167854",
+          "also_in": [
+            "Cumhuriyet",
+            "GZT",
+            "İstiklal",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "İran: ABD’nin Irak’taki saldırısına güçlü şekilde karşılık verilecek",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/iran-abdnin-iraktaki-saldirisina-guclu-sekilde-karsilik-verilecek",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "CENTCOM: İran'a uygulanan ablukayı ihlal etmeye çalışan Panama bayraklı ticari gemi etkisiz hale getirildi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/centcom-irana-uygulanan-ablukayi-ihlal-etmeye-calisan-panama-bayrakli-ticari-gemi-etkisiz-hale-getirildi/4167940",
+          "also_in": []
+        },
+        {
+          "title": "Katar, LNG tankerinin Basra Körfezi'nde vurulduğunu açıkladı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/katar-lng-tankerinin-basra-korfezinde-vuruldugunu-acikladi/4167815",
+          "also_in": []
+        },
+        {
+          "title": "İran: ABD'nin Irak'taki saldırısına güçlü karşılık vereceğiz",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/iran-abd-nin-irak-taki-saldirisina-guclu-karsilik-verecegiz-3798550",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Teknoloji Dünyası",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Anthropic ve OpenAI gibi devlerin yeni modelleri tanıtılırken, yapay zekanın etik kullanımı ve güvenlik riskleri küresel düzeyde tartışılıyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı",
+          "source": "Campaign Türkiye",
+          "link": "https://www.campaigntr.com/haberler/anthropic-claude-opus-5-6-ve-sonnet-5-6-modellerini-tanitti/",
+          "also_in": [
+            "Upcorn"
+          ]
+        },
+        {
+          "title": "Claude Opus 5.6 ve Sonnet 5.6 tanıtıldı: Tatsız detaylar var",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/claude-opus-5-6-ve-sonnet-5-6-tanitildi-tatsiz-detaylar-var--214501",
+          "also_in": []
+        },
+        {
+          "title": "OpenAI, Voyager ile en gelişmiş yapay zekalarını şirketlere açtı: GPT-Ada tanıtıldı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/openai-voyager-ile-en-gelismis-yapay-zekalarini-sirketlere-acti--214496",
+          "also_in": []
+        },
+        {
+          "title": "OpenAI, yeni üst düzey siber güvenlik modeli GPT-6.2 Cyber’ı duyurdu",
+          "source": "LOG",
+          "link": "https://www.log.com.tr/openai-yeni-ust-duzey-siber-guvenlik-modeli-gpt-6-2-cyberi-duyurdu/",
+          "also_in": []
+        },
+        {
+          "title": "Financial Times: Anthropic, 2027'de kendi kendini geliştiren bir yapay zekanın ortaya çıkmasını bekliyor",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/financial-times-anthropic-2027de-kendi-kendini-gelistiren-bir-yapay-zekanin-ortaya-cikmasini-bekliyor/4167811",
+          "also_in": [
+            "TRT Haber"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Spor ve Transfer Gündemi",
+      "meta_category": "Spor",
+      "summary": "Fenerbahçe'nin Ziraat Türkiye Kupası'ndaki başarısı ve Süper Lig'deki kulüplere yönelik PFDK sevkleri spor kamuoyunu meşgul ediyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Fenerbahçe, Erzincanspor'u 6 golle geçti: Dorgeles Nene'nin gecesi",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-fenerbahce-erzincansporu-6-golle-gecti-dorgeles-nenenin-gecesi-435238",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Süper Lig'den 6 kulüp PFDK'ye sevk edildi",
+          "source": "Fotospor",
+          "link": "https://www.fotospor.com.tr/spor-toto-super-lig/super-ligden-6-kulup-pfdkye-sevk-edildi-719912",
+          "also_in": [
+            "Doğru Haber"
+          ]
+        },
+        {
+          "title": "Fenerbahçe'den Ziraat Türkiye Kupası'nda yarım düzine gol! Kanarya son 16'da",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/22/fenerbahceden-ziraat-turkiye-kupasinda-yarim-duzine-gol-kanarya-son-16da",
+          "also_in": []
+        },
+        {
+          "title": "Süper Lig'den 6 kulüp PFDK'ya sevk edildi",
+          "source": "Bengütürk",
+          "link": "https://www.benguturk.com/spor/super-ligden-6-kulup-pfdkya-sevk-edildi-293730h",
+          "also_in": [
+            "Gerçek Gündem",
+            "Habertürk",
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "Vay be tam 6 gol!",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/yazarlar/vay-be-tam-6-gol/haber-1724608",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yargı ve Güvenlik Operasyonları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "DHKP/C operasyonları, Cem Küçük ve Tahir Sarıkaya'nın tahliyesi gibi hukuk ve güvenlik eksenli gelişmeler dikkat çekiyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Cem Küçük ve Tahir Sarıkaya Tahliye Edildi",
+          "source": "Onedio",
+          "link": "https://onedio.com/haber/cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-1404506",
+          "also_in": [
+            "A Haber",
+            "10Haber",
+            "Fayn",
+            "Gazete Zebra",
+            "KRT TV",
+            "Kısa Dalga",
+            "Mynet",
+            "Sözcü Gündem",
+            "Tele1",
+            "Tele2"
+          ]
+        },
+        {
+          "title": "İstanbul'da DHKP/C operasyonu: LAV silahları ve el bombaları ele geçirildi",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/istanbulda-dhkpc-operasyonu-lav-silahlari-ve-el-bombalari-ele-gecirildi-h1593561",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "Gazeteciler Cem Küçük ve Tahir Sarıkaya tahliye edildi",
+          "source": "Hürriyet",
+          "link": "https://www.hurriyet.com.tr/gundem/gazeteciler-cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-43422743",
+          "also_in": [
+            "Ulusal Kanal"
+          ]
+        },
+        {
+          "title": "İstanbul'da DHKP/C'ye operasyon! Silah ve mühimmat ele geçirildi: 16 gözaltı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/22/istanbulda-dhkpc-operasyonu-el-bombalari-ele-gecirildi-gozaltilar-var",
+          "also_in": []
+        },
+        {
+          "title": "Diyarbakır'da jandarma operasyonu: Çeşitli suçlardan aranan 93 kişi yakalandı!",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/22/diyarbakirda-jandarma-operasyonu-cesitli-suclardan-aranan-93-kisi-yakalandi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Kültür, Sanat ve Edebiyat Etkinlikleri",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Bursa Çocuk ve Gençlik Tiyatroları Festivali'nin başlaması ve çeşitli edebiyat ödüllerinin sahiplerini bulması kültür dünyasında öne çıkıyor.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "29. Uluslararası Bursa Çocuk ve Gençlik Tiyatroları Festivali başladı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/29-uluslararasi-bursa-cocuk-ve-genclik-tiyatrolari-festivali-basladi",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Lorenzo Quinn’in “HUMAN-Kind” Adlı Sergisi AWC Contemporary Gallery’de Ziyarete Açıldı",
+          "source": "Artkolik",
+          "link": "https://www.artkolik.net/genel/lorenzo-quinnin-human-kind-adli-sergisi-awc-contemporary-galleryde-ziyarete-acildi-26355",
+          "also_in": []
+        },
+        {
+          "title": "'Moliere Efendi' Manisalı sanatseverlerden büyük beğeni aldı",
+          "source": "İşin Detayı Kültür Sanat",
+          "link": "https://www.isindetayi.com/moliere-efendi-manisali-sanatseverlerden-buyuk-begeni-aldi",
+          "also_in": []
+        },
+        {
+          "title": "Kültür ve Sanat Büyük Ödülleri sahiplerini buldu: Edebiyat ödülü Sibel Eraslan'a",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/kultur-ve-sanat-buyuk-odulleri-sahiplerini-buldu-edebiyat-odulu-sibel-eraslana/haber-1724601",
+          "also_in": []
+        },
+        {
+          "title": "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası İstanbul'da yapıldı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi/4167850",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "American Gothic",
+    "artist": "Grant Wood",
+    "year": "1930",
+    "form": "resim",
+    "medium": "Oil on beaverboard",
+    "location": "Art Institute of Chicago",
+    "description": "Yerli üretim ve geleneksel değerler üzerinden yükselen savunma sanayii söylemleri ile halkın gündelik hayatındaki ciddiyeti bir araya getiriyor. Muhafazakar toplumsal yapı ve modernleşme arasındaki gerilimi vurguluyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/American_Gothic",
+    "wikipedia_extract": "American Gothic is a 1930 oil painting on beaverboard by the American Regionalist artist Grant Wood, depicting a Midwestern farmer and his daughter standing in front of their Carpenter Gothic style home. It is one of the most famous American paintings of the 20th century and is frequently referenced in popular culture.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Grant_Wood_-_American_Gothic_%281930%29.jpg/3840px-Grant_Wood_-_American_Gothic_%281930%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Grant_Wood"
+  },
+  "music": {
+    "title": "The Great Gig in the Sky",
+    "artists": "Pink Floyd",
+    "album": "The Dark Side of the Moon",
+    "duration": "4:44",
+    "spotify_url": "https://open.spotify.com/track/2TjdnqlpwOjhijHCwHCP2d",
+    "spotify_id": "2TjdnqlpwOjhijHCwHCP2d",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273db216ca805faf5fe35df4ee6",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/2TjdnqlpwOjhijHCwHCP2d\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "2027 Türkiye’sinin ekonomik belirsizlik ve teknolojik dönüşümün yarattığı tekinsiz atmosferi, Grant Wood’un American Gothic tablosundaki o keskin ve mesafeli bakışlarda yeniden buluyoruz. Kucağında tuttuğu dirgenle toprağına ve geleceğine tutunan figürler, tıpkı günümüz toplumunun yapay zeka ile gelen değişim sancıları ve ekonomik gerilimler arasında sıkışıp kalmış o tedirgin ruh halini yansıtıyor. Pink Floyd’un The Great Gig in the Sky parçası bu durağan portreye eşlik ettiğinde, vokallerin yükselen çığlığı sadece bir varoluş sancısı değil, aynı zamanda savunma sanayi ve siyasi huzursuzlukların gölgesinde yankılanan bir toplumsal kaygıya dönüşüyor. Bu eser ve melodi, modern bir dünyanın eşiğinde, kökleri ile belirsiz bir gelecek arasında donup kalmış insanlığın sessiz ama sarsıcı çığlığını simgeliyor. Bizler de bugün, aynı o tabloda olduğu gibi, arka planda yankılanan dramatik notaların eşliğinde yarının ne getireceğini bilmeden kendi sessizliğimizde bekliyoruz."
+}
