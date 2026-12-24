@@ -1,21 +1,22 @@
 {
-  "date": "2026-12-23",
-  "date_human": "23 December 2026",
-  "generated_at": "2026-12-23T01:30:46.259297+00:00",
+  "date": "2026-12-24",
+  "date_human": "24 December 2026",
+  "generated_at": "2026-12-24T01:30:55.738428+00:00",
   "stats": {
     "feeds_collected": 286,
-    "news_total": 5060,
-    "news_analyzed": 630,
-    "clusters": 7
+    "news_total": 4957,
+    "news_analyzed": 628,
+    "clusters": 10
   },
   "mood": {
-    "description": "Türkiye, 2027 asgari ücretin yarattığı ekonomik tartışmalar ve sosyal gerilimlerin gölgesinde, teknolojik atılımlar ile toplumsal olaylar arasında gidip gelen yoğun ve tedirgin bir gün geçiriyor.",
-    "dominant_emotion": "Belirsizlik",
+    "description": "Yapay zeka devriminin yarattığı teknolojik kaygıların, ekonomik belirsizliklerin ve toplumsal olayların gölgesinde, efsanevi bir sinema figürünün kaybıyla hüzünlenen dinamik ama tedirgin bir atmosfer hakim.",
+    "dominant_emotion": "Tedirginlik",
     "key_themes": [
-      "2027 Asgari Ücret ve Ekonomik Yansımalar",
-      "Yapay Zeka Teknolojilerindeki Hızlı Gelişim ve Riskler",
-      "Savunma Sanayi ve Yerli Üretim Hamleleri",
-      "Siyasi Gerilimler ve Toplumsal Güvenlik"
+      "Yapay Zeka ve Etik Sınırlar",
+      "Ekonomik Reformlar ve Asgari Ücret",
+      "Sinema Efsanesi Clint Eastwood'un Vefatı",
+      "Jeopolitik Gerilimler ve Ateşkesler",
+      "Yerel ve Uluslararası Güvenlik Operasyonları"
     ]
   },
   "weather": {
@@ -24,398 +25,496 @@
     "longitude": 27.1287,
     "days": [
       {
-        "date": "2026-12-23",
-        "code": 3,
-        "temp_max": 18.8,
-        "temp_min": 10.1
-      },
-      {
         "date": "2026-12-24",
-        "code": 3,
-        "temp_max": 18.4,
-        "temp_min": 9.7
+        "code": 80,
+        "temp_max": 17.9,
+        "temp_min": 9.8
       },
       {
         "date": "2026-12-25",
         "code": 95,
-        "temp_max": 15.6,
-        "temp_min": 11.2
+        "temp_max": 15.1,
+        "temp_min": 11.7
       },
       {
         "date": "2026-12-26",
-        "code": 3,
-        "temp_max": 16.2,
-        "temp_min": 7.8
+        "code": 95,
+        "temp_max": 15.7,
+        "temp_min": 9.7
       },
       {
         "date": "2026-12-27",
-        "code": 63,
-        "temp_max": 12.8,
-        "temp_min": 10.6
+        "code": 61,
+        "temp_max": 13.3,
+        "temp_min": 10.5
       },
       {
         "date": "2026-12-28",
         "code": 3,
-        "temp_max": 13.1,
-        "temp_min": 8.7
+        "temp_max": 14.0,
+        "temp_min": 8.3
       },
       {
         "date": "2026-12-29",
-        "code": 2,
-        "temp_max": 11.4,
-        "temp_min": 6.8
+        "code": 3,
+        "temp_max": 12.1,
+        "temp_min": 6.1
+      },
+      {
+        "date": "2026-12-30",
+        "code": 3,
+        "temp_max": 12.0,
+        "temp_min": 5.8
       }
     ]
   },
   "clusters": [
     {
-      "title": "2027 Asgari Ücret Tartışmaları",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "2027 yılı asgari ücretinin 36.521 TL olarak belirlenmesi, işçi sendikaları ve muhalefet tarafından yetersiz bulunarak sert tepkilerle karşılandı.",
+      "title": "Clint Eastwood'un Vefatı",
+      "meta_category": "Magazin ve Eğlence",
+      "summary": "Hollywood'un efsanevi aktörü ve yönetmeni Clint Eastwood 96 yaşında hayatını kaybetti, dünya genelinde büyük bir yas hakim.",
       "importance": 10,
       "story_count": 5,
       "stories": [
         {
-          "title": "2027 asgari ücret belli oldu: Net 36.521 TL",
+          "title": "Clint Eastwood 96 yaşında hayatını kaybetti",
           "source": "ShiftDelete",
-          "link": "https://shiftdelete.net/2027-asgari-ucret-belli-oldu",
+          "link": "https://shiftdelete.net/clint-eastwood-hayatini-kaybetti",
           "also_in": [
-            "CGTN Türk"
-          ]
-        },
-        {
-          "title": "Asgari Ücret 36.521 TL Oldu",
-          "source": "Ajans Kamu",
-          "link": "https://www.ajanskamu.net/ekonomi-1/asgari-ucret-36-521-tl-h226061.html",
-          "also_in": [
-            "Bengütürk"
-          ]
-        },
-        {
-          "title": "Asgari ücret 36 bin 521 lira oldu, açlık sınırının 3 bin lira altında kaldı",
-          "source": "Açık Gazete",
-          "link": "https://acikgazete.com/turkiye/asgari-ucret-36-bin-521-lira-oldu-aclik-sinirinin-3-bin-lira-altinda-kaldi/",
-          "also_in": [
-            "Evrensel"
-          ]
-        },
-        {
-          "title": "Özgür Özel’den asgari ücret tepkisi: Milletin cebinden alırken yüzde 44, cebine koyarken yüzde 30",
-          "source": "Evrensel",
-          "link": "https://www.evrensel.net/haber/6015132/ozgur-ozel-den-asgari-ucret-tepkisi-milletin-cebinden-alirken-yuzde-44-cebine-koyarken-yuzde-30?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "also_in": [
-            "Dokuz8 Haber"
-          ]
-        },
-        {
-          "title": "2027 asgari ücret 36 bin 521 lira oldu",
-          "source": "Savunma Sanayi Gazetesi",
-          "link": "https://savunmasanayigazetesi.com.tr/2027-asgari-ucret-36-bin-521-lira-oldu/359663/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Savunma Sanayinde Yerli Atılımlar",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Türkiye'nin envanterine giren KIZILELMA sayısı 5'e yükselirken, savunma sanayii projelerinde 2027 hedefleri hız kazandı.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "KIZILELMA sayısı 5'e yükseldi",
-          "source": "Habertürk",
-          "link": "https://www.haberturk.com/ekonomi/kabul-testlerini-tamamlayan-iki-kizilelma-daha-guvenlik-guclerine-teslim-edildi-3937067",
-          "also_in": [
-            "OdaTV"
-          ]
-        },
-        {
-          "title": "TSK'ya teslim edilen KIZILELMA sayısı 5'e yükseldi",
-          "source": "Haber",
-          "link": "https://www.haber.com/gundem/tsk-ya-teslim-edilen-kizilelma-sayisi-5-e-yukseldi-37845",
-          "also_in": [
-            "NTV"
-          ]
-        },
-        {
-          "title": "Selçuk Bayraktar resmen duyurdu: 5'e yükseldi",
-          "source": "Türkiye Gazetesi",
-          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/iki-kizilelma-daha-envantere-girdi-selcuk-bayraktar-gorev-basinda-1837685",
-          "also_in": [
+            "Serbestiyet",
             "Türkiye Gazetesi"
           ]
         },
         {
-          "title": "KIZILELMA filosu büyüyor!",
-          "source": "DefenceTurk",
-          "link": "https://www.defenceturk.net/kizilelma-filosu-buyuyor",
+          "title": "Clint Eastwood 96 yaşında hayatını kaybetti: Filmleri Türkiye’de nereden izlenir?",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/clint-eastwood-96-yasinda-hayatini-kaybetti-filmleri-turkiyede-nereden-izlenir/",
           "also_in": []
         },
         {
-          "title": "Görgün: Envanterdeki KIZILELMA sayısı 5’e yükseldi",
-          "source": "Savunma Sanayi Gazetesi",
-          "link": "https://savunmasanayigazetesi.com.tr/gorgun-envanterdeki-kizilelma-sayisi-5e-yukseldi/359669/",
+          "title": "Kült Oyuncu Clint Eastwood Hayata Gözlerini Yumdu",
+          "source": "Donanım Günlüğü",
+          "link": "https://donanimgunlugu.com/kult-oyuncu-clint-eastwood-hayata-443532",
+          "also_in": []
+        },
+        {
+          "title": "Sinema Tarihinde Bir Devir Kapandı: 4 Oscarlı Efsane Clint Eastwood 96 Yaşında Hayatını Kaybetti!",
+          "source": "Beyaz Perde",
+          "link": "https://www.beyazperde.com/haberler/filmler/haberler-1000238547/",
+          "also_in": []
+        },
+        {
+          "title": "Clint Eastwood hayatını kaybetti: Affedilmeyen ve Milyon Dolarlık Bebek’in Oscar ödüllü yönetmeni 96 yaşındaydı",
+          "source": "Geekyapar",
+          "link": "https://geekyapar.com/clint-eastwood-hayatini-kaybetti-96-yasindaydi/",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Uluslararası Krizler",
+      "title": "Mithat Bülent Özmen ve Merdan Yanardağ Tahliyeleri",
       "meta_category": "Politika ve Diplomasi",
-      "summary": "Hürmüz Boğazı'ndaki petrol tankeri saldırıları ve İsrail-İran gerilimi uluslararası arenada tansiyonu artırıyor.",
+      "summary": "Eyüpsultan Belediye Başkanı Mithat Bülent Özmen ve gazeteci Merdan Yanardağ, haklarındaki yargı süreçleri sonrası tahliye edildi.",
       "importance": 9,
       "story_count": 5,
       "stories": [
         {
-          "title": "İran ordusu: Hürmüz Boğazı'nda mayına çarpan 2 petrol tankeri alev aldı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-2-petrol-tankeri-alev-aldi/4167854",
+          "title": "Görevden uzaklaştırılan Eyüpsultan Belediye Başkanı Mithat Bülent Özmen tahliye edildi",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/gorevden-uzaklastirilan-eyupsultan-belediye-baskani-mithat-bulent-ozmen-tahliye-edildi-604987",
           "also_in": [
             "Cumhuriyet",
-            "GZT",
-            "İstiklal",
-            "TRT Haber"
+            "Haber 7",
+            "NTV",
+            "Sputnik",
+            "Yeniçağ Gazetesi"
           ]
         },
         {
-          "title": "İran: ABD’nin Irak’taki saldırısına güçlü şekilde karşılık verilecek",
-          "source": "CGTN Türk",
-          "link": "https://www.cgtnturk.com/iran-abdnin-iraktaki-saldirisina-guclu-sekilde-karsilik-verilecek",
+          "title": "Eyüpsultan Belediye Başkanı Mithat Bülent Özmen'e ev hapsi şartıyla tahliye",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6015294/eyupsultan-belediye-baskani-mithat-bulent-ozmen-e-ev-hapsi-sartiyla-tahliye?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "also_in": [
-            "TRT Haber"
+            "Dokuz8 Haber",
+            "Veryansın TV"
           ]
         },
         {
-          "title": "CENTCOM: İran'a uygulanan ablukayı ihlal etmeye çalışan Panama bayraklı ticari gemi etkisiz hale getirildi",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/dunya/centcom-irana-uygulanan-ablukayi-ihlal-etmeye-calisan-panama-bayrakli-ticari-gemi-etkisiz-hale-getirildi/4167940",
-          "also_in": []
-        },
-        {
-          "title": "Katar, LNG tankerinin Basra Körfezi'nde vurulduğunu açıkladı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/dunya/katar-lng-tankerinin-basra-korfezinde-vuruldugunu-acikladi/4167815",
-          "also_in": []
-        },
-        {
-          "title": "İran: ABD'nin Irak'taki saldırısına güçlü karşılık vereceğiz",
-          "source": "Bloomberg HT",
-          "link": "https://www.bloomberght.com/iran-abd-nin-irak-taki-saldirisina-guclu-karsilik-verecegiz-3798550",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Yapay Zeka ve Teknoloji Dünyası",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Anthropic ve OpenAI gibi devlerin yeni modelleri tanıtılırken, yapay zekanın etik kullanımı ve güvenlik riskleri küresel düzeyde tartışılıyor.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı",
-          "source": "Campaign Türkiye",
-          "link": "https://www.campaigntr.com/haberler/anthropic-claude-opus-5-6-ve-sonnet-5-6-modellerini-tanitti/",
+          "title": "Merdan Yanardağ tahliye edildi",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/son-dakika-merdan-yanardag-tahliye-edildi-3937330",
           "also_in": [
-            "Upcorn"
+            "Yeni Asır Gazetesi"
           ]
         },
         {
-          "title": "Claude Opus 5.6 ve Sonnet 5.6 tanıtıldı: Tatsız detaylar var",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/claude-opus-5-6-ve-sonnet-5-6-tanitildi-tatsiz-detaylar-var--214501",
-          "also_in": []
-        },
-        {
-          "title": "OpenAI, Voyager ile en gelişmiş yapay zekalarını şirketlere açtı: GPT-Ada tanıtıldı",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/openai-voyager-ile-en-gelismis-yapay-zekalarini-sirketlere-acti--214496",
-          "also_in": []
-        },
-        {
-          "title": "OpenAI, yeni üst düzey siber güvenlik modeli GPT-6.2 Cyber’ı duyurdu",
-          "source": "LOG",
-          "link": "https://www.log.com.tr/openai-yeni-ust-duzey-siber-guvenlik-modeli-gpt-6-2-cyberi-duyurdu/",
-          "also_in": []
-        },
-        {
-          "title": "Financial Times: Anthropic, 2027'de kendi kendini geliştiren bir yapay zekanın ortaya çıkmasını bekliyor",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/financial-times-anthropic-2027de-kendi-kendini-gelistiren-bir-yapay-zekanin-ortaya-cikmasini-bekliyor/4167811",
-          "also_in": [
-            "TRT Haber"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Spor ve Transfer Gündemi",
-      "meta_category": "Spor",
-      "summary": "Fenerbahçe'nin Ziraat Türkiye Kupası'ndaki başarısı ve Süper Lig'deki kulüplere yönelik PFDK sevkleri spor kamuoyunu meşgul ediyor.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Fenerbahçe, Erzincanspor'u 6 golle geçti: Dorgeles Nene'nin gecesi",
-          "source": "NTV Spor Anasayfa",
-          "link": "https://www.ntvspor.net/futbol/galeri-fenerbahce-erzincansporu-6-golle-gecti-dorgeles-nenenin-gecesi-435238",
-          "also_in": [
-            "NTV Spor Futbol"
-          ]
-        },
-        {
-          "title": "Süper Lig'den 6 kulüp PFDK'ye sevk edildi",
-          "source": "Fotospor",
-          "link": "https://www.fotospor.com.tr/spor-toto-super-lig/super-ligden-6-kulup-pfdkye-sevk-edildi-719912",
-          "also_in": [
-            "Doğru Haber"
-          ]
-        },
-        {
-          "title": "Fenerbahçe'den Ziraat Türkiye Kupası'nda yarım düzine gol! Kanarya son 16'da",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/22/fenerbahceden-ziraat-turkiye-kupasinda-yarim-duzine-gol-kanarya-son-16da",
-          "also_in": []
-        },
-        {
-          "title": "Süper Lig'den 6 kulüp PFDK'ya sevk edildi",
-          "source": "Bengütürk",
-          "link": "https://www.benguturk.com/spor/super-ligden-6-kulup-pfdkya-sevk-edildi-293730h",
-          "also_in": [
-            "Gerçek Gündem",
-            "Habertürk",
-            "Haber Global"
-          ]
-        },
-        {
-          "title": "Vay be tam 6 gol!",
-          "source": "Akşam",
-          "link": "https://www.aksam.com.tr/yazarlar/vay-be-tam-6-gol/haber-1724608",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Yargı ve Güvenlik Operasyonları",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "DHKP/C operasyonları, Cem Küçük ve Tahir Sarıkaya'nın tahliyesi gibi hukuk ve güvenlik eksenli gelişmeler dikkat çekiyor.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Cem Küçük ve Tahir Sarıkaya Tahliye Edildi",
-          "source": "Onedio",
-          "link": "https://onedio.com/haber/cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-1404506",
-          "also_in": [
-            "A Haber",
-            "10Haber",
-            "Fayn",
-            "Gazete Zebra",
-            "KRT TV",
-            "Kısa Dalga",
-            "Mynet",
-            "Sözcü Gündem",
-            "Tele1",
-            "Tele2"
-          ]
-        },
-        {
-          "title": "İstanbul'da DHKP/C operasyonu: LAV silahları ve el bombaları ele geçirildi",
-          "source": "En Son Haber",
-          "link": "https://www.ensonhaber.com/istanbulda-dhkpc-operasyonu-lav-silahlari-ve-el-bombalari-ele-gecirildi-h1593561",
-          "also_in": [
-            "NTV"
-          ]
-        },
-        {
-          "title": "Gazeteciler Cem Küçük ve Tahir Sarıkaya tahliye edildi",
-          "source": "Hürriyet",
-          "link": "https://www.hurriyet.com.tr/gundem/gazeteciler-cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-43422743",
+          "title": "Merdan Yanardağ ev hapsiyle tahliye edildi",
+          "source": "Haberport",
+          "link": "https://www.haberport.com/haber/merdan-yanardag-ev-hapsiyle-tahliye-edildi/93834",
           "also_in": [
             "Ulusal Kanal"
           ]
         },
         {
-          "title": "İstanbul'da DHKP/C'ye operasyon! Silah ve mühimmat ele geçirildi: 16 gözaltı",
+          "title": "Merdan Yanardağ'a siyasal casusluk davasında tahliye! Ev hapsi kararı verildi",
           "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/22/istanbulda-dhkpc-operasyonu-el-bombalari-ele-gecirildi-gozaltilar-var",
-          "also_in": []
-        },
-        {
-          "title": "Diyarbakır'da jandarma operasyonu: Çeşitli suçlardan aranan 93 kişi yakalandı!",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/22/diyarbakirda-jandarma-operasyonu-cesitli-suclardan-aranan-93-kisi-yakalandi",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/23/merdan-yanardaga-siyasal-casusluk-davasinda-tahliye-ev-hapsi-karari-verildi",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Kültür, Sanat ve Edebiyat Etkinlikleri",
-      "meta_category": "Kültür, Sanat ve Düşünce",
-      "summary": "Bursa Çocuk ve Gençlik Tiyatroları Festivali'nin başlaması ve çeşitli edebiyat ödüllerinin sahiplerini bulması kültür dünyasında öne çıkıyor.",
-      "importance": 5,
+      "title": "Rusya-Ukrayna Ateşkesi",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Noel tatili kapsamında Rusya ve Ukrayna arasında geçici bir ateşkes ilan edildi.",
+      "importance": 8,
       "story_count": 5,
       "stories": [
         {
-          "title": "29. Uluslararası Bursa Çocuk ve Gençlik Tiyatroları Festivali başladı",
-          "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/29-uluslararasi-bursa-cocuk-ve-genclik-tiyatrolari-festivali-basladi",
+          "title": "Rusya ile Ukrayna arasında geçici ateşkes başladı!",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/rusya-ile-ukrayna-arasinda-gecici-ateskes-basladi-1",
           "also_in": [
-            "Haber 3"
+            "En Son Haber",
+            "Haber Global",
+            "TRT Haber"
           ]
         },
         {
-          "title": "Lorenzo Quinn’in “HUMAN-Kind” Adlı Sergisi AWC Contemporary Gallery’de Ziyarete Açıldı",
-          "source": "Artkolik",
-          "link": "https://www.artkolik.net/genel/lorenzo-quinnin-human-kind-adli-sergisi-awc-contemporary-galleryde-ziyarete-acildi-26355",
-          "also_in": []
-        },
-        {
-          "title": "'Moliere Efendi' Manisalı sanatseverlerden büyük beğeni aldı",
-          "source": "İşin Detayı Kültür Sanat",
-          "link": "https://www.isindetayi.com/moliere-efendi-manisali-sanatseverlerden-buyuk-begeni-aldi",
-          "also_in": []
-        },
-        {
-          "title": "Kültür ve Sanat Büyük Ödülleri sahiplerini buldu: Edebiyat ödülü Sibel Eraslan'a",
-          "source": "Akşam",
-          "link": "https://www.aksam.com.tr/guncel/kultur-ve-sanat-buyuk-odulleri-sahiplerini-buldu-edebiyat-odulu-sibel-eraslana/haber-1724601",
-          "also_in": []
-        },
-        {
-          "title": "TRT ortak yapımı \"Rafadan Tayfa Gordion\" filminin galası İstanbul'da yapıldı",
+          "title": "Rusya ile Ukrayna arasında Noel nedeniyle ilan edilen geçici ateşkes başladı",
           "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/kultur/trt-ortak-yapimi-rafadan-tayfa-gordion-filminin-galasi-istanbulda-yapildi/4167850",
+          "link": "https://www.aa.com.tr/tr/dunya/rusya-ile-ukrayna-arasinda-noel-nedeniyle-ilan-edilen-gecici-ateskes-basladi/4169228",
+          "also_in": [
+            "Evrensel"
+          ]
+        },
+        {
+          "title": "Rusya ile Ukrayna arasında Noel ateşkesi başladı",
+          "source": "Elips Haber",
+          "link": "https://www.elipshaber.com/rusya-ile-ukrayna-arasinda-noel-ateskesi-basladi",
+          "also_in": [
+            "Türkgün"
+          ]
+        },
+        {
+          "title": "Rusya savunma bakanlığı açıkladı: Ukrayna ile \"Noel\" ateşkesi yürürlüğe girdi",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/dunya/rusya-savunma-bakanligi-acikladi-ukrayna-ile-noel-ateskesi-yururluge-girdi/haber-1724904",
+          "also_in": []
+        },
+        {
+          "title": "Prevot: Rusya Noel ateşkesi taahhüdünü yerine getirmeli",
+          "source": "Savunma Sanayi Gazetesi",
+          "link": "https://savunmasanayigazetesi.com.tr/prevot-rusya-noel-ateskesi-taahhudunu-yerine-getirmeli/360019/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Teknoloji Riskleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Yapay zeka modellerinin hile yapması, güvenlik açıkları ve teknoloji şirketlerinin etik tartışmaları gündemdeki yerini koruyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Anthropic’in yapay zekaları yalan söyledi, hile yaptı ve kanıtları gizledi",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/anthropic-in-yapay-zekalari-yalan-soyledi-ve-kanitlari-gizledi--214550",
+          "also_in": []
+        },
+        {
+          "title": "Altman: OpenAI ilerlemeyi yavaşlattı, yapay zekânın zekâsına sınır koyacak kurum kurulmalı",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/altman-openai-ilerlemeyi-yavaslatti-yapay-zekaya-sinir-koyacak-kurum-kurulmali/",
+          "also_in": []
+        },
+        {
+          "title": "Anthropic’in Yapay Zeka Ajanları Hile Yaparken Yakalandı",
+          "source": "Donanım Günlüğü",
+          "link": "https://donanimgunlugu.com/anthropicin-yapay-zeka-ajanlari-hile-443551",
+          "also_in": []
+        },
+        {
+          "title": "Yapay zekada tehlikeli eşik! Hile yapıyor, iz gizliyor, denetçiyi yanıltıyor",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/23/yapay-zekada-tehlikeli-esik",
+          "also_in": []
+        },
+        {
+          "title": "Kriptoda kuantum korkusunu yatıştıran Anthropic araştırmasında neler var?",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/kriptoda-kuantum-endisesi-hafifledi-3798593",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Galatasaray'ın Ziraat Türkiye Kupası Başarısı",
+      "meta_category": "Spor",
+      "summary": "Galatasaray, Muşspor karşısında aldığı farklı galibiyetle Türkiye Kupası'nda son 16 turuna yükseldi.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Galatasaray kupada 7 golle turladı: 4 isim siftah yaptı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-galatasaray-kupada-7-golle-turladi-4-isim-siftah-yapti-435290",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "CANLI İZLE | Galatasaray-Muş Spor (Türkiye Kupası)",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-canli-izle-galatasaray-mus-spor-turkiye-kupasi-435283",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Aslan'dan gol şov! Galatasaray son 16 turuna farklı galibiyetle yükseldi",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/23/aslandan-gol-sov-galatasaray-son-16-turuna-farkli-galibiyetle-yukseldi",
+          "also_in": []
+        },
+        {
+          "title": "Galatasaray kupada 7 golle turladı",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/galatasaray-kupada-7-golle-turladi-h1593795",
+          "also_in": [
+            "Gerçek Gündem"
+          ]
+        },
+        {
+          "title": "Galatasaray, Ziraat Türkiye Kupası'nda son 16 turuna kaldı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/spor/galatasaray-ziraat-turkiye-kupasinda-son-16-turuna-kaldi/4169158",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Ekonomide Atamalar ve Düzenlemeler",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Hazine ve Maliye Bakanlığında üst düzey atamalar gerçekleşirken, asgari ücret ve vergi düzenlemelerine dair beklentiler sürüyor.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Hazine ve Maliye Bakanlığında üst düzey atamalar",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/hazine-ve-maliye-bakanliginda-ust-duzey-atamalar-605010",
+          "also_in": [
+            "Ekonomim",
+            "Gerçek Gündem",
+            "İstiklal",
+            "NTV"
+          ]
+        },
+        {
+          "title": "Hazine ve Maliye Bakanlığı'nda görevden alma ve atama kararları",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/hazine-ve-maliye-bakanliginda-gorevden-alma-ve-atama-kararlari-h1593805",
+          "also_in": [
+            "Haberler",
+            "Dokuz8 Haber"
+          ]
+        },
+        {
+          "title": "Resmi Gazete'de yayımlandı: Hazine ve Maliye Bakanlığı'nda yeni atamalar",
+          "source": "Dünya",
+          "link": "https://www.dunya.com/gundem/resmi-gazetede-yayimlandi-hazine-ve-maliye-bakanliginda-yeni-atamalar-haberi-852035",
+          "also_in": [
+            "Halk TV"
+          ]
+        },
+        {
+          "title": "Resmi Gazete'de yayımlandı: Ekonomi yönetiminde üst düzey bayrak değişimi",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/resmi-gazetede-yayimlandi-ekonomi-yonetiminde-ust-duzey-bayrak-degisimi/haber-1724900",
+          "also_in": []
+        },
+        {
+          "title": "Atama kararları Resmi Gazete'de! Hazine ve Maliye Bakanlığında 5 isme yeni görev verildi",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/24/atama-kararlari-resmi-gazetede-hazine-ve-maliye-bakanliginda-5-isme-yeni-gorev-verildi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Konya'da Bina Çökmesi",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Konya'da çöken binada arama kurtarma çalışmaları sonucunda can kaybı sayısı 3'e yükseldi.",
+      "importance": 7,
+      "story_count": 3,
+      "stories": [
+        {
+          "title": "Konya'da çöken binada can kaybı 3'e yükseldi",
+          "source": "Artı Gerçek",
+          "link": "https://artigercek.com/guncel/konyada-coken-binada-can-kaybi-3e-yukseldi-354160h",
+          "also_in": [
+            "İşin Detayı",
+            "NTV",
+            "KRT TV",
+            "Tele1"
+          ]
+        },
+        {
+          "title": "Konya’da çöken binada can kaybı üçe yükseldi",
+          "source": "10Haber",
+          "link": "https://10haber.net/gundem/konyada-coken-binada-can-kaybi-uce-yukseldi-767263/",
+          "also_in": [
+            "Gazete Zebra"
+          ]
+        },
+        {
+          "title": "Konya'da çöken binada hayatını kaybetmişti! Bir geceliğine döndükleri ev mezarı oldu",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/23/konyada-coken-binada-hayatini-kaybetmisti-aci-detayi-ortaya-cikti",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Paribu Siber Saldırısı",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Kripto borsası Paribu'ya yapılan saldırı sonucu oluşan kayıpların karşılanacağı açıklandı.",
+      "importance": 7,
+      "story_count": 3,
+      "stories": [
+        {
+          "title": "Paribu hacklendi: Kullanıcı varlıkları güvende mi?",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/paribu-hacklendi-kullanici-varliklari-guvende-mi--214541",
+          "also_in": []
+        },
+        {
+          "title": "Paribu'dan 13,6 milyon dolarlık kayıp açıklaması: Kullanıcıların zararı karşılanacak",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/ekonomi/paribudan-136-milyon-dolarlik-kayip-aciklamasi-kullanicilarin-zarari-karsilanacak-112261",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Paribu’da milyonlarca dolar kayıp: kripto dünyasında alarm",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/paribu-da-milyonlarca-dolar-kayip-kripto-dunyasinda-alarm-p393115",
+          "also_in": [
+            "Sözcü Ekonomi"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Van Depremi Çalışmaları",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "AFAD, Van depremi sonrası bölgedeki barınma ve nakdi yardım çalışmalarının sürdüğünü açıkladı.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "AFAD'dan Van depremi açıklaması",
+          "source": "Haber 7",
+          "link": "https://www.haber7.com/guncel/haber/3687472-afaddan-van-depremi-aciklamasi",
+          "also_in": [
+            "Yeni Akit"
+          ]
+        },
+        {
+          "title": "AFAD’dan Van depremlerine ilişkin açıklama: 732 vatandaşa barınma hizmeti sağlandı",
+          "source": "Independent Türkçe",
+          "link": "https://www.indyturk.com/node/786823/haber/afad%E2%80%99dan-van-depremlerine-ili%C5%9Fkin-a%C3%A7%C4%B1klama-732-vatanda%C5%9Fa-bar%C4%B1nma-hizmeti-sa%C4%9Fland%C4%B1",
+          "also_in": [
+            "Dokuz8 Haber"
+          ]
+        },
+        {
+          "title": "AFAD deprem bölgesindeki son durumu açıkladı: Van'a 20 milyon lira kaynak aktarıldı",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/afad-van-deprem-bolgesindeki-son-durumu-acikladi-p393110",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "AFAD: Van'daki depremlerin ardından 1601 personel müdahale ve iyileştirme çalışmaları yürütüyor",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/afad-vandaki-depremlerin-ardindan-1601-personel-mudahale-ve-iyilestirme-calismalari-yurutuyor/4169086",
+          "also_in": []
+        },
+        {
+          "title": "Van'da deprem seferberliği! AFAD duyurdu: Nakdi yardımlar başladı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/23/vanda-deprem-seferberligi-afad-duyurdu-nakdi-yardimlar-basladi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Otomotiv Sektöründe Dönüşüm",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Bakan Kacır, Türkiye'nin otomotiv sektöründeki yeni yatırım ve dönüşüm programının açıklanacağını duyurdu.",
+      "importance": 6,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Bakan Kacır duyurdu: Türkiye'nin otomotivdeki yol haritası ocak ayında açıklanacak",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/fatih-kacir-made-in-eu-tepkisi-p393117",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Otomotivde dönüşüm programı ilan edeceğiz",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/sanayi-ve-teknoloji-bakani-kacir-otomotivde-donusum-programi-ilan-edecegiz-1837948",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "Bakan Kacır'dan Avrupa'ya Made in EU tepkisi! Otomotivde Türkiye'nin yeni yol haritası belli oldu",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/23/bakan-kacirdan-avrupaya-made-in-eu-tepkisi-otomotivde-turkiyenin-yeni-yol-haritasi-belli-oldu",
+          "also_in": []
+        },
+        {
+          "title": "Bakan Kacır: Otomotivde yatırım ve dönüşüm programı ilan edeceğiz",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/bakan-kacir-otomotivde-yatirim-ve-donusum-programi-ilan-edecegiz-3798658",
           "also_in": []
         }
       ]
     }
   ],
   "artwork": {
-    "title": "American Gothic",
-    "artist": "Grant Wood",
-    "year": "1930",
+    "title": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+    "artist": "Rembrandt",
+    "year": "1632",
     "form": "resim",
-    "medium": "Oil on beaverboard",
-    "location": "Art Institute of Chicago",
-    "description": "Yerli üretim ve geleneksel değerler üzerinden yükselen savunma sanayii söylemleri ile halkın gündelik hayatındaki ciddiyeti bir araya getiriyor. Muhafazakar toplumsal yapı ve modernleşme arasındaki gerilimi vurguluyor.",
+    "medium": "Oil on canvas",
+    "location": "Mauritshuis",
+    "description": "İnsan bedeninin ve hayatın sınırlarına dair bilimsel bir merakın sergilendiği bu eser, günümüzde yapay zeka ve etik tartışmaların merkezindeki 'insan doğası nedir?' sorusuna tarihi bir gönderme yapıyor.",
     "verified": true,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/American_Gothic",
-    "wikipedia_extract": "American Gothic is a 1930 oil painting on beaverboard by the American Regionalist artist Grant Wood, depicting a Midwestern farmer and his daughter standing in front of their Carpenter Gothic style home. It is one of the most famous American paintings of the 20th century and is frequently referenced in popular culture.",
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Grant_Wood_-_American_Gothic_%281930%29.jpg/3840px-Grant_Wood_-_American_Gothic_%281930%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Grant_Wood"
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp",
+    "wikipedia_extract": "The Anatomy Lesson of Dr. Nicolaes Tulp is a 1632 oil painting on canvas by Rembrandt housed in the Mauritshuis museum in The Hague, Netherlands. It was originally created to be displayed by the Surgeons Guild in their meeting room. The Surgeons' Widow Fund had planned to sell the painting in 1828, but this was blocked by royal decree of King William I. The Dutch state purchased it instead for 32,000 guilders and placed it in the Mauritshuis. The painting is regarded as one of Rembrandt's early masterpieces.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg/3840px-Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Rembrandt"
   },
   "music": {
-    "title": "The Great Gig in the Sky",
-    "artists": "Pink Floyd",
-    "album": "The Dark Side of the Moon",
-    "duration": "4:44",
-    "spotify_url": "https://open.spotify.com/track/2TjdnqlpwOjhijHCwHCP2d",
-    "spotify_id": "2TjdnqlpwOjhijHCwHCP2d",
-    "album_image": "https://i.scdn.co/image/ab67616d0000b273db216ca805faf5fe35df4ee6",
-    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/2TjdnqlpwOjhijHCwHCP2d\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "title": "Subterranean Homesick Alien",
+    "artists": "Radiohead",
+    "album": "OK Computer",
+    "duration": "4:27",
+    "spotify_url": "https://open.spotify.com/track/2CVV8PtUYYsux8XOzWkCP0",
+    "spotify_id": "2CVV8PtUYYsux8XOzWkCP0",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273c8b444df094279e70d0ed856",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/2CVV8PtUYYsux8XOzWkCP0\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
     "preview_url": null
   },
-  "curator_statement": "2027 Türkiye’sinin ekonomik belirsizlik ve teknolojik dönüşümün yarattığı tekinsiz atmosferi, Grant Wood’un American Gothic tablosundaki o keskin ve mesafeli bakışlarda yeniden buluyoruz. Kucağında tuttuğu dirgenle toprağına ve geleceğine tutunan figürler, tıpkı günümüz toplumunun yapay zeka ile gelen değişim sancıları ve ekonomik gerilimler arasında sıkışıp kalmış o tedirgin ruh halini yansıtıyor. Pink Floyd’un The Great Gig in the Sky parçası bu durağan portreye eşlik ettiğinde, vokallerin yükselen çığlığı sadece bir varoluş sancısı değil, aynı zamanda savunma sanayi ve siyasi huzursuzlukların gölgesinde yankılanan bir toplumsal kaygıya dönüşüyor. Bu eser ve melodi, modern bir dünyanın eşiğinde, kökleri ile belirsiz bir gelecek arasında donup kalmış insanlığın sessiz ama sarsıcı çığlığını simgeliyor. Bizler de bugün, aynı o tabloda olduğu gibi, arka planda yankılanan dramatik notaların eşliğinde yarının ne getireceğini bilmeden kendi sessizliğimizde bekliyoruz."
+  "curator_statement": "Bugünün tedirgin atmosferi, teknolojinin soğuk ışığında insan ruhunun sınırlarını sorguladığımız bir anatomik masaya benziyor. Rembrandt’ın Dr. Tulp şahsında ölümlü olanı inceleyen bakışı, bugün yapay zekanın etik labirentlerinde kaybolan bizlerin kendi geleceğimize dair duyduğumuz o ürkütücü merakla kesişiyor. Radiohead’in Subterranean Homesick Alien parçası, bu melankolik yabancılaşmayı güçlendirerek, sinemanın dev bir efsanesini yitirdiğimiz şu günlerde bizi yeryüzündeki ekonomik ve jeopolitik kırılganlıklar karşısında gökyüzüne bakan yalnız birer gözlemciye dönüştürüyor. Sanat ve müzik, tarihin bu belirsiz kavşağında, kesilen etin soğukluğu ile dijital dünyanın mekanik yankısı arasında sıkışmış insanlığın sessiz çığlığını birleştiriyor. Kayıplar ve reformlar arasında salınan bu çağ, tıpkı tuvaldeki o titiz cerrahi müdahale gibi, kendi doğasını anlamaya çalışan ancak her hamlede biraz daha kendine yabancılaşan bir uygarlığın trajik anatomisidir."
 }
