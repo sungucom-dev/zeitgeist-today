@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-26",
+  "date_human": "26 December 2026",
+  "generated_at": "2026-12-26T01:30:58.501248+00:00",
+  "stats": {
+    "feeds_collected": 287,
+    "news_total": 4733,
+    "news_analyzed": 621,
+    "clusters": 10
+  },
+  "mood": {
+    "description": "Türkiye'nin gündemi, savunma sanayii ve teknolojik atılımların yarattığı ulusal gurur ile ekonomik belirsizlikler ve toplumsal güvenlik endişeleri arasında gidip geliyor. Yıl sonu yaklaşırken hem bir hazırlık telaşı hem de jeopolitik gerilimlerin gölgesinde temkinli bir atmosfer hakim.",
+    "dominant_emotion": "Temkinli",
+    "key_themes": [
+      "Savunma Sanayiinde Yerli ve Milli Atılımlar (KAAN)",
+      "Ekonomik Düzenlemeler ve Enflasyon Kaygıları",
+      "Güvenlik Operasyonları ve Hukuki Soruşturmalar",
+      "Yılbaşı Öncesi Sosyal ve Kültürel Hareketlilik"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-26",
+        "code": 61,
+        "temp_max": 15.2,
+        "temp_min": 8.8
+      },
+      {
+        "date": "2026-12-27",
+        "code": 61,
+        "temp_max": 12.1,
+        "temp_min": 9.6
+      },
+      {
+        "date": "2026-12-28",
+        "code": 61,
+        "temp_max": 12.7,
+        "temp_min": 5.2
+      },
+      {
+        "date": "2026-12-29",
+        "code": 2,
+        "temp_max": 12.9,
+        "temp_min": 2.9
+      },
+      {
+        "date": "2026-12-30",
+        "code": 0,
+        "temp_max": 13.7,
+        "temp_min": 2.8
+      },
+      {
+        "date": "2026-12-31",
+        "code": 1,
+        "temp_max": 13.8,
+        "temp_min": 3.8
+      },
+      {
+        "date": "2027-01-01",
+        "code": 3,
+        "temp_max": 14.7,
+        "temp_min": 7.1
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Milli Muharip Uçak KAAN'ın Yükselişi",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Türkiye'nin yerli savaş uçağı KAAN'ın uçuş görüntüleri ve savunma sanayiindeki teknolojik başarılar kamuoyunda geniş yer buldu.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Milli Muharip Uçak KAAN'a TÜBİTAK imzası",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/milli-muharip-ucak-kaana-tubitak-imzasi/4171392",
+          "also_in": [
+            "Diriliş Postası",
+            "Haber 7",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "KAAN'ın yeni uçuşundaki özel anlar videoya yansıdı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/kaanin-yeni-ucusundaki-ozel-anlar-videoya-yansidi/4171309",
+          "also_in": [
+            "Hürriyet",
+            "NTV"
+          ]
+        },
+        {
+          "title": "Milli Muharip Uçak KAAN-1'in ilk uçuşundan yeni görüntüler paylaşıldı",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/milli-muharip-ucak-kaan-1in-ilk-ucusundan-yeni-goruntuler-paylasildi-video-6271774",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "TUSAŞ'tan KAAN-1'in ilk uçuşuna ilişkin yeni görüntüler!",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/25/tusastan-kaan-1in-ilk-ucusuna-iliskin-yeni-goruntuler",
+          "also_in": []
+        },
+        {
+          "title": "KAAN-1’in Ardından Gözler KAAN-2 Prototipinde",
+          "source": "C4 Defence",
+          "link": "https://www.c4defence.com/tr/kaan-1-ilk-ucusu/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Alihan Kuriş Suç Örgütü Operasyonları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Ankara merkezli 14 ilde gerçekleştirilen operasyonlarda Alihan Kuriş suç örgütü üyeleri yakalanarak tutuklandı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "İBB soruşturmasında kripto para operasyonu: 14 şüpheli tutuklandı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/25/ibb-sorusturmasinda-kripto-para-operasyonu-14-supheli-tutuklandi",
+          "also_in": [
+            "ABC Haber"
+          ]
+        },
+        {
+          "title": "\"Alihan Kuriş çıkar amaçlı suç örgütü\" soruşturmasında 14 şüpheli tutuklandı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasinda-14-supheli-tutuklandi/4171349",
+          "also_in": [
+            "Independent Türkçe"
+          ]
+        },
+        {
+          "title": "Alihan Kuriş suç örgütü soruşturması: 14 şüpheli daha tutuklandı",
+          "source": "Elips Haber",
+          "link": "https://www.elipshaber.com/alihan-kuris-suc-orgutu-sorusturmasi-14-supheli-daha-tutuklandi",
+          "also_in": [
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "Alihan Kuriş örgütüne operasyon: 14 şüpheli tutuklandı",
+          "source": "Haber",
+          "link": "https://www.haber.com/gundem/alihan-kuris-orgutune-operasyon-14-supheli-tutuklandi-38134",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "Alihan Kuriş suç örgütüne Ankara merkezli 14 ilde operasyon: 14 tutuklama",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/25/alihan-kuris-suc-orgutune-ankara-merkezli-14-ilde-operasyon-14-tutuklama",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Ekonomi ve Piyasalar: Enflasyon ve Düzenlemeler",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Gıda enflasyonundaki artış, asgari ücret sonrası denetimler ve konkordato ilan eden şirketlerin piyasalara etkisi tartışılıyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "TEPAV: Aralık'ta gıda enflasyonu hızlandı",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/tepav-aralik-ta-gida-enflasyonu-hizlandi-3798815",
+          "also_in": [
+            "CNBC-e"
+          ]
+        },
+        {
+          "title": "İhtiyaç kredilerinde takip oranı tüm zamanların zirvesine çıktı",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/ihtiyac-kredilerinde-takip-orani-tum-zamanlarin-zirvesine-cikti/974491",
+          "also_in": []
+        },
+        {
+          "title": "Asgari ücretin ardından fiyat denetimleri sıklaştırıldı",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/asgari-ucretin-ardindan-fiyat-denetimleri-siklastirildi/974428",
+          "also_in": []
+        },
+        {
+          "title": "Borsa İstanbul'da bir hisseye üçlü tedbir kararı!",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/borsa/borsa-istanbulda-bir-hisseye-uclu-tedbir-karari-h44874",
+          "also_in": []
+        },
+        {
+          "title": "Türkiye'nin 31 yıllık mobilya şirketinin konkordato talebi reddedildi",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/sektorler/mobilya/turkiyenin-31-yillik-mobilya-sirketinin-konkordato-talebi-reddedildi-haberi-939903",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hürmüz Boğazı'nda Jeopolitik Gerilim",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Hürmüz Boğazı'nda petrol tankerlerinin patlaması ve bölgedeki askeri hareketlilik küresel enerji piyasalarında risk oluşturuyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "İran: Hürmüz Boğazı’nın batısında mayına çarpan 2 petrol tankerinde daha patlama meydana geldi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazi-nin-batisinda-mayina-carpan-2-petrol-tankerinde-daha-patlama-meydana-geldi/4171376",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Hürmüz Boğazı'nda 2 petrol tankeri alev aldı",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/hurmuz-bogazinda-2-petrol-tankeri-alev-aldi-605333",
+          "also_in": [
+            "Bengütürk"
+          ]
+        },
+        {
+          "title": "İran: Hürmüz Boğazı'nın doğusunda mayına çarpan 2 petrol tankeri alev aldı",
+          "source": "GZT",
+          "link": "https://www.gzt.com/dunya/iran-hurmuz-bogazinin-dogusunda-mayina-carpan-2-petrol-tankeri-alev-aldi-4293355",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Hürmüz'de sıcak saatler: 4 tankerde patlama",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/dunya/hurmuzde-sicak-saatler-4-tankerde-patlama/293915",
+          "also_in": [
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Petrol fiyatları Hürmüz gerilimine rağmen yatay",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/petrol-fiyatlari-hurmuz-e-kulak-asmadi-3798813",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Spor Dünyasında Transfer ve Kupa Heyecanı",
+      "meta_category": "Spor",
+      "summary": "Süper Lig kulüplerinin ara transfer dönemi çalışmaları ve Kadınlar Basketbol Türkiye Kupası'ndaki final heyecanı gündemde.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Ziraat Türkiye Kupası'nda son 16 turu eşleşmeleri belli oldu! İşte Beşiktaş, Fenerbahçe, Galatasaray ve Trabzonspor'un rakipleri",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/25/ziraat-turkiye-kupasinda-son-16-turu-eslesmeleri-belli-oluyor-canli",
+          "also_in": []
+        },
+        {
+          "title": "İşte Emre Belözoğlu'nun istediği o yıldız! Fenerbahçe'de transfer zirvesi gerçekleşti",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/fenerbahce/2026/12/25/iste-emre-belozoglunun-istedigi-o-yildiz-fenerbahcede-transfer-zirvesi-gerceklesti",
+          "also_in": []
+        },
+        {
+          "title": "Fenerbahçe'den ocak bombası! 2 forvetten biri gelecek",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/fenerbahce/2026/12/25/fenerbahceden-ocak-bombasi-2-forvetten-biri-gelecek",
+          "also_in": []
+        },
+        {
+          "title": "Kadınlar Basketbol Türkiye Kupası'nda finalin adı belli oldu: Galatasaray-Fenerbahçe",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/basketbol/2026/12/25/kadinlar-basketbol-turkiye-kupasinda-finalin-adi-belli-oldu-galatasaray-fenerbahce",
+          "also_in": []
+        },
+        {
+          "title": "Kadınlar Basketbol Türkiye Kupası’nda finalin adı belli oldu",
+          "source": "Sabah Spor",
+          "link": "https://www.sabah.com.tr/spor/basketbol/2026/12/25/kadinlar-basketbol-turkiye-kupasinda-finalin-adi-belli-oldu",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kentsel Dönüşüm ve Devlet Destekleri",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "İzmir ve diğer bölgelerde kentsel dönüşümü hızlandırmak amacıyla devlet tarafından sağlanan hibe ve kredi destekleri açıklandı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Karar Resmi Gazete'de... İzmir'de kentsel dönüşüm için devlet desteği",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/karar-resmi-gazetede-izmirde-kentsel-donusum-icin-devlet-destegi/haber-1725446",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "İzmir'de kentsel dönüşümde yeni destek dönemi!",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/26/izmirde-kentsel-donusumde-yeni-destek-donemi",
+          "also_in": []
+        },
+        {
+          "title": "İzmir'de kentsel dönüşüm için hibe ve kredi desteği kararı",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/izmir-de-kentsel-donusum-icin-hibe-ve-kredi-destegi-karari-3798978",
+          "also_in": []
+        },
+        {
+          "title": "Cemil Tugay: İzmir İçin Yarısı Bizden kampanyasını istedik",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/cemil-tugay-izmir-icin-yarisi-bizden-kampanyasini-istedik/974544",
+          "also_in": []
+        },
+        {
+          "title": "İzmir'de evini yenileyecekler dikkat! Devletten 875 bin TL hibe, 875 bin TL kredi desteği",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/gayrimenkul/izmirde-evini-yenileyecekler-dikkat-devletten-875-bin-tl-hibe-875-bin-tl-kredi-destegi-h44876",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Ekşi Sözlük Veri İhlali",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Ekşi Sözlük'te gerçekleşen büyük veri skandalı sonucu kullanıcıların özel mesajları ve IP adreslerinin sızdırıldığı ortaya çıktı.",
+      "importance": 7,
+      "story_count": 3,
+      "stories": [
+        {
+          "title": "Ekşi Sözlük'te büyük veri skandalı: IP adresleri ve özel mesajlar sızdırıldı!",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/dijital-platformlar/eksi-sozlukte-buyuk-veri-skandali-ip-adresleri-ve-ozel-mesajlar-sizdirildi/104682",
+          "also_in": [
+            "Megabayt Dijital Platformlar"
+          ]
+        },
+        {
+          "title": "Ekşi Sözlük'te veri sızıntısı: IP adresleri ve özel mesajlar sızdırıldı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/eksi-sozluk-te-veri-sizintisi-ip-adresleri-ve-ozel-mesajlar-sizd--214643",
+          "also_in": []
+        },
+        {
+          "title": "Ekşi Sözlük'te veri ihlali: IP adresleri ve özel mesajlar ele geçirildi",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/eksi-sozluk-te-veri-ihlali-ip-adresleri-ve-ozel-mesajlar-ele-gecirildi/974404",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Sivil Havacılıkta Görev Değişimi",
+      "meta_category": "Diğer",
+      "summary": "Sivil Havacılık Genel Müdürlüğü görevine Cengiz Paşaoğlu'nun atanmasıyla kurumda yeni bir dönem başladı.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu atandı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-atandi/4171448",
+          "also_in": [
+            "Diriliş Postası",
+            "Haber 7",
+            "Haber",
+            "Haberler",
+            "Haber Global",
+            "Halk TV",
+            "Sabah",
+            "NTV",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Sivil Havacılık Genel Müdürü Kemal Yüksek görevden alındı",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/havacilik/sivil-havacilik-genel-muduru-kemal-yuksek-gorevden-alindi-haberi-939894",
+          "also_in": [
+            "Haberler",
+            "Yeniçağ Gazetesi"
+          ]
+        },
+        {
+          "title": "Resmî Gazete’de yayımlandı: Sivil Havacılık Genel Müdürü görevden alındı",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/turkiye/resmi-gazete-de-yayimlandi-sivil-havacilik-genel-muduru-gorevden-alindi-2568154",
+          "also_in": [
+            "Karar"
+          ]
+        },
+        {
+          "title": "Karar Resmi Gazete'de! Sivil Havacılık Genel Müdürlüğüne yeni atama: Kemal Yüksek'in yerine Cengiz Paşaoğlu atandı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/26/karar-resmi-gazetede-sivil-havacilik-genel-mudurlugune-yeni-atama",
+          "also_in": []
+        },
+        {
+          "title": "Sivil Havacılık Genel Müdürlüğü'nde görev değişikliği! Yeni genel müdür belli oldu",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/sivil-havacilik-genel-mudurlugunde-gorev-degisikligi-yeni-genel-mudur-belli-oldu-h44875",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Sağlıkta Kış Enfeksiyonları Uyarısı",
+      "meta_category": "Sağlık",
+      "summary": "Kış aylarının gelmesiyle birlikte artan grip vakaları ve acil servislerdeki yoğunluk konusunda uzmanlar uyarılarda bulundu.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Salgın erken başladı: Türkiye'de vakalar %28'e fırladı: Bu belirtiler varsa hemen acile gidin!",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/salgin-erken-basladi-turkiye-de-vakalar-28-e-firladi-bu-belirtiler-varsa-hemen-acile-gidin-p393741",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Aşı için geç kaldım demeyin!",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/saglik/asi-icin-gec-kaldim-demeyin-grip-vakalarinda-en-yogun-donem-yasaniyor-1838432",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "Grip vakaları artıyor: Bu 3 belirti varsa vakit kaybetmeden acile başvurun",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/grip-vakalari-artiyor-bu-3-belirti-varsa-vakit-kaybetmeden-acile-basvurun-881552",
+          "also_in": []
+        },
+        {
+          "title": "Soğuk havalarla birlikte enfeksiyon vakaları arttı",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/soguk-havalarla-birlikte-enfeksiyon-vakalari-artti",
+          "also_in": []
+        },
+        {
+          "title": "Grip hafife alınmamalı: Kalp krizi ve inme riskini artırabiliyor",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/grip-hafife-alinmamali-kalp-krizi-ve-inme-riskini-artirabiliyor",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Harry Potter Dizisi ve Yayın Dünyası",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "HBO Max'te yayına giren Harry Potter dizisi büyük ilgi görürken, kültür-sanat gündeminde yeni yıl etkinlikleri öne çıkıyor.",
+      "importance": 5,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Harry Potter dizisi HBO Max’te başladı: İlk puanlar nasıl, yeni bölüm ne zaman?",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/harry-potter-dizisi-hbo-maxte-basladi-ilk-puanlar-nasil-yeni-bolum-ne-zaman/",
+          "also_in": []
+        },
+        {
+          "title": "Merakla beklenen Harry Potter dizisi HBO Max'te izleyici ile buluştu",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/harry-potter-dizisi-hbo-max-te-izleyici-ile-bulustu--214664",
+          "also_in": []
+        },
+        {
+          "title": "Harry Potter Dizisi İlk İki Bölümüyle Türkiye’de Yayında: İşte Yayın Takvimi ve İzleme Seçenekleri",
+          "source": "Fantastik Canavarlar",
+          "link": "https://fantastikcanavarlar.com/haberler/harry-potter-dizisi-yayinda/",
+          "also_in": []
+        },
+        {
+          "title": "Harry Potter Dizisinin Yeni Bölümleri için Fragman Geldi!",
+          "source": "Fantastik Canavarlar",
+          "link": "https://fantastikcanavarlar.com/haberler/harry-potter-dizisi-yeni-bolumler-fragman/",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Fighting Temeraire",
+    "artist": "J.M.W. Turner",
+    "year": "1839",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "National Gallery, London",
+    "description": "Buharlı geminin çektiği yaşlı savaş gemisi, Türkiye'nin savunma sanayiindeki teknolojik atılımları ile geride kalan eski düzenin bir metaforu gibidir. Sanayi devriminin getirdiği değişim rüzgarı, bugünkü teknolojik gurur ve endişe dengesini yansıtır.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Fighting_Temeraire",
+    "wikipedia_extract": "The Fighting Temeraire, tugged to her last berth to be broken up, 1838 is an oil-on-canvas painting by the English artist Joseph Mallord William Turner, painted in 1838 and exhibited at the Royal Academy in 1839.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg/3840px-The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": null
+  },
+  "music": {
+    "title": "The Great Curve",
+    "artists": "Talking Heads",
+    "album": "Remain in Light",
+    "duration": "6:27",
+    "spotify_url": "https://open.spotify.com/track/5N73ncX9gjmRv9lIpZ85nS",
+    "spotify_id": "5N73ncX9gjmRv9lIpZ85nS",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273e49a405217bda217816f7bf5",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/5N73ncX9gjmRv9lIpZ85nS\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Günün ruhu, bir yanda gökyüzüne yükselen teknolojik bir gururun ışığıyla diğer yanda ekonomik belirsizliklerin ve güvenlik kaygılarının oluşturduğu sisli bir ufuk çizgisi arasında gidip geliyor. Turner’ın destansı savaş gemisi Temeraire, modern dünyanın çarkları arasında parçalanmayı bekleyen eski bir görkemi temsil ederken, bugün de tıpkı o gemi gibi bir devrin kapanışına ve belirsiz bir geleceğin başlangıcına şahitlik ediyoruz. Talking Heads’in The Great Curve parçası, bu tablonun sessiz hüznünü yırtarak, gündemin o tekinsiz ve ritmik gerilimini mekanik bir çığlık gibi zihinlerimize taşıyor. Sanatın durağan ihtişamı ile müziğin huzursuz devinimi arasında, hepimiz yıl sonunun o kederli ama hareketli eşiğinde, temkinli bir bekleyişin sessiz kahramanlarıyız. Bu karmaşık atmosfer, eski düzenin paslı demirlerini geride bırakırken yeni olanın sancılı doğumunu izlediğimiz, hem melankolik hem de oldukça dinamik bir geçiş dönemine işaret ediyor."
+}
