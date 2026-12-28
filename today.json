@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-27",
-  "date_human": "27 December 2026",
-  "generated_at": "2026-12-27T01:30:50.998758+00:00",
+  "date": "2026-12-28",
+  "date_human": "28 December 2026",
+  "generated_at": "2026-12-28T01:32:00.935925+00:00",
   "stats": {
-    "feeds_collected": 285,
-    "news_total": 4150,
-    "news_analyzed": 623,
-    "clusters": 10
+    "feeds_collected": 284,
+    "news_total": 3976,
+    "news_analyzed": 606,
+    "clusters": 9
   },
   "mood": {
-    "description": "2026'nın son günlerinde toplum, teknolojik gelişmelerin yarattığı merak ve güvenlik endişeleri ile yılbaşı hazırlıklarının getirdiği hareketli, biraz gergin ama umutlu bir atmosferde.",
+    "description": "Yılın son günlerine girerken hem teknolojik siber tehditlerin ve jeopolitik gerilimlerin yarattığı tedirginlik hem de yeni yılın getirdiği kültürel ve sosyal hareketlilik iç içe geçiyor.",
     "dominant_emotion": "Tedirginlik",
     "key_themes": [
-      "Yapay Zeka ve Siber Güvenlik",
-      "Bölgesel Jeopolitik Gerilimler",
-      "Yılbaşı Hazırlıkları ve Ekonomik beklentiler",
-      "Savunma Sanayii Başarıları"
+      "Siber Güvenlik ve Veri İhlalleri",
+      "Jeopolitik Gerilimler ve Bölgesel Çatışmalar",
+      "Yapay Zeka ve Teknolojik Gelişim",
+      "Yıl Sonu Kültürel Etkinlikler ve Değerlendirmeler"
     ]
   },
   "weather": {
@@ -24,515 +24,471 @@
     "longitude": 27.1287,
     "days": [
       {
-        "date": "2026-12-27",
-        "code": 61,
-        "temp_max": 11.4,
-        "temp_min": 9.6
-      },
-      {
         "date": "2026-12-28",
         "code": 61,
-        "temp_max": 12.3,
-        "temp_min": 6.2
+        "temp_max": 11.8,
+        "temp_min": 5.3
       },
       {
         "date": "2026-12-29",
         "code": 3,
-        "temp_max": 13.6,
-        "temp_min": 4.1
+        "temp_max": 13.4,
+        "temp_min": 3.8
       },
       {
         "date": "2026-12-30",
         "code": 0,
-        "temp_max": 13.9,
-        "temp_min": 2.8
+        "temp_max": 13.7,
+        "temp_min": 3.3
       },
       {
         "date": "2026-12-31",
-        "code": 0,
-        "temp_max": 13.7,
-        "temp_min": 3.4
+        "code": 2,
+        "temp_max": 13.9,
+        "temp_min": 3.0
       },
       {
         "date": "2027-01-01",
         "code": 3,
-        "temp_max": 14.9,
-        "temp_min": 8.2
+        "temp_max": 14.5,
+        "temp_min": 3.0
       },
       {
         "date": "2027-01-02",
         "code": 3,
-        "temp_max": 15.8,
-        "temp_min": 11.6
+        "temp_max": 15.4,
+        "temp_min": 10.8
+      },
+      {
+        "date": "2027-01-03",
+        "code": 3,
+        "temp_max": 15.3,
+        "temp_min": 12.7
       }
     ]
   },
   "clusters": [
     {
-      "title": "İzmir'e Başkan Erdoğan Ziyareti",
+      "title": "Hürmüz Boğazı'nda Tanker Saldırıları",
       "meta_category": "Politika ve Diplomasi",
-      "summary": "Cumhurbaşkanı Erdoğan'ın İzmir ziyareti, kentsel dönüşüm müjdeleri ve belediye ile yapılan temaslar bölge gündemine oturdu.",
-      "importance": 9,
+      "summary": "Hürmüz Boğazı'nda seyir halindeki tankerlerin kimliği belirsiz mühimmatla vurulması ve İran'ın bölgedeki askeri hareketliliği küresel enerji güvenliğini tehdit ediyor.",
+      "importance": 10,
       "story_count": 5,
       "stories": [
         {
-          "title": "Cumhurbaşkanı Erdoğan, İzmir Büyükşehir Belediyesini ziyaret etti",
-          "source": "Dijital Gaste",
-          "link": "https://www.dijitalgaste.com/cumhurbaskani-erdogan-izmir-buyuksehir-belediyesini-ziyaret-etti",
-          "also_in": [
-            "Hürriyet",
-            "Kamudan Haber",
-            "Mynet",
-            "TGRT Haber"
-          ]
-        },
-        {
-          "title": "Cumhurbaşkanı Erdoğan, İzmir’de taksi esnafıyla bir araya geldi",
-          "source": "dikGAZETE",
-          "link": "https://www.dikgazete.com/haber/cumhurbaskani-erdogan-izmir-de-taksi-esnafiyla-bir-araya-geldi-1056685.html",
-          "also_in": [
-            "En Son Haber",
-            "Hürriyet"
-          ]
-        },
-        {
-          "title": "Cumhurbaşkanı Erdoğan'dan İzmir Büyükşehir Belediyesine ziyaret",
-          "source": "CNN Türk",
-          "link": "https://www.cnnturk.com/turkiye/cumhurbaskani-erdogan-dan-izmir-buyuksehir-belediyesine-ziyaret-3513973",
-          "also_in": [
-            "İnternet Haber"
-          ]
-        },
-        {
-          "title": "Erdoğan: İzmir, yıllardır kendisini paçasından aşağı çeken ikilikten kurtuldu",
-          "source": "Elips Haber",
-          "link": "https://www.elipshaber.com/erdogan-izmir-yillardir-kendisini-pacasindan-asagi-ceken-ikilikten-kurtuldu",
-          "also_in": [
-            "İşçi Haber"
-          ]
-        },
-        {
-          "title": "Başkan Erdoğan'dan İzmir Büyükşehir Belediyesine ziyaret! Cemil Tugay'dan teşekkür mesajı",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/26/baskan-erdogan-izmir-buyuksehir-belediyesini-ziyaret-etti",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Savunma Sanayiinde Yerli Başarılar",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "AKINCI TİHA'nın yeni mühimmat atış testleri ve KAAN projesindeki teknik gelişmeler savunma sanayii gündemini belirledi.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Milli seyir füzesi SOM, AKINCI TİHA’dan yapılan atışta hedefini tam isabetle vurdu",
-          "source": "dikGAZETE",
-          "link": "https://www.dikgazete.com/haber/milli-seyir-fuzesi-som-akinci-tiha-dan-yapilan-atista-hedefini-tam-isabetle-vurdu-1056696.html",
-          "also_in": [
-            "SavunmaTR"
-          ]
-        },
-        {
-          "title": "Bayraktar AKINCI'dan tarihi başarı! ŞAHİN-SOM-B1 seyir füzesiyle ilk atışta tam isabet",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/26/bayraktar-akinci-sahin-som-b1-fuzesiyle-ilk-atista-hedefi-vurdu",
-          "also_in": []
-        },
-        {
-          "title": "AKINCI’dan ŞAHİN-SOM-B1 seyir füzesi atışı",
-          "source": "DefenceTurk",
-          "link": "https://www.defenceturk.net/akincidan-sahin-som-b1-seyir-fuzesi-atisi",
-          "also_in": []
-        },
-        {
-          "title": "SOM-B1, Bayraktar AKINCI’dan Yapılan Atışta Hedefini İmha Etti",
-          "source": "C4 Defence",
-          "link": "https://www.c4defence.com/tr/som-b1-akinci-test-atisi/",
-          "also_in": []
-        },
-        {
-          "title": "AKINCI’DAN ŞAHİN-SOM-B1 FÜZESİ İLE TAM İSABET!",
-          "source": "SavunmaTR",
-          "link": "https://www.savunmatr.com/akincidan-sahin-som-b1-fuzesi-ile-tam-isabet/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Küresel Gerilim ve Bölgesel Çatışmalar",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "İsrail-Lübnan gerilimi, Husilerin saldırıları ve ABD'nin bölgedeki askeri hareketliliği dikkat çekiyor.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "İsrail'den Lübnan'a yeni saldırı",
-          "source": "CGTN Türk",
-          "link": "https://www.cgtnturk.com/israilden-lubnana-yeni-saldiri-1",
-          "also_in": [
-            "İşçi Haber"
-          ]
-        },
-        {
-          "title": "Husilerden Riyad’a füze saldırısı: 2 ölü, 24 yaralı",
-          "source": "dikGAZETE",
-          "link": "https://www.dikgazete.com/haber/husilerden-riyad-a-fuze-saldirisi-2-olu-24-yarali-1056686.html",
-          "also_in": [
-            "Haber Global"
-          ]
-        },
-        {
-          "title": "İsrail ordusu: Suriye'nin güneyindeki İsrail askeri noktası yakınlarında silah sesleri duyuldu",
+          "title": "İran: Hürmüz Boğazı'nın doğusunda bugüne kadar 112'den fazla gemi hasar gördü",
           "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-suriyenin-guneyindeki-israil-askeri-noktasi-yakinlarinda-silah-sesleri-duyuldu/4172126",
-          "also_in": []
-        },
-        {
-          "title": "Eisenkot, Trump'la Suriye’den çekilmeyi ele almadıklarını savunarak işgalin süreceği mesajını verdi",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/dunya/eisenkot-trumpla-suriye-den-cekilmeyi-ele-almadiklarini-savunarak-isgalin-surecegi-mesajini-verdi/4172010",
-          "also_in": []
-        },
-        {
-          "title": "İsrail ordusu, Lübnan’da Hizbullah Genelkurmay Başkanı Bilal Ebu İsa’yı hedef aldı",
-          "source": "Savunma Sanayi Gazetesi",
-          "link": "https://savunmasanayigazetesi.com.tr/israil-ordusu-lubnanda-hizbullah-genelkurmay-baskani-bilal-ebu-isayi-hedef-aldi/360547/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Siber Güvenlik ve Dolandırıcılık Operasyonları",
-      "meta_category": "Teknoloji",
-      "summary": "MİT ve emniyet güçlerinin siber suç örgütlerine, yasa dışı bahis ve dolandırıcılık altyapılarına yönelik geniş çaplı operasyonları.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "MİT'ten siber suçların finansal altyapısına operasyon",
-          "source": "Habertürk",
-          "link": "https://www.haberturk.com/ekonomi/mit-yasa-disi-odeme-hizmeti-sunan-18-internet-sitesini-devre-disi-birakti-3938047",
+          "link": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinin-dogusunda-bugune-kadar-112den-fazla-gemi-hasar-gordu/4172713",
           "also_in": [
-            "Haber Global",
-            "NTV",
-            "Yeni Şafak"
+            "TRT Haber"
           ]
         },
         {
-          "title": "Kendilerini polis olarak tanıtıp 10 milyon TL’lik vurgun yaptılar",
-          "source": "dikGAZETE",
-          "link": "https://www.dikgazete.com/haber/kendilerini-polis-olarak-tanitip-10-milyon-tl-lik-vurgun-yaptilar-1056704.html",
+          "title": "İran: Hürmüz'de mayına çarpan 2 petrol tankerinde patlama meydana geldi",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/dunya/iran-hurmuzde-mayina-carpan-2-petrol-tankerinde-patlama-meydana-geldi-112379",
           "also_in": [
-            "Haberet"
+            "TRT Haber"
           ]
         },
         {
-          "title": "MİT'ten siber suçların 'kasasına' dev operasyon: 18 site kapatıldı, AlfaSystems çökertildi",
-          "source": "Sözcü Gündem",
-          "link": "https://www.sozcu.com.tr/mit-ten-siber-suclarin-kasasina-dev-operasyon-18-site-kapatildi-alfasystems-cokertildi-p393894",
+          "title": "Hürmüz Boğazı'nda bir tanker belirsiz mühimmatla vuruldu",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/dunya/hurmuz-bogazinda-bir-tanker-belirsiz-muhimmatla-vuruldu/294388",
           "also_in": [
             "Sözcü"
           ]
         },
         {
-          "title": "MİT'ten yasa dışı bahis ve dolandırıcılık ağına darbe! 10'dan fazla ödeme altyapısı deşifre edildi",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/26/mitten-yasa-disi-bahis-ve-dolandiricilik-agina-darbe",
-          "also_in": []
-        },
-        {
-          "title": "Kuzey Koreli hackerlardan 400 milyon dolarlık vurgun! ChatGPT ve Gemini'yi de kullandılar!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/dunya/kuzey-koreli-hackerlardan-400-milyon-dolarlik-vurgun-chatgpt-ve-geminiyi-de-kulland-881664",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Van'da Deprem Sonrası Süreç",
-      "meta_category": "Toplum ve Yaşam",
-      "summary": "Van'ın Muradiye ilçesinde deprem sonrası eğitime verilen aranın uzatılması ve afetzedelerin barınma/sağlık ihtiyaçları.",
-      "importance": 8,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Van'ın Muradiye ilçesinde eğitime 4 gün ara verildi",
+          "title": "İngiltere Deniz Ticareti Operasyonları: Hürmüz Boğazı'nda bir tanker belirsiz mühimmatla vuruldu",
           "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-egitime-4-gun-ara-verildi/4172008",
-          "also_in": [
-            "Bengütürk",
-            "Evrensel",
-            "GZT",
-            "Sputnik"
-          ]
-        },
-        {
-          "title": "Muradiye'de deprem sonrası eğitime 4 gün daha ara verildi: 7 mahallede konteyner kentler kuruluyor!",
-          "source": "Haber 3",
-          "link": "https://www.haber3.com/video-galeri/haber/muradiyede-deprem-sonrasi-egitime-4-gun-daha-ara-verildi-7-mahallede-konteyner-kentler-kuruluyor-video-6271825",
-          "also_in": [
-            "Haber 3"
-          ]
-        },
-        {
-          "title": "Muradiye'de deprem sonrası eğitime 4 gün ara",
-          "source": "Türkiye Gazetesi",
-          "link": "https://www.turkiyegazetesi.com.tr/gundem/vanda-deprem-sonrasi-egitime-4-gun-ara-hasarli-yapi-sayisi-aciklandi-1838580",
-          "also_in": [
-            "Türkiye Gazetesi"
-          ]
-        },
-        {
-          "title": "Van'da deprem sonrası eğitime ara uzatıldı! Muradiye'de okullar 4 gün daha tatil",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/26/vanda-deprem-sonrasi-egitime-ara-uzatildi-muradiyede-okullar-4-gun-daha-tatil",
+          "link": "https://www.aa.com.tr/tr/dunya/ingiltere-deniz-ticareti-operasyonlari-hurmuz-bogazinda-bir-tanker-belirsiz-muhimmatla-vuruldu/4172750",
           "also_in": []
         },
         {
-          "title": "Van Muradiye'de deprem bilançosu: 982 binada ağır hasar ve yıkım!",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/26/van-muradiyede-deprem-bilancosu-982-binada-agir-hasar-ve-yikim",
+          "title": "Hürmüz Boğazı'nda tanker alarmı! Kimliği belirsiz mühimmatla vurulan gemi hasar aldı",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/dunya/hurmuz-bogazinda-tanker-alarmi-kimligi-belirsiz-muhimmatla-vurulan-gemi-hasar-aldi/haber-1725849",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Restoran Zincirlerine Rekabet Soruşturması",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Rekabet Kurumu, Starbucks ve Burger King gibi dev zincirlerin de aralarında bulunduğu 27 teşebbüs hakkında soruşturma başlattı.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Burger King'den Starbucks'a 27 teşebbüse soruşturma! Tek tip fiyatlar mercek altında",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/26/burger-kingden-starbucksa-27-tesebbuse-sorusturma-tek-tip-fiyatlar-mercek-altinda",
-          "also_in": []
-        },
-        {
-          "title": "Burger King, Starbucks, Domino's, Espressolab... Rekabet Kurumu'ndan 27 şirkete soruşturma!",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/gundem/burger-king-starbucks-dominos-espressolab-rekabet-kurumundan-27-sirkete-sorusturma-881652",
-          "also_in": []
-        },
-        {
-          "title": "Starbucks, Burger King ve Tavuk Dünyası listede: 27 restoran zinciri hakkında soruşturma",
-          "source": "CNBC-e",
-          "link": "https://www.cnbce.com/haberler/starbucks-burger-king-ve-tavuk-dunyasi-listede-27-restoran-zinciri-hakkinda-sorusturma-h44883",
-          "also_in": []
-        },
-        {
-          "title": "Starbucks, Burger King ve Tavuk Dünyası da listede: 27 şirket hakkında soruşturma başlatıldı",
-          "source": "Döviz",
-          "link": "https://haber.doviz.com/gundem-haberleri/starbucks-burger-king-ve-tavuk-dunyasi-da-listede-27-sirket-hakkinda-sorusturma-baslatildi/974736",
-          "also_in": []
-        },
-        {
-          "title": "Restoran ve kahve zincirlerinde uygulanan tek tip fiyatlar mercek altında, Burger King ve Starbucks dahil 27 teşebbüse rekabet soruşturması",
-          "source": "Foreks",
-          "link": "https://www.foreks.com/haber/detay/6b2f7d8202cc4f6e734a8cae/PICNEWS/tr/restoran-ve-kahve-zincirlerinde-uygulanan-tek-tip-fiyatlar-mercek-altinda-burger-king-ve-starbucks-dahil-27-tesebbuse-rekabet-sorusturmasi-26-12-26/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Yapay Zeka ve Teknoloji Haberleri",
+      "title": "Siber Saldırılar ve Veri Güvenliği Krizi",
       "meta_category": "Bilim ve Teknoloji",
-      "summary": "Yapay zeka ajanlarının davranışları, siber saldırı riskleri ve teknoloji dünyasındaki yeni donanım duyuruları.",
-      "importance": 7,
+      "summary": "Vodafone ve Coinbase gibi dev şirketlerin siber saldırıya uğraması ve yapay zeka destekli saldırıların finansal şirketleri hedef alması dijital güvenlik endişelerini tırmandırdı.",
+      "importance": 9,
       "story_count": 5,
       "stories": [
         {
-          "title": "OpenAI'ın yapay zeka ajanları çalışmayı bırakıp evliliğe yöneldi!",
-          "source": "Megabayt",
-          "link": "https://www.megabayt.com/teknoloji/openaiin-yapay-zeka-ajanlari-calismayi-birakip-evlilige-yoneldi/104684",
-          "also_in": [
-            "Megabayt Teknoloji"
-          ]
-        },
-        {
-          "title": "Anthropic'in yapay zekâsı yakayı ele verdi: Beklenenden daha fazla yalan ve hile var!",
-          "source": "Megabayt",
-          "link": "https://www.megabayt.com/teknoloji/anthropicin-yapay-zeksi-yakayi-ele-verdi-beklenenden-daha-fazla-yalan-ve-hile-var/104683",
-          "also_in": [
-            "Megabayt Teknoloji"
-          ]
-        },
-        {
-          "title": "Bloomberg: Petrol şoku temiz enerjiyi hızlandırdı, 2026’da batarya kurulumu yüzde 45 artıyor",
+          "title": "Vodafone hacklendi: İngiltere’de 25 bine kadar müşteri etkilendi, banka bilgileri de var",
           "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/bloomberg-petrol-soku-temiz-enerjiyi-hizlandirdi-2026da-batarya-kurulumu-yuzde-45-artiyor/",
+          "link": "https://dijitaliyidir.com/vodafone-hacklendi-ingilterede-25-bine-kadar-musteri-etkilendi-banka-bilgileri-de-var/",
           "also_in": []
         },
         {
-          "title": "Bankadaki paranız güvende mi? Yapay zekâ destekli saldırılar 1 kurumdan 54’e çıktı",
+          "title": "Yapay zekâ destekli saldırı Çin’de 50’den fazla ödeme şirketini vurdu: Para nasıl çalındı?",
           "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/bankadaki-paraniz-guvende-mi-yapay-zeka-destekli-saldirilar-1-kurumdan-54e-cikti/",
+          "link": "https://dijitaliyidir.com/yapay-zeka-destekli-saldiri-cinde-50den-fazla-odeme-sirketini-vurdu-para-nasil-calindi/",
           "also_in": []
         },
         {
-          "title": "Meta’nın yapay zekâ botu küçük haber sitesine 7.660 istek gönderdi: Nasıl engellenir?",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/metanin-yapay-zeka-botu-kucuk-haber-sitesine-7-660-istek-gonderdi-nasil-engellenir/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Spor Dünyasında Transfer ve Gündem",
-      "meta_category": "Spor",
-      "summary": "Süper Lig ekiplerinin transfer çalışmaları, teknik direktör değişiklikleri ve Zehra Güneş'in voleyboldaki başarısı.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Kayserispor'da Ömer Erdoğan dönemi!",
-          "source": "Sabah Spor",
-          "link": "https://www.sabah.com.tr/spor/futbol/2026/12/26/kayserisporda-omer-erdogan-donemi",
+          "title": "Coinbase'den siber saldırı açıklaması: Şirket varlıkları çalındı",
+          "source": "Haber",
+          "link": "https://www.haber.com/ekonomi/coinbase-den-siber-saldiri-aciklamasi-sirket-varliklari-calindi-38257",
           "also_in": [
-            "Fotospor",
-            "Habertürk"
+            "CNBC-e"
           ]
         },
         {
-          "title": "Kayserispor'un yeni teknik direktörü Ömer Erdoğan oldu!",
-          "source": "AjansSpor",
-          "link": "https://ajansspor.com/haber/kayserisporun-yeni-teknik-direktoru-omer-erdogan-oldu-742139",
+          "title": "İngiltere'nin telekomünikasyon devi VodafoneThree siber saldırıya uğradı",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/dunya/ingilterenin-telekomunikasyon-devi-vodafonethree-siber-saldiriya-ugradi/294372",
           "also_in": [
             "Yeniçağ Gazetesi"
           ]
         },
         {
-          "title": "Süper Lig'de taşları yerinden oynatacak Onuachu bombası! Ezeli rakip devreye girdi",
+          "title": "Topyekun siber saldırı alarmı: Para transferi durdu, internet bankacılığı kapatıldı",
+          "source": "10Haber",
+          "link": "https://10haber.net/ekonomi/topyekun-siber-saldiri-alarmi-para-transferi-durdu-internet-bankaciligi-kapatildi-768602/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Afet Bölgesi İlanları ve Doğal Afetler",
+      "meta_category": "Doğa, Çevre ve İklim",
+      "summary": "Van Muradiye'nin afet bölgesi ilan edilmesi, Ege'deki peş peşe depremler ve aşırı yağışların yarattığı sel felaketleri ülkenin gündemini belirledi.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Muradiye afet bölgesi ilan edildi",
+          "source": "Diken",
+          "link": "https://www.diken.com.tr/muradiye-afet-bolgesi-ilan-edildi/?utm_source=rss&utm_medium=rss&utm_campaign=muradiye-afet-bolgesi-ilan-edildi",
+          "also_in": [
+            "Evrensel",
+            "Habertürk",
+            "Sabah",
+            "Tele1",
+            "Yeni Şafak"
+          ]
+        },
+        {
+          "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/ege-denizinde-5-buyuklugunde-deprem/4172804",
+          "also_in": [
+            "Yeni Akit",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Antalya'da sağanak hayatı felç etti: 3 uçağa yıldırım isabet etti, 2 bina tahliye edildi",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/antalyada-saganak-hayati-felc-etti-3-ucaga-yildirim-isabet-etti-2-bina-tahliye-edildi-video-6271853",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Van'ın Muradiye ilçesi afet bölgesi ilan edildi!",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/gundem/vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-112381",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "SON DAKİKA: Girit Adasi (Akdeniz) (Muğla) bölgesinde 5,1 büyüklüğünde deprem",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/son-dakika-girit-adasi-akdeniz-mugla-bolgesinde-5-1-buyuklugunde-deprem-881761",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Galatasaray-Fenerbahçe Derbisinde Erteleme",
+      "meta_category": "Spor",
+      "summary": "Kadınlar Türkiye Kupası finalinde yaşanan olaylar nedeniyle maçın yarıda kalması ve ertelenmesi spor kamuoyunda geniş yankı buldu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Galatasaray - Fenerbahçe finali yarıda kaldı! Olaylı derbi ertelendi",
           "source": "NTV Spor Anasayfa",
-          "link": "https://www.ntvspor.net/futbol/galeri-super-ligde-taslari-yerinden-oynatacak-onuachu-bombasi-ezeli-rakip-devreye-girdi-435417",
+          "link": "https://www.ntvspor.net/basketbol/galeri-galatasaray-fenerbahce-finali-yarida-kaldi-olayli-derbi-ertelendi-435458",
+          "also_in": [
+            "NTV Spor Basketbol"
+          ]
+        },
+        {
+          "title": "Türkiye Basketbol Federasyonu'ndan olaylı final için resmi açıklama!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/basketbol/2026/12/27/turkiye-basketbol-federasyonundan-olayli-final-icin-resmi-aciklama",
+          "also_in": []
+        },
+        {
+          "title": "Galatasaray-Fenerbahçe derbisinde gerginlik çıktı: Maç ertelendi!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/basketbol/2026/12/27/galatasaray-fenerbahce-derbisinde-gerginlik-cikti-mac-ertelendi",
+          "also_in": []
+        },
+        {
+          "title": "Dev derbiye erteleme kararı",
+          "source": "Basket Dergisi",
+          "link": "https://basketdergisi.com/derbi-yarida-kaldi.html",
+          "also_in": []
+        },
+        {
+          "title": "Fenerbahçe-Galatasaray derbisinde yaşanan olayların ardından yeni karar! Maç ertelendi!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/spor/fenerbahce-galatasaray-derbisinde-yasanan-olaylarin-ardindan-yeni-karar-mac-ertelend-881760",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Sırbistan'da Seçim Zaferi ve Siyasi Değişim",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Sırbistan'daki seçimlerde Öğrenci Listesi'nin adayı Saicic'in beklenmedik zaferi, ülkede yeni bir siyasi dönemin kapısını araladı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Sırbistan'da Öğrenci Listesi'nin adayı Saicic, cumhurbaşkanı seçiminde zaferini ilan etti",
+          "source": "Hürriyet",
+          "link": "https://www.hurriyet.com.tr/dunya/sirbistanda-ogrenci-listesinin-adayi-saicic-cumhurbaskani-seciminde-zaferini-ilan-etti-43429082",
+          "also_in": [
+            "Haberler"
+          ]
+        },
+        {
+          "title": "Sırbistan'da Devlet Seçim Komisyonu sonuçlarına göre cumhurbaşkanı seçimini Saicic kazandı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/sirbistanda-devlet-secim-komisyonu-sonuclarina-gore-cumhurbaskani-secimini-saicic-kazandi/4172771",
+          "also_in": []
+        },
+        {
+          "title": "Sırbistan'da erken seçim... Saicic zaferini ilan etti",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/dunya/sirbistanda-erken-secim-saicic-zaferini-ilan-etti/haber-1725842",
+          "also_in": []
+        },
+        {
+          "title": "Sırbistan'da seçim sonuçları açıklandı: Öğrenci hareketinin adayı zaferini ilan etti!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/ekonomi/sirbistanda-secim-sonuclari-aciklandi-ogrenci-hareketinin-adayi-zaferini-ilan-ett-881759",
+          "also_in": []
+        },
+        {
+          "title": "Sırbistan’da cumhurbaşkanlığı seçiminde Saicic zaferini duyurdu",
+          "source": "Savunma Sanayi Gazetesi",
+          "link": "https://savunmasanayigazetesi.com.tr/sirbistanda-cumhurbaskanligi-seciminde-saicic-zaferini-duyurdu/360637/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Teknoloji Devrimleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Yeni yapay zeka modelleri, donanım yenilikleri ve yapay zekanın iş gücü ile etik üzerindeki etkileri üzerine kapsamlı tartışmalar ve yeni ürün tanıtımları öne çıktı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Samsung Display, dünyanın ilk 1100 Hz QD-OLED monitör panelini tanıttı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/samsung-dunyanin-ilk-1100-hz-qd-oled-monitor-panelini-tanitti--214715",
+          "also_in": []
+        },
+        {
+          "title": "ChatGPT’de Spotify şarkıları baştan sona çalınabilecek mi? Sızan oynatıcı ne yapıyor?",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/chatgptde-spotify-sarkilari-bastan-sona-calinabilecek-mi-sizan-oynatici-ne-yapiyor/",
+          "also_in": []
+        },
+        {
+          "title": "OpenAI, Birch-Swinnerton-Dyer varsayımının tamamını kanıtladığını söylüyor: Yeni iddia ne ekliyor?",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/openai-birch-swinnerton-dyer-varsayiminin-tamamini-kanitladigini-soyluyor-yeni-iddia-ne-ekliyor/",
+          "also_in": []
+        },
+        {
+          "title": "Sam Altman, ABD’de yapay zeka için federal kurum kurulmasını önerdi",
+          "source": "FounderN",
+          "link": "https://foundern.com/2026/12/sam-altman-abdde-yapay-zeka-icin-federal-kurum-kurulmasini-onerdi/",
+          "also_in": []
+        },
+        {
+          "title": "SK hynix, yeni nesil yapay zeka bellek çipi HBM4E'nin seri üretimine başladı",
+          "source": "Foreks",
+          "link": "https://www.foreks.com/haber/detay/6b3147285623134edb2e26c1/PICNEWS/tr/sk-hynix-yeni-nesil-yapay-zeka-bellek-cipi-hbm4e-nin-seri-uretimine-basladi-27-12-26/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Mert Hakan Yandaş'ın Fenerbahçe'den Ayrılışı",
+      "meta_category": "Spor",
+      "summary": "Fenerbahçe'de Mert Hakan Yandaş ile sözleşmenin feshedilmesi, kulüp kariyerinde önemli bir dönemin sonunu getirdi.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Fenerbahçe'de Mert Hakan Yandaş ile yollar ayrıldı",
+          "source": "Fotospor",
+          "link": "https://www.fotospor.com.tr/fenerbahce/fenerbahcede-mert-hakan-yandas-ile-yollar-ayrildi-720285",
+          "also_in": [
+            "Haber",
+            "Ulusal Kanal"
+          ]
+        },
+        {
+          "title": "Fenerbahçe'de Mert Hakan Yandaş defteri kapandı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-fenerbahcede-mert-hakan-yandas-defteri-kapandi-435456",
           "also_in": [
             "NTV Spor Futbol"
           ]
         },
         {
-          "title": "Zehra Güneş, Uluslararası Voleybol Federasyonu tarafından 2026 yılının en iyi 2. oyuncusu seçildi!",
+          "title": "SON DAKİKA: Fenerbahçe'de Mert Hakan Yandaş'ın sözleşmesi feshedildi!",
           "source": "A Spor",
-          "link": "https://www.aspor.com.tr/voleybol/2026/12/26/zehra-gunes-uluslararasi-voleybol-federasyonu-tarafindan-2026-yilinin-en-iyi-2-oyuncusu-secildi",
+          "link": "https://www.aspor.com.tr/fenerbahce/2026/12/27/son-dakika-fenerbahcede-mert-hakan-yandasin-sozlesmesi-feshedildi",
           "also_in": []
         },
         {
-          "title": "Galatasaray'da flaş transfer gelişmesi! Resmi görüşmeler başladı",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/galatasaray/2026/12/26/galatasarayda-flas-transfer-gelismesi-resmi-gorusmeler-basladi",
+          "title": "Fenerbahçe'de Mert Hakan Yandaş dönemi sona erdi",
+          "source": "Dünya",
+          "link": "https://www.dunya.com/spor/fenerbahcede-mert-hakan-yandas-donemi-sona-erdi-haberi-852346",
+          "also_in": [
+            "Bengütürk",
+            "Evrensel",
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Fenerbahçe'de Mert Hakan Yandaş dönemi sona erdi: Sözleşmesi feshedildi",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/fenerbahcede-mert-hakan-yandas-donemi-sona-erdi-sozlesmesi-feshedildi-2473518h.htm",
+          "also_in": [
+            "Yeniçağ Gazetesi"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Yıl Sonu Kültürel Değerlendirmeler",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "2026 yılına veda ederken edebiyat soruşturmaları, yılın en iyi dizi/kitap listeleri ve geleneksel yılbaşı etkinlikleri geniş yer buldu.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "2026 okuyucu anketi: En İyi Dizi",
+          "source": "Bant Mag",
+          "link": "https://bantmag.com/2026-okuyucu-anketi-en-iyi-dizi/",
+          "also_in": []
+        },
+        {
+          "title": "2026’nın Dikkat Çeken 26 Öykü Kitabı",
+          "source": "Edebiyat Burada",
+          "link": "https://edebiyatburada.com/2026nin-dikkat-ceken-26-oyku-kitabi/",
+          "also_in": []
+        },
+        {
+          "title": "2026 Yılı Edebiyat Soruşturması | Gökhan Yılmaz",
+          "source": "Edebiyat Haber",
+          "link": "https://www.edebiyathaber.net/2026-yili-edebiyat-sorusturmasi-gokhan-yilmaz/",
+          "also_in": []
+        },
+        {
+          "title": "2026’da Dünya edebiyatının ilk 11’i | Metin Celâl",
+          "source": "Edebiyat Haber",
+          "link": "https://www.edebiyathaber.net/2026da-dunya-edebiyatinin-ilk-11i-metin-celal/",
+          "also_in": []
+        },
+        {
+          "title": "Haftanın Kitaplığı – 27 Aralık 2026",
+          "source": "Rotka",
+          "link": "https://rotka.org/haftanin-kitapligi-27-aralik-2026/",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Yılbaşı Hazırlıkları ve Piyasa Beklentileri",
+      "title": "Yerli Otomobil ve Sanayi Hamleleri",
       "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Yılbaşı öncesi otellerin doluluğu, tüketim alışkanlıkları ve 2027 beklentileri/ekonomi tahminleri.",
+      "summary": "Yeni yerli otomobillerin yollara çıkması ve Türkiye'nin altın üretimi ile savunma sanayindeki 2027 hedefleri ekonomik gündemin ana başlıkları oldu.",
       "importance": 6,
       "story_count": 5,
       "stories": [
         {
-          "title": "Uludağ'da oteller yüzde 100 doldu: 4 kişilik ailenin yılbaşı faturası dudak uçuklattı",
-          "source": "Sözcü",
-          "link": "https://www.sozcu.com.tr/uludag-da-oteller-yuzde-100-doldu-4-kisilik-ailenin-yilbasi-faturasi-dudak-ucuklatti-p393875",
+          "title": "Togg'un ardından yeni yerli otomobil yollara çıktı: İşte ilk görüntüler",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/togg-un-ardindan-yeni-yerli-otomobil-yollara-cikti-ilk-goruntuler--214719",
+          "also_in": [
+            "Teknolojioku"
+          ]
+        },
+        {
+          "title": "Türkiye tarımı 2026'da üretim ve rekor ihracatla öne çıktı",
+          "source": "Haber 7",
+          "link": "https://ekonomi.haber7.com/ekonomi/haber/3688453-turkiye-tarimi-2026da-uretim-ve-rekor-ihracatla-one-cikti",
+          "also_in": [
+            "Haberet",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Türkiye'nin altın üretimi 2027'de 40 tona yaklaşabilir",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/ekonomi/turkiye-nin-altin-uretimi-2027-de-40-tona-yaklasabilir-3938150",
           "also_in": [
             "Sözcü Ekonomi"
           ]
         },
         {
-          "title": "Aşk için masanın altına giriyor, para için kapıdan tarçın üflüyorlar! İşte birbirinden ilginç yılbaşı ritüelleri",
-          "source": "Sputnik",
-          "link": "https://anlatilaninotesi.com.tr/20261226/ask-icin-masanin-altina-giriyor-para-icin-kapidan-tarcin-ufluyorlar-iste-birbirinden-ilginc-yilbasi-1111193231.html",
-          "also_in": [
-            "Yurt Gazetesi"
-          ]
-        },
-        {
-          "title": "2027’de Vergi Oranları Artacak mı? MTV ve Harçlar Ne Olacak?",
-          "source": "Investing Genel",
-          "link": "https://tr.investing.com/analysis/2027de-vergi-oranlar-artacak-m-mtv-ve-harclar-ne-olacak-200507741",
+          "title": "İkinci yerli otomobil Gebze sokaklarında görüntülendi",
+          "source": "10Haber",
+          "link": "https://10haber.net/ekonomi/ikinci-yerli-otomobil-gebze-sokaklarinda-goruntulendi-768569/",
           "also_in": []
         },
         {
-          "title": "Haftaya Bakış: Yılın son haftasında küresel piyasaların gündemi Fed, Türkiye'de işsizlik ve dış ticaret verileri olacak",
-          "source": "Foreks",
-          "link": "https://www.foreks.com/haber/detay/6b2f7be102cc4f6e734a8ca9/PICNEWS/tr/haftaya-bakis-yilin-son-haftasinda-kuresel-piyasalarin-gundemi-fed-turkiye-de-issizlik-ve-dis-ticaret-verileri-olacak-26-12-26/",
-          "also_in": []
-        },
-        {
-          "title": "Wall Street'ten altın için 2027 tahmini",
-          "source": "Foreks",
-          "link": "https://www.foreks.com/haber/detay/6b2f625c02cc4f6e734a8c8d/PICNEWS/tr/wall-street-ten-altin-icin-2027-tahmini-26-12-26/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Harry Potter Dizisi ve Popüler Kültür",
-      "meta_category": "Kültür, Sanat ve Düşünce",
-      "summary": "Yeni Harry Potter dizisinin vizyona girmesi ve oyuncu kadrosuyla ilgili tartışmalar.",
-      "importance": 6,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Rowling Harry Potter dizisini ailesiyle izledi: “Bu sefer doğru yaptık”",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/rowling-harry-potter-dizisini-ailesiyle-izledi-bu-sefer-dogru-yaptik/",
-          "also_in": []
-        },
-        {
-          "title": "Harry Potter dizisinde Voldemort’u kim oynuyor? HBO oyuncuyu hâlâ açıklamadı",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/harry-potter-dizisinde-voldemortu-kim-oynuyor-hbo-oyuncuyu-hala-aciklamadi/",
-          "also_in": []
-        },
-        {
-          "title": "\"Harry Potter\" Dizisinin Yeni Ron Weasley'i ile Tanışın! Alastair Stout Kimdir ve Daha Önce Hangi Rolü Canlandırdı?",
-          "source": "Beyaz Perde",
-          "link": "https://www.beyazperde.com/haberler/filmler/haberler-1000238908/",
-          "also_in": []
-        },
-        {
-          "title": "Harry Potter dizisi yayında: HBO’nun Harry Potter ve Felsefe Taşı uyarlamasının ilk iki bölümü 25 Aralık’ta yayımlandı",
-          "source": "Geekyapar",
-          "link": "https://geekyapar.com/harry-potter-dizisi-yayinda-ilk-iki-bolum-cikti/",
-          "also_in": []
-        },
-        {
-          "title": "Harry Potter Dizisi İlk İki Bölümüyle Filmlerin Gölgesinden Sıyrılıp Kalbimize Dokunuyor",
-          "source": "Fantastik Canavarlar",
-          "link": "https://fantastikcanavarlar.com/harry-potter-dizisi/harry-potter-dizisi-ilk-iki-bolum-inceleme/",
+          "title": "Türkiye'nin altın üretiminde yıllık 40 tonluk beklenti",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/turkiye-nin-altin-uretiminde-yillik-40-tonluk-beklenti-3798996",
           "also_in": []
         }
       ]
     }
   ],
   "artwork": {
-    "title": "Guernica (Picasso)",
-    "artist": "Pablo Picasso",
-    "year": "1937",
+    "title": "The Nightmare",
+    "artist": "Henry Fuseli",
+    "year": "1781",
     "form": "resim",
     "medium": "Oil on canvas",
-    "location": "Museo Reina Sofía, Madrid",
-    "description": "Bölgesel çatışmaların ve jeopolitik gerilimlerin gölgesinde, savaşın yıkıcılığını ve insanın çaresizliğini temsil eden en güçlü görsel anıt. Günümüzün dünyadaki askeri hareketliliklerine karşı derin bir insani tepki sunuyor.",
+    "location": "Detroit Institute of Arts, Detroit",
+    "description": "Belirsizlik ve korku dolu bir atmosferin ağırlığını görselleştiren bu eser, günümüzdeki bölgesel çatışmaların yarattığı tedirginliği yansıtıyor.",
     "verified": true,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Guernica_(Picasso)",
-    "wikipedia_extract": "Guernica is a large 1937 oil painting by Spanish artist Pablo Picasso. It is one of his best-known works, regarded by many art critics as the most moving and powerful anti-war painting in history. It is exhibited in the Museo Reina Sofía in Madrid.",
-    "image_url": "https://upload.wikimedia.org/wikipedia/en/7/74/PicassoGuernica.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Pablo_Picasso"
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Nightmare",
+    "wikipedia_extract": "The Nightmare is a 1781 oil painting by the Swiss artist Henry Fuseli. It shows a woman with her arms thrown below her, in deep sleep as she undergoes a nightmare as an almost hidden horse looks on as a demonic and ape-like incubus crouches on her chest. Its erotic and haunting evocation of obsession became a breakthrough success for Fuseli. Critics were taken aback by its overt sexuality, since interpreted as anticipating psychoanalytic ideas about the unconscious.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg/3840px-Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Henry_Fuseli"
   },
   "music": {
-    "title": "An Ending (Ascent) - Remastered 2005",
-    "artists": "Brian Eno",
-    "album": "Apollo",
-    "duration": "4:26",
-    "spotify_url": "https://open.spotify.com/track/1vgSaC0BPlL6LEm4Xsx59J",
-    "spotify_id": "1vgSaC0BPlL6LEm4Xsx59J",
-    "album_image": "https://i.scdn.co/image/ab67616d0000b273f2b52822fe54084cf07bfe02",
-    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/1vgSaC0BPlL6LEm4Xsx59J\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "title": "One Very Important Thought",
+    "artists": "Boards of Canada",
+    "album": "Music Has The Right To Children",
+    "duration": "1:25",
+    "spotify_url": "https://open.spotify.com/track/1zo4sobFM7e95KevSJzXfZ",
+    "spotify_id": "1zo4sobFM7e95KevSJzXfZ",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b2739effb26eea559ce6f3fed751",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/1zo4sobFM7e95KevSJzXfZ\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
     "preview_url": null
   },
-  "curator_statement": "2026 yılının son demlerinde, teknolojik vaatlerin gölgesinde yükselen siber güvenlik kaygıları ve jeopolitik kırılganlıklar, insan ruhunu tekinsiz bir beklentiye hapsediyor. Picasso’nun Guernica’sı, modern dünyanın dijital labirentlerinde yankılanan acının ve savunma sanayiinin soğuk çeliğiyle örülü o kadim yıkımın zamansız bir yansıması olarak karşımızda duruyor. Brian Eno’nun An Ending parçası ise bu kaotik tablonun üzerine, belirsiz bir geleceğin soğuk ışığını ve teknolojik bir boşlukta asılı kalan insan vicdanının o derin tefekkürünü seriyor. Ekonomik beklentilerin ve yılbaşı telaşının yarattığı bu gergin atmosferde, sanatın çığlığı ile müziğin uçsuz bucaksız sessizliği, güvenliğin ve huzurun ne denli kırılgan bir zeminde şekillendiğini bize yeniden hatırlatıyor. Kendi yarattığımız makinelerin ve sınırların arasında, ışığı arayan bir toplum olarak, tarihin bu en sarsıcı görsel diliyle kendi geleceğimize bakıyoruz."
+  "curator_statement": "Yılın son günlerine sızan jeopolitik sarsıntılar ve dijital çağın tekinsiz gölgeleri, zihinlerimizde Henry Fuseli’nin The Nightmare tablosundaki o ağır yükü yeniden canlandırıyor. Göğsümüzün üzerine çöken ve verilerimizin, mahremiyetimizin birer hayalet gibi sömürüldüğü bu çağ, uykumuzda bizi kıskıvrak yakalayan o kadim kabusu modern bir teknolojik kaygıyla harmanlıyor. Boards of Canada’nın One Very Important Thought parçası, bu melankolik atmosferi mesafeli ve dijital bir tınıyla taçlandırarak, içinde bulunduğumuz belirsizliğin soğuk yankısını kulaklarımıza fısıldıyor. Sanatın tarihsel dehşeti ile müziğin sentetik hüzünü birleştiğinde, yıl sonu değerlendirmeleri bir kutlamadan ziyade geleceğe dair tekinsiz bir uyanış provasına dönüşüyor. İçinde kaybolduğumuz bu karmaşık veri akışı ve çatışma sarmalı, aslında ruhumuzun üzerine çöken o görünmez figürle olan bitmek bilmez hesaplaşmamızdan başka bir şey değil."
 }
