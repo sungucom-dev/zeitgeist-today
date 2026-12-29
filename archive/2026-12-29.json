@@ -1,0 +1,496 @@
+{
+  "date": "2026-12-29",
+  "date_human": "29 December 2026",
+  "generated_at": "2026-12-29T01:30:48.458127+00:00",
+  "stats": {
+    "feeds_collected": 287,
+    "news_total": 5057,
+    "news_analyzed": 635,
+    "clusters": 9
+  },
+  "mood": {
+    "description": "29 Aralık 2026, küresel gerilimlerin ve teknolojik siber krizlerin gölgesinde, yaklaşan yeni yılın getirdiği hem toplumsal bir telaşın hem de belirsizliklerin hissedildiği atmosferik bir gün.",
+    "dominant_emotion": "Tedirginlik",
+    "key_themes": [
+      "ABD-Küba diplomatik krizi",
+      "Yapay zeka ve siber güvenlik tehditleri",
+      "Türkiye savunma sanayii atılımları",
+      "Süper Lig transfer gündemi ve spor başarıları"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-29",
+        "code": 3,
+        "temp_max": 13.1,
+        "temp_min": 4.1
+      },
+      {
+        "date": "2026-12-30",
+        "code": 1,
+        "temp_max": 13.6,
+        "temp_min": 2.9
+      },
+      {
+        "date": "2026-12-31",
+        "code": 1,
+        "temp_max": 14.0,
+        "temp_min": 3.5
+      },
+      {
+        "date": "2027-01-01",
+        "code": 3,
+        "temp_max": 16.1,
+        "temp_min": 2.6
+      },
+      {
+        "date": "2027-01-02",
+        "code": 61,
+        "temp_max": 15.9,
+        "temp_min": 13.0
+      },
+      {
+        "date": "2027-01-03",
+        "code": 3,
+        "temp_max": 16.4,
+        "temp_min": 13.4
+      },
+      {
+        "date": "2027-01-04",
+        "code": 2,
+        "temp_max": 16.8,
+        "temp_min": 13.1
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "ABD ve Küba Arasında Diplomatik Kopuş",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "ABD'nin Küba'ya yönelik askeri saldırısı sonrası iki ülke diplomatik ilişkileri resmen kesti; dünya genelinden tepkiler yükseliyor.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "ABD'nin Küba saldırısı sonrası Türkiye'den ilk açıklama",
+          "source": "Haber 7",
+          "link": "https://www.haber7.com/siyaset/haber/3688721-abdnin-kuba-saldirisi-sonrasi-turkiyeden-ilk-aciklama",
+          "also_in": [
+            "Sözcü",
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Küba, ABD ile diplomatik ilişkilerini kestiğini duyurdu",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/dunya/kuba-abd-ile-diplomatik-iliskilerini-kestigini-duyurdu-112415",
+          "also_in": [
+            "İstiklal",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Küba Cumhurbaşkanı Díaz-Canel halka seslendi: 'Hiçbir şey bize taviz verdirmeyecek'",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/kuba-cumhurbaskani-diaz-canel-halka-seslendi-hicbir-sey-bize-taviz-verdirmeyecek-605789",
+          "also_in": [
+            "soL Haber"
+          ]
+        },
+        {
+          "title": "Küba, ABD ile diplomatik ilişkileri kesti",
+          "source": "CGTN Türk",
+          "link": "https://www.cgtnturk.com/kuba-abd-ile-diplomatik-iliskileri-kesti",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "ABD, Küba’yı vurdu",
+          "source": "Serbestiyet",
+          "link": "https://serbestiyet.com/featured/abd-kubayi-vurdu-256607/",
+          "also_in": [
+            "DefenceTurk"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Küresel Siber Saldırı Dalgası",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Bankacılık sistemleri, teknoloji devleri ve akademik yayıncılar eş zamanlı siber saldırılarla karşı karşıya; veri güvenliği endişeleri artıyor.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Akademik yayıncılıkta dev kesinti: Springer Nature sistemlerini siber saldırı nedeniyle kapattı",
+          "source": "Moletik",
+          "link": "https://moletik.com/springer-nature-neden-kapali/",
+          "also_in": []
+        },
+        {
+          "title": "Samsung'a siber saldırı şoku: Şirket çalışanlarının bilgileri çalındı!",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/sirket-haberleri/samsunga-siber-saldiri-soku-sirket-calisanlarinin-bilgileri-calindi/104691",
+          "also_in": [
+            "Megabayt Şirket Haberleri"
+          ]
+        },
+        {
+          "title": "Siber saldırılar bankacılık hizmetlerini birçok ülkede aksattı",
+          "source": "Digital Report",
+          "link": "https://digitalreport.com.tr/siber-saldirilar-bankacilik-hizmetlerini-bircok-ulkede-218156/",
+          "also_in": []
+        },
+        {
+          "title": "Belçika'da Fransızca konuşan topluluğun hükümeti siber saldırıya uğradı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/belcikada-fransizca-konusan-toplulugun-hukumeti-siber-saldiriya-ugradi/4174042",
+          "also_in": []
+        },
+        {
+          "title": "Vodafone, siber saldırıda yaklaşık 25 bin müşterinin bilgilerinin çalındığını doğruladı",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/vodafone-siber-saldirida-25-bine-yakin-musteri-bilgisinin-calindigini-dogruladi-3799093",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Türkiye'nin Savunma Sanayii Başarıları",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "TAYFUN balistik füze sistemlerinin yeni bloklarının envantere girmesi ve ASELSAN-TUSAŞ iş birlikleriyle savunma sanayii gücü pekiştiriliyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "TAYFUN Blok-2 ve Blok-3'ün atışlı kabul testleri başarıyla tamamlandı",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/tayfun-blok-2-ve-blok-3un-atisli-kabul-testleri-basariyla-tamamlandi-video-6271929",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "TAYFUN balistik füzede kritik eşik aşıldı: İki blok versiyonun testleri başarılı",
+          "source": "10Haber",
+          "link": "https://10haber.net/bilim-teknoloji/tayfun-balistik-fuzede-kritik-esik-asildi-iki-blok-versiyonun-testleri-basarili-768887/",
+          "also_in": []
+        },
+        {
+          "title": "TAYFUN Blok-3 envantere alındı",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/tayfun-blok-3-envantere-alindi",
+          "also_in": []
+        },
+        {
+          "title": "ROKETSAN’dan balistik füze hamlesi: TAYFUN Blok-3 envanterde, Blok-2 salvo testte",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/roketsandan-balistik-fuze-hamlesi-tayfun-blok-3-envanterde-blok-2-salvo-testte-274582",
+          "also_in": []
+        },
+        {
+          "title": "ASELSAN ile TUSAŞ arasında 549 milyon dolarlık dev imza: Savunmada seri üretim hamlesi",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/aselsan-ile-tusas-arasinda-549-milyon-dolarlik-dev-imza-savunmada-seri-uretim-hamlesi-274557",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Esenyurt'taki Bina Yıkımı ve Güvenlik Tartışmaları",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Esenyurt'ta yıkım sırasında 16 katlı binanın yola çökmesi büyük paniğe yol açtı; yıkım standartları ve güvenlik önlemleri sorgulanıyor.",
+      "importance": 8,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Esenyurt'ta 16 katlı bina yıkım sırasında yola çöktü",
+          "source": "Gazete Duvar",
+          "link": "https://www.gazeteduvar.com.tr/esenyurtta-16-katli-bina-yikim-sirasinda-yola-coktu-haber-1766959",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "Esenyurt'taki yıkımda kolonlar mı kesildi, hesap mı yanlış yapıldı? Uzman isim yorumladı",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/uzman-isim-esenyurt-bina-yikimini-degerlendirdi-p394469",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Esenyurt'ta bina yola yıkıldı, yetkili 'Abartılacak bir şey yok' dedi",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/esenyurt-bina-yikiminda-o-sozler-gundem-oldu-p394423",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Esenyurt'ta kontrolden çıkan yıkımda genç kadının panik anları kamerada",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/esenyurt-bina-yikiminda-kadinin-korku-dolu-anlari-p394419",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Galatasaray'ın Kadın Basketbol Zaferi",
+      "meta_category": "Spor",
+      "summary": "Galatasaray Çağdaş Faktoring, Fenerbahçe'yi mağlup ederek Halkbank Kadınlar Türkiye Kupası'nın sahibi oldu.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Galatasaray Çağdaş Faktoring, Halkbank Kadınlar Türkiye Kupası'nı kazandı!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/basketbol/2026/12/28/galatasaray-cagdas-faktoring-halkbank-kadinlar-turkiye-kupasini-kazandi",
+          "also_in": [
+            "Basket Dergisi"
+          ]
+        },
+        {
+          "title": "CANLI İZLE | Galatasaray - Fenerbahçe kadın basketbol maçı ne zaman, saat kaçta, hangi kanalda?",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/basketbol/galeri-canli-izle-galatasaray-fenerbahce-kadin-basketbol-maci-ne-zaman-saat-kacta-hangi-kanalda-435504",
+          "also_in": [
+            "NTV Spor Basketbol"
+          ]
+        },
+        {
+          "title": "Olaylı derbide kupa Galatasaray'ın: Fenerbahçe'yi 55-51 mağlup etti",
+          "source": "Gazete Duvar",
+          "link": "https://www.gazeteduvar.com.tr/olayli-derbide-kupa-galatasarayin-fenerbahceyi-55-51-maglup-etti-haber-1766955",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "Kadınlar Türkiye Kupası'nda şampiyon Galatasaray",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/kadinlar-turkiye-kupasinda-sampiyon-galatasaray-h1595129",
+          "also_in": [
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "Galatasaray Kulübü Başkanı Özbek: Kadın basketbolda bu sene çok iddialıyız",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/spor/galatasaray-kulubu-baskani-ozbek-kadin-basketbolda-bu-sene-cok-iddialiyiz/4174007",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Arda Güler'e Dubai'de Çifte Ödül",
+      "meta_category": "Spor",
+      "summary": "Genç yıldız Arda Güler, Globe Soccer ödüllerinde iki farklı kategoride ödül alarak dünya basınının ve yıldızların övgüsünü kazandı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Arda Güler'e büyük onur: Globe Soccer'da 2 ödül birden aldı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-arda-gulere-buyuk-onur-globe-soccerda-2-odul-birden-aldi-435520",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Arda Güler, Dubai'de geceye damga vurdu: İki ödül birden!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/futbol/2026/12/28/arda-guler-dubaide-geceye-damga-vurdu-iki-odul-birden",
+          "also_in": []
+        },
+        {
+          "title": "Cristiano Ronaldo'dan Arda Güler'e büyük övgü: 'Bu oyuncular futbolun geleceği'",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/spor/cristiano-ronaldo-dan-arda-guler-e-buyuk-ovgu-bu-oyuncular-futbolun-gelecegi-2568765",
+          "also_in": [
+            "F5 Haber"
+          ]
+        },
+        {
+          "title": "Cristiano Ronaldo'dan Arda Güler'e övgü: “Futbolun geleceği”",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/cristiano-ronaldodan-arda-gulere-ovgu-futbolun-gelecegi-2473632h.htm",
+          "also_in": [
+            "Karar"
+          ]
+        },
+        {
+          "title": "Arda'ya çifte ödül",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/spor/ardaya-cifte-odul/haber-1726081",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Veri Gizliliği Endişeleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Claude Desktop ve Gemini gibi yapay zeka araçlarının kullanıcı verilerini gizlice toplaması ve güvenlik açıkları teknoloji dünyasında tartışma yarattı.",
+      "importance": 7,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Anthropic'in Claude Desktop’a eklediği gizli modül ortaya çıktı: Kullanıcı verilerini topladı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/anthropic-in-claude-desktop-a-ekledigi-gizli-modul-ortaya-cikti--214743",
+          "also_in": []
+        },
+        {
+          "title": "Claude Desktop’ın kullanıcı sistem bilgilerini topladığı ortaya çıktı",
+          "source": "Digital Report",
+          "link": "https://digitalreport.com.tr/claude-desktoptaki-modul-153-sistem-sorgusu-yapti-218121/",
+          "also_in": []
+        },
+        {
+          "title": "Yapay zeka modeli Claude'un masaüstü uygulamasında bilgisayarları inceleyen \"yerleşik modül\" bulunduğu iddiası",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/yapay-zeka-modeli-claudeun-masaustu-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi/4174006",
+          "also_in": []
+        },
+        {
+          "title": "Claude'un masaüstü uygulamasında veri toplayan modül iddiası",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/claude-un-masaustu-uygulamasinda-veri-toplayan-modul-iddiasi-3799100",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Van ve Hakkari'de Kış Koşulları",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Van ve Hakkari'de etkili olan kar yağışı ve depremler nedeniyle eğitime ara verildi, bölgede kış şartları hayatı zorlaştırıyor.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Van’da 4.4 büyüklüğünde deprem",
+          "source": "Artı Gerçek",
+          "link": "https://artigercek.com/guncel/vanda-44-buyuklugunde-deprem-354329h",
+          "also_in": [
+            "F5 Haber",
+            "Haberet",
+            "Mynet"
+          ]
+        },
+        {
+          "title": "Hakkari ve Yüksekova’da okullara kar tatili",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/hakkari-ve-yuksekova-da-okullara-kar-tatili-3938494",
+          "also_in": [
+            "Haber 7",
+            "Sözcü",
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Van’ın Muradiye ilçesinde 4,4 büyüklüğünde deprem",
+          "source": "Kısa Dalga",
+          "link": "https://kisadalga.net/haber/gundem/vanin-muradiye-ilcesinde-44-buyuklugunde-deprem-142626",
+          "also_in": [
+            "KRT TV",
+            "Veryansın TV"
+          ]
+        },
+        {
+          "title": "Hakkari ve Van'da kar nedeniyle bazı bölgelerde eğitime bir gün ara verildi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/hakkari-ve-vanda-kar-nedeniyle-bazi-bolgelerde-egitime-bir-gun-ara-verildi/4174001",
+          "also_in": [
+            "Bengütürk"
+          ]
+        },
+        {
+          "title": "Eğitime kar molası! 2 ilde bazı ilçelerde okullar tatil edildi",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/egitime-kar-molasi-2-ilde-bazi-ilcelerde-okullar-tatil-edildi/haber-1726087",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Ekonomik Gündem ve İŞKUR Düzenlemeleri",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "2027 yılı arabuluculuk ücretleri, kamu konut kiraları ve İŞKUR ödemelerindeki artışlar ekonomi gündeminin ana maddelerini oluşturuyor.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "2027 yılı arabuluculuk ücretleri belli oldu",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/gundem/2027-yili-arabuluculuk-ucretleri-belli-oldu-haberi-940338",
+          "also_in": [
+            "Son Mühür",
+            "OdaTV"
+          ]
+        },
+        {
+          "title": "2027 arabuluculuk ücret tarifesi açıklandı",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/2027-arabuluculuk-ucret-tarifesi-aciklandi-p394480",
+          "also_in": [
+            "Sözcü Gündem",
+            "Foreks"
+          ]
+        },
+        {
+          "title": "Bakan Işıkhan duyurdu: İŞKUR programlarındaki günlük ödeme yüzde 30 arttı",
+          "source": "Sputnik",
+          "link": "https://anlatilaninotesi.com.tr/20261228/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-yuzde-30-artti-1111320293.html",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Bakan Işıkhan açıkladı: İŞKUR programlarındaki günlük ödeme yüzde 30 arttı",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/gundem-haberleri/bakan-isikhan-acikladi-iskur-programlarindaki-gunluk-odeme-yuzde-30-artti/975464",
+          "also_in": []
+        },
+        {
+          "title": "Kamu konutlarında 2027 kira bedelleri açıklandı",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/kamu-konutlarinda-2027-kira-bedelleri-aciklandi-3799101",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "Liberty Leading the People",
+    "artist": "Eugène Delacroix",
+    "year": "1830",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "Louvre Museum, Paris",
+    "description": "Toplumsal ayaklanma ve çatışma sahneleri, ABD ve Küba arasındaki diplomatik krizin yarattığı küresel gerilim atmosferini ve değişim arayışındaki toplumların tedirginliğini yansıtıyor. Kaosun içindeki kararlılık, bugünün çalkantılı siyasi iklimini vurguluyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Liberty_Leading_the_People",
+    "wikipedia_extract": "Liberty Leading the People is a painting of the Romantic era by the French artist Eugène Delacroix, commemorating the July Revolution of 1830 that toppled King Charles X. A bare-breasted \"woman of the people\" with a Phrygian cap personifying the concept and Goddess of Liberty, accompanied by a young boy brandishing a pistol in each hand, leads a group of various people forward over a barricade and the bodies of the fallen while holding aloft the flag of the French Revolution—the tricolour, which again became France's national flag after these events—in one hand, and brandishing a bayonetted musket with the other. The figure of Liberty is also viewed as a symbol of France and the French Republic known as Marianne. The painting is sometimes wrongly thought to depict the French Revolution of 1789.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg/3840px-La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Delacroix"
+  },
+  "music": {
+    "title": "Nightclubbing",
+    "artists": "Iggy Pop",
+    "album": "The Idiot",
+    "duration": "4:15",
+    "spotify_url": "https://open.spotify.com/track/6WPGAupim73K9XQL4iIefZ",
+    "spotify_id": "6WPGAupim73K9XQL4iIefZ",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b2732023cfc4febdbe8213a41f8a",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/6WPGAupim73K9XQL4iIefZ\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "29 Aralık 2026’nın eşiğinde, küresel siber krizlerin yarattığı tekinsiz sessizlik ve diplomatik gerilimlerin bıraktığı metalik tad, üzerimizdeki tedirginliği derinleştiriyor. Delacroix’nın barikatlar üzerinde özgürlüğü haykıran figürü, bugün dijitalleşen dünyamızın kaotik gürültüsü içinde zamansız bir anıt gibi yükselirken, Iggy Pop’un mekanik tınıları bu devrimci ruhu modern bir yozlaşmanın kıyısına taşıyor. Bir yanda savunma sanayii ve diplomatik hamlelerin soğuk gerçekliği, diğer yanda spor sahalarının geçici heyecanı arasında sıkışan insanlık, adeta uçurumun kenarında dans eden bir figüran gibi belirsizliğe bakıyor. Liberty Leading the People tablosundaki o keskin direniş arzusunun yerini, Nightclubbing parçasının mesafeli ve boşluklu ritmi aldığında, tarihin tozlu sayfalarından süzülen isyanın bugün dijital bir yankıya dönüştüğünü hissediyoruz. Yılın son günleri, bir yandan geçmişin devrimci coşkusunu bir yandan da geleceğin siber belirsizliklerini aynı potada eriterek ruhumuzda huzursuz bir yankı bırakıyor."
+}
