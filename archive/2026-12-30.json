@@ -1,0 +1,489 @@
+{
+  "date": "2026-12-30",
+  "date_human": "30 December 2026",
+  "generated_at": "2026-12-30T01:30:55.408242+00:00",
+  "stats": {
+    "feeds_collected": 285,
+    "news_total": 5046,
+    "news_analyzed": 651,
+    "clusters": 9
+  },
+  "mood": {
+    "description": "2026'nın son günlerinde, teknolojik dönüşümün getirdiği siber güvenlik endişeleri ve savunma sanayiindeki yerli başarıların gölgesinde, hem yeni yılın umudu hem de jeopolitik gerilimlerin yarattığı temkinli bir atmosfer hakim.",
+    "dominant_emotion": "Temkinli",
+    "key_themes": [
+      "Yapay zeka güvenliği ve siber saldırılar",
+      "Savunma sanayiinde yerli üretim ve ihracat başarıları",
+      "Yeni yıl öncesi kamu düzenlemeleri ve sosyal destekler",
+      "Küresel jeopolitik gerilimler ve diplomatik krizler"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-30",
+        "code": 1,
+        "temp_max": 13.6,
+        "temp_min": 2.2
+      },
+      {
+        "date": "2026-12-31",
+        "code": 2,
+        "temp_max": 14.1,
+        "temp_min": 2.8
+      },
+      {
+        "date": "2027-01-01",
+        "code": 3,
+        "temp_max": 16.1,
+        "temp_min": 2.5
+      },
+      {
+        "date": "2027-01-02",
+        "code": 3,
+        "temp_max": 16.2,
+        "temp_min": 13.3
+      },
+      {
+        "date": "2027-01-03",
+        "code": 3,
+        "temp_max": 17.1,
+        "temp_min": 13.1
+      },
+      {
+        "date": "2027-01-04",
+        "code": 63,
+        "temp_max": 15.1,
+        "temp_min": 11.3
+      },
+      {
+        "date": "2027-01-05",
+        "code": 80,
+        "temp_max": 11.3,
+        "temp_min": 8.9
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Savunma Sanayiinde Yerli Güç: TAYFUN ve ATAK",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "TAYFUN balistik füzesinin TSK envanterine girişi ve Bangladeş'e yapılan ATAK helikopteri ihracatı, Türkiye'nin savunma kapasitesindeki artışı vurguluyor.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "ROKETSAN'ın TAYFUN Blok-3 balistik füzesi envantere girdi",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/roketsan-in-tayfun-blok-3-balistik-fuzesi-envantere-girdi--214803",
+          "also_in": []
+        },
+        {
+          "title": "Türkiye’den Bangladeş’e 6 adetlik ATAK helikopteri satışı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/turkiye-den-banglades-e-6-adetlik-atak-helikopteri-satisi--214807",
+          "also_in": []
+        },
+        {
+          "title": "Savunmada tarihi gün: Yerli füze TAYFUN TSK'ya teslim edildi!",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/29/savunmada-tarihi-gun-yerli-fuze-tayfun-tskya-teslim-edildi",
+          "also_in": []
+        },
+        {
+          "title": "TUSAŞ'tan Bangladeş'e 6 adet T129 ATAK ihracatı: Nihai sözleşme Dakka'da imzalandı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/29/turkiyeden-bangladese-6-adet-t129-atak-helikopteri",
+          "also_in": []
+        },
+        {
+          "title": "Yerli caydırıcılık sahnede: TAYFUN artık TSK envanterinde",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/yerli-caydiricilik-sahnede-tayfun-artik-tsk-envanterinde-274727",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Siber Güvenlik Krizi: Google ve Yapay Zeka Riskleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Google'ın Gemini modellerine ait kaynak kodlarının çalınması ve yapay zeka şirketlerinin güvenlik açıkları teknoloji dünyasında büyük bir paniğe yol açtı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Google'a büyük darbe: Yapay zeka kodları hackerların eline geçti!",
+          "source": "Megabayt",
+          "link": "https://www.megabayt.com/sirket-haberleri/googlea-buyuk-darbe-yapay-zeka-kodlari-hackerlarin-eline-gecti/104694",
+          "also_in": [
+            "Megabayt Şirket Haberleri"
+          ]
+        },
+        {
+          "title": "Google'a siber saldırı. Gemini modellerinin kodları ele geçirildi",
+          "source": "Teknolojioku",
+          "link": "https://www.teknolojioku.com/yapay-zeka/googlea-siber-saldiri-gemini-modellerinin-kodlari-ele-gecirildi-6b33f8036b56ff934c04d4db",
+          "also_in": [
+            "Açık Gazete"
+          ]
+        },
+        {
+          "title": "Google için felaket olabilir: Gemini 4 modellerinin kaynak kodları çalındı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/google-iki-gemini-4-modelinin-kaynak-kodlari-calindigini-duyurdu--214824",
+          "also_in": []
+        },
+        {
+          "title": "Gemini 4’ün kodu çalındı: Google kullanıcılarının verileri etkilendi mi?",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/gemini-4un-kodu-calindi-google-kullanicilarinin-verileri-etkilendi-mi/",
+          "also_in": []
+        },
+        {
+          "title": "Google'a siber saldırı: Gemini 4 modellerinin kodları çalındı",
+          "source": "Haber",
+          "link": "https://www.haber.com/teknoloji/google-a-siber-saldiri-gemini-4-modellerinin-kodlari-calindi-38484",
+          "also_in": [
+            "CNBC-e"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hürmüz Boğazı'nda Artan Gerilim",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Hürmüz Boğazı'nda bir tankere düzenlenen saldırı, İran ve ABD arasındaki gerilimi yeniden tırmandırdı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "UKMTO: Hürmüz Boğazı'nda bir tankere tanımlanamayan bir mühimmat isabet etti",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazinda-bir-tankere-tanimlanamayan-bir-muhimmat-isabet-etti/4175145",
+          "also_in": [
+            "Sözcü",
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "İran ordusu: Hürmüz Boğazı'nda bir petrol tankeri deniz mayınına çarparak alev aldı",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/dunya/iran-ordusu-hurmuz-bogazi-nda-bir-petrol-tankeri-deniz-mayinina-carparak-alev-aldi-2569117",
+          "also_in": [
+            "GZT",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "İran'dan Güney Kore'ye Hürmüz Boğazı tepkisi",
+          "source": "Doğru Haber",
+          "link": "https://dogruhaber.com.tr/irandan-guney-koreye-hurmuz-bogazi-tepkisi",
+          "also_in": [
+            "GZT"
+          ]
+        },
+        {
+          "title": "İran: Güney Kore’nin Hürmüz Boğazı’ndaki operasyon alanını genişletme kararı geçersiz",
+          "source": "Savunma Sanayi Gazetesi",
+          "link": "https://savunmasanayigazetesi.com.tr/iran-guney-korenin-hurmuz-bogazindaki-operasyon-alanini-genisletme-karari-gecersiz/361303/",
+          "also_in": []
+        },
+        {
+          "title": "Hürmüz Boğazı'nda gerilim dinmiyor",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/hurmuz-bogazinda-gerilim-dinmiyor-3799163",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Sağlık Bakanlığı'ndan Personel Alımı ve Düzenlemeler",
+      "meta_category": "Sağlık",
+      "summary": "Sağlık Bakanlığı'nın 29 bin 61 personel alımı kararı ve Hasta Hakları Yönetmeliği'ndeki yeni düzenlemeler kamuoyunda geniş yer buldu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Sağlık Bakanlığı 29 bin 61 personel alacak",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/saglik-bakanligi-29-bin-61-personel-alacak/4175121",
+          "also_in": [
+            "CNN Türk",
+            "Haberler",
+            "Sözcü",
+            "Sözcü Gündem",
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "Resmi Gazete'de yayımlandı: Sağlık Bakanlığı 29 bin 61 personel alacak",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/resmi-gazetede-yayimlandi-saglik-bakanligi-29-bin-61-personel-alacak-h1595406",
+          "also_in": [
+            "Habertürk",
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "Sağlık Bakanlığı'na 29 bin personel alınacak",
+          "source": "Haber Global",
+          "link": "https://haberglobal.com/yasam/saglik-bakanligina-29-bin-personel-alinacak-560431",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "Sağlıkta yeni dönem! Hasta Hakları Yönetmeliği değişti: İşte yeni sistem",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/30/saglikta-yeni-donem-hasta-haklari-yonetmeligi-degisti",
+          "also_in": []
+        },
+        {
+          "title": "Sağlık Bakanlığı 29 bin 61 personel alacak! Başvurular için tarih belli oldu",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/saglik-bakanligi-29-bin-61-personel-alacak-basvurular-icin-tarih-belli-oldu/haber-1726338",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "İntihara Sürüklenen Okul Müdürü Vakası",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Şantaj sonucu hayatına son veren okul müdürü olayı, toplumsal bir infiale ve soruşturmaların derinleşmesine neden oldu.",
+      "importance": 8,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "İntihar eden okul müdürünün son görüntüleri ortaya çıktı: Şantajla ölüme sürüklenmişti",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/intihar-eden-okul-mudurunun-son-goruntuleri-ortaya-cikti-santajla-olume-suruklenmisti-p394742",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Okul müdürünün öğrencisiyle yazışmaları ortaya çıktı! Mesajlardaki detay dikkat çekti!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/okul-mudurunun-ogrencisiyle-yazismalari-ortaya-cikti-mesajlardaki-detay-dikkat-cek-881899",
+          "also_in": []
+        },
+        {
+          "title": "Okul müdürünün ölümünde eşinden dikkat çeken açıklama: \"Bunun altında başka bir şey var\"",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/okul-mudurunun-olumunde-esinden-dikkat-ceken-aciklama-bunun-altinda-baska-bir-sey-881897",
+          "also_in": []
+        },
+        {
+          "title": "Okul müdürünü intihara sürükleyen ikili belli oldu! İstedikleri miktar ortaya çıktı!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/okul-mudurunu-intihara-surukleyen-ikili-belli-oldu-istedikleri-miktar-ortaya-cikti-881895",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Harry Potter Dizisi HBO Rekorlarını Altüst Etti",
+      "meta_category": "Magazin ve Eğlence",
+      "summary": "Yeni Harry Potter dizisi, HBO platformunda ilk üç günde ulaştığı 46,8 milyon izleyici ile tüm zamanların rekorunu kırdı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Harry Potter dizisi HBO'da izlenme rekorları kırıyor: Açık ara en iyi başlangıç",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/harry-potter-dizisi-izlenme-rekorlari-kiriyor--214781",
+          "also_in": []
+        },
+        {
+          "title": "\"Harry Potter ve Felsefe Taşı\" Dizisi HBO Max Tarihinin Tüm Rekorlarını Altüst Etti!",
+          "source": "Beyaz Perde",
+          "link": "https://www.beyazperde.com/haberler/diziler/haberler-1000239177/",
+          "also_in": []
+        },
+        {
+          "title": "Harry Potter Dizisi HBO’nun İzlenme Rekorunu Kırdı: Üç Günde 46,8 Milyon İzleyici",
+          "source": "FRPNET",
+          "link": "https://frpnet.net/haberler/dizi-haberleri/harry-potter-dizisi-hbo-izlenme-rekoru",
+          "also_in": []
+        },
+        {
+          "title": "Yeni Harry Potter Dizisi Üç Günde 46,8 Milyon İzleyiciyle HBO Rekoru Kırdı",
+          "source": "Fantastik Canavarlar",
+          "link": "https://fantastikcanavarlar.com/haberler/harry-potter-dizi-rekor-acilis/",
+          "also_in": []
+        },
+        {
+          "title": "Harry Potter dizisi HBO tarihine geçti! İlk üç günde 46,8 milyon izlenmeye ulaştı",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/medya/harry-potter-dizisi-hbo-tarihine-gecti-ilk-uc-gunde-468-milyon-izlenmeye-ulasti-881876",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Sermaye Piyasası Kurulu'ndan (SPK) Yeni Düzenlemeler",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "SPK, yatırım fonlarının tasfiyesi ve ortaklık yapısındaki eşiklerin değiştirilmesine yönelik bir dizi önemli kararı yürürlüğe koydu.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "SPK'den altı yatırım fonu için tasfiye kararı",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/ekonomi/spk-den-alti-yatirim-fonu-icin-tasfiye-karari-2569157",
+          "also_in": [
+            "Döviz"
+          ]
+        },
+        {
+          "title": "SPK: 131 fondan 97'sinin tasfiyesi tamamlandı",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/ekonomi/son-dakika-spk-131-fondan-97-sinin-tasfiyesi-tamamlandi-3938810",
+          "also_in": [
+            "Sputnik"
+          ]
+        },
+        {
+          "title": "SPK'dan yatırım fonları ve şirketlerin ortaklık yapısına ilişkin yeni düzenleme",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/spk-dan-yatirim-fonlari-ve-sirketlerin-ortaklik-yapisina-iliskin-yeni-duzenleme-p394764",
+          "also_in": [
+            "Sözcü Ekonomi"
+          ]
+        },
+        {
+          "title": "SPK'dan kapsamlı adım: 97 fon tasfiye edildi",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/spk-97-fonun-tasfiyesi-tamamlandi/haber-1726337",
+          "also_in": []
+        },
+        {
+          "title": "SPK'dan yatırım fonlarıyla ilgili açıklama! 131 fondan 97'sinin tasfiyesi tamamlandı!",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/ekonomi/spkdan-yatirim-fonlariyla-ilgili-aciklama-131-fondan-97sinin-tasfiyesi-tamamlandi-881900",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Spor Dünyasında Transfer ve Başarı Gündemi",
+      "meta_category": "Spor",
+      "summary": "Fenerbahçe'nin basketboldaki galibiyet serisi ve Türk futbol kulüplerinin transfer çalışmaları gündemin merkezinde.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Fenerbahçe'den transfer açıklaması!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/fenerbahce/2026/12/29/fenerbahceden-transfer-aciklamasi",
+          "also_in": [
+            "NTV Spor Anasayfa",
+            "NTV Spor Futbol",
+            "Habertürk"
+          ]
+        },
+        {
+          "title": "Fenerbahçe başkanlığına aday olacak mı? Acun Ilıcalı resmen duyurdu",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-fenerbahce-baskanligina-aday-olacak-mi-acun-ilicali-resmen-duyurdu-435578",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Fenerbahçe Tarfin'den Panathinaikos karşısında rövanş! Galibiyet serisi 7 maça çıktı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/basketbol/2026/12/29/fenerbahce-tarfinden-panathinaikos-karsisinda-rovans-galibiyet-serisi-7-maca-cikti",
+          "also_in": []
+        },
+        {
+          "title": "F.Bahçe, Panathinaikos'u devirip 7'de 7 yaptı!",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/spor/fenerbahce-panathinaikosu-devirip-7de-7-yapti-1839258",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        },
+        {
+          "title": "Fenerbahçe Tarfin, Yunanistan temsilcisi Panathinaikos'u 76-72 yendi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-yunanistan-temsilcisi-panathinaikosu-76-72-yendi/4175083",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yılbaşı Öncesi Ulaşım ve Kamu Düzenlemeleri",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "1 Ocak'ta bazı raylı sistem hatlarının ücretsiz olması ve yılbaşı öncesi alınan güvenlik önlemleri kamuoyuna duyuruldu.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "1 Ocak'ta 'ücretsiz taşıma' kararı Resmi Gazete'de",
+          "source": "CNN Türk",
+          "link": "https://www.cnnturk.com/yerel-haberler/ankara/1-ocakta-ucretsiz-tasima-karari-resmi-gazetede-3516630",
+          "also_in": [
+            "Hürriyet",
+            "Haberler"
+          ]
+        },
+        {
+          "title": "Resmi Gazete'de yayımlandı! Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
+          "source": "CNN Türk",
+          "link": "https://www.cnnturk.com/turkiye/resmi-gazetede-yayimlandi-bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-3516367",
+          "also_in": [
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "Başkan Erdoğan imzaladı! Toplu ulaşım 1 Ocak'ta ücretsiz olacak: Resmi Gazete'de yayımlandı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/30/baskan-erdogan-imzaladi-toplu-ulasim-1-ocakta-ucretsiz-olacak-resmi-gazetede-yayimlandi",
+          "also_in": []
+        },
+        {
+          "title": "İstanbul'da 8 ilçeye ağır vasıta girişi yasaklandı! Yılbaşında 52 bin güvenlik personeli görev yapacak",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/29/istanbulda-8-ilceye-agir-vasita-girisi-yasaklandi-yilbasinda-52-bin-guvenlik-personeli-gorev-yapacak",
+          "also_in": []
+        },
+        {
+          "title": "Yeni yılın ilk gününde ulaşım ücretsiz! İşte o hatlar",
+          "source": "Akşam",
+          "link": "https://www.aksam.com.tr/guncel/yeni-yilin-ilk-gununde-ulasim-ucretsiz-iste-o-hatlar/haber-1726340",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "The Great Day of His Wrath",
+    "artist": "John Martin",
+    "year": "1851",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "Tate Britain, London",
+    "description": "Hürmüz Boğazı'ndaki gerilim ve küresel krizlerin yarattığı felaket beklentisini betimleyen dramatik bir kompozisyon. Güç dengelerinin değiştiği, doğanın ve teknolojinin çarpıştığı bir dünyanın kaotik görüntüsü.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Great_Day_of_His_Wrath",
+    "wikipedia_extract": "The End of the World, commonly known as The Great Day of His Wrath, is an 1851–1853 oil painting on canvas by the English painter John Martin.\nLeopold Martin, John Martin's son, said that his father found the inspiration for this painting on a night journey through the Black Country. This has led some scholars to hold that the rapid industrialisation of England in the early nineteenth century influenced Martin.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/John_Martin"
+  },
+  "music": {
+    "title": "A Forest",
+    "artists": "The Cure",
+    "album": "Seventeen Seconds",
+    "duration": "5:54",
+    "spotify_url": "https://open.spotify.com/track/4iVTSRiJAA18d3QglhyJ6Q",
+    "spotify_id": "4iVTSRiJAA18d3QglhyJ6Q",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b2734f6d78b7fb2ba87ed33fcd7e",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/4iVTSRiJAA18d3QglhyJ6Q\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "2026 yılının son demlerinde siber dünyanın görünmez tehditleri ile yerli savunmanın çelikten iradesi arasında sıkışmış, temkinli bir medcezir yaşıyoruz. John Martin’in The Great Day of His Wrath eserindeki o kıyametvari yıkım tasviri, bugün küresel jeopolitik gerilimlerin gölgesinde yerkürenin üzerinde asılı duran tekinsiz belirsizliği adeta resmediyor. The Cure’un A Forest parçası, bu tablodaki dumanlı ve karanlık atmosferle bütünleşerek siber saldırıların soğuk, dijital yalnızlığına ve yarının bilinmezliğine dair derin bir yankı uyandırıyor. Yeni yılın umut dolu eşiğinde, teknolojik dönüşümün getirdiği bu siberik kaygı, insanlığın hem bir savunma hattı kurma çabasını hem de kendi elleriyle yarattığı kaostan duyduğu haklı endişeyi dışa vuruyor. Sanat ve ses, bu geçiş döneminin kırılganlığını bir ayna gibi yansıtarak bizi sessizce teyakkuza davet ediyor."
+}
