@@ -1,0 +1,521 @@
+{
+  "date": "2026-12-31",
+  "date_human": "31 December 2026",
+  "generated_at": "2026-12-31T01:30:53.384354+00:00",
+  "stats": {
+    "feeds_collected": 284,
+    "news_total": 4904,
+    "news_analyzed": 640,
+    "clusters": 10
+  },
+  "mood": {
+    "description": "Yılın son gününde, jeopolitik gerilimlerin gölgesinde hem stratejik bir rahatlama hem de yeni bir yıla girmenin getirdiği belirsizlik ve hazırlık telaşı hakim. Türkiye, savunma sanayindeki kritik hamlelerle (S-400) yeni bir döneme adım atarken, toplumsal düzeyde taziye ve dayanışma mesajları öne çıkıyor.",
+    "dominant_emotion": "Beklenti",
+    "key_themes": [
+      "Savunma sanayinde stratejik değişim ve S-400'lerin ayrılışı",
+      "Yılbaşı hazırlıkları ve toplumsal dayanışma",
+      "Ekonomik regülasyonlar ve 2027 beklentileri",
+      "Yapay zeka ve teknoloji dünyasındaki etik tartışmalar"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2026-12-31",
+        "code": 3,
+        "temp_max": 13.8,
+        "temp_min": 2.1
+      },
+      {
+        "date": "2027-01-01",
+        "code": 3,
+        "temp_max": 16.2,
+        "temp_min": 1.6
+      },
+      {
+        "date": "2027-01-02",
+        "code": 80,
+        "temp_max": 15.0,
+        "temp_min": 12.5
+      },
+      {
+        "date": "2027-01-03",
+        "code": 3,
+        "temp_max": 17.2,
+        "temp_min": 12.4
+      },
+      {
+        "date": "2027-01-04",
+        "code": 61,
+        "temp_max": 15.9,
+        "temp_min": 11.5
+      },
+      {
+        "date": "2027-01-05",
+        "code": 3,
+        "temp_max": 13.0,
+        "temp_min": 8.4
+      },
+      {
+        "date": "2027-01-06",
+        "code": 61,
+        "temp_max": 12.8,
+        "temp_min": 7.7
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "S-400 Hava Savunma Sistemlerinin Türkiye'den Ayrılışı",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Türkiye'nin S-400 hava savunma sistemlerini ülke dışına çıkarması, hem iç siyasette hem de uluslararası arenada büyük yankı uyandırdı; süreç ABD ve Rusya ile ilişkiler bağlamında analiz ediliyor.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "MSB duyurdu: Türkiye'deki S-400 sistemleri ülkeden ayrıldı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/msb-duyurdu-turkiye-deki-s-400-sistemleri-ulkeden-ayrildi--214837",
+          "also_in": []
+        },
+        {
+          "title": "MSB: S-400'ler ülkemizden ayrıldı",
+          "source": "KRT TV",
+          "link": "https://www.krttv.com.tr/gundem/msb-s-400ler-ulkemizden-ayrildi-249530",
+          "also_in": [
+            "Bloomberg HT",
+            "Foreks"
+          ]
+        },
+        {
+          "title": "MSB: S-400 hava savunma sistemleri ülkemizden ayrıldı",
+          "source": "Gazete Zebra",
+          "link": "https://www.gazetezebra.com.tr/msb-s-400-hava-savunma-sistemleri-ulkemizden-ayrildi",
+          "also_in": [
+            "Ekonomi Gazetesi"
+          ]
+        },
+        {
+          "title": "MSB duyurdu: S-400'ler Türkiye'den ayrıldı! Ankara'daki kritik gelişmenin perde arkası A Haber'de",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/30/s-400ler-turkiyeden-ayrildi-bakan-yasar-gulerden-abdye-mektup",
+          "also_in": []
+        },
+        {
+          "title": "MSB Açıkladı: S-400’ler Artık Türkiye’de Değil",
+          "source": "SavunmaSanayiST",
+          "link": "https://www.savunmasanayist.com/msb-acikladi-s-400ler-artik-turkiyede-degil/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Satrançta Tarihi Ediz Gürel Başarısı",
+      "meta_category": "Spor",
+      "summary": "Milli sporcu Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda dünya ikincisi olarak büyük bir başarıya imza attı.",
+      "importance": 9,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Satrançta tarihi başarı! Ediz Gürel finalde",
+          "source": "Sözcü Spor",
+          "link": "https://www.sozcu.com.tr/satrancta-tarihi-basari-ediz-gurel-finalde-p395003",
+          "also_in": [
+            "Hürriyet"
+          ]
+        },
+        {
+          "title": "Ediz Gürel, Dünya Yıldırım Satranç Şampiyonası'nda ikinci oldu!",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/diger-sporlar/2026/12/30/ediz-gurel-dunya-yildirim-satranc-sampiyonasinda-ikinci-oldu",
+          "also_in": []
+        },
+        {
+          "title": "Satrançta tarihi başarı: Ediz Gürel dünya ikincisi",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/spor/satrancta-tarihi-basari-ediz-gurel-dunya-ikincisi-haberi-940778",
+          "also_in": [
+            "Haber 7",
+            "Sputnik"
+          ]
+        },
+        {
+          "title": "Milli büyükusta Ediz Gürel dünya ikincisi!",
+          "source": "İstiklal",
+          "link": "https://www.istiklal.com.tr/spor/milli-buyukusta-ediz-gurel-dunya-ikincisi-1114490h",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Yılbaşı ve Filistin'e Destek Yürüyüşü Hazırlıkları",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Türkiye genelinde yılbaşı tedbirleri artırılırken, 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşü için ünlü isimlerden ve sivil toplumdan yoğun çağrılar yapılıyor.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Kabine üyelerinden 1 Ocak'ta düzenlenecek Filistin'e destek yürüyüşüne ilişkin paylaşım",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/kabine-uyelerinden-1-ocakta-duzenlenecek-filistine-destek-yuruyusune-iliskin-paylasim-/4176296",
+          "also_in": [
+            "Haberler",
+            "Hürriyet"
+          ]
+        },
+        {
+          "title": "Ünlü isimlerden 1 Ocak çağrısı: “Herkes sussa biz susmayız!”",
+          "source": "Haber 7",
+          "link": "https://www.haber7.com/guncel/haber/3689301-unlu-isimlerden-1-ocak-cagrisi-herkes-sussa-biz-susmayiz",
+          "also_in": [
+            "Hürriyet",
+            "NTV"
+          ]
+        },
+        {
+          "title": "Filistin yürüyüşü öncesi Eminönü'nde 18 metrelik Hanzala balonu kuruldu",
+          "source": "Haber 7",
+          "link": "https://www.haber7.com/guncel/haber/3689270-filistin-yuruyusu-oncesi-eminonunde-18-metrelik-hanzala-balonu-kuruldu",
+          "also_in": [
+            "Haber",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Sanatçılardan Galata Köprüsü daveti: 1 Ocak'ta Filistin için buluşalım",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/sanatcilardan-galata-koprusu-daveti-1-ocakta-filistin-icin-bulusalim-h1595688",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "Herkes sussa biz susmayız: Filistin için Galata’dayız",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/herkes-sussa-biz-susmayiz-filistin-icin-galata-dayiz-p395026",
+          "also_in": [
+            "Sözcü"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ekonomik Düzenlemeler ve 2027 Beklentileri",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "BDDK ve Hazine, 2027'ye yönelik kredi limitleri, vergi düzenlemeleri ve piyasa yapıcı bankalarla ilgili önemli adımlar atarak yeni yıl öncesi finansal çerçeveyi belirledi.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/ekonomi/bddk-bankalarin-degerleme-ve-kredi-islemlerindeki-parasal-sinirlari-yukseltti-3939068",
+          "also_in": [
+            "TRT Haber",
+            "Bloomberg HT"
+          ]
+        },
+        {
+          "title": "BDDK duyurdu: Gayrimenkul ve kredi limitleri yükseltildi",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/bddk-duyurdu-gayrimenkul-ve-kredi-limitleri-yukseltildi-h1595694",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "Devlet tahvili ve Hazine bonolarında stopaj düzenlemesi 2027 sonuna uzatıldı",
+          "source": "Haber",
+          "link": "https://www.haber.com/ekonomi/devlet-tahvili-ve-hazine-bonolarinda-stopaj-duzenlemesi-2027-sonuna-uzatildi-38598",
+          "also_in": [
+            "CNBC-e"
+          ]
+        },
+        {
+          "title": "Bankacılıkta limitler sil baştan! Gayrimenkul ve kredi limitleri yükseltildi",
+          "source": "Sözcü",
+          "link": "https://www.sozcu.com.tr/bankacilikta-limitler-sil-bastan-p395019",
+          "also_in": [
+            "Sözcü Ekonomi"
+          ]
+        },
+        {
+          "title": "BDDK duyurdu! Kredi ve değerleme eşikleri yükseldi",
+          "source": "Türkiye Gazetesi",
+          "link": "https://www.turkiyegazetesi.com.tr/ekonomi/bddkdan-bankacilikta-kritik-duzenlemeler-kredi-ve-degerleme-esikleri-yukseldi-1839483",
+          "also_in": [
+            "Türkiye Gazetesi"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Yapay Zeka ve Teknoloji Devlerinde Kaos",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "OpenAI, Anthropic ve Meta gibi teknoloji devlerinde yaşanan veri sızıntısı iddiaları, etik tartışmalar ve yapay zeka modellerinin güvenliği üzerine yoğun bir gündem oluştu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Oracle, OpenAI'ın yapay zeka çipleri için 16 milyar dolar borçlanıyor",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/oracle-openai-in-yapay-zeka-ciplerini-satin-alacak--214858",
+          "also_in": [
+            "Haber"
+          ]
+        },
+        {
+          "title": "Musk, Altman ve Zuckerberg, ABD Kongre’sinde yapay zeka için ifade verecek",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/musk-altman-ve-zuckerberg-abd-kongre-sinde-ifade-verecek--214856",
+          "also_in": []
+        },
+        {
+          "title": "Reuters: Google’la aynı dönemde Anthropic de hedef alındı, Claude verilerine ulaşılamadı",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/reuters-googlela-ayni-donemde-anthropic-de-hedef-alindi-claude-verilerine-ulasilamadi/",
+          "also_in": []
+        },
+        {
+          "title": "NYT: SpaceX, Grok’u gizlice Claude’la eğitti, Anthropic fark edince erişim kesildi",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/nyt-spacex-groku-gizlice-claudela-egitti-anthropic-fark-edince-erisim-kesildi/",
+          "also_in": []
+        },
+        {
+          "title": "SpaceX mühendislerinin Grok'u eğitmek için Anthropic modellerini gizlice kullandığı iddia edildi",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-muhendislerinin-groku-egitmek-icin-anthropic-modellerini-gizlice-kullandigi-iddia-edildi/4176157",
+          "also_in": [
+            "TRT Haber"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ahmet Türk'e Taziye Telefonları",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Ahmet Türk'ün kızı Mizgin Türk'ün vefatı üzerine Cumhurbaşkanı Erdoğan, MHP lideri Bahçeli ve birçok siyasi isim taziye dileklerini iletti.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Cumhurbaşkanı Erdoğan'dan kızı vefat eden Ahmet Türk'e başsağlığı dileği",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogandan-kizi-vefat-eden-ahmet-turke-bassagligi-dilegi/4176139",
+          "also_in": [
+            "Haber Global",
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Cumhurbaşkanı Erdoğan ve Bahçeli'den Ahmet Türk'e taziye telefonu",
+          "source": "Haber 7",
+          "link": "https://www.haber7.com/guncel/haber/3689295-cumhurbaskani-erdogan-ve-bahceliden-ahmet-turke-taziye-telefonu",
+          "also_in": [
+            "Sözcü Gündem",
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Ahmet Türk'ün acı günü: Kızı Mizgin Türk hayatını kaybetti",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/gundem/ahmet-turkun-aci-gunu-kizi-mizgin-turk-hayatini-kaybetti-112487",
+          "also_in": [
+            "Hürriyet",
+            "Yurt Gazetesi"
+          ]
+        },
+        {
+          "title": "Erdoğan ve Bahçeli'den Ahmet Türk'e taziye telefonu",
+          "source": "Artı Gerçek",
+          "link": "https://artigercek.com/politika/erdogan-ve-bahceliden-ahmet-turke-taziye-telefonu-354454h",
+          "also_in": [
+            "Sputnik"
+          ]
+        },
+        {
+          "title": "Ahmet Türk'ün acı günü: Kızı Mizgin Türk hayatını kaybetti! Başkan Erdoğan'dan taziye telefonu",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/30/ahmet-turkun-aci-gunu-kizi-mizgin-turk-hayatini-kaybetti-baskan-erdogandan-taziye-telefonu",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Hava Durumu ve Eğitime Kar Engeli",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Yurt genelinde etkili olan yoğun kar yağışı nedeniyle birçok ilde eğitime ara verildi ve ulaşımda aksamalar yaşandı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Meteoroloji sekiz ili uyardı: Kar ve sağanak yağış geliyor",
+          "source": "10Haber",
+          "link": "https://10haber.net/cevre/meteoroloji-sekiz-ili-uyardi-kar-ve-saganak-yagis-geliyor-769562/",
+          "also_in": [
+            "Diken"
+          ]
+        },
+        {
+          "title": "7 ilde eğitime kar engeli",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/2-ilde-egitime-kar-engeli-h1595697",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Van okullar tatil mi, 31 Aralık Perşembe bugün Van'da okullar yok mu (Son dakika Van Valiliği kar tatili duyuruları)?",
+          "source": "Haberler",
+          "link": "https://www.haberler.com/haber/van-okullar-tatil-mi-31-aralik-persembe-bugun-20577289-haberi/",
+          "also_in": [
+            "Haberler"
+          ]
+        },
+        {
+          "title": "Eğitime kar engeli! Tatil kararları peş peşe geldi",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/egitime-kar-engeli-tatil-kararlari-pes-pese-geldi-p395050",
+          "also_in": [
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Kars’ta ulaşım felç oldu: 52 köy yolu kapandı",
+          "source": "Sözcü Gündem",
+          "link": "https://www.sozcu.com.tr/kars-ta-ulasim-felc-oldu-52-koy-yolu-kapandi-p395012",
+          "also_in": [
+            "Sözcü"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Aselsan ve Savunma Sanayinde Sözleşmeler",
+      "meta_category": "Savunma ve Sanayi",
+      "summary": "ASELSAN ve SSB arasında imzalanan yüz milyonlarca dolarlık güdüm kiti ve mühimmat sözleşmeleri, yerli savunma üretimini güçlendiriyor.",
+      "importance": 7,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "ASELSAN ile SSB arasında 274,3 milyon dolarlık sözleşme! Güdümlü mühimmat tedarik edilecek",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/30/aselsan-ile-ssb-arasinda-274-3-milyon-dolarlik-muhimmat-anlasmasi",
+          "also_in": []
+        },
+        {
+          "title": "ASELSAN’a 270 milyon dolarlık güdüm kiti siparişi",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/aselsana-270-milyon-dolarlik-gudum-kiti-siparisi",
+          "also_in": []
+        },
+        {
+          "title": "HAVELSAN’ın yazılımı NATO’da göreve başladı",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/havelsanin-yazilimi-natoda-goreve-basladi-274860",
+          "also_in": []
+        },
+        {
+          "title": "Savunmada 274,3 milyon dolarlık imza: ASELSAN hangi mühimmatları üretecek?",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/savunmada-2743-milyon-dolarlik-imza-aselsan-hangi-muhimmatlari-uretecek-274796",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "GTA 6 Dünyasında Gelişmeler",
+      "meta_category": "Magazin ve Eğlence",
+      "summary": "Yılın en çok konuşulan oyunu GTA 6 üzerine rehberler, hile kodları ve oyunun yarattığı kültürel etkiler oyun dünyasında gündemin merkezinde.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "GTA 6 Garaj Ve Araç Kaydetme Rehberi: Otomobilinizi Saklayın",
+          "source": "Merlin'in Kazanı",
+          "link": "https://www.merlininkazani.com/gta-6-garaj-ve-arac-kaydetme-rehberi-rehber-265520",
+          "also_in": []
+        },
+        {
+          "title": "GTA 6'da 100 Bin Dolar Kazandıran Banka Hatası Keşfedildi",
+          "source": "Merlin'in Kazanı",
+          "link": "https://www.merlininkazani.com/gta-6-da-100-bin-dolar-kazandiran-banka-hatasi-kesfedildi-haber-265512",
+          "also_in": []
+        },
+        {
+          "title": "GTA 6 Hileleri Nasıl Açılır? PS5 Ve Xbox İçin 61 Kodun Tamamı",
+          "source": "Merlin'in Kazanı",
+          "link": "https://www.merlininkazani.com/gta-6-hileleri-ps5-ve-xbox-icin-61-hile-kodu-hile-265509",
+          "also_in": []
+        },
+        {
+          "title": "GTA 6 Para Kazanma Rehberi: Hilesiz Gelir Ve Birikim Yolları",
+          "source": "Merlin'in Kazanı",
+          "link": "https://www.merlininkazani.com/gta-6-para-kazanma-rehberi-rehber-265506",
+          "also_in": []
+        },
+        {
+          "title": "GTA 6 Haritası: Leonida’nın Altı Bölgesi Ve Keşif Rehberi",
+          "source": "Merlin'in Kazanı",
+          "link": "https://www.merlininkazani.com/gta-6-haritasi-rehber-265498",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yılın Kelimesi: Gerçeklik",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Yapılan oylamalar sonucunda 2026 yılının kelimesi 'gerçeklik' olarak seçildi, bu durum toplumun dijitalleşen dünyadaki arayışını yansıtıyor.",
+      "importance": 5,
+      "story_count": 2,
+      "stories": [
+        {
+          "title": "2026 yılının kelimesi \"gerçeklik\" oldu",
+          "source": "Diyanet Haber",
+          "link": "https://www.diyanethaber.com.tr/2026-yilinin-kelimesi-gerceklik-oldu",
+          "also_in": [
+            "Haberet"
+          ]
+        },
+        {
+          "title": "317 bin kişi yılın kelimesini seçti: Gerçeklik",
+          "source": "10Haber",
+          "link": "https://10haber.net/kultur-sanat/317-bini-askin-oy-kullanildi-tdk-2026-yilinin-kelimesini-acikladi-769465/",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "Winter Landscape with Skaters",
+    "artist": "Hendrick Avercamp",
+    "year": "1608",
+    "form": "resim",
+    "medium": "Oil on wood",
+    "location": "Rijksmuseum, Amsterdam",
+    "description": "Yurt genelindeki yoğun kar yağışı ve kışın getirdiği durağanlık ile yılbaşı hazırlıklarının yarattığı o toplumsal telaşı birleştiren nostaljik ve detaylı bir manzara.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Winter_Landscape_with_Skaters",
+    "wikipedia_extract": "Winter Landscape with Skaters is a c.1608 oil-on-oak painting by the Dutch artist Hendrick Avercamp in the collection of the Rijksmuseum in Amsterdam.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Hendrick_Avercamp_-_Winterlandschap_met_ijsvermaak.jpg/3840px-Hendrick_Avercamp_-_Winterlandschap_met_ijsvermaak.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Hendrick_Avercamp"
+  },
+  "music": {
+    "title": "\"Heroes\" - 2017 Remaster",
+    "artists": "David Bowie",
+    "album": "\"Heroes\" (2017 Remaster)",
+    "duration": "6:11",
+    "spotify_url": "https://open.spotify.com/track/7Jh1bpe76CNTCgdgAdBw4Z",
+    "spotify_id": "7Jh1bpe76CNTCgdgAdBw4Z",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273204f41d52743c6a9efd62985",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/7Jh1bpe76CNTCgdgAdBw4Z\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "Yılın son gününde üzerimize çöken bu belirsiz atmosfer, Hendrick Avercampın donmuş nehir üzerindeki figürleri resmettiği o ince buz tabakasını andıran tekinsiz bir kırılganlığı çağrıştırıyor. Savunma sanayindeki stratejik hamlelerin soğukluğu ile toplumsal yasın sessizliği arasında, David Bowienin epik tınıları birer umut duvarı gibi yükselerek bu gerilimli geçişi kutsuyor. Buz üzerinde kayan insanların o gündelik telaşı, yerini S-400lerin gürültüsüyle değişen jeopolitik dengelere ve yapay zekanın etik labirentlerinde kaybolan bir geleceğe bırakıyor. Bugün, geçmişin dondurulmuş bir anı ile yarının bilinmezliği arasında, dayanışmanın sıcaklığına tutunarak 2027ye doğru yavaş ama kararlı adımlarla ilerliyoruz. Her nota ve her fırça darbesi, kederin içinde saklı olan o dirençli kahramanlığa, yani belirsizliğe rağmen var olma arzusuna işaret ediyor."
+}
