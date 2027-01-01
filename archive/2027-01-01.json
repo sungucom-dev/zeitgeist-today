@@ -1,0 +1,461 @@
+{
+  "date": "2027-01-01",
+  "date_human": "01 January 2027",
+  "generated_at": "2027-01-01T01:31:06.874892+00:00",
+  "stats": {
+    "feeds_collected": 284,
+    "news_total": 4609,
+    "news_analyzed": 634,
+    "clusters": 8
+  },
+  "mood": {
+    "description": "Türkiye, 2027 yılına hem yeni hedeflerin heyecanıyla hem de ekonomik düzenlemelerin getirdiği ciddiyetle adım attı. Toplumsal yaşamda yeni yılın getirdiği umut, yerel ve ulusal düzeyde paylaşılan taziye ve dayanışma mesajlarıyla harmanlandı.",
+    "dominant_emotion": "Umut",
+    "key_themes": [
+      "2027 Yeni Yıl Kararları ve Düzenlemeleri",
+      "Ekonomik Reformlar ve Vergi Güncellemeleri",
+      "Savunma Sanayiinde Yerli Teknoloji Hamleleri",
+      "Spora ve Transferlere Dair Yeni Sezon Beklentileri"
+    ]
+  },
+  "weather": {
+    "location": "İzmir",
+    "latitude": 38.4192,
+    "longitude": 27.1287,
+    "days": [
+      {
+        "date": "2027-01-01",
+        "code": 3,
+        "temp_max": 16.5,
+        "temp_min": 2.4
+      },
+      {
+        "date": "2027-01-02",
+        "code": 3,
+        "temp_max": 16.9,
+        "temp_min": 13.0
+      },
+      {
+        "date": "2027-01-03",
+        "code": 3,
+        "temp_max": 17.5,
+        "temp_min": 12.5
+      },
+      {
+        "date": "2027-01-04",
+        "code": 63,
+        "temp_max": 14.4,
+        "temp_min": 11.6
+      },
+      {
+        "date": "2027-01-05",
+        "code": 61,
+        "temp_max": 12.0,
+        "temp_min": 9.4
+      },
+      {
+        "date": "2027-01-06",
+        "code": 61,
+        "temp_max": 13.2,
+        "temp_min": 10.3
+      },
+      {
+        "date": "2027-01-07",
+        "code": 3,
+        "temp_max": 11.4,
+        "temp_min": 6.8
+      }
+    ]
+  },
+  "clusters": [
+    {
+      "title": "Ekonomik Düzenlemeler ve Yeni Yıl Tarifeleri",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Resmi Gazete'de yayımlanan kararlarla MTV, harçlar, pasaport bedelleri ve vergi dilimleri 2027 yılı için güncellendi.",
+      "importance": 10,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Resmi Gazete'de yayımlandı: 2027'de IMEI, MTV ve yurt dışı çıkış harcı ne kadar oldu?",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/2027-de-imei-mtv-ve-yurt-disi-cikis-harci-ne-kadar-oldu--214911",
+          "also_in": []
+        },
+        {
+          "title": "YSS Köprüsü geçiş ücretlerine zam geldi: 2027'de hangi araç ne kadar ödeyecek?",
+          "source": "Ekonomim",
+          "link": "https://www.ekonomim.com/ekonomi/yss-koprusu-gecis-ucretlerine-zam-geldi-2027de-hangi-arac-ne-kadar-odeyecek-s1-haberi-941013",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Vergi ve harç artışları Resmi Gazete'de",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/vergi-ve-harc-artislari-resmi-gazetede-h1596029",
+          "also_in": [
+            "Haberet"
+          ]
+        },
+        {
+          "title": "2027 MTV rakamları belli oldu",
+          "source": "Haber Global",
+          "link": "https://haberglobal.com/gundem/2027-mtv-rakamlari-belli-oldu-560724",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "Yurt dışına çıkış harcı 1590 TL, pasaport defter bedeli 1727 lira oldu",
+          "source": "Haber Global",
+          "link": "https://haberglobal.com/gundem/yurt-disina-cikis-harci-1590-tl-pasaport-defter-bedeli-1727-lira-oldu-560722",
+          "also_in": [
+            "NTV"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "2027 Yeni Yıl Karşılaması ve İlkleri",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Türkiye genelinde yeni yıl coşkuyla karşılandı; ilk bebekler dünyaya geldi ve resmi kurumlar 2027 mesajlarını paylaştı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Türkiye, 2027'ye ‘Merhaba’ dedi!",
+          "source": "Elips Haber",
+          "link": "https://www.elipshaber.com/turkiye-2027ye-merhaba-dedi",
+          "also_in": [
+            "İşçi Haber",
+            "Sözcü",
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "Kozan’da 2027 yılının ilk bebeği \"Barlas\" oldu",
+          "source": "dikGAZETE",
+          "link": "https://www.dikgazete.com/haber/kozan-da-2027-yilinin-ilk-bebegi-barlas-oldu-1059896.html",
+          "also_in": [
+            "dikGAZETE",
+            "İşin Detayı Sağlık"
+          ]
+        },
+        {
+          "title": "2027'nin ilk bebekleri dünyaya geldi!",
+          "source": "CNN Türk",
+          "link": "https://www.cnnturk.com/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-3518597",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Türkiye 2027 yılına 'merhaba' dedi",
+          "source": "Habertürk",
+          "link": "https://www.haberturk.com/gundem/turkiye-2027-yilina-merhaba-dedi-3939304",
+          "also_in": [
+            "BHA"
+          ]
+        },
+        {
+          "title": "Şanlıurfa'da yılın ilk bebeği 'İbrahim' oldu",
+          "source": "İşin Detayı Sağlık",
+          "link": "https://www.isindetayi.com/sanliurfada-yilin-ilk-bebegi-ibrahim-oldu",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Savunma Sanayiinde Yerli Teknoloji Başarıları",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "KAAN P1 uçağının ikinci uçuşu ve Çelik Kubbe sisteminin teslimatları, Türkiye'nin savunma sanayiindeki yerli üretim gücünü vurguladı.",
+      "importance": 9,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "KAAN P1 ikinci uçuşunu gerçekleştirdi",
+          "source": "Hürriyet",
+          "link": "https://www.hurriyet.com.tr/gundem/kaan-p1-ikinci-ucusunu-gerceklestirdi-43433473",
+          "also_in": [
+            "Haber Global",
+            "NTV"
+          ]
+        },
+        {
+          "title": "1 Haftada 2 Sorti: KAAN P1 yıl bitmeden ikinci uçuşunu yaptı!",
+          "source": "Haber 7",
+          "link": "https://www.haber7.com/teknoloji/haber/3689488-1-haftada-2-sorti-kaan-p1-yil-bitmeden-ikinci-ucusunu-yapti",
+          "also_in": [
+            "SavunmaSanayiST"
+          ]
+        },
+        {
+          "title": "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
+          "source": "Haberet",
+          "link": "https://www.haberet.com/savunma/celik-kubbe-siper-1in-yeni-bataryasiyla-guclendi-112535",
+          "also_in": [
+            "NTV"
+          ]
+        },
+        {
+          "title": "KAAN P1'den bir haftada ikinci uçuş! 15 bin feet irtifaya çıktı, 34 dakika havada kaldı!",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/31/kaan-p1-bir-haftada-ikinci-test-ucusunu-gerceklestirdi",
+          "also_in": []
+        },
+        {
+          "title": "Çelik Kubbe'ye yılın son teslimatı: Hangi sistemler TSK'ya verildi?",
+          "source": "Sanayi Gazetesi",
+          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/celik-kubbeye-yilin-son-teslimati-hangi-sistemler-tskya-verildi-274957",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Süper Lig Transfer ve Limit Gündemi",
+      "meta_category": "Spor",
+      "summary": "TFF'nin harcama limitlerini açıklaması ve kulüplerin yeni sezon transfer hamleleri spor medyasının ana gündemini oluşturdu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/31/tff-super-ligde-guncellenen-takim-harcama-limitlerini-acikladi",
+          "also_in": [
+            "Aykırı",
+            "En Son Haber",
+            "Hürriyet",
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "SON DAKİKA | TFF, Süper Lig kulüplerinin harcama limitlerini açıkladı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-son-dakika-tff-super-lig-kuluplerinin-harcama-limitlerini-acikladi-435700",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Beşiktaş'ta sürpriz kanat hamlesi: Italiano'yla gol olup yağmıştı, yeniden buluşabilirler",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-besiktasta-surpriz-kanat-hamlesi-italianoyla-gol-olup-yagmisti-yeniden-bulusabilirler-435711",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Beşiktaş Amir Rrahmani ile anlaşma sağladı! İşte sözleşme detayları",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/besiktas/2026/12/31/besiktas-amir-rrahmani-ile-anlasma-sagladi-iste-sozlesme-detaylari",
+          "also_in": []
+        },
+        {
+          "title": "Amir Rrahmani Kartal oluyor! İşte sözleşme süresi",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/besiktas/2026/12/31/amir-rrahmani-kartal-oluyor-iste-sozlesme-suresi",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Siyasi Taziye ve Mesajlaşmalar",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "Siyasi liderler yeni yıl mesajlarında toplumsal birlik ve ekonomik hedeflere vurgu yaparken, taziye ziyaretleri dikkat çekti.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Özgür Özel'den Ahmet Türk'e taziye telefonu",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6016364/ozgur-ozel-den-ahmet-turk-e-taziye-telefonu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "also_in": [
+            "Dokuz8 Haber"
+          ]
+        },
+        {
+          "title": "DEM Parti Eş Genel Başkanlarından Ahmet Türk’e Taziye Ziyareti",
+          "source": "Gerçek Gündem",
+          "link": "https://www.gercekgundem.com/guncel/dem-parti-es-genel-baskanlarindan-ahmet-turke-taziye-ziyareti-585966",
+          "also_in": [
+            "Sözcü Gündem"
+          ]
+        },
+        {
+          "title": "MHP lideri Bahçeli'den yeni yıl mesajı",
+          "source": "Dokuz8 Haber",
+          "link": "https://dokuz8haber.net/mhp-lideri-bahceli-den-yeni-yil-mesaji",
+          "also_in": [
+            "Tele1"
+          ]
+        },
+        {
+          "title": "Bahçeli’den yeni yılda süreç mesajı: Şahsi ve siyasi hesapların kurbanı olmasına göz yummayacağız",
+          "source": "10Haber",
+          "link": "https://10haber.net/siyaset/bahceliden-yeni-yilda-surec-mesaji-sahsi-ve-siyasi-hesaplarin-kurbani-olmasina-goz-yummayacagiz-769892/",
+          "also_in": []
+        },
+        {
+          "title": "Siyasetin İnsani Boyutu ve Taziye Mesajları",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/yazarlar/selin-yalcin/siyasetin-i-nsani-boyutu-ve-taziye-mesajlari-324349",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Uluslararası Siber Saldırılar ve Teknoloji Riskleri",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "Dünya genelinde bankacılık ve kamu kurumlarına yönelik artan siber saldırılar, dijital güvenlik önlemlerinin önemini artırdı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi--214905",
+          "also_in": [
+            "Haber"
+          ]
+        },
+        {
+          "title": "Hollanda'da siber saldırı kaynaklı veri ihlalleri ikiye katlandı",
+          "source": "Teknolojioku",
+          "link": "https://www.teknolojioku.com/guncel/hollandada-siber-saldiri-kaynakli-veri-ihlalleri-ikiye-katlandi-6b36a878fcf31865f80111a7",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Fransa Meclisi’nin sitesi hacklendi: Hangi veriler sızdı, dijital hizmetler kesilecek mi?",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/fransa-meclisinin-sitesi-hacklendi-hangi-veriler-sizdi-dijital-hizmetler-kesilecek-mi/",
+          "also_in": []
+        },
+        {
+          "title": "İtalya alarmda: 30 finans kuruluşunu etkileyen siber saldırı",
+          "source": "Donanım Haber",
+          "link": "https://www.donanimhaber.com/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri--214907",
+          "also_in": []
+        },
+        {
+          "title": "Takipçi site duyurdu: Fransa 2026’da doğrulanmış 1000 siber saldırıya uğradı",
+          "source": "10Haber",
+          "link": "https://10haber.net/bilim-teknoloji/takipci-site-duyurdu-fransa-2026da-dogrulanmis-1000-siber-saldiriya-ugradi-769860/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Togg ve Otomotiv Sektöründeki Gelişmeler",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Togg'un üretim rakamları ve otomotiv sektöründeki yeni yıl düzenlemeleri piyasalarda yakından takip edildi.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
+          "source": "Anadolu Ajansı",
+          "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-toggun-2026-uretim-verilerini-paylasti/4177481",
+          "also_in": [
+            "Sabah"
+          ]
+        },
+        {
+          "title": "Bakan Kacır: Yollara çıkan Togg sayısı 150 bin 52’ye ulaştı",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/bakan-kacir-2026da-yollara-cikan-togg-sayisi-150-bin-52ye-ulasti-h1596043",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "Yollara çıkan Togg sayısı 150 bini aştı",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/ekonomi/yollara-cikan-togg-sayisi-150-bini-asti/295791",
+          "also_in": [
+            "TRT Haber"
+          ]
+        },
+        {
+          "title": "Bakan Kacır açıkladı! Togg'da 2026 üretim rakamları belli oldu: 150 bini aştı",
+          "source": "A Haber",
+          "link": "https://www.ahaber.com.tr/gundem/2026/12/31/bakan-kacir-acikladi-toggda-2026-uretim-rakamlari-belli-oldu-150-bini-asti",
+          "also_in": []
+        },
+        {
+          "title": "ABD'den Çinli otomobillere 15 yıllık yasak",
+          "source": "Bloomberg HT",
+          "link": "https://www.bloomberght.com/abdden-cinli-otomobillere-15-yillik-yasak-3799315",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "2026 Yıl Sonu Değerlendirmeleri ve Edebiyat",
+      "meta_category": "Kültür, Sanat ve Düşünce",
+      "summary": "Sanat ve edebiyat dünyası, 2026'nın kültürel bilançosunu çıkararak 2027 için beklentilerini paylaştı.",
+      "importance": 6,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Z Raporu 2026: Kübra Balcan",
+          "source": "Bant Mag",
+          "link": "https://bantmag.com/z-raporu-2026-kubra-balcan/",
+          "also_in": []
+        },
+        {
+          "title": "Z Raporu 2026: Hakan Bıçakcı",
+          "source": "Bant Mag",
+          "link": "https://bantmag.com/z-raporu-2026-hakan-bicakci/",
+          "also_in": []
+        },
+        {
+          "title": "2026 Yılı Edebiyat Soruşturması | Tayfun Topraktepe",
+          "source": "Edebiyat Haber",
+          "link": "https://www.edebiyathaber.net/2026-yili-edebiyat-sorusturmasi-tayfun-topraktepe/",
+          "also_in": []
+        },
+        {
+          "title": "2026 Yılı Edebiyat Soruşturması | Pınar Doğu",
+          "source": "Edebiyat Haber",
+          "link": "https://www.edebiyathaber.net/2026-yili-edebiyat-sorusturmasi-pinar-dogu/",
+          "also_in": []
+        },
+        {
+          "title": "2026 z raporu",
+          "source": "Elele",
+          "link": "https://www.elele.com.tr/blog/esin-ovet/2026-z-raporu",
+          "also_in": []
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "title": "Nighthawks (Hopper)",
+    "artist": "Edward Hopper",
+    "year": "1942",
+    "form": "resim",
+    "medium": "Oil on canvas",
+    "location": "Art Institute of Chicago",
+    "description": "Modern şehir yaşamının ciddiyeti ve ekonomik düzenlemelerin gölgesinde insanların bir arada olma çabasını, sakin ama düşündürücü bir atmosferle resmediyor.",
+    "verified": true,
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Nighthawks_(Hopper)",
+    "wikipedia_extract": "Nighthawks is a 1942 oil on canvas painting by the American artist Edward Hopper that portrays four people in a downtown diner late at night, as viewed through the diner's large glass window. The light coming from the diner illuminates a darkened and deserted urban streetscape.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Nighthawks_by_Edward_Hopper_1942.jpg/3840px-Nighthawks_by_Edward_Hopper_1942.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Edward_Hopper"
+  },
+  "music": {
+    "title": "\"Heroes\" - 2017 Remaster",
+    "artists": "David Bowie",
+    "album": "\"Heroes\" (2017 Remaster)",
+    "duration": "6:11",
+    "spotify_url": "https://open.spotify.com/track/7Jh1bpe76CNTCgdgAdBw4Z",
+    "spotify_id": "7Jh1bpe76CNTCgdgAdBw4Z",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273204f41d52743c6a9efd62985",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/7Jh1bpe76CNTCgdgAdBw4Z\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "preview_url": null
+  },
+  "curator_statement": "2027 yılının şafağında, hem ekonomik bir disiplinin getirdiği ciddiyeti hem de yarınlara dair yeşeren umudu aynı anda soluyoruz. Edward Hopperın Nighthawks tablosundaki o tekinsiz ama ışıklı gece, bugün toplumsal hafızamızda yer tutan yerel dayanışma ve savunma sanayiindeki yerli yükselişin sessiz bir aynası gibi duruyor. Dışarının karanlığına inat, bir restoranda bir araya gelen o figürler, yeni yılın getirdiği değişim rüzgarları karşısında ayakta kalmaya çalışan kolektif irademizi temsil ediyor. David Bowienin Heroes parçası bu sessiz sahneye girdiğinde, tablodaki durağanlık yerini kararlı ve epik bir direnişe bırakıyor. Ekonomik reformların ve yeni sezon beklentilerinin arasında, bizler de tıpkı bu şarkıdaki gibi sadece bir günlüğüne değil, her gün yeniden ayağa kalkarak kendi kahramanlık hikayemizi yazıyoruz. Umudun en saf hali, belki de tam bu zorlu geçişin ve ışığın karanlığı yendiği o keskin sınırda saklıdır."
+}
