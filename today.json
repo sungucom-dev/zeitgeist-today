@@ -1,21 +1,21 @@
 {
-  "date": "2027-01-01",
-  "date_human": "01 January 2027",
-  "generated_at": "2027-01-01T01:31:06.874892+00:00",
+  "date": "2027-01-02",
+  "date_human": "02 January 2027",
+  "generated_at": "2027-01-02T01:31:30.573999+00:00",
   "stats": {
-    "feeds_collected": 284,
-    "news_total": 4609,
-    "news_analyzed": 634,
-    "clusters": 8
+    "feeds_collected": 283,
+    "news_total": 4093,
+    "news_analyzed": 591,
+    "clusters": 10
   },
   "mood": {
-    "description": "Türkiye, 2027 yılına hem yeni hedeflerin heyecanıyla hem de ekonomik düzenlemelerin getirdiği ciddiyetle adım attı. Toplumsal yaşamda yeni yılın getirdiği umut, yerel ve ulusal düzeyde paylaşılan taziye ve dayanışma mesajlarıyla harmanlandı.",
-    "dominant_emotion": "Umut",
+    "description": "Yeni yılın ilk gününde jeopolitik gerilimlerin gölgesinde, ekonomik düzenlemeler ve teknolojik gelişmelerle harmanlanmış endişeli ama hareketli bir atmosfer hakim.",
+    "dominant_emotion": "Gerginlik",
     "key_themes": [
-      "2027 Yeni Yıl Kararları ve Düzenlemeleri",
-      "Ekonomik Reformlar ve Vergi Güncellemeleri",
-      "Savunma Sanayiinde Yerli Teknoloji Hamleleri",
-      "Spora ve Transferlere Dair Yeni Sezon Beklentileri"
+      "İran-İsrail-ABD eksenli jeopolitik kriz",
+      "2027 zamları ve ekonomik düzenlemeler",
+      "Teknolojik etik ve veri güvenliği tartışmaları",
+      "Spora yansıyan yeni yıl transfer hareketliliği"
     ]
   },
   "weather": {
@@ -24,438 +24,506 @@
     "longitude": 27.1287,
     "days": [
       {
-        "date": "2027-01-01",
-        "code": 3,
-        "temp_max": 16.5,
-        "temp_min": 2.4
-      },
-      {
         "date": "2027-01-02",
-        "code": 3,
-        "temp_max": 16.9,
-        "temp_min": 13.0
+        "code": 80,
+        "temp_max": 16.1,
+        "temp_min": 13.6
       },
       {
         "date": "2027-01-03",
         "code": 3,
-        "temp_max": 17.5,
-        "temp_min": 12.5
+        "temp_max": 17.4,
+        "temp_min": 13.2
       },
       {
         "date": "2027-01-04",
         "code": 63,
-        "temp_max": 14.4,
-        "temp_min": 11.6
+        "temp_max": 14.6,
+        "temp_min": 12.1
       },
       {
         "date": "2027-01-05",
-        "code": 61,
-        "temp_max": 12.0,
-        "temp_min": 9.4
+        "code": 63,
+        "temp_max": 14.4,
+        "temp_min": 10.0
       },
       {
         "date": "2027-01-06",
-        "code": 61,
-        "temp_max": 13.2,
-        "temp_min": 10.3
+        "code": 80,
+        "temp_max": 13.4,
+        "temp_min": 7.6
       },
       {
         "date": "2027-01-07",
-        "code": 3,
-        "temp_max": 11.4,
-        "temp_min": 6.8
+        "code": 80,
+        "temp_max": 10.0,
+        "temp_min": 6.0
+      },
+      {
+        "date": "2027-01-08",
+        "code": 55,
+        "temp_max": 13.3,
+        "temp_min": 3.8
       }
     ]
   },
   "clusters": [
     {
-      "title": "Ekonomik Düzenlemeler ve Yeni Yıl Tarifeleri",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Resmi Gazete'de yayımlanan kararlarla MTV, harçlar, pasaport bedelleri ve vergi dilimleri 2027 yılı için güncellendi.",
+      "title": "İran ve İsrail Arasında Artan Gerilim",
+      "meta_category": "Politika ve Diplomasi",
+      "summary": "İsrail'in İran liderine yönelik suikast girişimi iddiaları ve ABD'nin müdahil olduğu saldırı alarmı bölgede büyük bir güvenlik krizine yol açtı.",
       "importance": 10,
       "story_count": 5,
       "stories": [
         {
-          "title": "Resmi Gazete'de yayımlandı: 2027'de IMEI, MTV ve yurt dışı çıkış harcı ne kadar oldu?",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/2027-de-imei-mtv-ve-yurt-disi-cikis-harci-ne-kadar-oldu--214911",
+          "title": "İsrail Mücteba Hamaney'e suikast düzenledi! İran'ın yeni lideri öldü mü?",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/dunya/israil-mucteba-hamaneye-suikast-duzenledi-iranin-yeni-lideri-oldu-mu-882041",
           "also_in": []
         },
         {
-          "title": "YSS Köprüsü geçiş ücretlerine zam geldi: 2027'de hangi araç ne kadar ödeyecek?",
-          "source": "Ekonomim",
-          "link": "https://www.ekonomim.com/ekonomi/yss-koprusu-gecis-ucretlerine-zam-geldi-2027de-hangi-arac-ne-kadar-odeyecek-s1-haberi-941013",
-          "also_in": [
-            "İşçi Haber"
-          ]
+          "title": "Axios'tan çarpıcı iddia: İsrail, İran lideri Mücteba Hamaney'e suikast girişiminde bulundu",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/axiostan-carpici-iddia-israil-iran-lideri-mucteba-hamaneye-suikast-girisiminde-bul-882037",
+          "also_in": []
         },
         {
-          "title": "Vergi ve harç artışları Resmi Gazete'de",
-          "source": "En Son Haber",
-          "link": "https://www.ensonhaber.com/vergi-ve-harc-artislari-resmi-gazetede-h1596029",
-          "also_in": [
-            "Haberet"
-          ]
+          "title": "Axios duyurdu: İsrail’den İran lideri Mücteba Hamaney’e suikast girişimi",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/axios-duyurdu-israilden-iran-lideri-mucteba-hamaneye-suikast-girisimi-h45300",
+          "also_in": []
         },
         {
-          "title": "2027 MTV rakamları belli oldu",
-          "source": "Haber Global",
-          "link": "https://haberglobal.com/gundem/2027-mtv-rakamlari-belli-oldu-560724",
-          "also_in": [
-            "NTV"
-          ]
+          "title": "Trump’ın 2027’deki ilk telefon bağlantısı: İsrail ile yeni saldırı seçeneği masada!",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/trumpin-2027deki-ilk-telefon-baglantisi-israil-ile-yeni-saldiri-secenegi-masada-h45296",
+          "also_in": []
         },
         {
-          "title": "Yurt dışına çıkış harcı 1590 TL, pasaport defter bedeli 1727 lira oldu",
-          "source": "Haber Global",
-          "link": "https://haberglobal.com/gundem/yurt-disina-cikis-harci-1590-tl-pasaport-defter-bedeli-1727-lira-oldu-560722",
-          "also_in": [
-            "NTV"
-          ]
+          "title": "Ortadoğu yeniden alarma geçti: ABD basını yazdı! Trump İran’a yeniden saldırabilir",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/haberler/ortadogu-yeniden-alarma-gecti-abd-basini-yazdi-trump-irana-yeniden-saldirabilir-h45295",
+          "also_in": []
         }
       ]
     },
     {
-      "title": "2027 Yeni Yıl Karşılaması ve İlkleri",
-      "meta_category": "Toplum ve Yaşam",
-      "summary": "Türkiye genelinde yeni yıl coşkuyla karşılandı; ilk bebekler dünyaya geldi ve resmi kurumlar 2027 mesajlarını paylaştı.",
+      "title": "2027 Yılı Zamları ve Ekonomik Düzenlemeler",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Yeni yıl ile birlikte köprü, otoyol, pasaport ve harç ücretlerine gelen zamlar ile memur maaş tahminleri ekonomi gündeminin ilk sıralarında yer aldı.",
       "importance": 9,
       "story_count": 5,
       "stories": [
         {
-          "title": "Türkiye, 2027'ye ‘Merhaba’ dedi!",
-          "source": "Elips Haber",
-          "link": "https://www.elipshaber.com/turkiye-2027ye-merhaba-dedi",
+          "title": "15 Temmuz, FSM: 1 Ocak İtibarıyla Köprü ve Otoyol Ücretlerine Zam Geldi",
+          "source": "Onedio",
+          "link": "https://onedio.com/haber/15-temmuz-fsm-1-ocak-itibariyla-kopru-ve-otoyol-ucretlerine-zam-geldi-1407259",
+          "also_in": []
+        },
+        {
+          "title": "Pasaport, ehliyet, MTV, IMEI kaydı ve yurt dışı çıkış harcı güncellendi: İşte yeni vergi ve harçlar",
+          "source": "İnternet Haber",
+          "link": "https://www.internethaber.com/pasaport-ehliyet-mtv-imei-kaydi-ve-yurt-disi-cikis-harci-guncellendi-iste-yeni-vergi-ve-harclar-2474152h.htm",
           "also_in": [
-            "İşçi Haber",
-            "Sözcü",
-            "Sözcü Gündem"
+            "Sözcü Ekonomi"
           ]
         },
         {
-          "title": "Kozan’da 2027 yılının ilk bebeği \"Barlas\" oldu",
-          "source": "dikGAZETE",
-          "link": "https://www.dikgazete.com/haber/kozan-da-2027-yilinin-ilk-bebegi-barlas-oldu-1059896.html",
-          "also_in": [
-            "dikGAZETE",
-            "İşin Detayı Sağlık"
-          ]
+          "title": "Köprü ve Otoyol Ücretlerine 2027 Zammı: İşte Yeni Tarife",
+          "source": "Ajans Kamu",
+          "link": "https://www.ajanskamu.net/meb/kopru-ve-otoyol-ucretlerine-2027-zammi-iste-yeni-tarife-h226111.html",
+          "also_in": []
         },
         {
-          "title": "2027'nin ilk bebekleri dünyaya geldi!",
-          "source": "CNN Türk",
-          "link": "https://www.cnnturk.com/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-3518597",
-          "also_in": [
-            "TRT Haber"
-          ]
+          "title": "Köprü ve otoyollara zam geldi! İşte 2027 yılı güncel geçiş ücretleri",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/ekonomi/kopru-ve-otoyollara-zam-geldi-iste-2027-yili-guncel-gecis-ucretleri-882047",
+          "also_in": []
         },
         {
-          "title": "Türkiye 2027 yılına 'merhaba' dedi",
-          "source": "Habertürk",
-          "link": "https://www.haberturk.com/gundem/turkiye-2027-yilina-merhaba-dedi-3939304",
-          "also_in": [
-            "BHA"
-          ]
-        },
-        {
-          "title": "Şanlıurfa'da yılın ilk bebeği 'İbrahim' oldu",
-          "source": "İşin Detayı Sağlık",
-          "link": "https://www.isindetayi.com/sanliurfada-yilin-ilk-bebegi-ibrahim-oldu",
+          "title": "2027 pasaport ücretleri belli oldu! İşte 6 aylıktan 10 yıllığa kadar zamlı tarife",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/ekonomi/2027-pasaport-ucretleri-belli-oldu-iste-6-ayliktan-10-yilliga-kadar-zamli-tarife-882036",
           "also_in": []
         }
       ]
     },
     {
-      "title": "Savunma Sanayiinde Yerli Teknoloji Başarıları",
+      "title": "Teknoloji Şirketlerinde Veri Güvenliği ve Hack Olayları",
       "meta_category": "Bilim ve Teknoloji",
-      "summary": "KAAN P1 uçağının ikinci uçuşu ve Çelik Kubbe sisteminin teslimatları, Türkiye'nin savunma sanayiindeki yerli üretim gücünü vurguladı.",
-      "importance": 9,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "KAAN P1 ikinci uçuşunu gerçekleştirdi",
-          "source": "Hürriyet",
-          "link": "https://www.hurriyet.com.tr/gundem/kaan-p1-ikinci-ucusunu-gerceklestirdi-43433473",
-          "also_in": [
-            "Haber Global",
-            "NTV"
-          ]
-        },
-        {
-          "title": "1 Haftada 2 Sorti: KAAN P1 yıl bitmeden ikinci uçuşunu yaptı!",
-          "source": "Haber 7",
-          "link": "https://www.haber7.com/teknoloji/haber/3689488-1-haftada-2-sorti-kaan-p1-yil-bitmeden-ikinci-ucusunu-yapti",
-          "also_in": [
-            "SavunmaSanayiST"
-          ]
-        },
-        {
-          "title": "ÇELİK KUBBE, SİPER 1'in yeni bataryasıyla güçlendi",
-          "source": "Haberet",
-          "link": "https://www.haberet.com/savunma/celik-kubbe-siper-1in-yeni-bataryasiyla-guclendi-112535",
-          "also_in": [
-            "NTV"
-          ]
-        },
-        {
-          "title": "KAAN P1'den bir haftada ikinci uçuş! 15 bin feet irtifaya çıktı, 34 dakika havada kaldı!",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/31/kaan-p1-bir-haftada-ikinci-test-ucusunu-gerceklestirdi",
-          "also_in": []
-        },
-        {
-          "title": "Çelik Kubbe'ye yılın son teslimatı: Hangi sistemler TSK'ya verildi?",
-          "source": "Sanayi Gazetesi",
-          "link": "https://sanayigazetesi.com.tr/savunma-haberleri/celik-kubbeye-yilin-son-teslimati-hangi-sistemler-tskya-verildi-274957",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Süper Lig Transfer ve Limit Gündemi",
-      "meta_category": "Spor",
-      "summary": "TFF'nin harcama limitlerini açıklaması ve kulüplerin yeni sezon transfer hamleleri spor medyasının ana gündemini oluşturdu.",
+      "summary": "Yargı PRO, Datadog, Plaud ve Fransa'nın kimlik sitesi gibi önemli platformların hacklenmesi ve Anthropic'in veri paylaşım skandalı dijital güvenliği tartışmaya açtı.",
       "importance": 8,
       "story_count": 5,
       "stories": [
         {
-          "title": "TFF, Süper Lig'de güncellenen takım harcama limitlerini açıkladı",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/spor-toto-super-lig/2026/12/31/tff-super-ligde-guncellenen-takim-harcama-limitlerini-acikladi",
-          "also_in": [
-            "Aykırı",
-            "En Son Haber",
-            "Hürriyet",
-            "İnternet Haber"
-          ]
-        },
-        {
-          "title": "SON DAKİKA | TFF, Süper Lig kulüplerinin harcama limitlerini açıkladı",
-          "source": "NTV Spor Anasayfa",
-          "link": "https://www.ntvspor.net/futbol/galeri-son-dakika-tff-super-lig-kuluplerinin-harcama-limitlerini-acikladi-435700",
-          "also_in": [
-            "NTV Spor Futbol"
-          ]
-        },
-        {
-          "title": "Beşiktaş'ta sürpriz kanat hamlesi: Italiano'yla gol olup yağmıştı, yeniden buluşabilirler",
-          "source": "NTV Spor Anasayfa",
-          "link": "https://www.ntvspor.net/futbol/galeri-besiktasta-surpriz-kanat-hamlesi-italianoyla-gol-olup-yagmisti-yeniden-bulusabilirler-435711",
-          "also_in": [
-            "NTV Spor Futbol"
-          ]
-        },
-        {
-          "title": "Beşiktaş Amir Rrahmani ile anlaşma sağladı! İşte sözleşme detayları",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/besiktas/2026/12/31/besiktas-amir-rrahmani-ile-anlasma-sagladi-iste-sozlesme-detaylari",
-          "also_in": []
-        },
-        {
-          "title": "Amir Rrahmani Kartal oluyor! İşte sözleşme süresi",
-          "source": "A Spor",
-          "link": "https://www.aspor.com.tr/besiktas/2026/12/31/amir-rrahmani-kartal-oluyor-iste-sozlesme-suresi",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Siyasi Taziye ve Mesajlaşmalar",
-      "meta_category": "Politika ve Diplomasi",
-      "summary": "Siyasi liderler yeni yıl mesajlarında toplumsal birlik ve ekonomik hedeflere vurgu yaparken, taziye ziyaretleri dikkat çekti.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Özgür Özel'den Ahmet Türk'e taziye telefonu",
-          "source": "Evrensel",
-          "link": "https://www.evrensel.net/haber/6016364/ozgur-ozel-den-ahmet-turk-e-taziye-telefonu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "also_in": [
-            "Dokuz8 Haber"
-          ]
-        },
-        {
-          "title": "DEM Parti Eş Genel Başkanlarından Ahmet Türk’e Taziye Ziyareti",
-          "source": "Gerçek Gündem",
-          "link": "https://www.gercekgundem.com/guncel/dem-parti-es-genel-baskanlarindan-ahmet-turke-taziye-ziyareti-585966",
-          "also_in": [
-            "Sözcü Gündem"
-          ]
-        },
-        {
-          "title": "MHP lideri Bahçeli'den yeni yıl mesajı",
-          "source": "Dokuz8 Haber",
-          "link": "https://dokuz8haber.net/mhp-lideri-bahceli-den-yeni-yil-mesaji",
-          "also_in": [
-            "Tele1"
-          ]
-        },
-        {
-          "title": "Bahçeli’den yeni yılda süreç mesajı: Şahsi ve siyasi hesapların kurbanı olmasına göz yummayacağız",
-          "source": "10Haber",
-          "link": "https://10haber.net/siyaset/bahceliden-yeni-yilda-surec-mesaji-sahsi-ve-siyasi-hesaplarin-kurbani-olmasina-goz-yummayacagiz-769892/",
-          "also_in": []
-        },
-        {
-          "title": "Siyasetin İnsani Boyutu ve Taziye Mesajları",
-          "source": "ABC Haber",
-          "link": "https://abcgazetesi.com.tr/yazarlar/selin-yalcin/siyasetin-i-nsani-boyutu-ve-taziye-mesajlari-324349",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Uluslararası Siber Saldırılar ve Teknoloji Riskleri",
-      "meta_category": "Bilim ve Teknoloji",
-      "summary": "Dünya genelinde bankacılık ve kamu kurumlarına yönelik artan siber saldırılar, dijital güvenlik önlemlerinin önemini artırdı.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
+          "title": "Avukatların kullandığı Yargı PRO hacklendiği iddia edildi: Bazı veriler ele geçirildi",
           "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi--214905",
+          "link": "https://www.donanimhaber.com/yargi-pro-hacklendigi-iddia-edildi-bazi-veriler-ele-gecirildi--214916",
           "also_in": [
-            "Haber"
+            "Teknolojioku"
           ]
         },
         {
-          "title": "Hollanda'da siber saldırı kaynaklı veri ihlalleri ikiye katlandı",
-          "source": "Teknolojioku",
-          "link": "https://www.teknolojioku.com/guncel/hollandada-siber-saldiri-kaynakli-veri-ihlalleri-ikiye-katlandi-6b36a878fcf31865f80111a7",
+          "title": "Datadog hacklendi: Hangi bilgiler okundu, müşteriler şimdi ne yapmalı?",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/datadog-hacklendi-hangi-bilgiler-okundu-musteriler-simdi-ne-yapmali/",
+          "also_in": []
+        },
+        {
+          "title": "Plaud hacklendi: Ses kayıtlarına erişildi, kullanıcılar şimdi ne yapmalı?",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/plaud-hacklendi-ses-kayitlarina-erisildi-kullanicilar-simdi-ne-yapmali/",
+          "also_in": []
+        },
+        {
+          "title": "Fransa’nın kimlik ve pasaport sitesi hacklendi: Hangi hizmetler kapandı, ne zaman açılacak?",
+          "source": "Dijitaliyidir",
+          "link": "https://dijitaliyidir.com/fransanin-kimlik-ve-pasaport-sitesi-hacklendi-hangi-hizmetler-kapandi-ne-zaman-acilacak/",
+          "also_in": []
+        },
+        {
+          "title": "Anthropic İtiraf Etti! Claude’un Sohbet Başlık Bilgileri Başka Bir Şirkete Gönderildi",
+          "source": "Donanım Günlüğü",
+          "link": "https://donanimgunlugu.com/anthropic-itiraf-etti-claudeun-sohbet-443974",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Trabzonspor'da Richarlison Heyecanı",
+      "meta_category": "Spor",
+      "summary": "Trabzonspor'un dünya yıldızı Richarlison'u transfer etmesi spor basınının ve taraftarların en çok konuştuğu gündem maddelerinden biri oldu.",
+      "importance": 8,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Richarlison, Trabzonspor'daki ilk antrenmanına çıktı",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/richarlison-trabzonspordaki-ilk-antrenmanina-cikti-435750",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Trabzonspor'un yeni yıldızı Richarlison Türkiye'ye geldi",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-trabzonsporun-yeni-yildizi-richarlison-turkiyeye-geldi-435732",
+          "also_in": [
+            "NTV Spor Futbol"
+          ]
+        },
+        {
+          "title": "Richarlison'a Trabzon'da coşkulu karşılama!",
+          "source": "AjansSpor",
+          "link": "https://ajansspor.com/haber/richarlisona-trabzonda-coskulu-karsilama-742723",
+          "also_in": [
+            "En Son Haber"
+          ]
+        },
+        {
+          "title": "Trabzonspor'un yeni transferi Richarlison Trabzon'a geldi: Havalimanında yer yerinden oynadı",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/trabzonsporun-yeni-transferi-richarlison-trabzona-geldi-havalimaninda-yer-yerinden-oynadi-video-6272215",
+          "also_in": [
+            "Haber 3"
+          ]
+        },
+        {
+          "title": "Richarlison Trabzon'a geldi! Forma numarası ve alacağı ücret belli oldu",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/spor/richarlison-trabzona-geldi-forma-numarasi-ve-alacagi-ucret-belli-oldu-882034",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "ABD ve Avrupa'da Siber ve İklim Kaynaklı OHAL",
+      "meta_category": "Gündem",
+      "summary": "ABD'de siber saldırılar nedeniyle 5 eyalette OHAL ilan edilirken, Fransa'da Eric Fırtınası büyük bir altyapı çöküşüne neden oldu.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "ABD’de siber saldırı alarmı: 5 eyalette OHAL ilan edildi",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/abdde-siber-saldiri-alarmi-5-eyalette-ohal-ilan-edildi-606403",
+          "also_in": [
+            "Ekonomim",
+            "Dünya",
+            "En Son Haber",
+            "İnternet Haber",
+            "Star",
+            "Türkgün",
+            "Yeni Akit"
+          ]
+        },
+        {
+          "title": "Eric Fırtınası Fransa’da trenleri durdurdu, 400 bin hane elektriksiz kaldı",
+          "source": "Aydınlık",
+          "link": "https://www.aydinlik.com.tr/haber/eric-firtinasi-fransada-tren-seferlerini-aksatti-606391",
           "also_in": [
             "İşçi Haber"
           ]
         },
         {
-          "title": "Fransa Meclisi’nin sitesi hacklendi: Hangi veriler sızdı, dijital hizmetler kesilecek mi?",
-          "source": "Dijitaliyidir",
-          "link": "https://dijitaliyidir.com/fransa-meclisinin-sitesi-hacklendi-hangi-veriler-sizdi-dijital-hizmetler-kesilecek-mi/",
-          "also_in": []
-        },
-        {
-          "title": "İtalya alarmda: 30 finans kuruluşunu etkileyen siber saldırı",
-          "source": "Donanım Haber",
-          "link": "https://www.donanimhaber.com/italya-alarmda-30-finans-kurulusunu-etkileyen-siber-saldiri--214907",
-          "also_in": []
-        },
-        {
-          "title": "Takipçi site duyurdu: Fransa 2026’da doğrulanmış 1000 siber saldırıya uğradı",
-          "source": "10Haber",
-          "link": "https://10haber.net/bilim-teknoloji/takipci-site-duyurdu-fransa-2026da-dogrulanmis-1000-siber-saldiriya-ugradi-769860/",
-          "also_in": []
-        }
-      ]
-    },
-    {
-      "title": "Togg ve Otomotiv Sektöründeki Gelişmeler",
-      "meta_category": "Ekonomi ve Piyasalar",
-      "summary": "Togg'un üretim rakamları ve otomotiv sektöründeki yeni yıl düzenlemeleri piyasalarda yakından takip edildi.",
-      "importance": 7,
-      "story_count": 5,
-      "stories": [
-        {
-          "title": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
-          "source": "Anadolu Ajansı",
-          "link": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-toggun-2026-uretim-verilerini-paylasti/4177481",
-          "also_in": [
-            "Sabah"
-          ]
-        },
-        {
-          "title": "Bakan Kacır: Yollara çıkan Togg sayısı 150 bin 52’ye ulaştı",
-          "source": "En Son Haber",
-          "link": "https://www.ensonhaber.com/bakan-kacir-2026da-yollara-cikan-togg-sayisi-150-bin-52ye-ulasti-h1596043",
-          "also_in": [
-            "İnternet Haber"
-          ]
-        },
-        {
-          "title": "Yollara çıkan Togg sayısı 150 bini aştı",
-          "source": "İşçi Haber",
-          "link": "https://www.iscihaber.net/ekonomi/yollara-cikan-togg-sayisi-150-bini-asti/295791",
+          "title": "Fransa'da Eric Fırtınası nedeniyle 550 bin hane elektriksiz kaldı",
+          "source": "Evrensel",
+          "link": "https://www.evrensel.net/haber/6016534/fransa-da-eric-firtinasi-nedeniyle-550-bin-hane-elektriksiz-kaldi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "also_in": [
             "TRT Haber"
           ]
         },
         {
-          "title": "Bakan Kacır açıkladı! Togg'da 2026 üretim rakamları belli oldu: 150 bini aştı",
-          "source": "A Haber",
-          "link": "https://www.ahaber.com.tr/gundem/2026/12/31/bakan-kacir-acikladi-toggda-2026-uretim-rakamlari-belli-oldu-150-bini-asti",
-          "also_in": []
+          "title": "ABD'de gerçekleşen siber saldırılar sonrası 5 eyalette olağanüstü hal",
+          "source": "İşçi Haber",
+          "link": "https://www.iscihaber.net/dunya/abdde-gerceklesen-siber-saldirilar-sonrasi-5-eyalette-olaganustu-hal/296055",
+          "also_in": [
+            "Yeniçağ Gazetesi"
+          ]
         },
         {
-          "title": "ABD'den Çinli otomobillere 15 yıllık yasak",
-          "source": "Bloomberg HT",
-          "link": "https://www.bloomberght.com/abdden-cinli-otomobillere-15-yillik-yasak-3799315",
+          "title": "ABD'de siber saldırı alarmı: Beş eyalette olağanüstü hal ilan edildi",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/dunya-haberleri/abd-de-siber-saldiri-alarmi-bes-eyalette-olaganustu-hal-ilan-edildi/977572",
           "also_in": []
         }
       ]
     },
     {
-      "title": "2026 Yıl Sonu Değerlendirmeleri ve Edebiyat",
-      "meta_category": "Kültür, Sanat ve Düşünce",
-      "summary": "Sanat ve edebiyat dünyası, 2026'nın kültürel bilançosunu çıkararak 2027 için beklentilerini paylaştı.",
+      "title": "Türkiye'nin Savunma Sanayi Başarıları",
+      "meta_category": "Bilim ve Teknoloji",
+      "summary": "ROKETSAN'ın ihracat rekorları, KAAN'ın uçuş testleri ve yeni yerli mühimmatların envantere girişi öne çıktı.",
+      "importance": 7,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Milli savaş uçağı KAAN, P1 prototipiyle yapılan son uçuşta iniş takımlarını başarıyla kapattı [Video]",
+          "source": "LOG",
+          "link": "https://www.log.com.tr/milli-savas-ucagi-kaan-p1-prototipiyle-yapilan-son-ucusta-inis-takimlarini-basariyla-kapatti-video/",
+          "also_in": []
+        },
+        {
+          "title": "ROKETSAN’dan tarihi ihracat başarısı",
+          "source": "DefenceTurk",
+          "link": "https://www.defenceturk.net/roketsandan-tarihi-ihracat-basarisi",
+          "also_in": []
+        },
+        {
+          "title": "ROKETSAN ihracatta 1 milyar doları aştı ve tesis yatırımlarını hızlandırdı",
+          "source": "Döviz",
+          "link": "https://haber.doviz.com/yerel-ve-sektorel-haberleri/roketsan-ihracatta-1-milyar-dolari-asti-ve-tesis-yatirimlarini-hizlandirdi/977559",
+          "also_in": []
+        },
+        {
+          "title": "ROKETSAN 2026'da ihracatta 1 milyar doları aştı: TAYFUN Blok-3 envantere girdi",
+          "source": "CNBC-e",
+          "link": "https://www.cnbce.com/savunma-sanayii/roketsan-2026da-ihracatta-1-milyar-dolari-asti-tayfun-blok-3-envantere-girdi-h45289",
+          "also_in": []
+        },
+        {
+          "title": "KAAN-1'in ikinci test uçuşuna ait yeni görüntüler geldi!",
+          "source": "Haber 3",
+          "link": "https://www.haber3.com/video-galeri/haber/kaan-1in-ikinci-test-ucusuna-ait-yeni-goruntuler-geldi-video-6272217",
+          "also_in": [
+            "Haber 3"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Beyaz Et Arzı Tartışmaları",
+      "meta_category": "Ekonomi ve Piyasalar",
+      "summary": "Tarım ve Orman Bakanlığı, beyaz et üretiminde herhangi bir kesinti beklenmediğini belirterek piyasalardaki spekülasyonları yalanladı.",
       "importance": 6,
       "story_count": 5,
       "stories": [
         {
-          "title": "Z Raporu 2026: Kübra Balcan",
-          "source": "Bant Mag",
-          "link": "https://bantmag.com/z-raporu-2026-kubra-balcan/",
+          "title": "Tarım ve Orman Bakanlığı'ndan 'beyaz et' açıklaması",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/tarim-ve-orman-bakanligindan-beyaz-et-aciklamasi-h1596218",
+          "also_in": [
+            "NTV",
+            "Sözcü Gündem",
+            "Sözcü"
+          ]
+        },
+        {
+          "title": "Bakanlıktan beyaz et açıklaması: 'Tavuk üretiminde kesinti beklenmiyor!'",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/turkiye/bakanliktan-beyaz-et-aciklamasi-tavuk-uretiminde-kesinti-beklenmiyor-2569899",
+          "also_in": [
+            "Haberet",
+            "Yurt Gazetesi"
+          ]
+        },
+        {
+          "title": "Tarım ve Orman Bakanlığı: Beyaz et arzında kesinti beklenmiyor",
+          "source": "Independent Türkçe",
+          "link": "https://www.indyturk.com/node/787186/haber/tar%C4%B1m-ve-orman-bakanl%C4%B1%C4%9F%C4%B1-beyaz-et-arz%C4%B1nda-kesinti-beklenmiyor",
+          "also_in": [
+            "Döviz"
+          ]
+        },
+        {
+          "title": "Tarım ve Orman Bakanlığı: “Beyaz et arzında bir kesinti veya daralma beklenmiyor”",
+          "source": "Sabah",
+          "link": "https://www.sabah.com.tr/gundem/2027/01/01/tarim-ve-orman-bakanligi-beyaz-et-arzinda-bir-kesinti-veya-daralma-beklenmiyor",
+          "also_in": [
+            "Yeni Asır Gazetesi"
+          ]
+        },
+        {
+          "title": "Tavuk üreticilerinin üretimi durdurma kararının ardından Bakanlıktan açıklama geldi",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/tavuk-ureticilerinin-uretimi-durdurma-kararinin-ardindan-bakanliktan-aciklama-geld-882046",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Yılbaşı Kutlamalarında Asayiş Olayları",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Dünya genelinde yılbaşı kutlamaları sırasında yaşanan kazalar, silahlı yaralanmalar ve ölümler yeni yıla gölge düşürdü.",
+      "importance": 6,
+      "story_count": 4,
+      "stories": [
+        {
+          "title": "Almanya: Yılbaşı gecesi havai fişek nedeniyle en az 2 kişi öldü",
+          "source": "Demokrat Haber",
+          "link": "https://www.demokrathaber.org/almanya-yilbasi-gecesi-havai-fisek-nedeniyle-en-az-2-kisi-oldu",
+          "also_in": [
+            "DW Haber",
+            "Kısa Dalga"
+          ]
+        },
+        {
+          "title": "Avrupa'da yılbaşı gecesi olaylı geçti! 4 kişi öldü, 450'den fazla kişi yaralandı",
+          "source": "Cumhuriyet",
+          "link": "https://www.cumhuriyet.com.tr/dunya/avrupa-da-yilbasi-gecesi-olayli-gecti-4-kisi-oldu-450-den-fazla-kisi-yaralandi-2569943",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Dünya 2027'ye acı haberlerle girdi! Yılbaşı kutlamaları birçok ülkede faciaya dönüştü",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/dunya/dunya-2027ye-aci-haberlerle-girdi-yilbasi-kutlamalari-bircok-ulkede-faciaya-donustu-882032",
           "also_in": []
         },
         {
-          "title": "Z Raporu 2026: Hakan Bıçakcı",
-          "source": "Bant Mag",
-          "link": "https://bantmag.com/z-raporu-2026-hakan-bicakci/",
+          "title": "Teksas’ta yılbaşı kutlamalarında havaya ateş açılması sonucu 1 kişi öldü, 8 kişi yaralandı",
+          "source": "Savunma Sanayi Gazetesi",
+          "link": "https://savunmasanayigazetesi.com.tr/teksasta-yilbasi-kutlamalarinda-havaya-ates-acilmasi-sonucu-1-kisi-oldu-8-kisi-yaralandi/362205/",
+          "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Galata Köprüsü'nde Filistin'e Destek",
+      "meta_category": "Toplum ve Yaşam",
+      "summary": "Galata Köprüsü'nde düzenlenen büyük çaplı Filistin'e destek yürüyüşü hem yerel hem de dünya basınında geniş yankı buldu.",
+      "importance": 6,
+      "story_count": 3,
+      "stories": [
+        {
+          "title": "Galata Köprüsü'nde Gazze'ye destek yürüyüşü yapıldı",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/haberler/2027/01/01/galata-koprusunde-gazze-destek-yuruyusu-canli",
           "also_in": []
         },
         {
-          "title": "2026 Yılı Edebiyat Soruşturması | Tayfun Topraktepe",
-          "source": "Edebiyat Haber",
-          "link": "https://www.edebiyathaber.net/2026-yili-edebiyat-sorusturmasi-tayfun-topraktepe/",
-          "also_in": []
+          "title": "Galata'da söz: Gazze özgür olana dek",
+          "source": "Yeni Şafak",
+          "link": "https://www.yenisafak.com/gundem/galatada-soz-gazze-ozgur-olana-dek-4887803",
+          "also_in": [
+            "Yeni Şafak"
+          ]
         },
         {
-          "title": "2026 Yılı Edebiyat Soruşturması | Pınar Doğu",
-          "source": "Edebiyat Haber",
-          "link": "https://www.edebiyathaber.net/2026-yili-edebiyat-sorusturmasi-pinar-dogu/",
+          "title": "Galata Köprüsü'ndeki Filistin'e destek yürüyüşü dünya basınının gündemine oturdu",
+          "source": "ABC Haber",
+          "link": "https://abcgazetesi.com.tr/gundem/galata-koprusundeki-filistine-destek-yuruyusu-dunya-basininin-gundemine-oturdu-882033",
           "also_in": []
+        }
+      ]
+    },
+    {
+      "title": "Abdullah Avcı'nın Acı Günü",
+      "meta_category": "Spor",
+      "summary": "Teknik direktör Abdullah Avcı'nın babası Muhsin Avcı'nın vefatı spor camiasında taziye mesajlarına yol açtı.",
+      "importance": 5,
+      "story_count": 5,
+      "stories": [
+        {
+          "title": "Abdullah Avcı'nın acı günü",
+          "source": "NTV Spor Anasayfa",
+          "link": "https://www.ntvspor.net/futbol/galeri-abdullah-avcinin-aci-gunu-babasi-vefat-etti-435749",
+          "also_in": [
+            "CNN Türk",
+            "Gerçek Gündem",
+            "Habertürk",
+            "OdaTV"
+          ]
         },
         {
-          "title": "2026 z raporu",
-          "source": "Elele",
-          "link": "https://www.elele.com.tr/blog/esin-ovet/2026-z-raporu",
-          "also_in": []
+          "title": "Abdullah Avcı'nın babası Muhsin Avcı vefat etti",
+          "source": "A Spor",
+          "link": "https://www.aspor.com.tr/futbol/2027/01/01/abdullah-avcinin-babasi-muhsin-avci-vefat-etti",
+          "also_in": [
+            "Haber Global"
+          ]
+        },
+        {
+          "title": "Abdullah Avcı baba acısıyla sarsıldı! TFF'den taziye mesajı",
+          "source": "AjansSpor",
+          "link": "https://ajansspor.com/haber/abdullah-avci-baba-acisiyla-sarsildi-tffden-taziye-mesaji-742763",
+          "also_in": [
+            "İşçi Haber"
+          ]
+        },
+        {
+          "title": "Abdullah Avcı'nın babası Muhsin Avcı hayatını kaybetti",
+          "source": "Sabah Spor",
+          "link": "https://www.sabah.com.tr/spor/futbol/2027/01/01/abdullah-avcinin-babasi-muhsin-avci-hayatini-kaybetti",
+          "also_in": [
+            "İnternet Haber"
+          ]
+        },
+        {
+          "title": "Abdullah Avcı’nın acı günü: Babası Muhsin Avcı hayatını kaybetti",
+          "source": "En Son Haber",
+          "link": "https://www.ensonhaber.com/abdullah-avcinin-aci-gunu-babasi-muhsin-avci-hayatini-kaybetti-h1596233",
+          "also_in": [
+            "Karar"
+          ]
         }
       ]
     }
   ],
   "artwork": {
-    "title": "Nighthawks (Hopper)",
-    "artist": "Edward Hopper",
-    "year": "1942",
+    "title": "Mural (1943)",
+    "artist": "Jackson Pollock",
+    "year": "1943",
     "form": "resim",
-    "medium": "Oil on canvas",
-    "location": "Art Institute of Chicago",
-    "description": "Modern şehir yaşamının ciddiyeti ve ekonomik düzenlemelerin gölgesinde insanların bir arada olma çabasını, sakin ama düşündürücü bir atmosferle resmediyor.",
+    "medium": "Oil and casein on canvas",
+    "location": "University of Iowa Museum of Art",
+    "description": "Siber saldırıların ve hızla değişen dijital dünyanın karmaşasını, kaotik ve kontrolsüz çizgilerle mükemmel şekilde simgeliyor.",
     "verified": true,
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Nighthawks_(Hopper)",
-    "wikipedia_extract": "Nighthawks is a 1942 oil on canvas painting by the American artist Edward Hopper that portrays four people in a downtown diner late at night, as viewed through the diner's large glass window. The light coming from the diner illuminates a darkened and deserted urban streetscape.",
-    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Nighthawks_by_Edward_Hopper_1942.jpg/3840px-Nighthawks_by_Edward_Hopper_1942.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Edward_Hopper"
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Mural_(1943)",
+    "wikipedia_extract": "Mural is a 1943 large painting by American artist Jackson Pollock. Although signed and dated 1943, the signature and date were not added until 1947, and the work was probably completed around the fall of 1943. It was made with oil paint on linen, and is Pollock's largest canvas, measuring 2.43 by 6.04 metres. The work was commissioned by Peggy Guggenheim for the long entrance hall of her townhouse at 155 East 61st Street in New York City.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/en/4/48/Jackson_Pollock_Mural_1943_Oil_and_casein_on_canvas.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "artist_wikipedia_url": "https://en.wikipedia.org/wiki/Jackson_Pollock"
   },
   "music": {
-    "title": "\"Heroes\" - 2017 Remaster",
-    "artists": "David Bowie",
-    "album": "\"Heroes\" (2017 Remaster)",
-    "duration": "6:11",
-    "spotify_url": "https://open.spotify.com/track/7Jh1bpe76CNTCgdgAdBw4Z",
-    "spotify_id": "7Jh1bpe76CNTCgdgAdBw4Z",
-    "album_image": "https://i.scdn.co/image/ab67616d0000b273204f41d52743c6a9efd62985",
-    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/7Jh1bpe76CNTCgdgAdBw4Z\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
+    "title": "The Future",
+    "artists": "Leonard Cohen",
+    "album": "The Future",
+    "duration": "6:42",
+    "spotify_url": "https://open.spotify.com/track/5l8lYrnPEM1ln3J4XaTcy5",
+    "spotify_id": "5l8lYrnPEM1ln3J4XaTcy5",
+    "album_image": "https://i.scdn.co/image/ab67616d0000b273da5964a913e8034b6f63b869",
+    "embed_html": "<iframe src=\"https://open.spotify.com/embed/track/5l8lYrnPEM1ln3J4XaTcy5\" width=\"100%\" height=\"152\" frameborder=\"0\" allowfullscreen allow=\"autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture\" loading=\"lazy\"></iframe>",
     "preview_url": null
   },
-  "curator_statement": "2027 yılının şafağında, hem ekonomik bir disiplinin getirdiği ciddiyeti hem de yarınlara dair yeşeren umudu aynı anda soluyoruz. Edward Hopperın Nighthawks tablosundaki o tekinsiz ama ışıklı gece, bugün toplumsal hafızamızda yer tutan yerel dayanışma ve savunma sanayiindeki yerli yükselişin sessiz bir aynası gibi duruyor. Dışarının karanlığına inat, bir restoranda bir araya gelen o figürler, yeni yılın getirdiği değişim rüzgarları karşısında ayakta kalmaya çalışan kolektif irademizi temsil ediyor. David Bowienin Heroes parçası bu sessiz sahneye girdiğinde, tablodaki durağanlık yerini kararlı ve epik bir direnişe bırakıyor. Ekonomik reformların ve yeni sezon beklentilerinin arasında, bizler de tıpkı bu şarkıdaki gibi sadece bir günlüğüne değil, her gün yeniden ayağa kalkarak kendi kahramanlık hikayemizi yazıyoruz. Umudun en saf hali, belki de tam bu zorlu geçişin ve ışığın karanlığı yendiği o keskin sınırda saklıdır."
+  "curator_statement": "Yeni yılın ilk sabahı, jeopolitik fay hatlarının kırılma sesleri ve ekonomik belirsizliklerin yarattığı ağır bir gerginlik bulutuyla sarmalanıyor. Jackson Pollock un devasa Mural eseri, tam da bu kaosun ortasında, boya katmanlarının içine hapsolmuş o huzursuz devinimi ve kontrol edilemez enerjiyi bugünün karmaşasına bir ayna gibi tutuyor. Leonard Cohen in The Future parçası ise bu görsel fırtınaya eşlik ederek, geleceğin tekinsizliğine dair karamsar kehanetlerini soğuk bir şiirsellikle kulaklarımıza fısıldıyor. Teknoloji ve siyasetin kör düğüme dönüştüğü bu geçiş döneminde, Pollock un dizginlenemez fırça darbeleri ile Cohen in derin sesi, bireyin küresel çarklar arasında sıkışmışlığının en saf dışavurumu haline geliyor. Bugün, endişenin ve hareketliliğin birbiriyle yarıştığı bu atmosferde, sanat sadece bir izlence değil; parçalanmış bir dünyanın içinde anlam arayışının en sancılı ve en dürüst hali olarak karşımızda duruyor."
 }
